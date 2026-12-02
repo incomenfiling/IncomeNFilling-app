@@ -3,7 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { PostBody } from "@/components/blog/PostBody";
+import { PostBody, plain } from "@/components/blog/PostBody";
+import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
 import { POSTS, POST_BY_SLUG } from "@/data/posts";
 import { SERVICE_BY_SLUG } from "@/data/servicePages";
 import { SITE_URL, ORG_ID, jsonLd } from "@/lib/site";
@@ -54,7 +55,7 @@ export default async function PostPage({ params }) {
       { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
       { "@type": "ListItem", position: 3, name: p.title, item: url },
     ] },
-    ...(faqs.length ? [{ "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : []),
+    ...(faqs.length ? [{ "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: plain(f.a) } })) }] : []),
   ];
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
@@ -69,12 +70,14 @@ export default async function PostPage({ params }) {
           By Anish Jhunjhunwala, Founder, Income N Filing · <time dateTime={p.date}>{p.date}</time>{p.updated && p.updated !== p.date ? <> · Updated <time dateTime={p.updated}>{p.updated}</time></> : null}
         </div>
         <PostBody blocks={p.body} />
-        {svc && (
-          <div style={{ marginTop: 40, padding: 20, border: "1px solid var(--gold-200)", borderRadius: 14, background: "var(--white)" }}>
-            <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "var(--navy-900)", marginBottom: 6 }}>Need help with this?</div>
-            <Link href={`/services/${svc.slug}`} style={{ fontFamily: "var(--font-body)", color: "var(--gold-600)" }}>See how we handle {svc.name} →</Link>
+        <div style={{ marginTop: 40, padding: 20, border: "1px solid var(--gold-200)", borderRadius: 14, background: "var(--white)" }}>
+          <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "var(--navy-900)", marginBottom: 6 }}>Need help with this?</div>
+          {svc && <p style={{ margin: "0 0 12px" }}><Link href={`/services/${svc.slug}`} style={{ fontFamily: "var(--font-body)", color: "var(--gold-600)" }}>See how we handle {svc.name} →</Link></p>}
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
+            <a href={`${BOOKING_URL}?utm_source=blog&utm_medium=post&utm_campaign=${p.slug}`} target="_blank" rel="noopener noreferrer" data-source={`blog:${p.slug}`} style={{ fontFamily: "var(--font-body)", fontWeight: 600, padding: "10px 16px", borderRadius: 10, background: "var(--navy-900)", color: "var(--white)", textDecoration: "none" }}>Book a 20-min call</a>
+            <a href={`${WHATSAPP_URL}?text=${encodeURIComponent(`Hi, I read your guide "${p.title}" and need help.`)}`} target="_blank" rel="noopener noreferrer" data-source={`blog:${p.slug}`} style={{ fontFamily: "var(--font-body)", fontWeight: 600, padding: "10px 16px", borderRadius: 10, border: "2px solid var(--navy-900)", color: "var(--navy-900)", textDecoration: "none" }}>Chat on WhatsApp</a>
           </div>
-        )}
+        </div>
         {POSTS.some((o) => o.slug !== p.slug) && (
           <nav aria-label="More guides" style={{ marginTop: 32 }}>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "var(--navy-900)", marginBottom: 8 }}>More guides</div>

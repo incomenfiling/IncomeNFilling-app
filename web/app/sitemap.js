@@ -12,7 +12,7 @@ export default async function sitemap() {
   const now = new Date("2026-12-02");
   const modules = HUB_CATEGORIES.map((m) => ({ url: `${SITE}/services/${MODULE_SLUGS[m.title]}`, lastModified: now, changeFrequency: "monthly", priority: 0.8 }));
   const services = SERVICE_PAGES.map((s) => ({ url: `${SITE}/services/${s.slug}`, lastModified: now, changeFrequency: "monthly", priority: 0.7 }));
-  const blog = POSTS.length ? [{ url: `${SITE}/blog`, lastModified: now, changeFrequency: "weekly", priority: 0.7 }, ...POSTS.map((p) => ({ url: `${SITE}/blog/${p.slug}`, lastModified: new Date(p.updated || p.date), changeFrequency: "monthly", priority: 0.6 }))] : [];
+  const blog = POSTS.length ? [{ url: `${SITE}/blog`, lastModified: new Date(POSTS.map((p) => p.updated || p.date).sort().at(-1)), changeFrequency: "weekly", priority: 0.7 }, ...POSTS.map((p) => ({ url: `${SITE}/blog/${p.slug}`, lastModified: new Date(p.updated || p.date), changeFrequency: "monthly", priority: 0.6 }))] : [];
   return [
     { url: `${SITE}/`, lastModified: now, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE}/services`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },

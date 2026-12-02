@@ -1,0 +1,106 @@
+// Checks data/posts.js before a blog push. Run: node scripts/validate-posts.mjs
+// Exits 1 with a list of problems if any post would break the build or the page.
+import { readdirSync, existsSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const here = dirname(fileURLToPath(import.meta.url));
+const root = join(here, "..");
+const { POSTS } = await import(join(root, "data/posts.js"));
+const { SERVICE_PAGES } = await import(join(root, "data/servicePages.js"));
+
+const errors = [];
+const err = (slug, msg) => errors.push(`${slug || "(no slug)"}: ${msg}`);
+const warnings = [];
+const warn = (slug, msg) => warnings.push(`${slug}: ${msg}`);
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const BLOCKS = new Set(["h2", "p", "ul", "faq", "takeaways", "table", "sources"]);
+const BANNED = /\b(chartered accountant|CA firm|guarantee[ds]?|no\.?\s?1|number one|100%|hassle[- ]free|cheapest)\b/i;
+const serviceSlugs = new Set(SERVICE_PAGES.map((s) => s.slug));
+const postSlugs = new Set();
+
+// Internal paths that exist as routes (top-level app folders) plus dynamic ones checked below.
+const appDirs = new Set(readdirSync(join(root, "app"), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name));
+const LINK_RE = /\[([^\]]+)\]\(((?:\/|https:\/\/)[^)\s]+)\)/g;
+const allSlugs = new Set(POSTS.map((p) => p.slug));
+
+function checkLinks(slug, text) {
+  if (typeof text !== "string") return;
+  for (const m of text.matchAll(LINK_RE)) {
+    const href = m[2];
+    if (!href.startsWith("/")) continue;
+    const parts = href.split(/[?#]/)[0].split("/").filter(Boolean);
+    if (!parts.length) continue;
+    if (parts[0] === "blog" && parts[1] && !allSlugs.has(parts[1])) err(slug, `link to missing post ${href}`);
+    else if (parts[0] === "services" && parts[1] && !serviceSlugs.has(parts[1]) && !existsSync(join(root, "app/services", parts[1]))) {
+      // module hub pages are generated from categories; only flag when no static page and no service page match
+      err(slug, `check link ${href} (not a service page slug)`);
+    } else if (!appDirs.has(parts[0])) err(slug, `link to unknown page ${href}`);
+  }
+  if (/\]\(http:\/\//.test(text)) err(slug, "use https links only");
+}
+
+function texts(b) {
+  if (b.p) return [b.p];
+  if (b.ul) return b.ul;
+  if (b.takeaways) return b.takeaways;
+  if (b.faq) return b.faq.flatMap((f) => [f.q, f.a]);
+  if (b.table) return [b.table.caption, ...b.table.head, ...b.table.rows.flat()];
+  if (b.h2) return [b.h2];
+  return [];
+}
+
+for (const p of POSTS) {
+  const s = p.slug;
+  if (!s || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(s)) err(s, "slug missing or not lowercase-hyphen");
+  if (postSlugs.has(s)) err(s, "duplicate slug");
+  postSlugs.add(s);
+  for (const k of ["title", "description", "date"]) if (!p[k] || typeof p[k] !== "string") err(s, `missing ${k}`);
+  if (p.date && !DATE.test(p.date)) err(s, "date must be YYYY-MM-DD");
+  if (p.updated && !DATE.test(p.updated)) err(s, "updated must be YYYY-MM-DD");
+  if (p.updated && p.date && p.updated < p.date) err(s, "updated is before date");
+  if (p.description && p.description.length > 160) warn(s, `description is ${p.description.length} chars (max 160)`);
+  if (p.metaTitle && p.metaTitle.length > 70) warn(s, `metaTitle is ${p.metaTitle.length} chars (max 70)`);
+  if (p.service && !serviceSlugs.has(p.service)) err(s, `service "${p.service}" is not a slug in data/servicePages.js`);
+  if (!Array.isArray(p.body) || !p.body.length) { err(s, "body missing or empty"); continue; }
+  const words = [];
+  let faqCount = 0;
+  for (const [i, b] of p.body.entries()) {
+    const keys = Object.keys(b);
+    if (keys.length !== 1 || !BLOCKS.has(keys[0])) { err(s, `block ${i} has unknown type ${keys.join(",")}`); continue; }
+    if (b.ul && !Array.isArray(b.ul)) err(s, `block ${i} ul must be an array`);
+    if (b.takeaways && !Array.isArray(b.takeaways)) err(s, `block ${i} takeaways must be an array`);
+    if (b.faq) {
+      if (!Array.isArray(b.faq) || b.faq.some((f) => !f.q || !f.a)) err(s, `block ${i} faq needs q and a`);
+      else { faqCount += b.faq.length; if (new Set(b.faq.map((f) => f.q)).size !== b.faq.length) err(s, "duplicate FAQ question"); }
+    }
+    if (b.table && (!Array.isArray(b.table.head) || !Array.isArray(b.table.rows) || b.table.rows.some((r) => r.length !== b.table.head.length))) err(s, `block ${i} table rows must match head length`);
+    if (b.sources && (!Array.isArray(b.sources) || b.sources.some((x) => !x.name || !/^https:\/\//.test(x.url || "")))) err(s, `block ${i} sources need name and https url`);
+    for (const t of texts(b)) {
+      if (typeof t !== "string") continue;
+      words.push(t);
+      checkLinks(s, t);
+      if (/—/.test(t)) err(s, "em dash found");
+      if (/[​-‍ ﻿]/.test(t)) err(s, "hidden or non-breaking space found");
+      if (BANNED.test(t)) err(s, `banned wording: "${t.match(BANNED)[0]}"`);
+    }
+  }
+  p.wordCount = words.join(" ").replace(LINK_RE, "$1").split(/\s+/).filter(Boolean).length;
+  if (faqCount > 0 && faqCount < 3) err(s, "FAQ needs at least 3 questions if present");
+}
+
+const top = POSTS[0];
+// --check=<slug>: the post just written or refreshed must have at least 700 words.
+const arg = process.argv.find((a) => a.startsWith("--check="));
+if (arg) {
+  const t = POSTS.find((p) => p.slug === arg.slice(8));
+  if (!t) err(arg.slice(8), "post not found in data/posts.js");
+  else if (t.wordCount < 700) err(t.slug, `only ${t.wordCount} words (min 700)`);
+}
+console.log(`Posts: ${POSTS.length}. Newest: ${top?.slug} (${top?.wordCount} words).`);
+if (warnings.length) console.log("WARN (does not block)\n- " + warnings.join("\n- "));
+if (errors.length) {
+  console.error("FAIL\n- " + errors.join("\n- "));
+  process.exit(1);
+}
+console.log("PASS");
