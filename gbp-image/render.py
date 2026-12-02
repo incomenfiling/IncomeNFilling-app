@@ -25,7 +25,11 @@ LOGO = os.path.join(HERE, "..", "web", "public", "logo.jpg")
 W, H = 1200, 900
 M = 90  # left/right margin; keeps text inside the middle 80%
 NAVY, INK, GOLD, WHITE = (15, 35, 56), (98, 110, 128), (239, 168, 46), (255, 255, 255)
-BANNED = r"\b(CA|chartered accountant|audit|best|top|no\.?\s?1|leading|expert|guarantee\w*|free|cheapest|100%|trusted|trust us|specialist)\b"
+BANNED = (r"(?<![\w-])(CA|chartered accountant|GST practitioner|audit|best|top|no\.?\s?1|leading|expert|specialist|specialty|"
+          r"guarantee\w*|free|cheapest|affordable|fastest|instant|fast-track|hassle-free|100%|trusted|trust us|government approved)(?![\w-])")
+CREAM, NAVY2, GOLD2 = (250, 246, 238), (24, 52, 82), (252, 228, 180)
+VARIANTS = ("classic", "navy", "split", "date")
+DATE_RE = r"\b(\d{1,2})\s(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\b"
 
 
 def font(name, size):
@@ -52,7 +56,7 @@ def wrap(draw, text, fnt, width):
     return lines
 
 
-def render(headline, sub, tag, out):
+def render(headline, sub, tag, out, variant="auto"):
     for label, txt in (("headline", headline), ("sub", sub), ("tag", tag)):
         if txt and re.search(BANNED, txt, re.I):
             sys.exit(f"FAIL: banned word in {label}: {txt}")
@@ -61,49 +65,100 @@ def render(headline, sub, tag, out):
     if len(headline.split()) > 8:
         sys.exit("FAIL: headline has more than 8 words")
 
-    img = Image.new("RGB", (W, H), WHITE)
+    has_date = bool(re.search(DATE_RE, headline + " " + sub, re.I))
+    if variant == "auto":
+        # rotate post by post: the Nth image in the output folder gets design N mod 4
+        folder = os.path.dirname(os.path.abspath(out))
+        n = len([f for f in os.listdir(folder) if f.endswith(".png")]) if os.path.isdir(folder) else 0
+        order = [v for v in VARIANTS if v != "date" or has_date]
+        variant = order[n % len(order)]
+    if variant == "date" and not has_date:
+        variant = "classic"  # the date design needs a date
+    bg, head_c, sub_c, brand_c = {
+        "classic": (WHITE, NAVY, INK, NAVY),
+        "navy": (NAVY, WHITE, GOLD2, WHITE),
+        "split": (WHITE, NAVY, INK, NAVY),
+        "date": (CREAM, NAVY, INK, NAVY),
+    }[variant]
+    img = Image.new("RGB", (W, H), bg)
     d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, W, 16], fill=GOLD)
+    left = M
+    width = W - 2 * M
+    if variant == "classic":
+        d.rectangle([0, 0, W, 16], fill=GOLD)
+    elif variant == "navy":
+        d.rectangle([0, H - 16, W, H], fill=GOLD)
+        d.ellipse([W - 330, -170, W + 170, 330], outline=GOLD, width=6)
+    elif variant == "split":
+        d.rectangle([0, 0, 300, H], fill=NAVY)
+        d.rectangle([300, 0, 312, H], fill=GOLD)
+        left = 370
+        width = W - left - M
+    elif variant == "date":
+        d.rectangle([0, 0, W, 16], fill=NAVY)
+        d.rectangle([0, 16, W, 24], fill=GOLD)
 
     # brand row
+    bx = M if variant != "split" else left
     if os.path.exists(LOGO):
         logo = Image.open(LOGO).convert("RGB")
         logo = logo.crop((300, 300, 980, 980)).resize((64, 64))
-        img.paste(logo, (M, 60))
-    d.text((M + 82, 72), "Income N Filing", font=font("Inter-SemiBold.otf", 32), fill=NAVY)
+        mask = Image.new("L", (64, 64), 0)
+        ImageDraw.Draw(mask).ellipse([0, 0, 63, 63], fill=255)
+        img.paste(logo, (bx, 60), mask)
+    d.text((bx + 82, 72), "Income N Filing", font=font("Inter-SemiBold.otf", 32), fill=brand_c)
     if tag:
         tf = font("Inter-SemiBold.otf", 24)
         tw = d.textlength(tag.upper(), font=tf)
         if tw > 360:
             sys.exit("FAIL: tag too long (keep it to 1-3 words)")
-        x1 = W - M
-        d.rounded_rectangle([x1 - tw - 36, 72, x1, 114], radius=21, outline=GOLD, width=2)
-        d.text((x1 - tw - 18, 80), tag.upper(), font=tf, fill=NAVY)
+        if variant == "split":
+            # tag written large and vertical-feel in the navy panel
+            bf = font("Inter-Bold.otf", 44)
+            for i, wd in enumerate(tag.upper().split()[:3]):
+                d.text((50, 300 + i * 60), wd, font=bf, fill=GOLD)
+        else:
+            x1 = W - M
+            d.rounded_rectangle([x1 - tw - 36, 72, x1, 114], radius=21, outline=GOLD, width=2,
+                                fill=(NAVY2 if variant == "navy" else None))
+            d.text((x1 - tw - 18, 80), tag.upper(), font=tf, fill=(WHITE if variant == "navy" else NAVY))
 
-    # headline: largest size (96 down to 64) that fits in 3 lines
-    width = W - 2 * M
-    for size in range(96, 63, -4):
+    # date badge (calendar block) on the right
+    if variant == "date":
+        m = re.search(DATE_RE, headline + " " + sub, re.I)
+        day, mon = m.group(1), m.group(2)[:3].upper()
+        bx1, by1 = W - M - 230, 250
+        d.rounded_rectangle([bx1, by1, bx1 + 230, by1 + 250], radius=24, fill=WHITE, outline=NAVY, width=4)
+        d.rounded_rectangle([bx1, by1, bx1 + 230, by1 + 70], radius=24, fill=NAVY)
+        d.rectangle([bx1, by1 + 46, bx1 + 230, by1 + 70], fill=NAVY)
+        mf, df = font("Inter-Bold.otf", 40), font("Inter-Bold.otf", 120)
+        d.text((bx1 + 115 - d.textlength(mon, font=mf) / 2, by1 + 12), mon, font=mf, fill=GOLD)
+        d.text((bx1 + 115 - d.textlength(day, font=df) / 2, by1 + 92), day, font=df, fill=NAVY)
+        width = W - 2 * M - 270
+
+    # headline: largest size (96 down to 56) that fits in 3 lines
+    for size in range(96, 55, -4):
         hf = font("Inter-Bold.otf", size)
         lines = wrap(d, headline, hf, width)
         if len(lines) <= 3:
             break
     if len(lines) > 3:
-        sys.exit("FAIL: headline too long for 3 lines at 64 px")
+        sys.exit("FAIL: headline too long for 3 lines")
     lh = int(size * 1.22)
     y = 230 if len(lines) == 3 else 270
     for ln in lines:
-        d.text((M, y), ln, font=hf, fill=NAVY)
+        d.text((left, y), ln, font=hf, fill=head_c)
         y += lh
     y += 18
-    d.rectangle([M, y, M + 160, y + 8], fill=GOLD)
+    d.rectangle([left, y, left + 160, y + 8], fill=GOLD)
     y += 40
     if sub:
         sf = font("Inter-Regular.otf", 38)
         for ln in wrap(d, sub, sf, width)[:2]:
-            d.text((M, y), ln, font=sf, fill=INK)
+            d.text((left, y), ln, font=sf, fill=sub_c)
             y += 50
 
-    d.text((M, H - 100), "Income N Filing, Kasba, Kolkata", font=font("Inter-Regular.otf", 30), fill=NAVY)
+    d.text((left, H - 100), "Income N Filing, Kasba, Kolkata", font=font("Inter-Regular.otf", 30), fill=brand_c)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     img.save(out, "PNG", optimize=True)
 
@@ -117,7 +172,7 @@ def render(headline, sub, tag, out):
         print("OCR OK")
     except FileNotFoundError:
         print("OCR skipped (tesseract not installed); check the image by eye")
-    print(f"OK {out} {os.path.getsize(out)//1024} KB")
+    print(f"OK {out} variant={variant} {os.path.getsize(out)//1024} KB")
 
 
 if __name__ == "__main__":
@@ -126,5 +181,7 @@ if __name__ == "__main__":
     a.add_argument("--sub", default="")
     a.add_argument("--tag", default="")
     a.add_argument("--out", required=True)
+    a.add_argument("--variant", default="auto", choices=("auto",) + VARIANTS,
+                   help="auto rotates the 4 designs post by post (date design only when the text has a date)")
     o = a.parse_args()
-    render(o.headline, o.sub, o.tag, o.out)
+    render(o.headline, o.sub, o.tag, o.out, o.variant)
