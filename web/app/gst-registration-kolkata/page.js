@@ -8,6 +8,8 @@ export const metadata = {
   title: { absolute: title },
   description,
   alternates: { canonical: path },
+  // Sales page for ads and links. The long guide under /services ranks in search, so this page stays out of the index.
+  robots: { index: false, follow: true },
   openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: path, title: "GST registration in Kolkata", description },
 };
 
