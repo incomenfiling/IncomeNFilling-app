@@ -29,7 +29,7 @@ export function botReply(text) {
     return { text: "Hello! 👋 Welcome to Income N Filing. How can we help you today? Just tap a topic or type your question 😊", chips: ["GST registration", "File my ITR", "Start a company", "I got a tax notice"] };
   }
   if (/\b(address|location|office|where|kahan|kaha|map)\b/.test(s)) {
-    return { text: "📍 We’re in Kasba, Kolkata: Suite 1A, Kaberi Apartment, 38 M/1 New Ballygunge Palace, Ground Floor, Kolkata 700039. We serve clients across India online.", chips: ["Book a call", "Chat on WhatsApp"] };
+    return { text: "📍 We’re in Kasba, Kolkata: 38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment, Kolkata, West Bengal 700039. We serve clients across India online.", chips: ["Book a call", "Chat on WhatsApp"] };
   }
   if (/\b(time|timing|timings|hours|open|khula|khule)\b/.test(s)) {
     return { text: "🕙 We’re available Monday to Saturday, 10 AM – 7 PM. Message us anytime and we’ll reply in working hours.", chips: ["Book a call", "Chat on WhatsApp"] };

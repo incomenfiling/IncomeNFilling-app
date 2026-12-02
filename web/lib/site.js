@@ -6,7 +6,7 @@ export const EMAIL_ADDR = "support@incomenfiling.com";
 // Address and coordinates come from the Google Business Profile (Kasba, Kolkata).
 const ADDRESS = {
   "@type": "PostalAddress",
-  streetAddress: "Suite 1A, Kaberi Apartment, 38 M/1 New Ballygunge Palace, Ground Floor",
+  streetAddress: "38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment",
   addressLocality: "Kolkata",
   addressRegion: "West Bengal",
   postalCode: "700039",

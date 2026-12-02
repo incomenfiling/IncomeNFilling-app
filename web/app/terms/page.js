@@ -32,7 +32,7 @@ export default function Page() {
       <H>Governing law</H>
       <P>These terms are governed by the laws of India. Courts in Kolkata have jurisdiction.</P>
       <H>Contact</H>
-      <P>Write to us at support@incomenfiling.com or call 078905 94600 (Monday to Saturday, 10:00 to 19:00 IST). Our office is Suite 1A, Kaberi Apartment, 38 M/1 New Ballygunge Palace, Ground Floor, Kasba, Kolkata 700039.</P>
+      <P>Write to us at support@incomenfiling.com or call +91 78905 94600 (Monday to Saturday, 10:00 to 19:00 IST). Our office is 38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment, Kolkata, West Bengal 700039.</P>
     </LegalShell>
   );
 }

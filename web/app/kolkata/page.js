@@ -5,6 +5,7 @@ import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { WHATSAPP_URL, BOOKING_URL, PHONE_DISPLAY, ADDRESS_LINE, MAPS_URL } from "@/data/content";
 import { SERVICE_PAGES } from "@/data/servicePages";
 import { CITIES } from "@/data/cities";
+import { GoogleMapEmbed } from "@/components/shared/GoogleMapEmbed";
 
 const city = CITIES.kolkata;
 
@@ -47,6 +48,7 @@ export default function KolkataPage() {
 
         <h2 style={h2}>Visit our Kolkata office</h2>
         <address style={{ ...p, fontStyle: "normal" }}>{ADDRESS_LINE}</address>
+        <div style={{ margin: "16px 0" }}><GoogleMapEmbed /></div>
         <p style={p}>Monday to Saturday, 10:00 to 19:00 IST. Phone and WhatsApp: {PHONE_DISPLAY}.</p>
         <p style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
           <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" style={{ ...btn, background: "var(--navy-900)", color: "var(--white)" }}>Get directions</a>

@@ -101,5 +101,5 @@ export async function POST(request) {
       if (attempt === 1) console.error("Lead submission failed:", err?.message || "unknown");
     }
   }
-  return NextResponse.json({ error: "We could not save your request. Please WhatsApp us on 078905 94600." }, { status: 502 });
+  return NextResponse.json({ error: "We could not save your request. Please WhatsApp us on +91 78905 94600." }, { status: 502 });
 }

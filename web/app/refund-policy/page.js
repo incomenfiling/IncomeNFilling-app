@@ -20,7 +20,7 @@ export default function Page() {
       <H>Our errors</H>
       <P>If we make a mistake in work we prepared, we correct it at no extra fee. If we cannot deliver a service we agreed to, we refund the fee for that part.</P>
       <H>How to cancel or ask for a refund</H>
-      <P>Write to us at support@incomenfiling.com or call 078905 94600 (Monday to Saturday, 10:00 to 19:00 IST). Our office is Suite 1A, Kaberi Apartment, 38 M/1 New Ballygunge Palace, Ground Floor, Kasba, Kolkata 700039. Give your name, the service and the payment details. We reply as soon as we can. Approved refunds go back to the account or method you paid from.</P>
+      <P>Write to us at support@incomenfiling.com or call +91 78905 94600 (Monday to Saturday, 10:00 to 19:00 IST). Our office is 38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment, Kolkata, West Bengal 700039. Give your name, the service and the payment details. We reply as soon as we can. Approved refunds go back to the account or method you paid from.</P>
     </LegalShell>
   );
 }

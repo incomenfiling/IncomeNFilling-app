@@ -17,7 +17,7 @@ export default function Page() {
       <P>When you first visit, a notice asks whether to allow analytics and the chat widget. If you choose Essential only, Microsoft Clarity, the Meta pixel and the chat widget do not load and Google Analytics runs without storing cookies. You can change your mind by clearing this site&apos;s data in your browser. </P>
       <P>You can block or delete cookies in your browser settings. The website still works, but some features, such as remembering your selected services, may not. You can also install the Google Analytics opt-out add-on from Google.</P>
       <H>Questions</H>
-      <P>Write to us at support@incomenfiling.com or call 078905 94600 (Monday to Saturday, 10:00 to 19:00 IST). Our office is Suite 1A, Kaberi Apartment, 38 M/1 New Ballygunge Palace, Ground Floor, Kasba, Kolkata 700039.</P>
+      <P>Write to us at support@incomenfiling.com or call +91 78905 94600 (Monday to Saturday, 10:00 to 19:00 IST). Our office is 38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment, Kolkata, West Bengal 700039.</P>
     </LegalShell>
   );
 }

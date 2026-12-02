@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/Button";
 
 import Link from "next/link";
 import { ITR_FAQ } from "@/data/itrPage";
+import { BOOKING_URL } from "@/data/content";
 
 const H2 = { fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: "40px 0 16px" };
 const P = { fontFamily: "var(--font-body)", color: "var(--ink-500)", fontSize: "var(--text-base)", lineHeight: "var(--leading-base)", margin: 0 };
@@ -117,6 +118,7 @@ export default function ITRFilingPage() {
             <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 10, position: "relative" }}>Get started</div>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", marginBottom: 14, position: "relative" }}>Book your ITR filing</div>
             <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--navy-300)", lineHeight: "var(--leading-sm)", marginBottom: 24, position: "relative" }}>Tell us your service and we will explain the process, documents and fees.</p>
+            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ display: "block", position: "relative", background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 15, textAlign: "center", padding: "12px 16px", borderRadius: 999, textDecoration: "none", marginBottom: 12 }}>Book a 20-min call</a>
             <Button variant="primary" fullWidth onClick={() => router.push("/chat")}>Chat With an Advisor</Button>
           </div>
         </div>

@@ -6,6 +6,7 @@ import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { OfficeMap } from "@/components/shared/OfficeMapLazy";
+import { GoogleMapEmbed } from "@/components/shared/GoogleMapEmbed";
 import { CallIcon, WhatsAppIcon, EmailIcon, CheckCircleIcon } from "@/components/shared/icons";
 import { WHATSAPP_URL, PHONE_HREF, BOOKING_URL } from "@/data/content";
 import { track } from "@/lib/track";
@@ -129,6 +130,9 @@ export default function ContactPage() {
       <section style={{ padding: "0 32px 90px", maxWidth: "var(--container-max)", margin: "0 auto", marginTop: -80, position: "relative" }}>
         <div style={{ marginBottom: 26 }}>
           <OfficeMap contactChannels={CHANNELS} />
+        </div>
+        <div style={{ maxWidth: 820, margin: "0 auto 26px" }}>
+          <GoogleMapEmbed />
         </div>
         <div id="contact-form" style={{ maxWidth: 820, margin: "0 auto", scrollMarginTop: 90 }}>
           <div style={{ background: "var(--white)", borderRadius: "var(--radius-xl)", boxShadow: "0 24px 55px rgba(11,31,58,.14)", padding: bp.mobile ? "28px 22px" : "var(--space-8)", position: "relative", overflow: "hidden", minHeight: 520 }}>

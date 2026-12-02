@@ -12,7 +12,7 @@ export const metadata = {
 };
 
 const faqs = [
-  ["Where is your office?", "Our head office is in Kasba, Kolkata: Suite 1A, Kaberi Apartment, 38 M/1 New Ballygunge Palace, Ground Floor, Kolkata, West Bengal 700039. We are open Monday to Saturday, 10:00 to 19:00 IST."],
+  ["Where is your office?", "Our head office is in Kasba, Kolkata: 38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment, Kolkata, West Bengal 700039. We are open Monday to Saturday, 10:00 to 19:00 IST."],
   ["What does a tax consultant do for me?", "We prepare and file your income tax return, GST registration and returns, TDS returns and company or LLP filings, and we reply to notices. We also tell you what is due and when."],
   ["How do you charge?", "The fee is fixed in writing before we start. Government charges are separate. Prices for standard services are on our pricing pages."],
   ["Do I need to visit the office?", "No. Most of the work is done by phone, WhatsApp and shared folders. You can visit the Kasba office if you prefer."],

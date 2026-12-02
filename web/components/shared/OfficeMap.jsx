@@ -5,7 +5,7 @@ import { feature } from "topojson-client";
 import atlas from "world-atlas/countries-110m.json";
 import { useBP } from "@/lib/useBP";
 import { PinIcon } from "@/components/shared/icons";
-import { OFFICES, METROS } from "@/data/content";
+import { OFFICES, METROS, MAPS_URL } from "@/data/content";
 
 function arc(a, b) {
   const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2;
@@ -74,7 +74,7 @@ export function OfficeMap({ contactChannels } = {}) {
 
   const offices = geo ? geo.offices : [];
   const cur = offices[sel];
-  const mapsHref = cur ? "https://www.google.com/maps/search/" + encodeURIComponent(cur.addr + ", " + cur.region) : "#";
+  const mapsHref = cur ? MAPS_URL : "#";
 
   return (
     <div style={{ display: "grid", gridTemplateColumns: bp.ltDesktop ? "1fr" : "1.2fr 1fr", gap: 16, alignItems: "stretch", height: bp.ltDesktop ? "auto" : 470 }}>

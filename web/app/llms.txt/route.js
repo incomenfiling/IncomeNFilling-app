@@ -17,7 +17,7 @@ export function GET() {
 
 ## Contact
 - Website: ${SITE}
-- Address: Suite 1A, Kaberi Apartment, 38 M/1 New Ballygunge Palace, Ground Floor, Kolkata 700039, India
+- Address: 38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment, Kolkata, West Bengal 700039, India
 - Phone / WhatsApp: +91 78905 94600
 - Email: support@incomenfiling.com
 - Hours: Monday to Saturday, 10:00 to 19:00 IST
