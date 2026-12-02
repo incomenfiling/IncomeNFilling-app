@@ -32,8 +32,13 @@ def font(name, size):
     return ImageFont.truetype(os.path.join(FONTS, name), size)
 
 
+MONTHS = r"(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*"
+
+
 def wrap(draw, text, fnt, width):
-    words, lines, cur = text.split(), [], ""
+    # keep dates like "15 Dec" or "15 Dec 2026" on one line
+    text = re.sub(r"(\d{1,2}) (" + MONTHS + r")( \d{4})?", lambda m: m.group(0).replace(" ", "\u00a0"), text)
+    words, lines, cur = text.split(" "), [], ""
     for w in words:
         t = (cur + " " + w).strip()
         if draw.textlength(t, font=fnt) <= width:
@@ -69,6 +74,8 @@ def render(headline, sub, tag, out):
     if tag:
         tf = font("Inter-SemiBold.otf", 24)
         tw = d.textlength(tag.upper(), font=tf)
+        if tw > 360:
+            sys.exit("FAIL: tag too long (keep it to 1-3 words)")
         x1 = W - M
         d.rounded_rectangle([x1 - tw - 36, 72, x1, 114], radius=21, outline=GOLD, width=2)
         d.text((x1 - tw - 18, 80), tag.upper(), font=tf, fill=NAVY)
