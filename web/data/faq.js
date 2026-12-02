@@ -3,9 +3,9 @@ export const FAQ = [
   { question: "Who checks my file?", answer: "Every file has a maker and a separate checker, reviewed before filing and again after. The owner also spot-checks files at random." },
   { question: "How long does company incorporation take?", answer: "It depends on name approval and the Registrar’s processing, which we do not control. Once your documents are complete we prepare and file the application and tell you the status at each step: name approval, filing and certificate." },
   { question: "What documents are required for GST registration?", answer: "PAN and Aadhaar of the proprietor, partners or directors, a photograph, proof of the business address (rent agreement and the owner’s electricity bill, or ownership proof) and bank account proof. Partnerships, LLPs and companies also need their deed or incorporation papers. We confirm the exact list for your case on a call." },
-  { question: "Do you serve clients outside Kolkata?", answer: "Yes — every service is available pan-India, coordinated remotely with the same on-time delivery." },
+  { question: "Do you serve clients outside Kolkata?", answer: "Yes. Every service is available pan-India, coordinated remotely with the same on-time delivery." },
   { question: "What is the cost of your services?", answer: "Prices are published at incomenfiling.com/pricing. The fee is fixed in writing before we start and government charges are separate. For anything not listed, book a call and we will quote it in writing." },
   { question: "How is my confidential data protected?", answer: "Each client has a separate folder on our secure server and only the team working on your file can open it. We use your documents only for your work. Details are in our Privacy Policy." },
   { question: "Can you handle tax notices and scrutiny assessments?", answer: "Yes. Send us the notice. We read it, tell you what it asks for, the last date to reply and the documents needed, and prepare the reply for your approval. The outcome depends on the facts and the department." },
-  { question: "What is the first step to get started?", answer: "Reach us on WhatsApp or the contact form below — we’ll scope your requirement on a call." },
+  { question: "What is the first step to get started?", answer: "Reach us on WhatsApp or the contact form below. We’ll scope your requirement on a call." },
 ];

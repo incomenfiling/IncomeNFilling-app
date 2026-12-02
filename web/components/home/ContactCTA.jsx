@@ -82,7 +82,7 @@ export function ContactCTA() {
             Let&apos;s start a conversation
           </h2>
           <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)", margin: "10px auto 0", maxWidth: 480 }}>
-            Tell us what you need — a real advisor replies within working hours (Mon–Sat, 10:00–19:00).
+            Tell us what you need. A real advisor replies within working hours (Mon–Sat, 10:00–19:00).
           </p>
         </div>
         <div style={{ display: "grid", gridTemplateColumns: bp.ltDesktop ? "1fr" : "0.92fr 1.08fr", background: "var(--white)", borderRadius: "var(--radius-xl)", overflow: "hidden", border: "1px solid var(--ink-100)", boxShadow: "0 30px 60px rgba(15,42,66,.16)" }}>
@@ -99,11 +99,11 @@ export function ContactCTA() {
                 <br />
                 hear from you.
               </div>
-              <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "rgba(15,42,66,.72)", marginTop: 8, maxWidth: 280 }}>A quick question or a full compliance plan — reach us however suits you best.</div>
+              <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "rgba(15,42,66,.72)", marginTop: 8, maxWidth: 280 }}>A quick question or a full compliance plan. Reach us however suits you best.</div>
             </div>
             <div style={{ position: "relative", display: "flex", flexDirection: "column", gap: 0 }}>
               {[
-                { t: "You reach out", d: "Send the form — takes about a minute." },
+                { t: "You reach out", d: "Send the form. It takes about a minute." },
                 { t: "A real advisor replies", d: "Not a bot. A person who scopes your need." },
                 { t: "We map your next step", d: "A clear plan, no obligation to proceed." },
               ].map((s, i, arr) => (
@@ -134,7 +134,7 @@ export function ContactCTA() {
             {sent ? (
               <div style={{ height: "100%", minHeight: 300, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center", gap: 14 }}>
                 <div style={{ width: 66, height: 66, borderRadius: "50%", background: "var(--status-positive)", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--white)", fontSize: 32, fontWeight: 700, animation: "pop-in .5s var(--ease-emphasized) both" }}>✓</div>
-                <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>Thanks — we&apos;ll be in touch!</div>
+                <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>Thanks, we&apos;ll be in touch!</div>
                 <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", maxWidth: 340 }}>Our team replies within working hours (Mon–Sat, 10:00–19:00). For anything urgent, message us on WhatsApp.</div>
                 <button onClick={() => setSent(false)} style={{ fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 13, padding: "10px 20px", borderRadius: "var(--radius-pill)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-800)", cursor: "pointer" }}>
                   Send another →
@@ -143,7 +143,7 @@ export function ContactCTA() {
             ) : (
               <>
                 <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)", marginBottom: 4 }}>Send us a message</div>
-                <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginBottom: 20 }}>We&apos;ll get back with a clear next step — no obligation.</div>
+                <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginBottom: 20 }}>We&apos;ll get back with a clear next step. No obligation.</div>
                 <form onSubmit={submit} style={{ display: "flex", flexDirection: "column", gap: 14 }}>
                   <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
                   <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "1fr 1fr", gap: 14 }}>

@@ -45,7 +45,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Income N Filing — GST, Income Tax & Compliance",
+    title: "Income N Filing | GST, Income Tax & Compliance",
     description:
       "ITR and GST filing in Kolkata. Every file made by one, checked by another, with the fee fixed in writing.",
     images: ["/og/default.png"],

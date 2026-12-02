@@ -1,7 +1,7 @@
 export const STEPS = [
-  { n: "01", t: "Share Requirements", d: "Tell us what you need — call, WhatsApp, or the form. We scope your business in one call." },
-  { n: "02", t: "We Handle Everything", d: "Documents collected, filings prepared, authorities liaised — you get proactive updates at every step." },
-  { n: "03", t: "Your Business is Compliant", d: "Certificates and filings confirmed and tracked — with reminders so nothing is ever missed." },
+  { n: "01", t: "Share Requirements", d: "Tell us what you need: call, WhatsApp, or the form. We scope your business in one call." },
+  { n: "02", t: "We Handle Everything", d: "Documents collected, filings prepared, authorities liaised. You get proactive updates at every step." },
+  { n: "03", t: "Your Business is Compliant", d: "Certificates and filings confirmed and tracked, with reminders so nothing is ever missed." },
 ];
 
 export const WHY_CHOOSE_US = [

@@ -52,7 +52,7 @@ export function Footer() {
               </div>
             </div>
             <p style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", lineHeight: 1.6, maxWidth: 280, marginBottom: 18 }}>
-              Simplifying compliance, empowering business — taxation, GST, incorporation and corporate law, handled end-to-end.
+              Simplifying compliance, empowering business: taxation, GST, incorporation and corporate law, handled end-to-end.
             </p>
             <div style={{ display: "flex", gap: 10 }}>
               {SOCIALS.filter((s) => SOCIAL_LINKS[s.label]).map((s) => (
@@ -88,7 +88,7 @@ export function Footer() {
               Compliance deadlines &amp; tips in your inbox.
             </p>
             {ok ? (
-              <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--status-positive)" }}>✓ Subscribed — thank you!</div>
+              <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--status-positive)" }}>✓ Subscribed, thank you!</div>
             ) : (
               <form
                 onSubmit={async (e) => {

@@ -92,7 +92,7 @@ export default function ContactPage() {
             Let&apos;s start a <span style={{ color: "var(--gold-400)", whiteSpace: "nowrap" }}>conversation</span>
           </h1>
           <p style={{ color: "var(--navy-300)", margin: "0 auto 30px", maxWidth: 520, fontFamily: "var(--font-body)", fontSize: "var(--text-lg)", lineHeight: 1.5 }}>
-            Tell us what you&apos;re working on and the right advisor will take it from here — call, WhatsApp, email or visit our Kolkata office.
+            Tell us what you&apos;re working on and the right advisor will take it from here: call, WhatsApp, email or visit our Kolkata office.
           </p>
           <div style={{ display: "inline-flex", flexWrap: "wrap", gap: 0, justifyContent: "center", alignItems: "center", background: "rgba(255,255,255,.04)", border: "1px solid rgba(255,255,255,.1)", borderRadius: "var(--radius-pill)", padding: "6px 6px" }}>
             {[["First consultation"], ["Replies Mon–Sat, 10:00–19:00"], ["No obligation, ever"]].map((s, i, arr) => (
@@ -174,7 +174,7 @@ export default function ContactPage() {
 <input type="text" name="company_url_2" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
                 <div>
                   <h2 style={{ margin: 0, fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>Request a consultation</h2>
-                  <div style={{ fontFamily: "var(--font-body)", fontSize: 13.5, color: "var(--ink-500)", marginTop: 4 }}>No obligation — we&apos;ll scope it on a quick call.</div>
+                  <div style={{ fontFamily: "var(--font-body)", fontSize: 13.5, color: "var(--ink-500)", marginTop: 4 }}>No obligation. We&apos;ll scope it on a quick call.</div>
                 </div>
                 <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
                   <Label>What do you need help with?</Label>
@@ -239,10 +239,10 @@ export default function ContactPage() {
                 </button>
                 {error && (
                   <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--status-negative,#c0392b)" }}>
-                    Something went wrong sending your request — please try again, or reach us on WhatsApp.
+                    Something went wrong sending your request. Please try again, or reach us on WhatsApp.
                   </div>
                 )}
-                <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-300)" }}>🔒 Your details stay private — used only to contact you back.</div>
+                <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-300)" }}>🔒 Your details stay private and are used only to contact you back.</div>
                 <ConsentNote />
               </form>
             )}

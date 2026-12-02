@@ -82,7 +82,7 @@ export function ServiceFinder({ onSelect }) {
           </div>
         </>
       ) : (
-        <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", textAlign: "center", padding: "18px 0" }}>No matches — try a different term.</div>
+        <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", textAlign: "center", padding: "18px 0" }}>No matches. Try a different term.</div>
       )}
       <div role="link" tabIndex={0} onClick={() => onSelect("/services")} onKeyDown={(e) => e.key === "Enter" && onSelect("/services")} style={{ textAlign: "center", fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--ink-300)", cursor: "pointer" }}>
         or explore all 71 services →

@@ -66,7 +66,7 @@ export default function ServicesPage() {
             in <span style={{ color: "var(--gold-400)" }}>seconds</span>.
           </h1>
           <p style={{ fontFamily: "var(--font-body)", color: "var(--navy-300)", margin: "0 0 30px", maxWidth: 560, fontSize: "var(--text-lg)" }}>
-            All <b style={{ color: "var(--white)" }}>{total} services</b> across <b style={{ color: "var(--white)" }}>{HUB_CATEGORIES.length} modules</b> — search, filter, and jump straight to what your business needs.
+            All <b style={{ color: "var(--white)" }}>{total} services</b> across <b style={{ color: "var(--white)" }}>{HUB_CATEGORIES.length} modules</b>: search, filter, and jump straight to what your business needs.
           </p>
           <div style={{ maxWidth: 660, position: "relative" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 12, background: "var(--white)", borderRadius: "var(--radius-pill)", padding: "8px 8px 8px 22px", boxShadow: focus ? "0 0 0 4px rgba(239,168,46,.35),var(--shadow-lg)" : "var(--shadow-lg)", transition: "box-shadow .25s" }}>
@@ -76,7 +76,7 @@ export default function ServicesPage() {
                 onChange={(e) => setQ(e.target.value)}
                 onFocus={() => setFocus(true)}
                 onBlur={() => setFocus(false)}
-                placeholder="Search 71 services — try “GST refund” or “company registration”"
+                placeholder="Search 71 services. Try “GST refund” or “company registration”"
                 style={{ flex: 1, minWidth: 0, border: "none", outline: "none", background: "none", fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--navy-900)" }}
               />
               {q && (
