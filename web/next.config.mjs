@@ -16,6 +16,7 @@ const nextConfig = {
     return [
       { source: "/legal", destination: "/privacy", permanent: true },
       { source: "/pricing/company", destination: "/pricing/incorporation", permanent: true },
+      { source: "/blog/west-bengal-professional-tax-october-2026", destination: "/blog/west-bengal-professional-tax-new-slabs-october-2026", permanent: true },
       {
         source: "/:path*",
         has: [{ type: "host", value: "www.incomenfiling.com" }],
