@@ -22,7 +22,7 @@ export function Bubble({ m, onChip }) {
             {m.text}
           </div>
 {m.link && (
-            <Link href={m.link.href} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, textDecoration: "none", marginTop: 10, minHeight: 44, background: "var(--navy-050)", border: "1px solid var(--ink-100)", borderRadius: 12, padding: "8px 12px", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 13.5, color: "var(--navy-900)" }}>
+            <Link prefetch={false} href={m.link.href} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, textDecoration: "none", marginTop: 10, minHeight: 44, background: "var(--navy-050)", border: "1px solid var(--ink-100)", borderRadius: 12, padding: "8px 12px", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 13.5, color: "var(--navy-900)" }}>
               <span>{m.link.label}</span>
               <span aria-hidden="true" style={{ color: "var(--gold-600)", fontSize: 18 }}>›</span>
             </Link>

@@ -38,7 +38,7 @@ export function CityLanding({ path, name, description, eyebrow, h1, lead, proble
         <ol style={{ ...T, paddingLeft: 22, display: "grid", gap: 6 }}>{steps.map((s) => <li key={s}>{s}</li>)}</ol>
       </Sec>
       <Sec h="Fees">
-        <p style={T}>{priceNote} <Link href={pricingHref} style={{ color: "var(--navy-800)", fontWeight: 700 }}>{pricingLabel}</Link>. The fee is fixed in writing before we start; government charges are separate.</p>
+        <p style={T}>{priceNote} <Link prefetch={false} href={pricingHref} style={{ color: "var(--navy-800)", fontWeight: 700 }}>{pricingLabel}</Link>. The fee is fixed in writing before we start; government charges are separate.</p>
         <p style={{ ...T, fontSize: 15 }}>Already have our written quote? <a href={PAY_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>Pay it securely online</a> and enter the amount from the quote. After paying, send us your name and phone on WhatsApp.</p>
       </Sec>
       <Sec h="Questions">

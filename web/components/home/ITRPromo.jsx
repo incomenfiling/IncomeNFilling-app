@@ -47,7 +47,7 @@ export function ITRPromo() {
           <div style={{ width: "100%", background: "var(--white)", borderRadius: "var(--radius-lg)", boxShadow: "var(--shadow-md)", padding: "22px 24px" }}>
             <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--gold-600)", fontWeight: 600, marginBottom: 6 }}>ITR filing fees</div>
             {ITR_PLANS.map((s) => (
-              <Link key={s.name} href={s.price.href} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, minHeight: 46, borderTop: "1px solid var(--ink-100)", textDecoration: "none", fontFamily: "var(--font-body)" }}>
+              <Link prefetch={false} key={s.name} href={s.price.href} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, minHeight: 46, borderTop: "1px solid var(--ink-100)", textDecoration: "none", fontFamily: "var(--font-body)" }}>
                 <span style={{ fontSize: 15, fontWeight: 600, color: "var(--navy-900)" }}>{s.name}</span>
                 <span style={{ fontSize: 14, fontWeight: 600, color: "var(--navy-800)", whiteSpace: "nowrap" }}>{s.price.from} →</span>
               </Link>

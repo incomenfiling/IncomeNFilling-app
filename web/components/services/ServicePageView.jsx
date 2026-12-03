@@ -43,7 +43,7 @@ export function ServicePageView({ data }) {
           {crumbs.map((c, i) => (
             <span key={c.name}>
               {i > 0 && " / "}
-              {c.href ? <Link href={c.href} style={{ color: "var(--ink-500)" }}>{c.name}</Link> : <span style={{ color: "var(--navy-900)" }}>{c.name}</span>}
+              {c.href ? <Link prefetch={false} href={c.href} style={{ color: "var(--ink-500)" }}>{c.name}</Link> : <span style={{ color: "var(--navy-900)" }}>{c.name}</span>}
             </span>
           ))}
         </nav>
@@ -57,7 +57,7 @@ export function ServicePageView({ data }) {
             )}
             {data.pricing && <PricingBlock p={data.pricing} />}
             {data.priceFrom && (
-              <Link href={data.priceFrom.href} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap", margin: "20px 0 0", padding: "14px 18px", borderRadius: "var(--radius-lg)", border: "1px solid var(--gold-200)", background: "var(--gold-050)", textDecoration: "none" }}>
+              <Link prefetch={false} href={data.priceFrom.href} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap", margin: "20px 0 0", padding: "14px 18px", borderRadius: "var(--radius-lg)", border: "1px solid var(--gold-200)", background: "var(--gold-050)", textDecoration: "none" }}>
                 <span style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: "var(--text-lg)", color: "var(--navy-900)" }}>{data.priceFrom.from}</span>
                 <span style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", fontWeight: 600, color: "var(--navy-800)" }}>See plans and what is included →</span>
               </Link>
@@ -83,11 +83,11 @@ export function ServicePageView({ data }) {
                 <div style={{ border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", background: "var(--white)", overflow: "hidden" }}>
                   {data.services.map((s, i) => (
                     <div key={s.name} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap", padding: "12px 16px", borderTop: i ? "1px solid var(--ink-100)" : "none" }}>
-                      <Link href={s.to} style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", fontWeight: 600, color: "var(--navy-800)", padding: "6px 0" }}>{s.name}</Link>
+                      <Link prefetch={false} href={s.to} style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", fontWeight: 600, color: "var(--navy-800)", padding: "6px 0" }}>{s.name}</Link>
                       {s.price ? (
-                        <Link href={s.price.href} style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", fontWeight: 600, color: "var(--navy-900)", whiteSpace: "nowrap", padding: "6px 0" }}>{s.price.from} →</Link>
+                        <Link prefetch={false} href={s.price.href} style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", fontWeight: 600, color: "var(--navy-900)", whiteSpace: "nowrap", padding: "6px 0" }}>{s.price.from} →</Link>
                       ) : (
-                        <Link href={s.quoteHref} style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--ink-500)", whiteSpace: "nowrap", padding: "6px 0" }}>Get a quote →</Link>
+                        <Link prefetch={false} href={s.quoteHref} style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--ink-500)", whiteSpace: "nowrap", padding: "6px 0" }}>Get a quote →</Link>
                       )}
                     </div>
                   ))}
@@ -119,13 +119,13 @@ export function ServicePageView({ data }) {
                 <h2 style={H2}>Guides from our blog</h2>
                 <ul style={{ margin: 0, paddingLeft: 22 }}>
                   {data.guides.map((g) => (
-                    <li key={g.href} style={LI}><Link href={g.href} style={{ color: "var(--navy-800)", fontWeight: 600 }}>{g.name}</Link></li>
+                    <li key={g.href} style={LI}><Link prefetch={false} href={g.href} style={{ color: "var(--navy-800)", fontWeight: 600 }}>{g.name}</Link></li>
                   ))}
                 </ul>
               </>
             )}
 
-            {data.checklist && <p style={{ ...P, marginTop: 24 }}><Link href="/tools/document-checklists" style={{ color: "var(--navy-800)", fontWeight: 600 }}>Download the one-page document checklist (PDF) →</Link></p>}
+            {data.checklist && <p style={{ ...P, marginTop: 24 }}><Link prefetch={false} href="/tools/document-checklists" style={{ color: "var(--navy-800)", fontWeight: 600 }}>Download the one-page document checklist (PDF) →</Link></p>}
             {data.kind === "service" && <CallbackForm service={data.name} source="service_callback" title="Want a call back about this?" />}
             <ReviewStrip />
 
@@ -134,7 +134,7 @@ export function ServicePageView({ data }) {
                 <h2 style={H2}>Related services</h2>
                 <ul style={{ margin: 0, paddingLeft: 22 }}>
                   {data.related.map((r) => (
-                    <li key={r.href} style={LI}><Link href={r.href} style={{ color: "var(--navy-800)", fontWeight: 600 }}>{r.name}</Link></li>
+                    <li key={r.href} style={LI}><Link prefetch={false} href={r.href} style={{ color: "var(--navy-800)", fontWeight: 600 }}>{r.name}</Link></li>
                   ))}
                 </ul>
               </>
@@ -146,7 +146,7 @@ export function ServicePageView({ data }) {
                 ["Income tax return filing in Kolkata", "/income-tax-return-filing-kolkata"],
                 ["Tax consultant in Kolkata", "/tax-consultant-kolkata"],
               ].map(([name, href]) => (
-                <li key={href} style={LI}><Link href={href} style={{ color: "var(--navy-800)", fontWeight: 600 }}>{name}</Link></li>
+                <li key={href} style={LI}><Link prefetch={false} href={href} style={{ color: "var(--navy-800)", fontWeight: 600 }}>{name}</Link></li>
               ))}
             </ul>
           </article>

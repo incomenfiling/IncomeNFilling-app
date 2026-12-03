@@ -77,9 +77,9 @@ export function NavBar({ active }) {
                       <div key={g.title}>
                         <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--gold-600)", fontWeight: 600, marginBottom: 6 }}>{g.title}</div>
                         {g.items.map(([name, href]) => (
-                          <Link key={href} href={href} onClick={() => setSvcOpen(false)} style={{ display: "block", padding: "7px 0", fontSize: 14, fontWeight: 500, color: "var(--navy-900)", textDecoration: "none" }}>{name}</Link>
+                          <Link prefetch={false} key={href} href={href} onClick={() => setSvcOpen(false)} style={{ display: "block", padding: "7px 0", fontSize: 14, fontWeight: 500, color: "var(--navy-900)", textDecoration: "none" }}>{name}</Link>
                         ))}
-                        <Link href={g.all[1]} onClick={() => setSvcOpen(false)} style={{ display: "block", padding: "7px 0", fontSize: 13, fontWeight: 600, color: "var(--navy-700)" }}>{g.all[0]} →</Link>
+                        <Link prefetch={false} href={g.all[1]} onClick={() => setSvcOpen(false)} style={{ display: "block", padding: "7px 0", fontSize: 13, fontWeight: 600, color: "var(--navy-700)" }}>{g.all[0]} →</Link>
                       </div>
                     ))}
                   </div>
@@ -140,7 +140,7 @@ export function NavBar({ active }) {
               {it.k === "services" && (
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 8, padding: "2px 8px 10px" }}>
                   {SERVICE_MENU.flatMap((g) => g.items.slice(0, 2)).map(([name, href]) => (
-                    <Link key={href} href={href} onClick={() => setMenuOpen(false)} style={{ fontSize: 13, fontWeight: 500, color: "var(--navy-800)", textDecoration: "none", border: "1px solid var(--ink-100)", borderRadius: 999, padding: "9px 12px" }}>{name}</Link>
+                    <Link prefetch={false} key={href} href={href} onClick={() => setMenuOpen(false)} style={{ fontSize: 13, fontWeight: 500, color: "var(--navy-800)", textDecoration: "none", border: "1px solid var(--ink-100)", borderRadius: 999, padding: "9px 12px" }}>{name}</Link>
                   ))}
                 </div>
               )}

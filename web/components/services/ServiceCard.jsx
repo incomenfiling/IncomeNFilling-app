@@ -19,20 +19,20 @@ export function ServiceCard({ c, i, selCount, onPick }) {
           <ServiceIcon code={c.icon} size={22} />
         </div>
         <h2 style={{ margin: 0, fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", lineHeight: 1.2 }}>
-          <Link href={all} style={{ color: "var(--navy-900)", textDecoration: "none" }}>{c.title}</Link>
+          <Link prefetch={false} href={all} style={{ color: "var(--navy-900)", textDecoration: "none" }}>{c.title}</Link>
         </h2>
       </div>
       <p style={{ margin: "0 0 10px", fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--ink-500)", lineHeight: "var(--leading-sm)" }}>{c.description}</p>
       <div>
         {rows.map((s) => (
-          <Link key={s.name} href={s.to} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, minHeight: 44, padding: "6px 0", borderTop: "1px solid var(--ink-100)", textDecoration: "none", fontFamily: "var(--font-body)" }}>
+          <Link prefetch={false} key={s.name} href={s.to} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, minHeight: 44, padding: "6px 0", borderTop: "1px solid var(--ink-100)", textDecoration: "none", fontFamily: "var(--font-body)" }}>
             <span style={{ fontSize: "var(--text-sm)", fontWeight: 600, color: "var(--navy-800)" }}>{s.name}</span>
             <span style={{ flexShrink: 0, fontSize: 13, color: s.price ? "var(--navy-900)" : "var(--ink-500)", fontWeight: s.price ? 600 : 400, whiteSpace: "nowrap" }}>{s.price ? s.price.from : "Get a quote"} →</span>
           </Link>
         ))}
       </div>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, flexWrap: "wrap", borderTop: "1px solid var(--ink-100)", paddingTop: 12, marginTop: "auto" }}>
-        <Link href={all} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, color: "var(--navy-800)", padding: "8px 0" }}>Documents and timeline →</Link>
+        <Link prefetch={false} href={all} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, color: "var(--navy-800)", padding: "8px 0" }}>Documents and timeline →</Link>
         <button onClick={onPick} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, color: "var(--navy-900)", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-pill)", padding: "9px 14px", cursor: "pointer" }}>
           {selCount > 0 ? `${selCount} selected` : "Need several? One quote"}
         </button>

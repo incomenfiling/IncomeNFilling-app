@@ -7,12 +7,16 @@ import { serviceLink, priceForSlug } from "@/data/serviceLinks";
 import { SERVICE_PAGES, SERVICE_BY_SLUG } from "@/data/servicePages";
 import { ServicePageView } from "@/components/services/ServicePageView";
 import { SITE_URL, ORG_ID, jsonLd } from "@/lib/site";
+import { SERVICE_PAGE_SLUGS } from "@/data/servicePageIndex";
 
 const clip = (t, n = 158) => (t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$/, "").replace(/[,;:]$/, "") + ".");
 
 export const dynamicParams = false;
 
 const MODULES = HUB_CATEGORIES.map((m) => ({ ...m, slug: MODULE_SLUGS[m.title] }));
+// Build-time guard: the small index used by browser code must match the service pages.
+for (const sp of SERVICE_PAGES) if (SERVICE_PAGE_SLUGS[sp.listed] !== sp.slug) throw new Error(`data/servicePageIndex.js is out of date for "${sp.listed}"`);
+
 // Registrations where the category's typical time applies to the service itself.
 const TIME_SLUGS = new Set(["gst-registration", "private-limited-company-registration", "llp-registration", "msme-udyam-registration", "import-export-code", "fssai-license", "professional-tax"]);
 const MODULE_BY_SLUG = Object.fromEntries(MODULES.map((m) => [m.slug, m]));

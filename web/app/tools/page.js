@@ -21,7 +21,7 @@ export default function Page() {
     <InfoPage eyebrow="Tools" h1="Tools and quick guides" lead="Short, checked references you can use before you speak to anyone.">
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 14 }}>
         {TOOLS.map(([href, t, d]) => (
-          <Link key={href} href={href} style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderTop: "4px solid var(--navy-900)", borderRadius: "var(--radius-lg)", padding: 18, textDecoration: "none", display: "block" }}>
+          <Link prefetch={false} key={href} href={href} style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderTop: "4px solid var(--navy-900)", borderRadius: "var(--radius-lg)", padding: 18, textDecoration: "none", display: "block" }}>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 18, color: "var(--navy-900)" }}>{t}</div>
             <p style={{ ...T, fontSize: 14, marginTop: 6 }}>{d}</p>
             <span style={{ display: "inline-block", marginTop: 10, fontWeight: 700, color: "var(--navy-800)", fontSize: 14 }}>Open →</span>

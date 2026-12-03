@@ -40,11 +40,11 @@ export default function KolkataPage() {
         <h2 style={h2}>Services we offer in Kolkata</h2>
         <ul style={{ ...p, paddingLeft: 22 }}>
           {services.map((s) => (
-            <li key={s.slug}><Link href={`/services/${s.slug}`} style={{ color: "var(--link)" }}>{s.name}</Link></li>
+            <li key={s.slug}><Link prefetch={false} href={`/services/${s.slug}`} style={{ color: "var(--link)" }}>{s.name}</Link></li>
           ))}
         </ul>
-        <p style={p}>Popular in Kolkata: <Link href="/gst-registration-kolkata" style={{ color: "var(--link)" }}>GST registration</Link>, <Link href="/income-tax-return-filing-kolkata" style={{ color: "var(--link)" }}>income tax return filing</Link> and <Link href="/tax-consultant-kolkata" style={{ color: "var(--link)" }}>tax consultant in Kolkata</Link>.</p>
-        <p style={p}>See the <Link href="/services" style={{ color: "var(--link)" }}>full list of services</Link>.</p>
+        <p style={p}>Popular in Kolkata: <Link prefetch={false} href="/gst-registration-kolkata" style={{ color: "var(--link)" }}>GST registration</Link>, <Link prefetch={false} href="/income-tax-return-filing-kolkata" style={{ color: "var(--link)" }}>income tax return filing</Link> and <Link prefetch={false} href="/tax-consultant-kolkata" style={{ color: "var(--link)" }}>tax consultant in Kolkata</Link>.</p>
+        <p style={p}>See the <Link prefetch={false} href="/services" style={{ color: "var(--link)" }}>full list of services</Link>.</p>
 
         <h2 style={h2}>Visit our Kolkata office</h2>
         <address style={{ ...p, fontStyle: "normal" }}>{ADDRESS_LINE}</address>

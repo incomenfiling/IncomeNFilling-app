@@ -1,6 +1,6 @@
 // One lookup for every service name shown in the directory: its own page (if any), its published price (if any)
 // and a quote link. Used by the Services hub, the category pages and Ira, so names never appear without a way forward.
-import { SERVICE_PAGES } from "@/data/servicePages";
+import { SERVICE_PAGE_SLUGS } from "@/data/servicePageIndex";
 import { PRICE_LIST } from "@/data/pricing";
 
 const GROUP_PATH = { GST: "gst", "Income Tax": "income-tax", DSC: "dsc", Incorporation: "incorporation", ROC: "roc", Accounting: "accounting", "Professional Tax": "professional-tax", "Udyam (MSME)": "udyam" };
@@ -40,8 +40,7 @@ const PRICE_FOR_SLUG = {
 
 const slug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-");
 const PRICE_BY_NAME = Object.fromEntries(PRICE_LIST.map((p) => [p.name, p]));
-const PAGE_BY_LISTED = Object.fromEntries(SERVICE_PAGES.map((s) => [s.listed, s]));
-const PAGE_BY_SLUG = Object.fromEntries(SERVICE_PAGES.map((s) => [s.slug, s]));
+const LISTED_BY_SLUG = Object.fromEntries(Object.entries(SERVICE_PAGE_SLUGS).map(([listed, slug]) => [slug, listed]));
 
 function priceInfo(priceName) {
   const p = PRICE_BY_NAME[priceName];
@@ -59,13 +58,12 @@ function priceInfo(priceName) {
 
 // { name, href?: own page, price?: { from, href }, quoteHref }
 export function serviceLink(name) {
-  const page = PAGE_BY_LISTED[name];
-  const href = page ? `/services/${page.slug}` : /^ITR-/.test(name) ? "/services/itr-filing" : undefined;
+  const pageSlug = SERVICE_PAGE_SLUGS[name];
+  const href = pageSlug ? `/services/${pageSlug}` : /^ITR-/.test(name) ? "/services/itr-filing" : undefined;
   const price = priceInfo(PRICE_FOR[name]);
   return { name, href, price, quoteHref: `/contact?service=${encodeURIComponent(name)}`, to: href || (price && price.href) || `/contact?service=${encodeURIComponent(name)}` };
 }
 
 export function priceForSlug(s) {
-  const page = PAGE_BY_SLUG[s];
-  return priceInfo(PRICE_FOR_SLUG[s] || (page && PRICE_FOR[page.listed]));
+  return priceInfo(PRICE_FOR_SLUG[s] || PRICE_FOR[LISTED_BY_SLUG[s]]);
 }

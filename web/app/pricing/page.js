@@ -45,7 +45,7 @@ export default function PricingPage() {
       <main style={{ maxWidth: 1000, margin: "0 auto", padding: "32px 20px 96px" }}>
         <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: 16 }}>
           {CARDS.map((c) => (
-            <Link key={c.slug} href={`/pricing/${c.slug}`} style={{ display: "flex", flexDirection: "column", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", overflow: "hidden", textDecoration: "none" }}>
+            <Link prefetch={false} key={c.slug} href={`/pricing/${c.slug}`} style={{ display: "flex", flexDirection: "column", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", overflow: "hidden", textDecoration: "none" }}>
               <div style={{ background: "var(--navy-900)", padding: "14px 20px" }}>
                 <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 20, color: "var(--white)", margin: 0 }}>{c.key}</h2>
               </div>

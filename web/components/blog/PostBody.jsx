@@ -16,7 +16,7 @@ export function rich(text) {
     if (m.index > last) out.push(text.slice(last, m.index));
     const [, label, href] = m;
     out.push(href.startsWith("/")
-      ? <Link key={m.index} href={href} style={A}>{label}</Link>
+      ? <Link prefetch={false} key={m.index} href={href} style={A}>{label}</Link>
       : <a key={m.index} href={href} target="_blank" rel="noopener noreferrer" style={A}>{label}</a>);
     last = m.index + m[0].length;
   }

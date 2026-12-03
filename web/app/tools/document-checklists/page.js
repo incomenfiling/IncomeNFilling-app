@@ -29,7 +29,7 @@ export default function Page() {
       {CHECKLISTS.map((c) => (
         <Sec key={c.slug} h={c.title}>
           <Bullets items={c.items} />
-          <p style={{ ...T, fontSize: "var(--text-sm)", marginTop: 10 }}>{CHECKLIST_NOTE} See <Link href={c.service[1]} style={{ color: "var(--navy-700)", fontWeight: 600 }}>{c.service[0]}</Link> for steps and prices.</p>
+          <p style={{ ...T, fontSize: "var(--text-sm)", marginTop: 10 }}>{CHECKLIST_NOTE} See <Link prefetch={false} href={c.service[1]} style={{ color: "var(--navy-700)", fontWeight: 600 }}>{c.service[0]}</Link> for steps and prices.</p>
           <a href={`/downloads/${c.slug}.pdf`} download style={btn}>Download the PDF</a>
         </Sec>
       ))}

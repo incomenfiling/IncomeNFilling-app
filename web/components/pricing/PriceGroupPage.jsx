@@ -53,9 +53,9 @@ export function PriceGroupPage({ groupKey }) {
       </section>
       <nav aria-label="Price groups" style={{ background: "var(--white)", borderBottom: "1px solid var(--ink-100)", position: "sticky", top: 0, zIndex: 5 }}>
         <div style={{ maxWidth: 1000, margin: "0 auto", padding: "10px 20px", display: "flex", gap: 8, overflowX: "auto" }}>
-          <Link href="/pricing" style={{ whiteSpace: "nowrap", padding: "8px 14px", borderRadius: 999, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", textDecoration: "none" }}>All prices</Link>
+          <Link prefetch={false} href="/pricing" style={{ whiteSpace: "nowrap", padding: "8px 14px", borderRadius: 999, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", textDecoration: "none" }}>All prices</Link>
           {Object.entries(PRICE_GROUPS).map(([k, v]) => (
-            <Link key={k} href={`/pricing/${k}`} aria-current={k === groupKey ? "page" : undefined} style={{ whiteSpace: "nowrap", padding: "8px 16px", borderRadius: 999, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 700, textDecoration: "none", background: k === groupKey ? "var(--navy-900)" : "var(--paper)", color: k === groupKey ? "var(--white)" : "var(--navy-800)", border: k === groupKey ? "1px solid var(--navy-900)" : "1px solid var(--ink-100)" }}>{v.tab}</Link>
+            <Link prefetch={false} key={k} href={`/pricing/${k}`} aria-current={k === groupKey ? "page" : undefined} style={{ whiteSpace: "nowrap", padding: "8px 16px", borderRadius: 999, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 700, textDecoration: "none", background: k === groupKey ? "var(--navy-900)" : "var(--paper)", color: k === groupKey ? "var(--white)" : "var(--navy-800)", border: k === groupKey ? "1px solid var(--navy-900)" : "1px solid var(--ink-100)" }}>{v.tab}</Link>
           ))}
         </div>
       </nav>
@@ -77,7 +77,7 @@ export function PriceGroupPage({ groupKey }) {
                 <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--white)", margin: 0 }}>{s.name}</h2>
                 <p style={{ ...T, fontSize: 13, color: "var(--navy-300)", marginTop: 2 }}>{s.per}</p>
               </div>
-              <Link href={`/contact?group=${groupKey}&service=${encodeURIComponent(s.name)}`} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 14, padding: "10px 18px", borderRadius: 999, textDecoration: "none" }}>Get this quote</Link>
+              <Link prefetch={false} href={`/contact?group=${groupKey}&service=${encodeURIComponent(s.name)}`} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 14, padding: "10px 18px", borderRadius: 999, textDecoration: "none" }}>Get this quote</Link>
             </div>
             <div style={{ padding: 20 }}>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))", gap: 12 }}>
@@ -92,14 +92,14 @@ export function PriceGroupPage({ groupKey }) {
                       {r[3] && <div style={{ ...T, fontSize: 12.5 }}>{r[3]}</div>}
                       <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 26, color: "var(--navy-900)", marginTop: "auto", paddingTop: 4 }}>{r[1]}</div>
                       <div style={{ ...T, fontSize: 12 }}>{final ? "Final price" : /^(quoted|custom)/i.test(r[2]) ? "Quoted in writing" : `+ 18% GST · total ${r[2]}`}</div>
-                      <Link href={planHref(groupKey, s.name, label)} style={{ fontSize: 13, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline", padding: "6px 0" }}>Choose this plan →</Link>
+                      <Link prefetch={false} href={planHref(groupKey, s.name, label)} style={{ fontSize: 13, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline", padding: "6px 0" }}>Choose this plan →</Link>
                     </div>
                   );
                 })}
               </div>
               {s.note && <p style={{ ...T, fontSize: 13, marginTop: 12 }}>{s.note}</p>}
               <PriceDetails name={s.name} />
-              {s.href && <p style={{ ...T, marginTop: 12 }}><Link href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700 }}>Open the full {s.name} page →</Link></p>}
+              {s.href && <p style={{ ...T, marginTop: 12 }}><Link prefetch={false} href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700 }}>Open the full {s.name} page →</Link></p>}
             </div>
           </section>
         ))}

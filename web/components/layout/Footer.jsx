@@ -70,6 +70,7 @@ export function Footer() {
               <div style={{ display: "flex", flexDirection: "column", gap: 0 }}>
                 {col.items.map((it, i) => (
                   <Link
+                    prefetch={false}
                     key={it[0] + i}
                     href={it[1]}
                     style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", textDecoration: "none", transition: "color .15s", width: "fit-content", padding: "9px 0" }}
@@ -146,7 +147,7 @@ export function Footer() {
           </div>
           <div style={{ display: "flex", gap: "8px 22px", flexWrap: "wrap" }}>
             {[["Privacy Policy", "privacy"], ["Terms & Conditions", "terms"], ["Tools", "tools"], ["Online sellers", "ecommerce-sellers"], ["Partners", "partners"], ["Careers", "careers"], ["Refund Policy", "refund-policy"], ["Disclaimer", "disclaimer"], ["Cookies", "cookies"]].map(([label, hash]) => (
-              <Link key={label} href={`/${hash}`} style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--navy-300)", textDecoration: "none", padding: "10px 0", display: "inline-block" }}>
+              <Link prefetch={false} key={label} href={`/${hash}`} style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--navy-300)", textDecoration: "none", padding: "10px 0", display: "inline-block" }}>
                 {label}
               </Link>
             ))}
