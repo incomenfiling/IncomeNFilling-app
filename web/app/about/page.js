@@ -50,7 +50,7 @@ export default function AboutPage() {
 
         <h2 style={h2}>Who works on your file</h2>
         <ul style={{ ...p, paddingLeft: 22 }}>
-          <li>We are a team of 170 people, with our head office in Kasba, Kolkata.</li>
+          <li>We are a team of 50+ people, with our head office in Kasba, Kolkata.</li>
           <li>Your work goes to the people who handle your kind of case: by department (GST, income tax, company filings, accounts), by type of business and by location.</li>
           <li>Every file has one person who prepares it and a different person who checks it.</li>
           <li>We reply in working hours, Monday to Saturday, 10:00 to 19:00 IST. How fast depends on the question, so we do not promise a fixed reply time.</li>
