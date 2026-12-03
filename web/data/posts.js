@@ -204,27 +204,43 @@ export const POSTS = [
     metaTitle: "GST Rule 14A: 3-Day Registration Explained | Income N Filing",
   description: "Rule 14A lets small taxpayers get GST registration within three working days after Aadhaar authentication. Who qualifies and who should not opt in.",
   date: "2026-11-20",
-  updated: "2026-11-20",
+  updated: "2026-12-03",
   service: "gst-registration",
   body: [
-    { p: "Since 1 November 2025, small taxpayers can choose a simplified [GST registration](/services/gst-registration) route under Rule 14A of the CGST Rules, 2017. If you qualify, registration is granted electronically within three working days of the application reference number (ARN), after successful Aadhaar authentication. It is optional, and not every business should choose it." },
+    { takeaways: [
+      "Rule 14A is an optional, faster route to GST registration for small taxpayers. Registration is granted electronically within three working days of the ARN, subject to successful Aadhaar authentication.",
+      "The test is tax, not turnover. Your monthly output tax on supplies to registered persons must not exceed ₹2.5 lakh, counting CGST, SGST or UTGST, IGST and compensation cess together.",
+      "Aadhaar authentication is needed for the primary authorised signatory and at least one promoter or partner.",
+      "One PAN can hold only one Rule 14A registration in a State or Union Territory.",
+      "You can leave the scheme later, but only after filing the returns that are due and with no amendment, cancellation or Section 29 proceeding pending."
+    ] },
+    { p: "Small taxpayers can choose a simplified [GST registration](/services/gst-registration) route under Rule 14A of the CGST Rules, 2017. If you qualify, registration is granted electronically within three working days of the application reference number (ARN), after successful Aadhaar authentication. It is optional, and not every business should choose it." },
     { h2: "Who can use Rule 14A?" },
+    { p: "Any applicant whose monthly output tax on B2B supplies stays within ₹2.5 lakh and who can complete Aadhaar authentication. You choose it yourself, by answering Yes to the Rule 14A option in the registration application, Form GST REG-01." },
     { ul: [
-      "Your monthly output tax liability on supplies to registered persons (B2B) must not exceed ₹2.5 lakh, counting CGST, SGST or UTGST, IGST and cess together.",
+      "Your monthly output tax liability on supplies to registered persons (B2B) must not exceed ₹2.5 lakh, counting CGST, SGST or UTGST, IGST and compensation cess together.",
       "You must complete Aadhaar authentication for the primary authorised signatory and at least one promoter or partner.",
-      "Your application must pass the portal's risk checks. If it is flagged, it can go to an officer and take longer.",
+      "You must not already hold a Rule 14A registration on the same PAN in that State or Union Territory.",
       "The scheme is optional. You can still apply through the regular route."
     ] },
     { h2: "Does the ₹2.5 lakh limit apply to turnover?" },
     { p: "No. The limit applies to your expected monthly output tax on B2B supplies, not to your total turnover. A business with large turnover but mostly sales to consumers can still be within the limit. Check your own numbers carefully before you choose this route." },
+    { p: "An illustration, using our own arithmetic. A Kolkata trader sells goods taxed at 18%. If sales to GST-registered buyers are ₹12,00,000 in a month, the output tax on them is ₹2,16,000, which is inside the limit. At ₹15,00,000 of such sales the tax is ₹2,70,000, which is over it. Sales to unregistered customers don't enter this calculation at all, however large they are, which is why a busy retail shop can qualify while a much smaller wholesaler selling only to registered dealers may not." },
+    { table: { caption: "Illustrative monthly B2B sales that reach ₹2.5 lakh of output tax (our arithmetic)", head: ["GST rate on your goods or services", "Monthly B2B sales at which tax reaches ₹2.5 lakh"], rows: [
+      ["5%", "₹50,00,000"],
+      ["18%", "about ₹13,88,900"]
+    ] } },
     { h2: "When should you not opt for Rule 14A?" },
     { ul: [
-      "If your monthly B2B output tax is likely to cross ₹2.5 lakh.",
-      "If your Aadhaar-linked mobile number is not active, because the three working days cannot start without OTP authentication.",
-      "If your PAN, Aadhaar or business details do not match, because the application can be rejected or delayed."
+      "If your monthly B2B output tax is likely to cross ₹2.5 lakh within the first few months.",
+      "If your Aadhaar-linked mobile number is not active, because the three working days depend on successful Aadhaar authentication.",
+      "If your PAN, Aadhaar or business details do not match. Fix the mismatch first.",
+      "You cannot opt at all if you already hold a Rule 14A registration on the same PAN in the same State."
     ] },
-    { h2: "What if my business grows?" },
-    { p: "If your tax liability goes above the limit, you must move out of the scheme. You can also withdraw from it, but only after meeting the conditions, including filing the returns that are due. We explain these before you opt in." },
+    { p: "It is a judgement call. We ask new clients for a simple month-by-month sales estimate for the first year, split into registered and unregistered buyers, before we tick the option." },
+    { h2: "Leaving the scheme when you grow" },
+    { p: "You can withdraw from Rule 14A, but only if these conditions are met. You need to have filed returns for at least one tax period if you apply on or after 1 April 2026 (it was three months for applications before that date), along with every return due up to the date you apply. No application to amend or cancel the registration should be pending, and no cancellation proceeding under Section 29 should have started." },
+    { p: "Plan it early. In our view, if your B2B sales are climbing towards the limit, it is safer to apply to withdraw before you cross it than after." },
     { h2: "What it is not" },
     { p: "Rule 14A is not the composition scheme and it does not lower your tax rate. It only changes how quickly and how simply the registration is granted." },
     { h2: "What to keep ready" },
@@ -235,13 +251,19 @@ export const POSTS = [
       "A realistic estimate of your monthly B2B output tax."
     ] },
     { h2: "How we help at Income N Filing" },
-    { p: "We check whether you qualify, tell you before we opt you in, and prepare the application. One person prepares it and another checks it before submission. We confirm the scope and fee in writing first, and government charges, if any, are separate. Our office is in Kasba, Kolkata, and we register businesses across India. Plans and fees are on the [GST price page](/pricing/gst)." },
+    { p: "We check whether you qualify, tell you before we opt you in, and prepare the application. One person prepares it and another checks it before submission. We confirm the scope and fee in writing first, and government charges, if any, are separate. Our office is in Kasba, Kolkata, and we register businesses across India. Plans and fees are on the [GST price page](/pricing/gst). If you sell services as a freelancer, our guide on [which taxes apply to a freelancer in Kolkata](/blog/freelancer-in-kolkata-which-taxes-apply-2026-27) covers when GST registration becomes compulsory." },
+    { sources: [
+      { name: "GST Council newsletter, November 2025 (simplified registration under Rule 14A)", url: "https://www.gstcouncil.gov.in/sites/default/files/2025-12/newsletter_november_2025.pdf" }
+    ] },
     { faq: [
-      { q: "How long does GST registration take under Rule 14A?", a: "Registration is to be granted electronically within three working days of the ARN, after successful Aadhaar authentication, if the application clears the portal's checks." },
-      { q: "Is Rule 14A compulsory?", a: "No. It is an optional route. You can apply through the regular process instead." },
-      { q: "What if I do not qualify?", a: "Your application goes through the regular route. That can take longer and may involve queries from the officer." }
+      { q: "How long does GST registration take under Rule 14A?", a: "Registration is to be granted electronically within three working days of the ARN, after successful Aadhaar authentication." },
+      { q: "Is Rule 14A compulsory?", a: "No. It is an optional route that you select in the registration application. You can apply through the regular process instead." },
+      { q: "Is the ₹2.5 lakh limit on turnover or on tax?", a: "On tax. It is your monthly output tax on supplies to registered persons, counting CGST, SGST or UTGST, IGST and compensation cess together. Turnover is not the test." },
+      { q: "Can I take two Rule 14A registrations on one PAN?", a: "Not in the same State or Union Territory. A PAN can hold only one registration under Rule 14A there." },
+      { q: "Can I withdraw from Rule 14A later?", a: "Yes, on conditions. You must have filed returns for at least one tax period and all returns due, with no amendment, cancellation or Section 29 proceeding pending." },
+      { q: "What if I do not qualify?", a: "You apply through the regular route. That can take longer and may involve queries from the officer." }
     ] }
-  ],
+  ]
 },
 {
   slug: "income-tax-notice-received-what-to-do-first",
@@ -295,26 +317,50 @@ export const POSTS = [
     metaTitle: "Missed ITR Deadline? File a Belated Return | Income N Filing",
   description: "Missed the due date for AY 2026-27? You can still file a belated return until 31 December 2026. What it costs, what you lose, and how to file in Kolkata.",
   date: "2026-11-18",
-  updated: "2026-11-18",
+  updated: "2026-12-03",
   service: "belated-revised-itr-filing",
   body: [
+    { takeaways: [
+      "The last date for a belated return for AY 2026-27 is 31 December 2026, or the date assessment is completed if that comes first.",
+      "The late fee under Section 234F is ₹5,000, or ₹1,000 if your total income is ₹5 lakh or less. Interest under Section 234A is 1% for every month or part of a month on tax still unpaid.",
+      "A late return loses the carry-forward of losses such as business, speculative and capital losses. House property loss and unabsorbed depreciation are not affected.",
+      "You must e-verify within 30 days of uploading. If you verify late, the verification date becomes your filing date.",
+      "From this year a revised return can be filed until 31 March 2027, but a new fee under Section 234-I applies to late revisions, so revise by 31 December 2026 if you can."
+    ] },
     { p: "If you have not filed your income tax return for AY 2026-27 (income earned in FY 2025-26), the original due dates have passed. The good news is that you can still [file a belated return](/services/belated-revised-itr-filing), but only until 31 December 2026 (or until assessment is completed, if that happens earlier). After that, the window closes." },
     { h2: "What is a belated return?" },
-    { p: "A belated return is a return filed after the original due date, under Section 139(4) of the Income-tax Act. It uses the same portal and the same ITR forms as a regular return. The difference is the cost and a few benefits you can lose." },
+    { p: "A belated return is a return filed after the original due date, under Section 139(4) of the Income-tax Act, 1961. It uses the same portal and the same ITR forms as a regular return. The difference is the cost and a few benefits you can lose." },
+    { p: "The original due date depends on who you are. For AY 2026-27 it was 31 July 2026 for most individuals, including salaried people, and 31 August 2026 for business or professional income that needs no audit. For audit cases the CBDT moved the date from 31 October to 21 November 2026. The belated deadline is the same for everyone." },
     { h2: "What does it cost?" },
+    { p: "You pay a fixed fee plus interest, and both depend on your own numbers. The fee has two levels. Interest applies only if tax is still due after TDS and advance tax." },
+    { table: { caption: "Cost of a belated return for AY 2026-27", head: ["Charge", "Amount", "When it applies"], rows: [
+      ["Late fee, Section 234F", "₹5,000", "Total income above ₹5 lakh"],
+      ["Late fee, Section 234F", "₹1,000", "Total income of ₹5 lakh or less"],
+      ["Interest, Section 234A", "1% a month or part of a month", "On tax unpaid, counted from the day after your original due date until you file"]
+    ] } },
+    { p: "An illustration, using our own arithmetic. A salaried person with total income of ₹9,00,000 and ₹12,000 of tax still unpaid files on 15 December 2026. The original due date was 31 July, so interest runs for five months, August to December: ₹12,000 x 1% x 5 = ₹600. Add the ₹5,000 fee and the delay costs ₹5,600 over the tax itself." },
+    { h2: "What you lose by filing late" },
     { ul: [
-      "A late filing fee under Section 234F: ₹5,000, or ₹1,000 if your total income is ₹5 lakh or less.",
-      "Interest at 1% per month on any tax you still owe, under Section 234A.",
-      "The fee and interest are payable before you file, through the e-filing portal."
+      "Loss carry-forward. Losses such as business losses, speculative losses and capital losses can be carried forward only if the return was filed by the original due date. House property loss and unabsorbed depreciation can still be carried forward.",
+      "Regime choice. For an individual with no business income, the old tax regime is chosen in a return filed on time, so a belated return is generally worked out under the new regime. Check this before you count on old-regime deductions.",
+      "Time. A refund is processed only after you file, so a late return means a later refund."
     ] },
-    { h2: "What can you lose by filing late?" },
-    { ul: [
-      "Some losses may not be carried forward to later years.",
-      "Refund can take longer, and interest on a refund may be affected.",
-      "Waiting for the last week is risky: portal issues, missing documents or payment failures can push you past the date."
-    ] },
+    { h2: "Do not stop at uploading" },
+    { p: "A return is complete only when it is verified. You have 30 days from uploading to e-verify. If you verify after that, the date of verification is treated as the date of filing, and the consequences of late filing follow. This matters in December. A return uploaded on the last day and not verified within 30 days can end up counted as filed on the verification date, after the window has closed, so we verify on the same day wherever the client's Aadhaar OTP or net banking is available." },
     { h2: "What about a revised return?" },
-    { p: "If you filed on time but made a mistake, you can file a revised return. A revised return for AY 2026-27 is governed by Section 139(5) of the Income-tax Act, 1961, and a belated return can also be revised. Check the last date for revision on the Income Tax portal before you rely on it." },
+    { p: "If you have already filed and found a mistake, you can revise. This changed for AY 2026-27. A revised return under Section 139(5) can now be filed until 31 March 2027, or until assessment is completed if that is earlier. A belated return can also be revised." },
+    { ul: [
+      "The new Section 234-I sets a fee for late revisions: ₹1,000 where total income does not exceed ₹5 lakh and ₹5,000 in any other case.",
+      "The Budget's notes on clauses place this fee on returns revised after nine months from the end of the financial year, that is after 31 December 2026. Revise before then if you can, and check the portal if you are revising later."
+    ] },
+    { p: "Some older pages still give 31 December as the last date for revision. That was the earlier rule." },
+    { h2: "Who should not wait for the last week" },
+    { ul: [
+      "Anyone with capital gains or more than one Form 16, because the figures in AIS need matching first.",
+      "Anyone who still owes tax. Interest grows with each month, and a part month counts as a full one.",
+      "Anyone whose Aadhaar-linked mobile number has changed, because e-verification needs the OTP."
+    ] },
+    { p: "We see the same pattern every December. The return itself takes a day; the missing interest certificate or the broker's capital gains statement takes a week." },
     { h2: "What to keep ready" },
     { ul: [
       "PAN and Aadhaar, and your bank account details.",
@@ -322,14 +368,28 @@ export const POSTS = [
       "Interest certificates, capital gains statements and rent or home loan details.",
       "Details of any advance tax or self-assessment tax already paid."
     ] },
+    { h2: "If you miss 31 December too" },
+    { p: "The belated window does not reopen. What remains is the updated return (ITR-U) under Section 139(8A), which for AY 2026-27 can be filed until 31 March 2031. It carries additional tax that rises the later you file, and it can't be used to claim a refund or increase one. It's a way to report income and pay tax, not a second chance at a normal return." },
     { h2: "How we handle it at Income N Filing" },
-    { p: "Every file is prepared by one person and verified by another, before and after filing. We confirm the scope and fee in writing before we start, and you can see progress as it happens. Our office is in Kasba, Kolkata, and we file for clients across India." },
+    { p: "Every file is prepared by one person and verified by another, before and after filing. We confirm the scope and fee in writing before we start, and you can see progress as it happens. If the department has already written to you about the missing return, read our guide on [what to do first with an income tax notice](/blog/income-tax-notice-received-what-to-do-first). Our office is in Kasba, Kolkata, and we file for clients across India." },
+    { sources: [
+      { name: "Income Tax Department: income tax returns help page (belated and revised returns)", url: "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns" },
+      { name: "Income Tax Department: interest and fees (Sections 234A and 234F)", url: "https://www.incometaxindia.gov.in/w/interest-and-fees" },
+      { name: "Income Tax Department: Section 80 (carry-forward of losses)", url: "https://www.incometaxindia.gov.in/w/section-80-47" },
+      { name: "Income Tax Department: Section 234-I (fee for a revised return)", url: "https://www.incometaxindia.gov.in/w/section-234i" },
+      { name: "CBDT Circular 07/2026 (due date for audit cases)", url: "https://incometaxindia.gov.in/documents/d/guest/circular-7-2026-pdf" },
+      { name: "Income Tax Department: 30-day e-verification FAQs", url: "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/itr-v-faqs30-days-timeline-e-verification-returns" },
+      { name: "Income Tax Department: updated return tutorial", url: "https://incometaxindia.gov.in/Tutorials/51.Updated-Return.pdf" }
+    ] },
     { faq: [
       { q: "What is the last date for a belated ITR for AY 2026-27?", a: "31 December 2026, or before assessment is completed, whichever is earlier, as per the Income Tax Department." },
-      { q: "Is there a penalty for filing late?", a: "Yes. A fee under Section 234F of ₹5,000, or ₹1,000 if total income is ₹5 lakh or less, plus 1% monthly interest on unpaid tax." },
-      { q: "Can I still file after 31 December 2026?", a: "The belated return window closes then. An updated return (ITR-U) may be possible in some cases, subject to its own conditions, so speak to a tax professional before you decide." }
+      { q: "Is there a fee for filing late?", a: "Yes, a late fee under Section 234F of ₹5,000, or ₹1,000 if total income is ₹5 lakh or less, plus interest of 1% for every month or part of a month on unpaid tax." },
+      { q: "Can I carry forward losses in a belated return?", a: "Not business, speculative or capital losses. Those need a return filed by the original due date. House property loss and unabsorbed depreciation can still be carried forward." },
+      { q: "What is the last date to revise a return for AY 2026-27?", a: "31 March 2027, or before assessment is completed if that is earlier. A fee under the new Section 234-I applies to late revisions, so revise by 31 December 2026 if you can." },
+      { q: "What if I upload the return but forget to verify it?", a: "You have 30 days to e-verify. If you verify later, the verification date is treated as the filing date, and a return that is never verified is treated as invalid." },
+      { q: "Can I still file after 31 December 2026?", a: "The belated return window closes then. An updated return (ITR-U) can be filed until 31 March 2031 for AY 2026-27 with additional tax, but it cannot be used to claim a refund. Speak to a tax professional before you decide." }
     ] }
-  ],
+  ]
 },
 ];
 
