@@ -1,7 +1,7 @@
 // Meta Conversions API: sends a server-side Lead event with the same event_id as the browser pixel.
 // Needs Worker secret META_CAPI_TOKEN (Events Manager > Dataset > Settings > Conversions API > access token).
 // Without it this does nothing. Personal data is SHA-256 hashed as Meta requires.
-const DATASET_ID = "1343663231215768";
+const DATASET_ID = "851110876224623";
 
 async function sha256(v) {
   const bytes = new TextEncoder().encode(v);

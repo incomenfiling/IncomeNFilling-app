@@ -9,7 +9,7 @@ const GA_ID = "G-ME6GXBHFZ4";
 const TAWK_PROPERTY = "670fe2bd2480f5b4f58e7744";
 const TAWK_WIDGET = "1iab0rdcg";
 const CLARITY_ID = "zf44688vd9";
-const META_PIXEL_ID = "1343663231215768";
+const META_PIXEL_ID = "851110876224623";
 
 export default function Analytics() {
   const consent = useConsent();
