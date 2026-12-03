@@ -86,7 +86,7 @@ export default function ContactPage() {
               <span aria-hidden style={{ position: "absolute", inset: -3, borderRadius: "50%", border: "1.5px solid var(--status-positive)", opacity: 0.5, animation: "pulse-ring 2s infinite" }} />
               <span style={{ width: 8, height: 8, borderRadius: "50%", background: "var(--status-positive)" }} />
             </span>
-            Advisors online · replies in minutes
+            Mon–Sat · 10:00–19:00 IST
           </div>
           <h1 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: bp.mobile ? "var(--text-4xl)" : "var(--text-5xl)", color: "var(--white)", margin: "0 0 14px", letterSpacing: "var(--tracking-tight)", lineHeight: 1.08 }}>
             Let&apos;s start a <span style={{ color: "var(--gold-400)", whiteSpace: "nowrap" }}>conversation</span>
@@ -150,7 +150,7 @@ export default function ContactPage() {
                   Thanks{f.name ? ", " + f.name.split(" ")[0] : ""}! 🎉
                 </h3>
                 <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--ink-500)", margin: "0 0 26px", maxWidth: 360, lineHeight: 1.55 }}>
-                  Your request{cat ? " about " + cat : ""} is in. An advisor from our team will reach out within a few working hours.
+                  Your request{cat ? " about " + cat : ""} is in. An advisor from our team will get back to you in working hours, Mon–Sat 10:00–19:00 IST.
                 </p>
                 <div style={{ display: "flex", gap: 12, flexWrap: "wrap", justifyContent: "center" }}>
                   <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, padding: "12px 22px", borderRadius: "var(--radius-pill)", background: "var(--whatsapp-green)", color: "#fff", textDecoration: "none", boxShadow: "0 4px 14px rgba(37,211,102,.32)" }}>

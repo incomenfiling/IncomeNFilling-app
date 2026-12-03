@@ -146,23 +146,22 @@ export function OfficeMap({ contactChannels } = {}) {
         ))}
         <div style={{ position: "absolute", left: 16, top: 16, zIndex: 7, display: "inline-flex", alignItems: "center", gap: 7, background: "var(--white)", borderRadius: "var(--radius-pill)", padding: "6px 13px", boxShadow: "var(--shadow-sm)" }}>
           <span style={{ width: 7, height: 7, borderRadius: "50%", background: "var(--status-positive)", animation: "pulse-dot 2s infinite" }} />
-          <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--navy-800)", letterSpacing: ".04em" }}>Serving pan-India · 20+ metros</span>
+          <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--navy-800)", letterSpacing: ".04em" }}>Serving clients across India</span>
         </div>
       </div>
       <div style={{ height: bp.ltDesktop ? "auto" : "100%", boxSizing: "border-box", borderRadius: "var(--radius-xl)", background: "var(--white)", border: "1px solid var(--ink-100)", display: "flex", flexDirection: "column", boxShadow: "var(--shadow-md)", position: "relative", overflow: "hidden" }}>
-        <div style={{ position: "relative", padding: "20px 22px 18px", background: "linear-gradient(135deg,var(--gold-400),var(--gold-600))", overflow: "hidden" }}>
-          <div style={{ position: "absolute", top: -30, right: -20, width: 120, height: 120, borderRadius: "50%", border: "18px solid rgba(255,255,255,.16)" }} />
+        <div style={{ position: "relative", padding: "20px 22px 18px", background: "var(--navy-900)", overflow: "hidden" }}>
+          <div style={{ position: "absolute", top: -30, right: -20, width: 120, height: 120, borderRadius: "50%", border: "18px solid rgba(255,255,255,.07)" }} />
           <span style={{ position: "absolute", right: 20, bottom: 16, opacity: 0.25 }}>
-            <PinIcon size={22} color="var(--navy-950)" />
+            <PinIcon size={22} color="var(--gold-400)" />
           </span>
           <div style={{ position: "relative", display: "flex", alignItems: "center", gap: 8, marginBottom: 8 }}>
-            <span style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(15,42,66,.14)", borderRadius: "var(--radius-pill)", padding: "3px 10px", fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--navy-950)", fontWeight: "var(--weight-semibold)" }}>
-              <span style={{ width: 6, height: 6, borderRadius: "50%", background: "var(--navy-950)", animation: "pulse-dot 2s infinite" }} />
-              Open now
+            <span style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(255,255,255,.14)", borderRadius: "var(--radius-pill)", padding: "3px 10px", fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--white)", fontWeight: "var(--weight-semibold)" }}>
+              Mon–Sat · 10:00–19:00 IST
             </span>
           </div>
-          <div style={{ position: "relative", fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-950)", lineHeight: 1.1 }}>Visit or reach us</div>
-          <div style={{ position: "relative", fontFamily: "var(--font-body)", fontSize: 12.5, color: "rgba(15,42,66,.7)", marginTop: 3 }}>Kolkata office · delivery pan-India</div>
+          <div style={{ position: "relative", fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--white)", lineHeight: 1.1 }}>Visit or reach us</div>
+          <div style={{ position: "relative", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", marginTop: 3 }}>Kolkata head office · clients across India</div>
         </div>
         <div style={{ flex: 1, padding: "16px 18px", display: "flex", flexDirection: "column", gap: 10, overflowY: "auto" }}>
           {offices.map((o, i) => (
@@ -223,10 +222,10 @@ export function OfficeMap({ contactChannels } = {}) {
           </div>
         ) : (
           <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", borderTop: "1px solid var(--ink-100)" }}>
-            {[["1", "Office"], ["20+", "Metros"], ["All", "States"]].map((s, si) => (
+            {[["2017", "Established"], ["Kasba", "Head office"], ["Pan-India", "Clients"]].map((s, si) => (
               <div key={s[1]} style={{ textAlign: "center", padding: "14px 0", borderLeft: si ? "1px solid var(--ink-100)" : "none" }}>
                 <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>{s[0]}</div>
-                <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--ink-300)" }}>{s[1]}</div>
+                <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--ink-500)" }}>{s[1]}</div>
               </div>
             ))}
           </div>
