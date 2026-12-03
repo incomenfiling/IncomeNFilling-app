@@ -103,7 +103,7 @@ export function Stepper() {
               <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginTop: 2, maxWidth: 420 }}>{s.d}</div>
             </div>
           </div>
-          <div style={{ background: "var(--navy-950)", borderRadius: "var(--radius-lg)", padding: "20px 22px", minHeight: 180, display: "flex", flexDirection: "column", justifyContent: "center" }}>
+          <div className="hide-m" style={{ background: "var(--navy-950)", borderRadius: "var(--radius-lg)", padding: "20px 22px", minHeight: 180, display: "flex", flexDirection: "column", justifyContent: "center" }}>
             <StepVisual step={active} />
           </div>
         </div>

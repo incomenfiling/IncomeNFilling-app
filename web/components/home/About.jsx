@@ -39,7 +39,7 @@ export function About() {
             I built <HL>Income N Filing</HL> differently. Every file has a <HL c="g">maker and a separate checker</HL>, reviewed before filing and again after. The owner spot-checks files at random. Each client’s data sits in one place, and you can see progress as it happens.
           </p>
           <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--ink-500)", lineHeight: "var(--leading-lg)", margin: "0 0 28px", maxWidth: 520 }}>
-            And when something still slips through, we own it. We have paid a <HL c="g">₹20,000 penalty</HL> ourselves when a client’s filing was missed. Since 2017, <HL>500+ clients</HL> have trusted us with their tax and compliance.
+            And when something still slips through, we tell you and fix it. Since 2017, <HL>500+ clients</HL> have trusted us with their tax and compliance.
           </p>
         </div>
         {!bp.ltDesktop && (

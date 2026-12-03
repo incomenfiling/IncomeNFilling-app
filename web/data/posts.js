@@ -3,10 +3,13 @@
 //   { h2: "Heading" } | { p: "Paragraph" } | { ul: ["item", "item"] } | { faq: [{ q, a }] }
 //   { takeaways: ["4-5 short facts"] }  (put first)  |  { table: { caption, head: [..], rows: [[..],[..]] } }
 //   { sources: [{ name: "Income Tax Department", url: "https://..." }] }  (put before the FAQ; official sites only)
+//   Optional per post: tag (short label on the cover) and image (cover file made by scripts/make-blog-covers.py).
 // Keep facts general (no fixed prices/deadlines that change by year) and add `updated` when revising.
 export const POSTS = [
 {
   slug: "freelancer-in-kolkata-which-taxes-apply-2026-27",
+  tag: "Income tax · Freelancers",
+  image: "/images/blog/freelancer-in-kolkata-which-taxes-apply-2026-27.webp",
   title: "Freelancer in Kolkata: Which Taxes Apply in 2026-27?",
   metaTitle: "Freelancer Tax in Kolkata 2026-27 | Income N Filing",
   description: "Freelancing from Kolkata? See which taxes apply: income tax, advance tax, GST at ₹20 lakh, TDS, professional tax and the new export form.",
@@ -93,6 +96,8 @@ export const POSTS = [
 },
 {
   slug: "west-bengal-professional-tax-new-slabs-october-2026",
+  tag: "Professional tax · West Bengal",
+  image: "/images/blog/west-bengal-professional-tax-new-slabs-october-2026.webp",
   title: "West Bengal Professional Tax: New Slabs From 1 October 2026",
   metaTitle: "West Bengal Professional Tax New Slabs 2026 | Income N Filing",
   description: "West Bengal now exempts salaries up to ₹20,000 a month from professional tax. New slabs, flat ₹2,500 categories, due dates and employer checks.",
@@ -193,6 +198,8 @@ export const POSTS = [
 },
 {
   slug: "gst-rule-14a-simplified-registration-explained",
+  tag: "GST · Registration",
+  image: "/images/blog/gst-rule-14a-simplified-registration-explained.webp",
   title: "GST Rule 14A: 3-Day Simplified Registration Explained",
     metaTitle: "GST Rule 14A: 3-Day Registration Explained | Income N Filing",
   description: "Rule 14A lets small taxpayers get GST registration within three working days after Aadhaar authentication. Who qualifies and who should not opt in.",
@@ -238,6 +245,8 @@ export const POSTS = [
 },
 {
   slug: "income-tax-notice-received-what-to-do-first",
+  tag: "Income tax · Notices",
+  image: "/images/blog/income-tax-notice-received-what-to-do-first.webp",
   title: "Income Tax Notice Received? What to Do First",
   metaTitle: "Income Tax Notice Received? First Steps | Income N Filing",
   description: "Got a notice from the Income Tax Department? How to verify it, find the section it is under, and reply on the e-filing portal before the date.",
@@ -280,6 +289,8 @@ export const POSTS = [
 },
 {
   slug: "missed-itr-deadline-belated-return-31-december-2026",
+  tag: "Income tax · ITR filing",
+  image: "/images/blog/missed-itr-deadline-belated-return-31-december-2026.webp",
   title: "Missed the ITR Deadline? File a Belated Return by 31 Dec 2026",
     metaTitle: "Missed ITR Deadline? File a Belated Return | Income N Filing",
   description: "Missed the due date for AY 2026-27? You can still file a belated return until 31 December 2026. What it costs, what you lose, and how to file in Kolkata.",

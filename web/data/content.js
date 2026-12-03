@@ -7,7 +7,6 @@ export const STEPS = [
 export const WHY_CHOOSE_US = [
   { icon: "VER", title: "Two people check every file", description: "One person prepares your file and a second person checks it, before filing and again after. The owner also checks files at random." },
   { icon: "CMP", title: "Always in the loop", description: "Your documents in one place, progress you can see, and proof sent once your work is filed." },
-  { icon: "SEC", title: "Our mistake, our cost", description: "If a penalty arises from our error, we bear it. Applies when accurate documents and details are shared on time." },
   { icon: "LNG", title: "No language gap", description: "Explain your requirement in the language you are most comfortable with, and we will walk you through the process in plain words." },
 ];
 

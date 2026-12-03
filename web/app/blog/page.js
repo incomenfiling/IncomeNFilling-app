@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
@@ -22,10 +23,17 @@ export default function BlogIndex() {
         <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)", margin: "0 0 32px" }}>Plain-language guides on income tax, GST and company compliance, by Anish Jhunjhunwala and the Income N Filing team in Kolkata.</p>
         {POSTS.length === 0 && <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)" }}>Our first guides are coming soon.</p>}
         {POSTS.map((p) => (
-          <article key={p.slug} style={{ padding: "20px 0", borderTop: "1px solid var(--ink-100)" }}>
-            <h2 style={{ margin: 0 }}><Link href={`/blog/${p.slug}`} style={{ fontFamily: "var(--font-display)", fontSize: "var(--text-xl)", color: "var(--navy-900)", textDecoration: "none", fontWeight: 600 }}>{p.title}</Link></h2>
-            <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)", margin: "8px 0 0" }}>{p.description}</p>
-            <time dateTime={p.date} style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--ink-400)" }}>{formatDate(p.date)}</time>
+          <article key={p.slug} className="blog-row" style={{ padding: "20px 0", borderTop: "1px solid var(--ink-100)" }}>
+            {p.image && (
+              <Link href={`/blog/${p.slug}`} aria-hidden="true" tabIndex={-1} className="blog-thumb" style={{ position: "relative", display: "block", aspectRatio: "1200 / 630", borderRadius: 12, overflow: "hidden", flexShrink: 0 }}>
+                <Image src={p.image} alt="" fill sizes="(max-width: 640px) 100vw, 260px" style={{ objectFit: "cover" }} />
+              </Link>
+            )}
+            <div style={{ minWidth: 0 }}>
+              <h2 style={{ margin: 0 }}><Link href={`/blog/${p.slug}`} style={{ fontFamily: "var(--font-display)", fontSize: "var(--text-xl)", color: "var(--navy-900)", textDecoration: "none", fontWeight: 600 }}>{p.title}</Link></h2>
+              <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)", margin: "8px 0 0" }}>{p.description}</p>
+              <time dateTime={p.date} style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--ink-400)" }}>{formatDate(p.date)}</time>
+            </div>
           </article>
         ))}
       </section>

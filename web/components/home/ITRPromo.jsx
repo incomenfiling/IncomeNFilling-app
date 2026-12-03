@@ -8,7 +8,7 @@ export function ITRPromo() {
   const router = useRouter();
   const bp = useBP();
   return (
-    <section style={{ padding: bp.mobile ? "20px 20px 64px" : "40px 32px 90px" }}>
+    <section className="hide-m" style={{ padding: bp.mobile ? "20px 20px 64px" : "40px 32px 90px" }}>
       <div style={{ maxWidth: "var(--container-max)", margin: "0 auto", position: "relative", borderRadius: "var(--radius-xl)", overflow: "hidden", minHeight: 340, display: "grid", gridTemplateColumns: bp.ltDesktop ? "1fr" : "1fr 1fr", background: "linear-gradient(115deg,var(--navy-050) 46%,#dbe6fb)" }}>
         <div style={{ position: "absolute", right: "22%", top: "50%", transform: "translateY(-50%)", width: 520, height: 520, borderRadius: "50%", border: "60px solid rgba(43,108,214,.06)", pointerEvents: "none" }} />
         <div style={{ position: "relative", zIndex: 2, padding: bp.mobile ? "40px 24px" : "52px 20px 52px 56px", display: "flex", flexDirection: "column", justifyContent: "center", gap: 18 }}>
@@ -36,8 +36,7 @@ export function ITRPromo() {
             </div>
             <div style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-500)", lineHeight: 1.5 }}>
               Received a notice? <strong style={{ color: "var(--navy-900)" }}>We help you reply.</strong>
-              <br />
-              Error from our side? <strong style={{ color: "var(--navy-900)" }}>We cover the penalty.</strong> <a href="#faq" style={{ color: "var(--navy-700)" }}>Terms apply, see FAQ.</a>
+
             </div>
           </div>
         </div>

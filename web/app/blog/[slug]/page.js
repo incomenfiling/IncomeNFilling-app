@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { PreferredSource } from "@/components/shared/PreferredSource";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -25,7 +26,7 @@ export function generateMetadata({ params }) {
       title: p.metaTitle ? { absolute: p.metaTitle } : p.title,
       description: p.description,
       alternates: { canonical: `/blog/${p.slug}` },
-      openGraph: { type: "article", title: p.title, description: p.description, url: `/blog/${p.slug}`, publishedTime: p.date, modifiedTime: p.updated || p.date, authors: ["Anish Jhunjhunwala"] },
+      openGraph: { type: "article", title: p.title, description: p.description, url: `/blog/${p.slug}`, ...(p.image ? { images: [{ url: p.image, width: 1200, height: 630, alt: p.title }] } : {}), publishedTime: p.date, modifiedTime: p.updated || p.date, authors: ["Anish Jhunjhunwala"] },
     };
   });
 }
@@ -70,6 +71,11 @@ export default async function PostPage({ params }) {
         <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 28 }}>
           By Anish Jhunjhunwala, Founder, Income N Filing · <time dateTime={p.date}>{formatDate(p.date)}</time>{p.updated && p.updated !== p.date ? <> · Updated <time dateTime={p.updated}>{formatDate(p.updated)}</time></> : null}
         </div>
+        {p.image && (
+          <div style={{ position: "relative", aspectRatio: "1200 / 630", borderRadius: 14, overflow: "hidden", marginBottom: 28 }}>
+            <Image src={p.image} alt={p.title} fill priority sizes="(max-width: 800px) 100vw, 760px" style={{ objectFit: "cover" }} />
+          </div>
+        )}
         <PostBody blocks={p.body} />
         <div style={{ marginTop: 40, padding: 20, border: "1px solid var(--gold-200)", borderRadius: 14, background: "var(--white)" }}>
           <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "var(--navy-900)", marginBottom: 6 }}>Need help with this?</div>

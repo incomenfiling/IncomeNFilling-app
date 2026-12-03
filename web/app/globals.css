@@ -119,3 +119,6 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--navy-700)
 @media(max-width:1023px){.cc-bar{bottom:76px}}
 
 @media(max-width:639px){.home-sec{padding:44px 20px!important}}
+@media(max-width:639px){.hide-m{display:none!important}}
+.blog-row{display:flex;flex-direction:column;gap:14px}.blog-thumb{width:100%}
+@media(min-width:640px){.blog-row{flex-direction:row;gap:22px;align-items:flex-start}.blog-thumb{width:260px}}
