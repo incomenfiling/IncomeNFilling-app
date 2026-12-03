@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { TILES } from "@/components/chat/intentEngine";
 import { ChatLeadForm } from "@/components/chat/ChatLeadForm";
 import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
@@ -16,16 +17,15 @@ export function Bubble({ m, onChip }) {
             boxShadow: isUser ? "0 4px 14px rgba(11,31,58,.22)" : "0 2px 12px rgba(11,31,58,.08)", border: isUser ? "none" : "1px solid var(--ink-100)",
           }}
         >
-          <div style={{ fontFamily: "var(--font-body)", fontSize: 14.5, lineHeight: 1.5, color: isUser ? "rgba(255,255,255,.96)" : "var(--navy-900)" }}>{m.text}</div>
-          {m.service && (
-            <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ display: "flex", alignItems: "center", gap: 12, textDecoration: "none", marginTop: 10, background: "linear-gradient(135deg,var(--navy-050),var(--white))", border: "1px solid var(--gold-200)", borderRadius: 12, padding: "11px 13px" }}>
-              <span style={{ flexShrink: 0, width: 40, height: 40, borderRadius: 10, background: "linear-gradient(135deg,var(--navy-900),var(--navy-700))", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 20 }}>{m.service.emoji}</span>
-              <span style={{ flex: 1, minWidth: 0 }}>
-                <span style={{ display: "block", fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--gold-600)" }}>Recommended for you</span>
-                <span style={{ display: "block", fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 14, color: "var(--navy-900)" }}>{m.service.title}</span>
-              </span>
-              <span style={{ flexShrink: 0, color: "var(--gold-600)", fontSize: 20 }}>›</span>
-            </a>
+          <div style={{ fontFamily: "var(--font-body)", fontSize: 14.5, lineHeight: 1.5, color: isUser ? "rgba(255,255,255,.96)" : "var(--navy-900)", whiteSpace: "pre-line" }}>
+            {m.asked && <span style={{ display: "block", fontSize: 12, color: "var(--ink-500)", marginBottom: 4 }}>From our guide: {m.asked}</span>}
+            {m.text}
+          </div>
+{m.link && (
+            <Link href={m.link.href} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, textDecoration: "none", marginTop: 10, minHeight: 44, background: "var(--navy-050)", border: "1px solid var(--ink-100)", borderRadius: 12, padding: "8px 12px", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 13.5, color: "var(--navy-900)" }}>
+              <span>{m.link.label}</span>
+              <span aria-hidden="true" style={{ color: "var(--gold-600)", fontSize: 18 }}>›</span>
+            </Link>
           )}
           <div style={{ textAlign: "right", marginTop: 3, fontFamily: "var(--font-body)", fontSize: 12, color: isUser ? "rgba(255,255,255,.55)" : "var(--ink-300)" }}>{m.t}</div>
         </div>
@@ -57,7 +57,7 @@ export function Bubble({ m, onChip }) {
           ))}
         </div>
       )}
-      {m.lead && <ChatLeadForm topic={m.service?.title} />}
+      {m.lead && <ChatLeadForm />}
       {m.chips && (
         <div style={{ display: "flex", flexWrap: "wrap", gap: 8, justifyContent: isUser ? "flex-end" : "flex-start", maxWidth: "92%", paddingLeft: isUser ? 0 : 39 }}>
           {m.chips.map((ch) => {

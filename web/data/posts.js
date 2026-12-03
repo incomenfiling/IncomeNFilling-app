@@ -52,7 +52,7 @@ export const POSTS = [
     { h2: "New from 1 October 2026: the export declaration" },
     { p: "RBI's new export rules require service exporters to furnish an Export Declaration Form to their bank. One monthly declaration can cover all invoices raised in that month. SOFTEX for software exports is replaced by the same form. Ask your bank how it wants this submitted, since practice differs between banks." },
     { h2: "Professional tax in West Bengal" },
-    { p: "Some independent digital professions, such as software, data science and UI/UX, appear in the flat ₹2,500-a-year list. Other individuals in a profession move to income bands from 1 April 2027. Read the exact entry for your work in our West Bengal professional tax guide." },
+    { p: "Some independent digital professions, such as software, data science and UI/UX, appear in the flat ₹2,500-a-year list. Other individuals in a profession move to income bands from 1 April 2027. Read the exact entry for your work in our [West Bengal professional tax guide](/blog/west-bengal-professional-tax-new-slabs-october-2026)." },
     { h2: "Mistakes worth avoiding" },
     { ul: [
       "Treating freelancer as a tax category and picking ITR-4 without checking whether your work is on the list.",
@@ -71,7 +71,7 @@ export const POSTS = [
       "GST login, if you are registered."
     ] },
     { h2: "How we help at Income N Filing" },
-    { p: "We check which route fits your work, estimate advance tax, file ITR-3 or ITR-4, and register you for GST when you cross the limit. One person prepares the work and another checks it before submission. We confirm the scope and fee in writing first, and government charges are separate. Our office is in Kasba, Kolkata." },
+    { p: "We check which route fits your work, estimate advance tax, [file ITR-3 or ITR-4](/services/itr-filing), and [register you for GST](/services/gst-registration) when you cross the limit. One person prepares the work and another checks it before submission. We confirm the scope and fee in writing first, and government charges are separate. Our office is in Kasba, Kolkata." },
     { h2: "How we checked this" },
     { p: "Specified professions come from Section 62(4) of the Income-tax Act, 2025. Advance tax dates come from Section 408 and the department's advance tax FAQ. TDS thresholds come from Section 393 as summarised by several practitioners. The GST threshold relies on Notification 10/2017-Integrated Tax. The export declaration comes from RBI's FEMA (Export and Import of Goods and Services) Regulations, 2026. We could not open the official Section 58 page on the department site on 21 November 2026, so the presumptive limits rest on the department's ITR-4 FAQ and published analysis. This is general information, so confirm on the portal before you act." },
     { sources: [
@@ -96,6 +96,7 @@ export const POSTS = [
   title: "West Bengal Professional Tax: New Slabs From 1 October 2026",
   metaTitle: "West Bengal Professional Tax New Slabs 2026 | Income N Filing",
   description: "West Bengal now exempts salaries up to ₹20,000 a month from professional tax. New slabs, flat ₹2,500 categories, due dates and employer checks.",
+  service: "professional-tax",
   date: "2026-11-20",
   updated: "2026-11-20",
   body: [
@@ -171,7 +172,7 @@ export const POSTS = [
       "Keep every GRIPS challan with the month it belongs to."
     ] },
     { h2: "How we help at Income N Filing" },
-    { p: "We check whether your business needs registration, enrolment or both, set up the payments, and flag where your payroll table is out of date. One person prepares the work and another checks it before submission. We confirm the scope and fee in writing first, and government charges are separate. Our office is in Kasba, Kolkata." },
+    { p: "We check whether your business needs [registration, enrolment or both](/services/professional-tax), set up the payments, and flag where your payroll table is out of date. One person prepares the work and another checks it before submission. We confirm the scope and fee in writing first, and government charges are separate. Our office is in Kasba, Kolkata. Our fees are on the [professional tax price page](/pricing/professional-tax)." },
     { h2: "How we checked this" },
     { p: "Rates come from the West Bengal notifications: the draft schedule (No. 1407-F.T., 18 August 2026) and the final one (No. 1607-F.T., 16 September 2026). We could not find the final Gazette copy on the department websites on 20 November 2026. The rates we have match the official draft and the summaries published by several practitioners. Due dates, interest and registration rules come from the Act and the department's FAQ. This is general information, so confirm the current position on the portal before you act." },
     { sources: [
@@ -194,12 +195,12 @@ export const POSTS = [
   slug: "gst-rule-14a-simplified-registration-explained",
   title: "GST Rule 14A: 3-Day Simplified Registration Explained",
     metaTitle: "GST Rule 14A: 3-Day Registration Explained | Income N Filing",
-  description: "Rule 14A lets small taxpayers get GST registration within three working days after Aadhaar authentication. Who qualifies, who should not opt in, and what to keep ready.",
+  description: "Rule 14A lets small taxpayers get GST registration within three working days after Aadhaar authentication. Who qualifies and who should not opt in.",
   date: "2026-11-20",
   updated: "2026-11-20",
   service: "gst-registration",
   body: [
-    { p: "Since 1 November 2025, small taxpayers can choose a simplified GST registration route under Rule 14A of the CGST Rules, 2017. If you qualify, registration is granted electronically within three working days of the application reference number (ARN), after successful Aadhaar authentication. It is optional, and not every business should choose it." },
+    { p: "Since 1 November 2025, small taxpayers can choose a simplified [GST registration](/services/gst-registration) route under Rule 14A of the CGST Rules, 2017. If you qualify, registration is granted electronically within three working days of the application reference number (ARN), after successful Aadhaar authentication. It is optional, and not every business should choose it." },
     { h2: "Who can use Rule 14A?" },
     { ul: [
       "Your monthly output tax liability on supplies to registered persons (B2B) must not exceed ₹2.5 lakh, counting CGST, SGST or UTGST, IGST and cess together.",
@@ -227,7 +228,7 @@ export const POSTS = [
       "A realistic estimate of your monthly B2B output tax."
     ] },
     { h2: "How we help at Income N Filing" },
-    { p: "We check whether you qualify, tell you before we opt you in, and prepare the application. One person prepares it and another checks it before submission. We confirm the scope and fee in writing first, and government charges, if any, are separate. Our office is in Kasba, Kolkata, and we register businesses across India." },
+    { p: "We check whether you qualify, tell you before we opt you in, and prepare the application. One person prepares it and another checks it before submission. We confirm the scope and fee in writing first, and government charges, if any, are separate. Our office is in Kasba, Kolkata, and we register businesses across India. Plans and fees are on the [GST price page](/pricing/gst)." },
     { faq: [
       { q: "How long does GST registration take under Rule 14A?", a: "Registration is to be granted electronically within three working days of the ARN, after successful Aadhaar authentication, if the application clears the portal's checks." },
       { q: "Is Rule 14A compulsory?", a: "No. It is an optional route. You can apply through the regular process instead." },
@@ -238,7 +239,8 @@ export const POSTS = [
 {
   slug: "income-tax-notice-received-what-to-do-first",
   title: "Income Tax Notice Received? What to Do First",
-  description: "Got a notice from the Income Tax Department? Steps to verify it, find out which section it is under, and reply on the e-filing portal before the date in the notice.",
+  metaTitle: "Income Tax Notice Received? First Steps | Income N Filing",
+  description: "Got a notice from the Income Tax Department? How to verify it, find the section it is under, and reply on the e-filing portal before the date.",
   date: "2026-11-20",
   updated: "2026-11-20",
   service: "income-tax-notice-handling",
@@ -268,7 +270,7 @@ export const POSTS = [
     { h2: "What happens if you do not reply?" },
     { p: "Ignoring a notice can lead to an assessment made without your input, and for some notices a separate penalty can apply for not complying. The consequences depend on the section, which is why the date and the section matter." },
     { h2: "What we do at Income N Filing" },
-    { p: "We read the notice, check it against your return and records, and tell you in writing what is being asked and what we need from you. One person prepares the reply and another checks it before it is submitted. No one can promise the outcome of a notice, because it depends on the facts and the department's view. We are in Kasba, Kolkata, and we reply to notices for clients across India." },
+    { p: "We [read the notice](/services/income-tax-notice-handling), check it against your return and records, and tell you in writing what is being asked and what we need from you. One person prepares the reply and another checks it before it is submitted. No one can promise the outcome of a notice, because it depends on the facts and the department's view. We are in Kasba, Kolkata, and we reply to notices for clients across India." },
     { faq: [
       { q: "Should I pay the demand straight away?", a: "Not before you have understood it. Check whether the demand is correct against your return and records. If it is wrong, reply with proof. If it is right, pay by the date stated." },
       { q: "Can I reply without visiting an office?", a: "Yes. Most replies are submitted online through e-Proceedings on the e-filing portal." },
@@ -285,7 +287,7 @@ export const POSTS = [
   updated: "2026-11-18",
   service: "belated-revised-itr-filing",
   body: [
-    { p: "If you have not filed your income tax return for AY 2026-27 (income earned in FY 2025-26), the original due dates have passed. The good news is that you can still file a belated return, but only until 31 December 2026 (or until assessment is completed, if that happens earlier). After that, the window closes." },
+    { p: "If you have not filed your income tax return for AY 2026-27 (income earned in FY 2025-26), the original due dates have passed. The good news is that you can still [file a belated return](/services/belated-revised-itr-filing), but only until 31 December 2026 (or until assessment is completed, if that happens earlier). After that, the window closes." },
     { h2: "What is a belated return?" },
     { p: "A belated return is a return filed after the original due date, under Section 139(4) of the Income-tax Act. It uses the same portal and the same ITR forms as a regular return. The difference is the cost and a few benefits you can lose." },
     { h2: "What does it cost?" },

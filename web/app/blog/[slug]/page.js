@@ -8,6 +8,7 @@ import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
 import { POSTS, POST_BY_SLUG } from "@/data/posts";
 import { SERVICE_BY_SLUG } from "@/data/servicePages";
 import { SITE_URL, ORG_ID, jsonLd } from "@/lib/site";
+import { formatDate } from "@/lib/formatDate";
 
 export const dynamicParams = false;
 
@@ -67,7 +68,7 @@ export default async function PostPage({ params }) {
         </nav>
         <h1 style={{ fontFamily: "var(--font-display)", fontSize: "var(--text-3xl)", color: "var(--navy-900)", margin: "0 0 12px", lineHeight: 1.2 }}>{p.title}</h1>
         <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 28 }}>
-          By Anish Jhunjhunwala, Founder, Income N Filing · <time dateTime={p.date}>{p.date}</time>{p.updated && p.updated !== p.date ? <> · Updated <time dateTime={p.updated}>{p.updated}</time></> : null}
+          By Anish Jhunjhunwala, Founder, Income N Filing · <time dateTime={p.date}>{formatDate(p.date)}</time>{p.updated && p.updated !== p.date ? <> · Updated <time dateTime={p.updated}>{formatDate(p.updated)}</time></> : null}
         </div>
         <PostBody blocks={p.body} />
         <div style={{ marginTop: 40, padding: 20, border: "1px solid var(--gold-200)", borderRadius: 14, background: "var(--white)" }}>

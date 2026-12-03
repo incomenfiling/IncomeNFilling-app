@@ -4,7 +4,6 @@ import { postLead } from "@/lib/postLead";
 import Link from "next/link";
 import Image from "next/image";
 import { useBP } from "@/lib/useBP";
-import { PreferredSource } from "@/components/shared/PreferredSource";
 import { SocialIcon } from "@/components/shared/SocialIcon";
 import { SOCIALS } from "@/components/shared/icons";
 import { HUB_CATEGORIES } from "@/data/categories";
@@ -19,6 +18,7 @@ const QUICK_LINKS = [
   ["Services", "/services"],
   ["Pricing", "/pricing"],
   ["Blog", "/blog"],
+  ["Client reviews", "/#testimonials"],
   ["Kolkata office", "/kolkata"],
   ["GST registration in Kolkata", "/gst-registration-kolkata"],
   ["Tax consultant in Kolkata", "/tax-consultant-kolkata"],
@@ -65,12 +65,12 @@ export function Footer() {
               <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 16 }}>
                 {col.title}
               </div>
-              <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+              <div style={{ display: "flex", flexDirection: "column", gap: 0 }}>
                 {col.items.map((it, i) => (
                   <Link
                     key={it[0] + i}
                     href={it[1]}
-                    style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none", transition: "color .15s", width: "fit-content" }}
+                    style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", textDecoration: "none", transition: "color .15s", width: "fit-content", padding: "9px 0" }}
                     onMouseEnter={(e) => (e.currentTarget.style.color = "var(--white)")}
                     onMouseLeave={(e) => (e.currentTarget.style.color = "var(--navy-300)")}
                   >
@@ -138,7 +138,6 @@ export function Footer() {
             <p style={{ margin: "6px 0 0", fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--navy-300)", maxWidth: 260 }}>Mon–Sat, 10:00–19:00 IST</p>
           </div>
         </div>
-        <div style={{ paddingTop: 22 }}><PreferredSource source="footer" dark /></div>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap", paddingTop: 22 }}>
           <div style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--navy-300)" }}>
             © {new Date().getFullYear()} Income N Filing. All rights reserved. GSTIN 19ASWPJ9651J1ZQ.

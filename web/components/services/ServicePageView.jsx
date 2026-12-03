@@ -51,6 +51,12 @@ export function ServicePageView({ data }) {
             <p style={{ ...P, maxWidth: 640 }}>{data.intro}</p>
 
             {data.pricing && <PricingBlock p={data.pricing} />}
+            {data.priceFrom && (
+              <Link href={data.priceFrom.href} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap", margin: "20px 0 0", padding: "14px 18px", borderRadius: "var(--radius-lg)", border: "1px solid var(--gold-200)", background: "var(--gold-050)", textDecoration: "none" }}>
+                <span style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: "var(--text-lg)", color: "var(--navy-900)" }}>{data.priceFrom.from}</span>
+                <span style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", fontWeight: 600, color: "var(--navy-800)" }}>See plans and what is included →</span>
+              </Link>
+            )}
 
             {data.whoNeeds && (<><h2 style={H2}>Who needs this</h2><List items={data.whoNeeds} /></>)}
             {data.included && (<><h2 style={H2}>What we do</h2><List items={data.included} /></>)}
@@ -68,14 +74,20 @@ export function ServicePageView({ data }) {
 
             {data.services && (
               <>
-                <h2 style={H2}>Services in this category</h2>
-                <ul style={{ margin: 0, paddingLeft: 22 }}>
-                  {data.services.map((s) => (
-                    <li key={s.name} style={LI}>
-                      {s.href ? <Link href={s.href} style={{ color: "var(--navy-800)", fontWeight: 600 }}>{s.name}</Link> : s.name}
-                    </li>
+                <h2 style={H2}>Services and prices in this category</h2>
+                <div style={{ border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", background: "var(--white)", overflow: "hidden" }}>
+                  {data.services.map((s, i) => (
+                    <div key={s.name} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap", padding: "12px 16px", borderTop: i ? "1px solid var(--ink-100)" : "none" }}>
+                      <Link href={s.to} style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", fontWeight: 600, color: "var(--navy-800)", padding: "6px 0" }}>{s.name}</Link>
+                      {s.price ? (
+                        <Link href={s.price.href} style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", fontWeight: 600, color: "var(--navy-900)", whiteSpace: "nowrap", padding: "6px 0" }}>{s.price.from} →</Link>
+                      ) : (
+                        <Link href={s.quoteHref} style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--ink-500)", whiteSpace: "nowrap", padding: "6px 0" }}>Get a quote →</Link>
+                      )}
+                    </div>
                   ))}
-                </ul>
+                </div>
+                <p style={{ ...P, fontSize: "var(--text-sm)", marginTop: 10 }}>Prices are our fee before government charges. Where no price is shown, we fix the fee in writing after seeing your case.</p>
               </>
             )}
 

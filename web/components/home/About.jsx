@@ -3,7 +3,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { useBP } from "@/lib/useBP";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import { ABOUT_CHECKS, ABOUT_STATS } from "@/data/content";
+import { ABOUT_STATS } from "@/data/content";
 
 function HL({ c, children }) {
   return <span style={{ color: c === "g" ? "var(--gold-600)" : "var(--navy-700)", fontWeight: "var(--weight-semibold)" }}>{children}</span>;
@@ -41,29 +41,6 @@ export function About() {
           <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--ink-500)", lineHeight: "var(--leading-lg)", margin: "0 0 28px", maxWidth: 520 }}>
             And when something still slips through, we own it. We have paid a <HL c="g">₹20,000 penalty</HL> ourselves when a client’s filing was missed. Since 2017, <HL>500+ clients</HL> have trusted us with their tax and compliance.
           </p>
-          <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "1fr 1fr", gap: 12, marginBottom: 30 }}>
-            {ABOUT_CHECKS.map((c) => (
-              <div key={c.t} style={{ display: "flex", alignItems: "center", gap: 11, padding: "11px 13px", background: "var(--gold-050)", border: "1px solid var(--gold-200)", borderRadius: "var(--radius-md)" }}>
-                <span style={{ flexShrink: 0, width: 26, height: 26, borderRadius: "50%", background: "var(--gold-500)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="var(--navy-950)" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
-                    <path d={c.icon} />
-                  </svg>
-                </span>
-                <span style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-medium)", fontSize: 13.5, color: "var(--navy-900)", lineHeight: 1.2 }}>{c.t}</span>
-              </div>
-            ))}
-          </div>
-          <div style={{ position: "relative", background: "linear-gradient(120deg,var(--navy-950),var(--navy-800))", borderRadius: "var(--radius-lg)", padding: "26px 30px", overflow: "hidden" }}>
-            <div style={{ position: "absolute", top: -24, left: 18, fontFamily: "Georgia,serif", fontSize: 120, lineHeight: 1, color: "var(--gold-500)", opacity: 0.18 }}>&ldquo;</div>
-            <div style={{ position: "absolute", top: 0, right: 0, width: 150, height: 150, background: "radial-gradient(circle at 80% 20%,rgba(239,168,46,.22),transparent 62%)" }} />
-            <p style={{ position: "relative", fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--gold-400)", margin: 0, lineHeight: 1.35 }}>
-              Made by one. Checked by another.
-            </p>
-            <div style={{ position: "relative", display: "flex", alignItems: "center", gap: 8, marginTop: 16 }}>
-              <span style={{ width: 22, height: 2, background: "var(--gold-500)" }} />
-              <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-200)" }}>Anish · Founder</span>
-            </div>
-          </div>
         </div>
         {!bp.ltDesktop && (
           <div style={{ position: "relative", height: 520 }}>
@@ -83,7 +60,7 @@ export function About() {
             </div>
             <div style={{ position: "absolute", left: 0, top: 24, display: "inline-flex", alignItems: "center", gap: 8, background: "var(--white)", borderRadius: "var(--radius-pill)", padding: "8px 15px", boxShadow: "var(--shadow-md)" }}>
               <span style={{ width: 8, height: 8, borderRadius: "50%", background: "var(--status-positive)", animation: "pulse-dot 2s infinite" }} />
-              <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".05em", color: "var(--navy-800)" }}>9+ years · pan-India</span>
+              <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".05em", color: "var(--navy-800)" }}>Since 2017 · pan-India</span>
             </div>
             <div style={{ position: "absolute", right: 0, bottom: 6, display: "flex", gap: 0, background: "var(--white)", borderRadius: "var(--radius-lg)", boxShadow: "0 18px 40px rgba(15,42,66,.2)", overflow: "hidden" }}>
               {ABOUT_STATS.map((s, i) => (

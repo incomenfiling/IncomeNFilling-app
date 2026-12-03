@@ -1,6 +1,7 @@
 "use client";
+import { ServiceIcon } from "@/components/shared/icons";
 import { useState } from "react";
-import { HOME_CATEGORIES } from "@/data/categories";
+import { HOME_CATEGORIES, SERVICE_COUNT } from "@/data/categories";
 import { ACCENTS, TINTS } from "@/data/theme";
 
 const PRICE_PAGE = { GST: "/pricing/gst", ITR: "/pricing/income-tax", INC: "/pricing/incorporation", ROC: "/pricing/roc", ACC: "/pricing/accounting" };
@@ -61,10 +62,10 @@ export function ServiceFinder({ onSelect }) {
                       fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: "var(--weight-semibold)", transition: "all .2s",
                     }}
                   >
-                    {cat.icon}
+                    <ServiceIcon code={cat.icon} size={15} />
                   </span>
                   <span style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--navy-800)", textAlign: "center", lineHeight: 1.2 }}>
-                    {cat.title.split(" ")[0]}
+                    {cat.short}
                   </span>
                 </button>
               );
@@ -85,7 +86,7 @@ export function ServiceFinder({ onSelect }) {
         <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", textAlign: "center", padding: "18px 0" }}>No matches — try a different term.</div>
       )}
       <div role="link" tabIndex={0} onClick={() => onSelect("/services")} onKeyDown={(e) => e.key === "Enter" && onSelect("/services")} style={{ textAlign: "center", fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--ink-300)", cursor: "pointer" }}>
-        or explore all 71 services →
+        or see all {SERVICE_COUNT} services →
       </div>
     </div>
   );

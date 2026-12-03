@@ -1,4 +1,5 @@
 "use client";
+import { ServiceIcon } from "@/components/shared/icons";
 import { useState } from "react";
 import { useBP } from "@/lib/useBP";
 import { ACCENTS, TINTS } from "@/data/theme";
@@ -34,7 +35,7 @@ export function CategoryExplorer({ categories, onSelect }) {
               }}
             >
               <span style={{ width: 34, height: 34, flexShrink: 0, borderRadius: "var(--radius-md)", background: TINTS[i % 4], color: ACCENTS[i % 4], display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: "var(--weight-semibold)" }}>
-                {cat.icon}
+                <ServiceIcon code={cat.icon} size={15} />
               </span>
               <span style={{ fontSize: "var(--text-sm)", fontWeight: isActive ? "var(--weight-semibold)" : "var(--weight-medium)", color: isActive ? "var(--navy-900)" : "var(--ink-700)", flex: 1 }}>{cat.title}</span>
               {!bp.ltDesktop && <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--ink-300)" }}>{cat.count}</span>}
@@ -47,7 +48,7 @@ export function CategoryExplorer({ categories, onSelect }) {
         <div key={active} style={{ position: "relative", display: "flex", flexDirection: "column", gap: 16, animation: "fade-in-up .35s var(--ease-standard)" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
             <div style={{ width: 54, height: 54, borderRadius: "var(--radius-lg)", background: tint, color: accent, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-mono)", fontSize: 13, fontWeight: "var(--weight-semibold)" }}>
-              {c.icon}
+              <ServiceIcon code={c.icon} size={22} />
             </div>
             <div>
               <h3 style={{ margin: 0, fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)" }}>{c.title}</h3>

@@ -117,3 +117,5 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--navy-700)
 
 .cc-bar{bottom:16px}
 @media(max-width:1023px){.cc-bar{bottom:76px}}
+
+@media(max-width:639px){.home-sec{padding:44px 20px!important}}

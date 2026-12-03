@@ -1,8 +1,7 @@
 "use client";
 import Image from "next/image";
-import { track } from "@/lib/track";
 import { GOOGLE_REVIEWS } from "@/data/reviews";
-import { WHATSAPP_URL, BOOKING_URL, MAPS_URL, EMAIL } from "@/data/content";
+import { MAPS_URL, EMAIL } from "@/data/content";
 
 // Verbatim Google reviews (wording and spelling unchanged). No review schema on purpose.
 const REVIEWS = [
@@ -16,7 +15,6 @@ const REVIEWS = [
   { name: "Sandeep Sharma", when: "2026", text: "Its a great experience wid income N filing. Anish dada is so cooperative nd his team working fabulous. If any one ask! I wll refer you guys.. Thankyou so muchh.." },
 ];
 
-const pill = { display: "inline-flex", alignItems: "center", padding: "12px 22px", borderRadius: 999, fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, textDecoration: "none" };
 
 export function ReviewsSection() {
   return (
@@ -51,11 +49,6 @@ export function ReviewsSection() {
             Want your review removed from this page? Write to <a href={`mailto:${EMAIL}`} style={{ color: "inherit" }}>{EMAIL}</a>.
           </div>
         </div>
-        <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap", marginTop: 24 }}>
-          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" onClick={() => track("whatsapp_click", { source: "reviews" })} style={{ ...pill, background: "#25D366", color: "#fff" }}>Chat on WhatsApp</a>
-          <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" onClick={() => track("booking_click", { source: "reviews" })} style={{ ...pill, background: "var(--gold-500)", color: "var(--navy-950)" }}>Book a 20-min call</a>
-        </div>
-        <p style={{ textAlign: "center", fontSize: 14, marginTop: 12, opacity: 0.85 }}>Tell us your service and we will explain the process, documents and fees.</p>
       </div>
     </section>
   );

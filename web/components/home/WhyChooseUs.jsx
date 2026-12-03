@@ -53,7 +53,7 @@ export function WhyChooseUs() {
         <SectionHead eyebrow="Why Us" title="Why Businesses Choose Us" sub="Professional, secure, and dependable compliance services." />
         <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : bp.tablet ? "repeat(2,1fr)" : "repeat(6,1fr)", gap: 20 }}>
           {WHY_CHOOSE_US.map((f, i) => (
-            <div key={f.title} style={bp.mobile || bp.tablet ? undefined : { gridColumn: i < 2 ? "span 3" : "span 2", display: "flex" }}><WhyCard f={f} i={i} big={i < 2 && !bp.mobile} /></div>
+            <div key={f.title} style={bp.mobile || bp.tablet ? undefined : { gridColumn: "span 3", display: "flex" }}><WhyCard f={f} i={i} big={i < 2 && !bp.mobile} /></div>
           ))}
         </div>
       </div>

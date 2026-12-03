@@ -2,6 +2,7 @@ import { SERVICE_PAGES } from "@/data/servicePages";
 import { POSTS } from "@/data/posts";
 import { GOOGLE_REVIEWS } from "@/data/reviews";
 import { PRICE_LIST } from "@/data/pricing";
+import { SERVICE_COUNT } from "@/data/categories";
 
 export const dynamic = "force-static";
 const SITE = "https://incomenfiling.com";
@@ -23,7 +24,7 @@ export function GET() {
 - Hours: Monday to Saturday, 10:00 to 19:00 IST
 
 ## Services
-- [All services](${SITE}/services): full list of 71 services across GST, income tax, incorporation and compliance
+- [All services](${SITE}/services): full list of ${SERVICE_COUNT} services across GST, income tax, incorporation and compliance
 - [ITR Filing](${SITE}/services/itr-filing): income tax return filing for individuals, professionals and businesses
 ${services}
 

@@ -1,16 +1,14 @@
 export const STEPS = [
-  { n: "01", t: "Share Requirements", d: "Tell us what you need — call, WhatsApp, or the form. We scope your business in one call." },
-  { n: "02", t: "We Handle Everything", d: "Documents collected, filings prepared, authorities liaised — you get proactive updates at every step." },
-  { n: "03", t: "Your Business is Compliant", d: "Certificates and filings confirmed and tracked — with reminders so nothing is ever missed." },
+  { n: "01", t: "Tell us what you need", d: "Tell us what you need by call, WhatsApp or the form. We note your case and fix the fee in writing." },
+  { n: "02", t: "We prepare and check", d: "We collect your documents, prepare the filing and have a second person check it. You get an update at each step." },
+  { n: "03", t: "You get the proof", d: "You get the acknowledgement or certificate as proof, and a reminder before the next due date." },
 ];
 
 export const WHY_CHOOSE_US = [
-  { icon: "VER", title: "Made by one, checked by another", description: "Every file has a maker and a separate checker, reviewed before and after filing. The owner spot-checks files at random." },
+  { icon: "VER", title: "Two people check every file", description: "One person prepares your file and a second person checks it, before filing and again after. The owner also checks files at random." },
   { icon: "CMP", title: "Always in the loop", description: "Your documents in one place, progress you can see, and proof sent once your work is filed." },
   { icon: "SEC", title: "Our mistake, our cost", description: "If a penalty arises from our error, we bear it. Applies when accurate documents and details are shared on time." },
   { icon: "LNG", title: "No language gap", description: "Explain your requirement in the language you are most comfortable with, and we will walk you through the process in plain words." },
-  { icon: "PAN", title: "Pan-India Reach", description: "Serving clients across every state with consistent quality." },
-  { icon: "500", title: "500+ Clients", description: "Trusted by individuals, startups, SMEs, and established businesses." },
 ];
 
 export const ABOUT_CHECKS = [

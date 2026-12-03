@@ -66,7 +66,7 @@ export default function ServicesPage() {
             in <span style={{ color: "var(--gold-400)" }}>seconds</span>.
           </h1>
           <p style={{ fontFamily: "var(--font-body)", color: "var(--navy-300)", margin: "0 0 30px", maxWidth: 560, fontSize: "var(--text-lg)" }}>
-            All <b style={{ color: "var(--white)" }}>{total} services</b> across <b style={{ color: "var(--white)" }}>{HUB_CATEGORIES.length} modules</b> — search, filter, and jump straight to what your business needs.
+            All <b style={{ color: "var(--white)" }}>{total} services</b> across <b style={{ color: "var(--white)" }}>{HUB_CATEGORIES.length} categories</b>, each with its price or a quote link. Search, filter, and jump straight to what your business needs.
           </p>
           <div style={{ maxWidth: 660, position: "relative" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 12, background: "var(--white)", borderRadius: "var(--radius-pill)", padding: "8px 8px 8px 22px", boxShadow: focus ? "0 0 0 4px rgba(239,168,46,.35),var(--shadow-lg)" : "var(--shadow-lg)", transition: "box-shadow .25s" }}>
@@ -76,13 +76,13 @@ export default function ServicesPage() {
                 onChange={(e) => setQ(e.target.value)}
                 onFocus={() => setFocus(true)}
                 onBlur={() => setFocus(false)}
-                placeholder="Search 71 services — try “GST refund” or “company registration”"
+                placeholder={`Search ${total} services, e.g. GST refund or company registration`}
                 style={{ flex: 1, minWidth: 0, border: "none", outline: "none", background: "none", fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--navy-900)" }}
               />
               {q && (
                 <button onClick={() => setQ("")} style={{ flexShrink: 0, width: 32, height: 32, borderRadius: "50%", border: "none", background: "var(--paper-alt)", color: "var(--ink-500)", cursor: "pointer", fontSize: 15 }}>×</button>
               )}
-              <span style={{ flexShrink: 0, fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: 700, color: "var(--navy-950)", background: "var(--gold-500)", borderRadius: "var(--radius-pill)", padding: "9px 16px" }}>{filtered.length} found</span>
+              <span style={{ flexShrink: 0, fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: 700, color: "var(--navy-950)", background: "var(--gold-500)", borderRadius: "var(--radius-pill)", padding: "9px 16px" }}>{shown} found</span>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 16, flexWrap: "wrap" }}>
               <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-300)" }}>Popular:</span>
@@ -125,7 +125,7 @@ export default function ServicesPage() {
         </div>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 20, flexWrap: "wrap", gap: 8 }}>
           <span style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--ink-500)" }}>
-            Showing <b style={{ color: "var(--navy-900)" }}>{filtered.length}</b> {grp === "All" ? "modules" : grp + " modules"}
+            Showing <b style={{ color: "var(--navy-900)" }}>{filtered.length}</b> {grp === "All" ? "categories" : grp + " categories"}
             {q && (
               <span>
                 {" "}
@@ -147,9 +147,9 @@ export default function ServicesPage() {
           )}
         </div>
         {filtered.length > 0 ? (
-          <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "repeat(2,1fr)", gap: 20 }}>
+          <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "repeat(2,1fr)", gap: 20, alignItems: "start" }}>
             {filtered.map((c, i) => (
-              <ServiceCard key={c.title} c={c} i={i} selCount={catSelCount(c)} onClick={() => setPicker(HUB_CATEGORIES.indexOf(c))} />
+              <ServiceCard key={c.title} c={c} i={i} selCount={catSelCount(c)} onPick={() => setPicker(HUB_CATEGORIES.indexOf(c))} />
             ))}
           </div>
         ) : (

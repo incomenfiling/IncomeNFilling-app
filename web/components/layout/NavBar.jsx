@@ -3,16 +3,15 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useBP } from "@/lib/useBP";
+import { BOOKING_URL } from "@/data/content";
+import { track } from "@/lib/track";
 
 const ITEMS = [
   { k: "home", label: "Home", href: "/" },
-  { k: "about", label: "About", href: "/about" },
   { k: "services", label: "Services", href: "/services" },
   { k: "pricing", label: "Pricing", href: "/pricing" },
-  { k: "testimonials", label: "Testimonials", href: "/#testimonials" },
   { k: "blog", label: "Blog", href: "/blog" },
-  { k: "chat", label: "Ask Ira", href: "/chat" },
-  { k: "careers", label: "Careers", href: "/careers" },
+  { k: "about", label: "About", href: "/about" },
   { k: "contact", label: "Contact", href: "/contact" },
 ];
 
@@ -49,9 +48,9 @@ export function NavBar({ active }) {
       }}
     >
       <Link href="/" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", gap: 10, textDecoration: "none" }}>
-        <Image src="/logo.jpg" alt="Income N Filing" width={36} height={36} style={{ borderRadius: "50%", flexShrink: 0 }} />
+        <Image src="/logo.jpg" alt="Income N Filing" width={compact ? 44 : 52} height={compact ? 44 : 52} style={{ borderRadius: "50%", flexShrink: 0 }} />
         <div>
-          <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-base)", color: "var(--navy-900)", lineHeight: 1.2, whiteSpace: "nowrap" }}>
+          <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", color: "var(--navy-900)", lineHeight: 1.2, whiteSpace: "nowrap" }}>
             Income N <span style={{ color: "var(--gold-600)" }}>Filing</span>
           </div>
           <div style={{ fontSize: 12, color: "var(--ink-500)", lineHeight: 1.2 }}>Established 2017</div>
@@ -76,8 +75,11 @@ export function NavBar({ active }) {
         </div>
       )}
       {!compact && (
-        <Link
-          href="/contact"
+        <a
+          href={BOOKING_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => track("booking_click", { source: "header" })}
           onMouseEnter={() => setBookHover(true)}
           onMouseLeave={() => setBookHover(false)}
           style={{
@@ -88,7 +90,7 @@ export function NavBar({ active }) {
           }}
         >
           Book a 20-min call
-        </Link>
+        </a>
       )}
       {compact && (
         <button
@@ -121,9 +123,11 @@ export function NavBar({ active }) {
               {it.label}
             </Link>
           ))}
-          <Link
-            href="/contact"
-            onClick={() => setMenuOpen(false)}
+          <a
+            href={BOOKING_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() => { track("booking_click", { source: "header_menu" }); setMenuOpen(false); }}
             style={{
               marginTop: 8, fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 14, padding: "13px 22px",
               borderRadius: "var(--radius-pill)", border: "none", background: "var(--gold-500)", color: "var(--navy-950)",
@@ -131,7 +135,7 @@ export function NavBar({ active }) {
             }}
           >
             Book a 20-min call
-          </Link>
+          </a>
         </div>
       )}
     </nav>

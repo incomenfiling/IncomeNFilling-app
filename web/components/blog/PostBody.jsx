@@ -42,10 +42,10 @@ export function PostBody({ blocks }) {
     );
     if (b.table) return (
       <div key={i} style={{ margin: "0 0 20px", overflowX: "auto" }}>
-        <table style={{ borderCollapse: "collapse", width: "100%", minWidth: 480, fontFamily: "var(--font-body)", fontSize: 15 }}>
+        <table style={{ borderCollapse: "collapse", width: "100%", fontFamily: "var(--font-body)", fontSize: 14, overflowWrap: "anywhere" }}>
           {b.table.caption && <caption style={{ textAlign: "left", fontWeight: 600, color: "var(--navy-900)", paddingBottom: 8 }}>{b.table.caption}</caption>}
-          <thead><tr>{b.table.head.map((h, j) => <th key={j} scope="col" style={{ textAlign: "left", padding: "8px 10px", background: "var(--navy-900)", color: "var(--white)", fontWeight: 600 }}>{h}</th>)}</tr></thead>
-          <tbody>{b.table.rows.map((r, ri) => <tr key={ri}>{r.map((c, ci) => <td key={ci} style={{ padding: "8px 10px", borderBottom: "1px solid var(--ink-100)", color: "var(--ink-500)", verticalAlign: "top" }}>{rich(c)}</td>)}</tr>)}</tbody>
+          <thead><tr>{b.table.head.map((h, j) => <th key={j} scope="col" style={{ textAlign: "left", padding: "8px 8px", background: "var(--navy-900)", color: "var(--white)", fontWeight: 600 }}>{h}</th>)}</tr></thead>
+          <tbody>{b.table.rows.map((r, ri) => <tr key={ri}>{r.map((c, ci) => <td key={ci} style={{ padding: "8px 8px", borderBottom: "1px solid var(--ink-100)", color: "var(--ink-500)", verticalAlign: "top" }}>{rich(c)}</td>)}</tr>)}</tbody>
         </table>
       </div>
     );

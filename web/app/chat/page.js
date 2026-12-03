@@ -13,7 +13,7 @@ import { WHATSAPP_URL } from "@/data/content";
 export default function LiveChatPage() {
   const bp = useBP();
   const [msgs, setMsgs] = useState([
-    { who: "bot", text: "Hi, I’m Ira — your compliance concierge. 👋 Tell me what you’re working on and I’ll point you to the right expert. Pick a topic to begin, or just type your question below.", tiles: true, t: nowTime() },
+    { who: "bot", text: "Hi, I’m Ira. I answer questions on GST, income tax, company registration, notices, documents and our prices, from our published guides. Pick a topic or type your question.", tiles: true, t: nowTime() },
   ]);
   const [typing, setTyping] = useState(false);
   const [val, setVal] = useState("");
@@ -49,10 +49,10 @@ export default function LiveChatPage() {
           <div style={{ textAlign: "center", marginBottom: 26 }}>
             <div style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "6px 15px", borderRadius: "var(--radius-pill)", background: "var(--white)", border: "1px solid var(--ink-100)", fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--navy-700)", marginBottom: 14 }}>
               <span style={{ width: 6, height: 6, borderRadius: "50%", background: "var(--status-positive)", animation: "pulse-dot 2s infinite" }} />
-              Instant answers · advisor follows up in working hours
+              Answers from our guides and price list
             </div>
-            <h1 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-4xl)", color: "var(--navy-900)", margin: "0 0 8px", letterSpacing: "var(--tracking-tight)" }}>Meet Ira, your compliance concierge</h1>
-            <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--ink-500)", margin: "0 auto", maxWidth: 460 }}>Ask anything about GST, tax, company setup or notices. Ira finds the right service in seconds — then a real advisor takes over.</p>
+            <h1 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-4xl)", color: "var(--navy-900)", margin: "0 0 8px", letterSpacing: "var(--tracking-tight)" }}>Ask Ira</h1>
+            <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--ink-500)", margin: "0 auto", maxWidth: 460 }}>Ask about GST, income tax, company registration, notices, documents or prices. Ira answers from our published guides and price list. For your own case, an advisor takes over.</p>
           </div>
           <div style={{ borderRadius: 22, overflow: "hidden", boxShadow: "0 30px 70px rgba(6,18,36,.32)", display: "flex", flexDirection: "column", height: bp.mobile ? "76vh" : 620, border: "1px solid rgba(255,255,255,.5)", background: "var(--white)" }}>
             <div style={{ position: "relative", display: "flex", alignItems: "center", gap: 14, padding: "18px 20px", background: "linear-gradient(135deg,var(--gold-400) 0%,var(--gold-500) 58%,#DA9A1E 100%)", overflow: "hidden" }}>
@@ -67,7 +67,7 @@ export default function LiveChatPage() {
               <div style={{ flex: 1, minWidth: 0, position: "relative" }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                   <span style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: 18, color: "var(--navy-950)", letterSpacing: ".01em" }}>Ira</span>
-                  <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: 700, letterSpacing: ".1em", textTransform: "uppercase", color: "var(--navy-900)", background: "rgba(11,31,58,.13)", padding: "3px 9px", borderRadius: "var(--radius-pill)" }}>✦ Concierge</span>
+                  <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: 700, letterSpacing: ".1em", textTransform: "uppercase", color: "var(--navy-900)", background: "rgba(11,31,58,.13)", padding: "3px 9px", borderRadius: "var(--radius-pill)" }}>Guide</span>
                 </div>
                 <div style={{ fontFamily: "var(--font-body)", fontSize: 12.5, color: "var(--navy-800)", display: "flex", alignItems: "center", gap: 6, marginTop: 2 }}>
                   {typing ? (
@@ -75,7 +75,7 @@ export default function LiveChatPage() {
                   ) : (
                     <>
                       <span style={{ width: 6, height: 6, borderRadius: "50%", background: "var(--status-positive)", display: "inline-block" }} />
-                      Instant answers · advisor on WhatsApp
+                      Answers from our guides · advisor on WhatsApp
                     </>
                   )}
                 </div>
@@ -102,7 +102,7 @@ export default function LiveChatPage() {
             <div style={{ display: "flex", alignItems: "center", gap: 11, padding: "14px 16px", background: "var(--white)", borderTop: "1px solid var(--ink-100)" }}>
               <div
                 style={{
-                  flex: 1, display: "flex", alignItems: "center", gap: 10, background: "var(--white)", borderRadius: "var(--radius-pill)", padding: "12px 18px",
+                  flex: 1, minWidth: 0, display: "flex", alignItems: "center", gap: 10, background: "var(--white)", borderRadius: "var(--radius-pill)", padding: "12px 18px",
                   border: "1.5px solid " + (inputFocus ? "var(--gold-500)" : "var(--ink-100)"),
                   boxShadow: inputFocus ? "0 0 0 4px rgba(212,167,71,.16),0 2px 8px rgba(11,31,58,.05)" : "inset 0 1px 3px rgba(11,31,58,.05)",
                   transition: "border-color .18s,box-shadow .18s",
@@ -143,7 +143,7 @@ export default function LiveChatPage() {
               </button>
             </div>
           </div>
-          <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-300)", marginTop: 16 }}>Guided by Ira · a real advisor continues with you on WhatsApp</div>
+          <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-300)", marginTop: 16 }}>Ira answers from published guides only. For your own case, an advisor replies on WhatsApp in working hours.</div>
         </div>
       </section>
       <Footer />

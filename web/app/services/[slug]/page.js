@@ -3,6 +3,7 @@ import { HUB_CATEGORIES } from "@/data/categories";
 import { MODULE_SLUGS } from "@/data/serviceSlugs";
 import { POSTS } from "@/data/posts";
 import { PRICING } from "@/data/pricing";
+import { serviceLink, priceForSlug } from "@/data/serviceLinks";
 import { SERVICE_PAGES, SERVICE_BY_SLUG } from "@/data/servicePages";
 import { ServicePageView } from "@/components/services/ServicePageView";
 import { SITE_URL, ORG_ID, jsonLd } from "@/lib/site";
@@ -22,9 +23,6 @@ export function generateStaticParams() {
 function build(slug) {
   const mod = MODULE_BY_SLUG[slug];
   if (mod) {
-    const detailByListed = Object.fromEntries(
-      SERVICE_PAGES.filter((s) => s.module === mod.title).map((s) => [s.listed, s])
-    );
     return {
       kind: "module",
       path: `/services/${slug}`,
@@ -32,14 +30,7 @@ function build(slug) {
       metaTitle: `${mod.title} Services | Income N Filing`,
       metaDescription: `${mod.description} Income N Filing handles ${mod.title.toLowerCase()} for businesses and individuals across India.`,
       intro: `${mod.description} Income N Filing handles this end to end, from collecting your documents to filing and follow-up.`,
-      services: mod.services.map((n) => ({
-        name: n,
-        href: detailByListed[n]
-          ? `/services/${detailByListed[n].slug}`
-          : mod.title === "Income Tax" && /^ITR-/.test(n)
-            ? "/services/itr-filing"
-            : undefined,
-      })),
+      services: mod.services.map((n) => serviceLink(n)),
       docs: mod.docs,
       deliverables: mod.deliverables,
       turnaround: mod.turnaround,
@@ -63,6 +54,7 @@ function build(slug) {
     faqs: svc.faqs.map((f) => ({ q: f.q, a: f.a })),
     parent: { name: parent.title, href: `/services/${parent.slug}` },
     pricing: PRICING[slug] || null,
+    priceFrom: PRICING[slug] ? null : priceForSlug(slug),
     guides: POSTS.filter((b) => b.service === slug).map((b) => ({ name: b.title, href: `/blog/${b.slug}` })),
     related: [{ name: `All ${parent.title} services`, href: `/services/${parent.slug}` }, ...related],
   };

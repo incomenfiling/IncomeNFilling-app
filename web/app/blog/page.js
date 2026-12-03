@@ -3,6 +3,7 @@ import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
 import { POSTS } from "@/data/posts";
 import { ldScript, webPage, itemList } from "@/lib/schema";
+import { formatDate } from "@/lib/formatDate";
 
 export const metadata = {
   title: "Tax & Compliance Blog",
@@ -24,7 +25,7 @@ export default function BlogIndex() {
           <article key={p.slug} style={{ padding: "20px 0", borderTop: "1px solid var(--ink-100)" }}>
             <h2 style={{ margin: 0 }}><Link href={`/blog/${p.slug}`} style={{ fontFamily: "var(--font-display)", fontSize: "var(--text-xl)", color: "var(--navy-900)", textDecoration: "none", fontWeight: 600 }}>{p.title}</Link></h2>
             <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)", margin: "8px 0 0" }}>{p.description}</p>
-            <time dateTime={p.date} style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--ink-400)" }}>{p.date}</time>
+            <time dateTime={p.date} style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--ink-400)" }}>{formatDate(p.date)}</time>
           </article>
         ))}
       </section>

@@ -9,6 +9,9 @@ import { Button } from "@/components/ui/Button";
 import Link from "next/link";
 import { ITR_FAQ } from "@/data/itrPage";
 import { BOOKING_URL } from "@/data/content";
+import { serviceLink } from "@/data/serviceLinks";
+
+const ITR_FROM = serviceLink("ITR-1 (Salaried)").price?.from;
 
 const H2 = { fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: "40px 0 16px" };
 const P = { fontFamily: "var(--font-body)", color: "var(--ink-500)", fontSize: "var(--text-base)", lineHeight: "var(--leading-base)", margin: 0 };
@@ -113,13 +116,13 @@ export default function ITRFilingPage() {
               ))}
             </div>
           </div>
-          <div style={{ position: bp.ltDesktop ? "static" : "sticky", top: 24, background: "var(--navy-900)", borderRadius: "var(--radius-xl)", padding: bp.mobile ? 24 : 32, color: "var(--white)", overflow: "hidden" }}>
+          <div style={{ position: bp.ltDesktop ? "relative" : "sticky", top: 24, background: "var(--navy-900)", borderRadius: "var(--radius-xl)", padding: bp.mobile ? 24 : 32, color: "var(--white)", overflow: "hidden" }}>
             <div style={{ position: "absolute", top: -40, right: -40, width: 150, height: 150, background: "var(--gold-500)", opacity: 0.15, borderRadius: "50%" }} />
             <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 10, position: "relative" }}>Get started</div>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", marginBottom: 14, position: "relative" }}>Book your ITR filing</div>
-            <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--navy-300)", lineHeight: "var(--leading-sm)", marginBottom: 24, position: "relative" }}>Tell us your service and we will explain the process, documents and fees.</p>
+            <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--navy-300)", lineHeight: "var(--leading-sm)", marginBottom: 24, position: "relative" }}>{ITR_FROM ? `${ITR_FROM} for a salaried return. ` : ""}Tell us your income type and we will confirm the form, documents and fee.</p>
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ display: "block", position: "relative", background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 15, textAlign: "center", padding: "12px 16px", borderRadius: 999, textDecoration: "none", marginBottom: 12 }}>Book a 20-min call</a>
-            <Button variant="primary" fullWidth onClick={() => router.push("/chat")}>Chat With an Advisor</Button>
+            <Button variant="primary" fullWidth onClick={() => router.push("/pricing/income-tax")}>See ITR prices</Button>
           </div>
         </div>
       </section>

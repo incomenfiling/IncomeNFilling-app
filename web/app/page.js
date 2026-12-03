@@ -19,6 +19,7 @@ import { Accordion } from "@/components/ui/Accordion";
 import { OfficeMap } from "@/components/shared/OfficeMapLazy";
 import { HOME_CATEGORIES } from "@/data/categories";
 import { FAQ } from "@/data/faq";
+import { SERVICE_COUNT } from "@/data/categories";
 
 export default function HomePage() {
   const router = useRouter();
@@ -33,41 +34,41 @@ export default function HomePage() {
       <ReviewsSection />
       <About />
 
-      <section style={{ padding: "90px 32px", maxWidth: "var(--container-max)", margin: "0 auto" }}>
+      <section className="home-sec" style={{ padding: "90px 32px", maxWidth: "var(--container-max)", margin: "0 auto" }}>
         <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between", marginBottom: 32, flexWrap: "wrap", gap: 12 }}>
           <div>
-            <Eyebrow>Modules</Eyebrow>
-            <h2 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-3xl)", color: "var(--navy-900)", margin: "16px 0 0" }}>Service Categories</h2>
+            <Eyebrow>What we do</Eyebrow>
+            <h2 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-3xl)", color: "var(--navy-900)", margin: "16px 0 0" }}>Our services</h2>
           </div>
-          <Button variant="ghost" onClick={goServices}>View all 71 services</Button>
+          <Button variant="ghost" onClick={goServices}>View all {SERVICE_COUNT} services</Button>
         </div>
         <CategoryExplorer categories={HOME_CATEGORIES} onSelect={(path) => router.push(path || "/services")} />
       </section>
 
-      <section style={{ position: "relative", background: "var(--paper-alt)", padding: "90px 32px" }}>
+      <section className="home-sec" style={{ position: "relative", background: "var(--paper-alt)", padding: "90px 32px" }}>
         <div style={{ maxWidth: "var(--container-max)", margin: "0 auto" }}>
-          <SectionHead eyebrow="Simple Process" title="How It Works" sub="Three steps between not compliant and fully covered. Select a step to see what happens." />
+          <SectionHead eyebrow="Simple Process" title="How It Works" sub="Three steps from your first message to the filed proof." />
           <Stepper />
         </div>
       </section>
 
       <WhyChooseUs />
 
-      <section style={{ padding: "80px 32px 90px" }}>
+      <section className="home-sec" style={{ padding: "80px 32px 90px" }}>
         <div style={{ maxWidth: "var(--container-max)", margin: "0 auto" }}>
           <SectionHead eyebrow="And Many More" title="Our Clients" sub="As a client, it matters who handles your compliance. Here is who trusts us." />
           <ClientLogoGrid />
         </div>
       </section>
 
-      <section style={{ padding: "90px 32px", maxWidth: "var(--container-max)", margin: "0 auto" }}>
+      <section className="home-sec" style={{ padding: "90px 32px", maxWidth: "var(--container-max)", margin: "0 auto" }}>
         <SectionHead eyebrow="Pan-India Compliance Services" title="Our Office" sub="Our Kolkata office serves clients across India, delivering to 20+ metros — click the pin to explore." />
         <OfficeMap />
       </section>
 
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/", "Income N Filing: tax and compliance consultants in Kolkata", "ITR, GST, TDS, company registration and accounting from Income N Filing, Kasba, Kolkata.")])} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })) }) }} />
-      <section id="faq" style={{ background: "var(--white)", padding: "90px 32px" }}>
+      <section id="faq" className="home-sec" style={{ background: "var(--white)", padding: "90px 32px" }}>
         <div style={{ maxWidth: 760, margin: "0 auto" }}>
           <SectionHead eyebrow="Quick Answers" title="Frequently Asked Questions" />
           <Accordion defaultOpenIndex={0} items={FAQ} />
