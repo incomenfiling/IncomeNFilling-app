@@ -8,7 +8,7 @@ export function ReviewStrip({ pick = ["Vaibhav Gupta", "SURAJ KUMAR"] }) {
     <section aria-label="Google reviews" style={{ margin: "40px 0 0", padding: "20px 22px", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)" }}>
       <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", gap: 12, flexWrap: "wrap", marginBottom: 6 }}>
         <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>
-          <span style={{ color: "var(--gold-500)" }} aria-hidden="true">★</span> {GOOGLE_REVIEWS.rating} on Google · {GOOGLE_REVIEWS.count} reviews
+          <span style={{ color: "var(--gold-600)" }} aria-hidden="true">★</span> {GOOGLE_REVIEWS.rating} on Google · {GOOGLE_REVIEWS.count} reviews
         </div>
         <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", padding: "8px 0" }}>Read them on Google →</a>
       </div>
@@ -16,7 +16,7 @@ export function ReviewStrip({ pick = ["Vaibhav Gupta", "SURAJ KUMAR"] }) {
         {shown.map((r) => (
           <figure key={r.name} style={{ margin: 0, padding: "12px 0 0", borderTop: "1px solid var(--ink-100)" }}>
             <blockquote style={{ margin: 0, fontFamily: "var(--font-body)", fontSize: 14.5, lineHeight: 1.55, color: "var(--ink-700)" }}>{r.text}</blockquote>
-            <figcaption style={{ marginTop: 8, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)" }}><strong style={{ color: "var(--navy-900)" }}>{r.name}</strong> · Google review</figcaption>
+            <figcaption style={{ marginTop: 8, fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)" }}><strong style={{ color: "var(--navy-900)" }}>{r.name}</strong> · Google review</figcaption>
           </figure>
         ))}
       </div>

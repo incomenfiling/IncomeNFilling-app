@@ -11,7 +11,7 @@ export default function NotFound() {
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <NavBar active="" />
       <section style={{ maxWidth: 640, margin: "0 auto", padding: "96px 24px", textAlign: "center" }}>
-        <p style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".08em", color: "var(--gold-600)", margin: 0 }}>ERROR 404</p>
+        <p style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".08em", color: "var(--gold-600)", margin: 0 }}>ERROR 404</p>
         <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: "var(--text-4xl)", color: "var(--navy-900)", margin: "14px 0 12px" }}>We couldn’t find that page</h1>
         <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--ink-500)", lineHeight: 1.6, margin: "0 0 28px" }}>
           The link may be old or mistyped. Here are the pages people look for most.

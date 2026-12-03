@@ -2,7 +2,7 @@
 import { useState } from "react";
 
 const inp = { width: "100%", boxSizing: "border-box", fontFamily: "var(--font-body)", fontSize: 15, padding: "12px 14px", borderRadius: "var(--radius-md)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-900)", minHeight: 44 };
-const lab = { fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, color: "var(--navy-800)", marginBottom: 5, display: "block" };
+const lab = { fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", marginBottom: 5, display: "block" };
 const CAPS = { nil: 500, small: 2000, mid: 5000, large: 10000 };
 const inr = (n) => "₹" + Math.round(n).toLocaleString("en-IN");
 
@@ -55,7 +55,7 @@ export function GstLateFeeCalc() {
           <p style={{ margin: 0, fontFamily: "var(--font-body)", fontSize: 15, color: "var(--navy-900)", fontWeight: 600 }}>Filed on or before the due date, so no late fee.</p>
         ) : (
           <>
-            <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)" }}>{days} day{days > 1 ? "s" : ""} late</div>
+            <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)" }}>{days} day{days > 1 ? "s" : ""} late</div>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 30, color: "var(--navy-900)" }}>{inr(fee)} <span style={{ fontSize: 14, fontWeight: 600, color: "var(--ink-500)" }}>late fee</span></div>
             <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-700)", marginTop: 4 }}>
               {inr(fee / 2)} under CGST and {inr(fee / 2)} under SGST ({inr(rate / 2)} a day each){capped ? `, held at the ${inr(cap)} maximum` : ""}.
@@ -64,7 +64,7 @@ export function GstLateFeeCalc() {
           </>
         )}
       </div>
-      <p style={{ fontFamily: "var(--font-body)", fontSize: 12.5, color: "var(--ink-500)", margin: "12px 0 0" }}>Estimate only. The GST portal computes the exact amount when you file.</p>
+      <p style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", margin: "12px 0 0" }}>Estimate only. The GST portal computes the exact amount when you file.</p>
     </div>
   );
 }

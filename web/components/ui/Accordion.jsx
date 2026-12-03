@@ -20,7 +20,7 @@ export function Accordion({ items = [], defaultOpenIndex = -1 }) {
               }}
             >
               {it.question}
-              <span aria-hidden="true" style={{ fontFamily: "var(--font-mono)", color: "var(--gold-600)", transform: isOpen ? "rotate(45deg)" : "none", transition: "transform var(--duration-fast) var(--ease-standard)" }}>+</span>
+              <span aria-hidden="true" style={{ fontFamily: "var(--font-body)", color: "var(--gold-600)", transform: isOpen ? "rotate(45deg)" : "none", transition: "transform var(--duration-fast) var(--ease-standard)" }}>+</span>
             </button>
             </h3>
             {isOpen && (

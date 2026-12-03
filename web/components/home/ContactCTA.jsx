@@ -33,7 +33,7 @@ function CField({ tag = "input", children, ...props }) {
 function Field({ id, label, children }) {
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-      <label htmlFor={id} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, color: "var(--navy-900)" }}>{label}</label>
+      <label htmlFor={id} style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-900)" }}>{label}</label>
       {children}
     </div>
   );
@@ -91,7 +91,7 @@ export function ContactCTA() {
             <div style={{ position: "absolute", bottom: -80, left: -60, width: 190, height: 190, borderRadius: "50%", background: "rgba(255,255,255,.16)" }} />
             <div style={{ position: "relative", display: "inline-flex", alignSelf: "flex-start", alignItems: "center", gap: 7, background: "rgba(15,42,66,.14)", borderRadius: "var(--radius-pill)", padding: "6px 13px" }}>
               <span style={{ width: 6, height: 6, borderRadius: "50%", background: "var(--navy-950)", animation: "pulse-dot 2s infinite" }} />
-              <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".05em", textTransform: "uppercase", color: "var(--navy-950)", fontWeight: "var(--weight-semibold)" }}>Replies within working hours</span>
+              <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".05em", textTransform: "uppercase", color: "var(--navy-950)", fontWeight: "var(--weight-semibold)" }}>Replies within working hours</span>
             </div>
             <div style={{ position: "relative" }}>
               <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-950)", lineHeight: 1.15 }}>
@@ -99,7 +99,7 @@ export function ContactCTA() {
                 <br />
                 hear from you.
               </div>
-              <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "rgba(15,42,66,.72)", marginTop: 8, maxWidth: 280 }}>A quick question or a full compliance plan — reach us however suits you best.</div>
+              <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "rgba(15,42,66,.72)", marginTop: 8, maxWidth: 280 }}>A quick question or a full compliance plan — reach us however suits you best.</div>
             </div>
             <div style={{ position: "relative", display: "flex", flexDirection: "column", gap: 0 }}>
               {[
@@ -116,7 +116,7 @@ export function ContactCTA() {
                   </div>
                   <div style={{ paddingBottom: i < arr.length - 1 ? 18 : 0 }}>
                     <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: 15, color: "var(--navy-950)", lineHeight: 1.2 }}>{s.t}</div>
-                    <div style={{ fontFamily: "var(--font-body)", fontSize: 12.5, color: "rgba(15,42,66,.7)", marginTop: 2, lineHeight: 1.4 }}>{s.d}</div>
+                    <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "rgba(15,42,66,.7)", marginTop: 2, lineHeight: 1.4 }}>{s.d}</div>
                   </div>
                 </div>
               ))}
@@ -125,7 +125,7 @@ export function ContactCTA() {
               {[["500+", "Clients"], ["4.9★", "Rating"], ["2017", "Since"]].map((s, si) => (
                 <div key={s[1]} style={{ textAlign: "center", borderLeft: si ? "1px solid rgba(15,42,66,.16)" : "none" }}>
                   <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-950)" }}>{s[0]}</div>
-                  <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".05em", textTransform: "uppercase", color: "rgba(15,42,66,.6)", marginTop: 2 }}>{s[1]}</div>
+                  <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".05em", textTransform: "uppercase", color: "rgba(15,42,66,.6)", marginTop: 2 }}>{s[1]}</div>
                 </div>
               ))}
             </div>
@@ -136,14 +136,14 @@ export function ContactCTA() {
                 <div style={{ width: 66, height: 66, borderRadius: "50%", background: "var(--status-positive)", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--white)", fontSize: 32, fontWeight: 700, animation: "pop-in .5s var(--ease-emphasized) both" }}>✓</div>
                 <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>Thanks — we&apos;ll be in touch!</div>
                 <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", maxWidth: 340 }}>Our team replies within working hours (Mon–Sat, 10:00–19:00). For anything urgent, message us on WhatsApp.</div>
-                <button onClick={() => setSent(false)} style={{ fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 13, padding: "10px 20px", borderRadius: "var(--radius-pill)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-800)", cursor: "pointer" }}>
+                <button onClick={() => setSent(false)} style={{ fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 14, padding: "10px 20px", borderRadius: "var(--radius-pill)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-800)", cursor: "pointer" }}>
                   Send another →
                 </button>
               </div>
             ) : (
               <>
                 <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)", marginBottom: 4 }}>Send us a message</div>
-                <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginBottom: 20 }}>We&apos;ll get back with a clear next step — no obligation.</div>
+                <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 20 }}>We&apos;ll get back with a clear next step — no obligation.</div>
                 <form onSubmit={submit} style={{ display: "flex", flexDirection: "column", gap: 14 }}>
                   <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
                   <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "1fr 1fr", gap: 14 }}>
@@ -160,7 +160,7 @@ export function ContactCTA() {
                   <Field id="cta-msg" label="Your requirement"><CField id="cta-msg" tag="textarea" name="msg" rows="4" placeholder="Tell us a little about what you need" /></Field>
                   <div style={{ display: "flex", alignItems: "center", gap: 14, flexWrap: "wrap" }}>
                     <HeroCTAButton variant="primary">{busy ? "Sending…" : "Send Message"}</HeroCTAButton>
-                    <span style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-300)" }}>
+                    <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)" }}>
                       or{" "}
                       <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ color: "var(--whatsapp-green)", fontWeight: "var(--weight-semibold)" }}>
                         chat on WhatsApp
@@ -172,7 +172,7 @@ export function ContactCTA() {
                     </span>
                   </div>
                   {err && (
-                    <div role="alert" style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "#b42318" }}>
+                    <div role="alert" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "#b42318" }}>
                       Sorry, we couldn&apos;t send that. Please check your details or{" "}
                       <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ color: "var(--whatsapp-green)", fontWeight: "var(--weight-semibold)" }}>message us on WhatsApp</a>.
                     </div>

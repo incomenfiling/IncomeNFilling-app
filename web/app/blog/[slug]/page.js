@@ -64,7 +64,7 @@ export default async function PostPage({ params }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd({ "@context": "https://schema.org", "@graph": graph }) }} />
       <NavBar />
       <article style={{ padding: "40px 20px 80px", maxWidth: 760, margin: "0 auto" }}>
-        <nav aria-label="Breadcrumb" style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--ink-500)", marginBottom: 16 }}>
+        <nav aria-label="Breadcrumb" style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginBottom: 16 }}>
           <Link href="/">Home</Link> / <Link href="/blog">Blog</Link>
         </nav>
         <h1 style={{ fontFamily: "var(--font-display)", fontSize: "var(--text-3xl)", color: "var(--navy-900)", margin: "0 0 12px", lineHeight: 1.2 }}>{p.title}</h1>
@@ -95,7 +95,7 @@ export default async function PostPage({ params }) {
             </ul>
           </nav>
         )}
-        <p style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-400)", marginTop: 32 }}>General information, not legal or tax advice for your specific case. Rules and due dates change; confirm current details before acting.</p>
+        <p style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-400)", marginTop: 32 }}>General information, not legal or tax advice for your specific case. Rules and due dates change; confirm current details before acting.</p>
         <div style={{ marginTop: 24 }}><PreferredSource source="blog" /></div>
       </article>
       <Footer />

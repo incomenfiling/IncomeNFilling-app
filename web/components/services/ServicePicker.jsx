@@ -61,7 +61,7 @@ export function ServicePicker({ startCat, selected, setSelected, onClose }) {
       >
         <div style={{ background: "var(--navy-950)", display: "flex", flexDirection: bp.mobile ? "row" : "column", overflow: "hidden", borderBottom: bp.mobile ? "1px solid rgba(255,255,255,.1)" : "none" }}>
           <div style={{ padding: "22px 22px 16px", borderBottom: "1px solid rgba(255,255,255,.08)", display: bp.mobile ? "none" : "block" }}>
-            <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".1em", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 6 }}>All Modules</div>
+            <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".1em", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 6 }}>All Modules</div>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", color: "var(--white)" }}>Pick your services</div>
           </div>
           <div style={bp.mobile ? { display: "flex", flexDirection: "row", gap: 8, overflowX: "auto", overflowY: "hidden", padding: "10px 12px", WebkitOverflowScrolling: "touch" } : { flex: 1, overflowY: "auto", padding: "10px 12px" }}>
@@ -83,9 +83,9 @@ export function ServicePicker({ startCat, selected, setSelected, onClose }) {
                   <span style={{ flexShrink: 0, width: 34, height: 34, borderRadius: "var(--radius-sm)", background: on ? mac : "rgba(255,255,255,.08)", color: "var(--white)", display: "flex", alignItems: "center", justifyContent: "center" }}>
                     <ServiceIcon code={m.icon} size={18} />
                   </span>
-                  <span style={{ flex: bp.mobile ? "none" : 1, minWidth: 0, fontSize: 13, fontWeight: on ? "var(--weight-semibold)" : "var(--weight-medium)", color: on ? "var(--white)" : "var(--navy-300)", lineHeight: 1.25 }}>{m.title}</span>
+                  <span style={{ flex: bp.mobile ? "none" : 1, minWidth: 0, fontSize: 14, fontWeight: on ? "var(--weight-semibold)" : "var(--weight-medium)", color: on ? "var(--white)" : "var(--navy-300)", lineHeight: 1.25 }}>{m.title}</span>
                   {sc > 0 && (
-                    <span style={{ flexShrink: 0, fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: 700, padding: "2px 7px", borderRadius: "var(--radius-pill)", background: "var(--status-positive)", color: "var(--white)" }}>
+                    <span style={{ flexShrink: 0, fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 700, padding: "2px 7px", borderRadius: "var(--radius-pill)", background: "var(--status-positive)", color: "var(--white)" }}>
                       {sc}
                     </span>
                   )}
@@ -105,7 +105,7 @@ export function ServicePicker({ startCat, selected, setSelected, onClose }) {
                 {cat.description} · <b style={{ color: ac }}>{cat.services.length} services</b>
               </div>
             </div>
-            <button onClick={toggleAll} style={{ flexShrink: 0, fontFamily: "var(--font-body)", fontSize: 12, fontWeight: "var(--weight-semibold)", padding: "8px 14px", borderRadius: "var(--radius-pill)", border: "1px solid " + ac, background: allOn ? ac : "var(--white)", color: allOn ? "var(--white)" : ac, cursor: "pointer", whiteSpace: "nowrap" }}>
+            <button onClick={toggleAll} style={{ flexShrink: 0, fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", padding: "8px 14px", borderRadius: "var(--radius-pill)", border: "1px solid " + ac, background: allOn ? ac : "var(--white)", color: allOn ? "var(--white)" : ac, cursor: "pointer", whiteSpace: "nowrap" }}>
               {allOn ? "Deselect all" : "Select all"}
             </button>
             <button onClick={onClose} style={{ flexShrink: 0, width: 34, height: 34, borderRadius: "50%", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--ink-500)", cursor: "pointer", fontSize: 18, lineHeight: 1 }}>×</button>
@@ -120,10 +120,10 @@ export function ServicePicker({ startCat, selected, setSelected, onClose }) {
                     onClick={() => toggle(s)}
                     style={{ display: "flex", alignItems: "center", gap: 11, padding: "13px 15px", borderRadius: "var(--radius-md)", border: "1.5px solid " + (on ? ac : "var(--ink-100)"), background: on ? GROUP_TINT[cat.group] : "var(--white)", cursor: "pointer", textAlign: "left", transition: "all .18s" }}
                   >
-                    <span style={{ flexShrink: 0, width: 22, height: 22, borderRadius: "var(--radius-sm)", border: "2px solid " + (on ? ac : "var(--ink-100)"), background: on ? ac : "var(--white)", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--white)", fontSize: 13, transition: "all .18s" }}>
+                    <span style={{ flexShrink: 0, width: 22, height: 22, borderRadius: "var(--radius-sm)", border: "2px solid " + (on ? ac : "var(--ink-100)"), background: on ? ac : "var(--white)", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--white)", fontSize: 14, transition: "all .18s" }}>
                       {on ? "✓" : ""}
                     </span>
-                    <span style={{ fontFamily: "var(--font-body)", fontSize: 13.5, fontWeight: "var(--weight-medium)", color: on ? "var(--navy-900)" : "var(--navy-800)" }}>{s}</span>
+                    <span style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: "var(--weight-medium)", color: on ? "var(--navy-900)" : "var(--navy-800)" }}>{s}</span>
                   </button>
                 );
               })}
@@ -146,7 +146,7 @@ export function ServicePicker({ startCat, selected, setSelected, onClose }) {
                     setSelected({});
                     clearSelection();
                   }}
-                  style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", padding: "11px 18px", borderRadius: "var(--radius-pill)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--ink-500)", cursor: "pointer" }}
+                  style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: "var(--weight-semibold)", padding: "11px 18px", borderRadius: "var(--radius-pill)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--ink-500)", cursor: "pointer" }}
                 >
                   Clear
                 </button>
@@ -158,7 +158,7 @@ export function ServicePicker({ startCat, selected, setSelected, onClose }) {
                   router.push("/services/apply");
                 }}
                 disabled={totalSel === 0}
-                style={{ fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 13, padding: "11px 24px", borderRadius: "var(--radius-pill)", border: "none", background: totalSel ? "var(--gold-500)" : "var(--ink-100)", color: totalSel ? "var(--navy-950)" : "var(--ink-300)", cursor: totalSel ? "pointer" : "not-allowed", transition: "all .2s" }}
+                style={{ fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 14, padding: "11px 24px", borderRadius: "var(--radius-pill)", border: "none", background: totalSel ? "var(--gold-500)" : "var(--ink-100)", color: totalSel ? "var(--navy-950)" : "var(--ink-300)", cursor: totalSel ? "pointer" : "not-allowed", transition: "all .2s" }}
               >
                 Request {totalSel || ""} selected →
               </button>

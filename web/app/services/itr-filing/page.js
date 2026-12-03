@@ -76,7 +76,7 @@ export default function ITRFilingPage() {
       <WhatsAppButton />
       <NavBar active="itr" />
       <section style={{ padding: bp.mobile ? "32px 20px 64px" : "56px 32px 90px", maxWidth: "var(--container-max)", margin: "0 auto" }}>
-        <div style={{ fontFamily: "var(--font-mono)", fontSize: "var(--text-xs)", color: "var(--ink-500)", marginBottom: 16 }}>
+        <div style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-xs)", color: "var(--ink-500)", marginBottom: 16 }}>
           services / income-tax / <span style={{ color: "var(--navy-900)" }}>itr-filing</span>
         </div>
         <div style={{ display: "grid", gridTemplateColumns: bp.ltDesktop ? "1fr" : "1.5fr 1fr", gap: 40, alignItems: "start" }}>
@@ -118,7 +118,7 @@ export default function ITRFilingPage() {
           </div>
           <div style={{ position: bp.ltDesktop ? "relative" : "sticky", top: 24, background: "var(--navy-900)", borderRadius: "var(--radius-xl)", padding: bp.mobile ? 24 : 32, color: "var(--white)", overflow: "hidden" }}>
             <div style={{ position: "absolute", top: -40, right: -40, width: 150, height: 150, background: "var(--gold-500)", opacity: 0.15, borderRadius: "50%" }} />
-            <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 10, position: "relative" }}>Get started</div>
+            <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 10, position: "relative" }}>Get started</div>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", marginBottom: 14, position: "relative" }}>Book your ITR filing</div>
             <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--navy-300)", lineHeight: "var(--leading-sm)", marginBottom: 24, position: "relative" }}>{ITR_FROM ? `${ITR_FROM} for a salaried return. ` : ""}Tell us your income type and we will confirm the form, documents and fee.</p>
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ display: "block", position: "relative", background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 15, textAlign: "center", padding: "12px 16px", borderRadius: 999, textDecoration: "none", marginBottom: 12 }}>Book a 20-min call</a>

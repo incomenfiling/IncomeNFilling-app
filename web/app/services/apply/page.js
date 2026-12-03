@@ -46,7 +46,7 @@ function findCategoryFor(name) {
 }
 
 function ApplyLabel({ children }) {
-  return <label style={{ fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: 600, letterSpacing: ".05em", textTransform: "uppercase", color: "var(--ink-500)" }}>{children}</label>;
+  return <label style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, letterSpacing: ".05em", textTransform: "uppercase", color: "var(--ink-500)" }}>{children}</label>;
 }
 
 function CheckCircle({ size = 72, color = "var(--gold-600)" }) {
@@ -220,7 +220,7 @@ export default function ServicesApplyPage() {
               </div>
             </div>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)", marginBottom: 4 }}>{submitPhase >= 3 ? "All set!" : "Submitting your request"}</div>
-            <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginBottom: 24 }}>{submitPhase >= 3 ? "Taking you to your confirmation…" : "Hang tight — this only takes a moment."}</div>
+            <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 24 }}>{submitPhase >= 3 ? "Taking you to your confirmation…" : "Hang tight — this only takes a moment."}</div>
             <div style={{ display: "flex", flexDirection: "column", gap: 12, textAlign: "left", marginBottom: 22 }}>
               {SUBMIT_PHASES.map((p, i) => {
                 const pdone = submitPhase > i;
@@ -240,8 +240,8 @@ export default function ServicesApplyPage() {
                       )}
                     </span>
                     <span>
-                      <span style={{ display: "block", fontFamily: "var(--font-body)", fontSize: 13.5, fontWeight: 600, color: "var(--navy-900)" }}>{p.t}</span>
-                      <span style={{ display: "block", fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-500)" }}>{p.d}</span>
+                      <span style={{ display: "block", fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-900)" }}>{p.t}</span>
+                      <span style={{ display: "block", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)" }}>{p.d}</span>
                     </span>
                   </div>
                 );
@@ -263,7 +263,7 @@ export default function ServicesApplyPage() {
         <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: 120, background: "linear-gradient(to top,rgba(11,31,58,.4),transparent)", pointerEvents: "none" }} />
         <div style={{ position: "relative", maxWidth: 820, margin: "0 auto", textAlign: "center", display: "flex", flexDirection: "column", alignItems: "center" }}>
           <div>
-            <div style={{ display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--gold-400)", letterSpacing: ".14em", textTransform: "uppercase", marginBottom: 16, background: "rgba(212,167,71,.1)", border: "1px solid rgba(212,167,71,.25)", padding: "6px 14px", borderRadius: "var(--radius-pill)" }}>
+            <div style={{ display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--gold-400)", letterSpacing: ".14em", textTransform: "uppercase", marginBottom: 16, background: "rgba(212,167,71,.1)", border: "1px solid rgba(212,167,71,.25)", padding: "6px 14px", borderRadius: "var(--radius-pill)" }}>
               <span style={{ width: 6, height: 6, borderRadius: "50%", background: "var(--status-positive)", animation: "pulse-dot 2s infinite" }} />
               Get started
             </div>
@@ -279,7 +279,7 @@ export default function ServicesApplyPage() {
                 { i: "M4 4h16v4H4zM4 10h10v4H4zM4 16h16v4H4z", t: "No uploads needed" },
                 { i: "M12 6v6l4 2", t: "Callback in working hours" },
               ].map((c) => (
-                <span key={c.t} style={{ display: "inline-flex", alignItems: "center", gap: 7, fontFamily: "var(--font-body)", fontSize: 12.5, color: "var(--white)", background: "rgba(255,255,255,.06)", border: "1px solid rgba(255,255,255,.14)", padding: "7px 13px 7px 10px", borderRadius: "var(--radius-pill)" }}>
+                <span key={c.t} style={{ display: "inline-flex", alignItems: "center", gap: 7, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--white)", background: "rgba(255,255,255,.06)", border: "1px solid rgba(255,255,255,.14)", padding: "7px 13px 7px 10px", borderRadius: "var(--radius-pill)" }}>
                   <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="var(--gold-400)" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round"><path d={c.i} /></svg>
                   {c.t}
                 </span>
@@ -332,18 +332,18 @@ export default function ServicesApplyPage() {
               {NEXT_STEPS.map((s, i) => (
                 <div key={s.t} style={{ display: "flex", gap: 16, alignItems: "flex-start" }}>
                   <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0 }}>
-                    <span style={{ width: 32, height: 32, borderRadius: "50%", background: "var(--gold-500)", color: "var(--navy-950)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 13 }}>{i + 1}</span>
+                    <span style={{ width: 32, height: 32, borderRadius: "50%", background: "var(--gold-500)", color: "var(--navy-950)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 14 }}>{i + 1}</span>
                     {i < NEXT_STEPS.length - 1 && <span style={{ width: 2, flex: 1, minHeight: 20, background: "var(--ink-100)", marginTop: 4 }} />}
                   </div>
                   <div style={{ paddingBottom: 4 }}>
                     <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-base)", color: "var(--navy-900)" }}>{s.t}</div>
-                    <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginTop: 2 }}>{s.d}</div>
+                    <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 2 }}>{s.d}</div>
                   </div>
                 </div>
               ))}
             </div>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap", justifyContent: "center" }}>
-              <a href={waHref} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, padding: "12px 22px", borderRadius: "var(--radius-pill)", background: "var(--whatsapp-green)", color: "#fff", textDecoration: "none", boxShadow: "0 4px 14px rgba(37,211,102,.32)" }}>
+              <a href={waHref} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, padding: "12px 22px", borderRadius: "var(--radius-pill)", background: "var(--whatsapp-green)", color: "var(--navy-900)", textDecoration: "none", boxShadow: "0 4px 14px rgba(37,211,102,.32)" }}>
                 <WhatsAppIcon size={17} color="#fff" /> Continue on WhatsApp
               </a>
               <button onClick={goServices} style={pillBtn(false)}>Browse more services</button>
@@ -398,13 +398,13 @@ export default function ServicesApplyPage() {
                           )}
                           {done && <span aria-hidden style={{ position: "absolute", inset: -5, borderRadius: "50%", border: "2px solid rgba(52,168,110,.32)" }} />}
                           {cur && <span aria-hidden style={{ position: "absolute", inset: -6, borderRadius: "50%", border: "2px solid var(--gold-400)", animation: "pulse-ring 2s infinite" }} />}
-                          <span style={{ position: "absolute", top: -4, right: -4, minWidth: 20, height: 20, padding: "0 5px", borderRadius: 10, background: cur ? "var(--gold-500)" : done ? "var(--white)" : "var(--paper-alt)", color: cur ? "var(--navy-950)" : done ? "var(--status-positive)" : "var(--ink-300)", border: done ? "1.5px solid var(--status-positive)" : "none", fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 12, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 2px 6px rgba(11,31,58,.15)" }}>
+                          <span style={{ position: "absolute", top: -4, right: -4, minWidth: 20, height: 20, padding: "0 5px", borderRadius: 10, background: cur ? "var(--gold-500)" : done ? "var(--white)" : "var(--paper-alt)", color: cur ? "var(--navy-950)" : done ? "var(--status-positive)" : "var(--ink-300)", border: done ? "1.5px solid var(--status-positive)" : "none", fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 13, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 2px 6px rgba(11,31,58,.15)" }}>
                             {i + 1}
                           </span>
                         </span>
                         <span style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 2 }}>
                           <span style={{ fontFamily: "var(--font-display)", fontSize: 14.5, fontWeight: "var(--weight-semibold)", color: cur || done ? "var(--navy-900)" : "var(--ink-500)", whiteSpace: "nowrap", transition: "color .3s" }}>{label}</span>
-                          <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".08em", textTransform: "uppercase", color: cur ? "var(--gold-600)" : done ? "var(--status-positive)" : "var(--ink-300)", transition: "color .3s" }}>{caption}</span>
+                          <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".08em", textTransform: "uppercase", color: cur ? "var(--gold-600)" : done ? "var(--status-positive)" : "var(--ink-300)", transition: "color .3s" }}>{caption}</span>
                         </span>
                       </button>
                     );
@@ -416,7 +416,7 @@ export default function ServicesApplyPage() {
                 <div style={{ animation: "fade-in-up .35s var(--ease-standard) both" }}>
                   <div style={{ background: "var(--white)", borderRadius: "var(--radius-xl)", boxShadow: "0 24px 55px rgba(11,31,58,.10)", border: "1px solid var(--ink-100)", padding: "32px 32px 28px" }}>
                     <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", marginBottom: 3 }}>Here&apos;s what you picked</div>
-                    <div style={{ fontFamily: "var(--font-body)", fontSize: 13.5, color: "var(--ink-500)", marginBottom: 20 }}>
+                    <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 20 }}>
                       {serviceNames.length} service{serviceNames.length > 1 ? "s" : ""} across {grouped.length} module{grouped.length > 1 ? "s" : ""}. Add more anytime — nothing is locked in.
                     </div>
                     <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
@@ -430,7 +430,7 @@ export default function ServicesApplyPage() {
                             <span aria-hidden style={{ ...notch, bottom: -10 }} />
                             <span aria-hidden style={{ position: "absolute", top: 12, bottom: 12, left: "calc(100% - 112px)", borderLeft: "2px dashed var(--ink-100)", zIndex: 5 }} />
                             <div style={{ position: "relative", flex: 1, minWidth: 0, background: "var(--white)", border: "1px solid var(--ink-100)", borderRight: "none", borderRadius: "var(--radius-lg) 0 0 var(--radius-lg)", padding: "16px 20px", display: "flex", flexDirection: "column", overflow: "hidden" }}>
-                              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".12em", textTransform: "uppercase", color: "var(--ink-300)", marginBottom: 14 }}>
+                              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".12em", textTransform: "uppercase", color: "var(--ink-300)", marginBottom: 14 }}>
                                 <span>Module No. {String(gi + 1).padStart(2, "0")}</span>
                                 <span style={{ display: "inline-flex", alignItems: "center", gap: 5, color: ac, fontWeight: "var(--weight-semibold)" }}>
                                   <span style={{ width: 5, height: 5, borderRadius: "50%", background: ac }} />
@@ -445,7 +445,7 @@ export default function ServicesApplyPage() {
                               </div>
                               <div style={{ display: "flex", flexWrap: "wrap", gap: 7, marginTop: "auto" }}>
                                 {services.map((s) => (
-                                  <span key={s} style={{ display: "inline-flex", alignItems: "center", gap: 7, fontFamily: "var(--font-body)", fontSize: 12.5, fontWeight: "var(--weight-medium)", padding: "5px 6px 5px 12px", borderRadius: "var(--radius-pill)", background: tint, color: "var(--navy-800)", border: "1px solid " + ac + "33" }}>
+                                  <span key={s} style={{ display: "inline-flex", alignItems: "center", gap: 7, fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-medium)", padding: "5px 6px 5px 12px", borderRadius: "var(--radius-pill)", background: tint, color: "var(--navy-800)", border: "1px solid " + ac + "33" }}>
                                     {s}
                                     <button
                                       onClick={() => removeService(s)}
@@ -460,7 +460,7 @@ export default function ServicesApplyPage() {
                                         e.currentTarget.style.color = "var(--ink-500)";
                                         e.currentTarget.style.borderColor = "var(--ink-100)";
                                       }}
-                                      style={{ flexShrink: 0, width: 18, height: 18, borderRadius: "50%", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--ink-500)", cursor: "pointer", fontSize: 12, lineHeight: 1, display: "flex", alignItems: "center", justifyContent: "center", transition: "all .15s", padding: 0 }}
+                                      style={{ flexShrink: 0, width: 18, height: 18, borderRadius: "50%", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--ink-500)", cursor: "pointer", fontSize: 13, lineHeight: 1, display: "flex", alignItems: "center", justifyContent: "center", transition: "all .15s", padding: 0 }}
                                     >
                                       ×
                                     </button>
@@ -470,10 +470,10 @@ export default function ServicesApplyPage() {
                             </div>
                             <div style={{ position: "relative", width: 112, flexShrink: 0, background: `linear-gradient(165deg,${ac},var(--navy-950))`, borderRadius: "0 var(--radius-lg) var(--radius-lg) 0", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "space-between", padding: "18px 0", overflow: "hidden" }}>
                               <div aria-hidden style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px)", backgroundSize: "12px 12px", opacity: 0.4 }} />
-                              <div style={{ position: "relative", fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".3em", textTransform: "uppercase", color: "rgba(255,255,255,.7)", writingMode: "vertical-rl", transform: "rotate(180deg)" }}>Module</div>
+                              <div style={{ position: "relative", fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".3em", textTransform: "uppercase", color: "rgba(255,255,255,.7)", writingMode: "vertical-rl", transform: "rotate(180deg)" }}>Module</div>
                               <div style={{ position: "relative", textAlign: "center", lineHeight: 1 }}>
                                 <div style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 38, color: "#fff", letterSpacing: "-.02em" }}>{services.length}</div>
-                                <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".14em", textTransform: "uppercase", color: "rgba(255,255,255,.65)", marginTop: 5 }}>picked</div>
+                                <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".14em", textTransform: "uppercase", color: "rgba(255,255,255,.65)", marginTop: 5 }}>picked</div>
                               </div>
                               <div aria-hidden style={{ position: "relative", width: 6, height: 6, borderRadius: "50%", background: "rgba(255,255,255,.45)" }} />
                             </div>
@@ -512,7 +512,7 @@ export default function ServicesApplyPage() {
                         <span style={{ flexShrink: 0, width: 38, height: 38, borderRadius: "50%", background: "var(--gold-500)", color: "var(--navy-950)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 22, fontWeight: 700, lineHeight: 1 }}>+</span>
                         <span style={{ textAlign: "left" }}>
                           <span style={{ display: "block", fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-base)", color: "var(--navy-900)" }}>Add more services</span>
-                          <span style={{ display: "block", fontFamily: "var(--font-body)", fontSize: 12.5, color: "var(--ink-500)", marginTop: 1 }}>Need something else too? Browse the directory — your current picks stay saved.</span>
+                          <span style={{ display: "block", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginTop: 1 }}>Need something else too? Browse the directory — your current picks stay saved.</span>
                         </span>
                       </button>
                     </div>
@@ -537,12 +537,12 @@ export default function ServicesApplyPage() {
                     <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, flexWrap: "wrap", marginBottom: 2 }}>
                       <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)" }}>Which of these do you have?</div>
                       {totalDocs > 0 && (
-                        <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: 700, color: checkedCount === totalDocs ? "var(--status-positive)" : "var(--ink-500)", background: "var(--paper-alt)", padding: "5px 12px", borderRadius: "var(--radius-pill)" }}>
+                        <span style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 700, color: checkedCount === totalDocs ? "var(--status-positive)" : "var(--ink-500)", background: "var(--paper-alt)", padding: "5px 12px", borderRadius: "var(--radius-pill)" }}>
                           {checkedCount} / {totalDocs} ready
                         </span>
                       )}
                     </div>
-                    <div style={{ fontFamily: "var(--font-body)", fontSize: 13.5, color: "var(--ink-500)", marginBottom: 20 }}>Just tick what&apos;s on hand — this is only to help your advisor prep. You can skip it entirely and still continue.</div>
+                    <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 20 }}>Just tick what&apos;s on hand — this is only to help your advisor prep. You can skip it entirely and still continue.</div>
                     <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
                       {grouped.map(({ cat }) => {
                         const done = (cat.docs || []).every((d) => checked[cat.title + "::" + d]);
@@ -552,7 +552,7 @@ export default function ServicesApplyPage() {
                               <span style={{ flexShrink: 0, width: 26, height: 26, borderRadius: "var(--radius-sm)", background: done ? "var(--status-positive)" : "var(--gold-050)", color: done ? "#fff" : "var(--gold-600)", display: "flex", alignItems: "center", justifyContent: "center" }}>
                                 {done ? <span style={{ fontSize: 14, fontWeight: 700 }}>✓</span> : <ServiceIcon code={cat.icon} size={15} />}
                               </span>
-                              <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--gold-600)" }}>{cat.title}</div>
+                              <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--gold-600)" }}>{cat.title}</div>
                             </div>
                             <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "1fr 1fr", gap: 8 }}>
                               {(cat.docs || []).map((doc) => {
@@ -565,8 +565,8 @@ export default function ServicesApplyPage() {
                                     onClick={() => toggleDoc(key)}
                                     style={{ display: "flex", alignItems: "center", gap: 11, padding: "11px 13px", borderRadius: "var(--radius-md)", border: "1.5px solid " + (on ? "var(--gold-500)" : "var(--ink-100)"), background: on ? "var(--gold-050)" : "var(--white)", cursor: "pointer", textAlign: "left", transition: "all .15s" }}
                                   >
-                                    <span style={{ flexShrink: 0, width: 20, height: 20, borderRadius: 5, border: "2px solid " + (on ? "var(--gold-500)" : "var(--ink-100)"), background: on ? "var(--gold-500)" : "var(--white)", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--navy-950)", fontSize: 12, fontWeight: 700 }}>{on ? "✓" : ""}</span>
-                                    <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-800)" }}>{doc}</span>
+                                    <span style={{ flexShrink: 0, width: 20, height: 20, borderRadius: 5, border: "2px solid " + (on ? "var(--gold-500)" : "var(--ink-100)"), background: on ? "var(--gold-500)" : "var(--white)", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--navy-950)", fontSize: 13, fontWeight: 700 }}>{on ? "✓" : ""}</span>
+                                    <span style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-800)" }}>{doc}</span>
                                   </button>
                                 );
                               })}
@@ -598,9 +598,9 @@ export default function ServicesApplyPage() {
                     </span>
                     <span style={{ flex: 1 }}>
                       <span style={{ display: "block", fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: 14, color: "var(--navy-900)" }}>Prefer to chat? WhatsApp us instead</span>
-                      <span style={{ display: "block", fontFamily: "var(--font-body)", fontSize: 12.5, color: "var(--ink-500)" }}>Your selection comes pre-filled in the message.</span>
+                      <span style={{ display: "block", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)" }}>Your selection comes pre-filled in the message.</span>
                     </span>
-                    <span style={{ fontFamily: "var(--font-mono)", fontSize: 18, color: "var(--ink-300)" }}>›</span>
+                    <span style={{ fontFamily: "var(--font-body)", fontSize: 18, color: "var(--ink-300)" }}>›</span>
                   </a>
                   <div style={{ background: "var(--white)", borderRadius: "var(--radius-xl)", boxShadow: "0 24px 55px rgba(11,31,58,.10)", border: "1px solid var(--ink-100)", padding: "34px 34px", position: "relative", overflow: "hidden" }}>
                     <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 5, background: "linear-gradient(90deg,var(--gold-400),var(--gold-600))" }} />
@@ -608,10 +608,10 @@ export default function ServicesApplyPage() {
 <input type="text" name="company_url_2" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
                       <div>
                         <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)" }}>Where should we reach you?</div>
-                        <div style={{ fontFamily: "var(--font-body)", fontSize: 13.5, color: "var(--ink-500)", marginTop: 4 }}>No obligation — an advisor calls to confirm scope, no payment needed to submit.</div>
+                        <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 4 }}>No obligation — an advisor calls to confirm scope, no payment needed to submit.</div>
                       </div>
                       {submitError && (
-                        <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--status-negative,#c0392b)", background: "rgba(192,57,43,.08)", border: "1px solid rgba(192,57,43,.25)", borderRadius: "var(--radius-md)", padding: "10px 14px" }}>
+                        <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative,#c0392b)", background: "rgba(192,57,43,.08)", border: "1px solid rgba(192,57,43,.25)", borderRadius: "var(--radius-md)", padding: "10px 14px" }}>
                           Something went wrong sending your request — please try again, or reach us on WhatsApp.
                         </div>
                       )}
@@ -657,7 +657,7 @@ export default function ServicesApplyPage() {
                           <span style={{ position: "relative", width: 22, height: 22, flexShrink: 0, borderRadius: "50%", background: "var(--status-positive)", display: "flex", alignItems: "center", justifyContent: "center", animation: "shieldGuard 2.4s ease-out infinite" }}>
                             <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6z" /><path d="M9 12l2 2 4-4" /></svg>
                           </span>
-                          <span style={{ position: "relative", fontFamily: "var(--font-body)", fontSize: 12, color: "var(--navy-800)" }}>
+                          <span style={{ position: "relative", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-800)" }}>
                             Your details stay private — <b style={{ color: "var(--status-positive)" }}>used only to contact you back</b>.
                           </span>
                         </span>
@@ -676,11 +676,11 @@ export default function ServicesApplyPage() {
                   <span aria-hidden style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(rgba(11,31,58,.06) 1px,transparent 1px)", backgroundSize: "16px 16px", opacity: 0.7, pointerEvents: "none" }} />
                   <span aria-hidden style={{ position: "absolute", top: -70, right: -50, width: 200, height: 200, borderRadius: "50%", background: "radial-gradient(circle,rgba(255,255,255,.5),transparent 66%)", transform: headHover ? "scale(1.25) translate(-6px,4px)" : "scale(1)", transition: "transform 1s var(--ease-standard)", pointerEvents: "none" }} />
                   <div style={{ position: "relative", display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 16 }}>
-                    <div style={{ display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".16em", textTransform: "uppercase", color: "var(--navy-950)" }}>
+                    <div style={{ display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".16em", textTransform: "uppercase", color: "var(--navy-950)" }}>
                       <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M3 8a2 2 0 012-2h14a2 2 0 012 2v2a2 2 0 000 4v2a2 2 0 01-2 2H5a2 2 0 01-2-2v-2a2 2 0 000-4z" /><path d="M9 6v12" strokeDasharray="2 2" /></svg>
                       Request ticket
                     </div>
-                    <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".08em", color: "rgba(11,31,58,.6)" }}>{"#INF-" + String(1000 + (serviceNames.length * 137 + grouped.length * 29) % 9000).padStart(4, "0")}</span>
+                    <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".08em", color: "rgba(11,31,58,.6)" }}>{"#INF-" + String(1000 + (serviceNames.length * 137 + grouped.length * 29) % 9000).padStart(4, "0")}</span>
                   </div>
                   <div style={{ position: "relative", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 14 }}>
                     <div>
@@ -688,13 +688,13 @@ export default function ServicesApplyPage() {
                         <span style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 52, color: "var(--navy-950)", lineHeight: 0.85, letterSpacing: "-.03em" }}>{serviceNames.length}</span>
                         <span style={{ fontFamily: "var(--font-body)", fontSize: 15, color: "var(--navy-800)" }}>service{serviceNames.length > 1 ? "s" : ""}</span>
                       </div>
-                      <div style={{ fontFamily: "var(--font-body)", fontSize: 12.5, color: "rgba(11,31,58,.6)", marginTop: 6 }}>across {grouped.length} module{grouped.length > 1 ? "s" : ""}</div>
+                      <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "rgba(11,31,58,.6)", marginTop: 6 }}>across {grouped.length} module{grouped.length > 1 ? "s" : ""}</div>
                       <span style={{ display: "inline-flex", alignItems: "center", gap: 7, marginTop: 14, padding: "5px 12px 5px 9px", borderRadius: "var(--radius-pill)", background: "var(--navy-950)", border: "1px solid rgba(11,31,58,.2)" }}>
                         <span style={{ position: "relative", width: 8, height: 8, display: "flex", alignItems: "center", justifyContent: "center" }}>
                           <span aria-hidden style={{ position: "absolute", inset: -3, borderRadius: "50%", border: `1.5px solid ${reqStatus.c}`, opacity: 0.6, animation: "pulse-ring 2s infinite" }} />
                           <span style={{ width: 8, height: 8, borderRadius: "50%", background: reqStatus.c, boxShadow: `0 0 8px ${reqStatus.c}` }} />
                         </span>
-                        <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".06em", textTransform: "uppercase", fontWeight: 600, color: "#fff" }}>{reqStatus.t}</span>
+                        <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".06em", textTransform: "uppercase", fontWeight: 600, color: "#fff" }}>{reqStatus.t}</span>
                       </span>
                     </div>
                     <div style={{ position: "relative", width: 112, height: 112, flexShrink: 0, transform: headHover ? "scale(1.06)" : "scale(1)", transition: "transform .45s var(--ease-standard)" }}>
@@ -708,7 +708,7 @@ export default function ServicesApplyPage() {
                       </svg>
                       <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
                         <span style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 26, color: "#fff", lineHeight: 1 }}>{Math.round(docPct * 100)}%</span>
-                        <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".14em", color: "var(--gold-400)", textTransform: "uppercase", marginTop: 3 }}>docs</span>
+                        <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".14em", color: "var(--gold-400)", textTransform: "uppercase", marginTop: 3 }}>docs</span>
                       </div>
                     </div>
                   </div>
@@ -724,21 +724,21 @@ export default function ServicesApplyPage() {
                     { k: "Deliverables you'll get", v: deliverables.length },
                   ].map((row) => (
                     <div key={row.k} style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                      <span style={{ fontFamily: "var(--font-body)", fontSize: 13.5, color: "var(--ink-500)" }}>{row.k}</span>
+                      <span style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)" }}>{row.k}</span>
                       <span style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 17, color: row.accent ? (checkedCount === totalDocs && totalDocs > 0 ? "var(--status-positive)" : "var(--gold-600)") : "var(--navy-900)" }}>{row.v}</span>
                     </div>
                   ))}
                 </div>
                 <div style={{ padding: "18px 24px", borderTop: "1px dashed var(--ink-100)", background: "var(--paper-alt)" }}>
-                  <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--navy-700)", marginBottom: 10 }}>What you&apos;ll receive</div>
+                  <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--navy-700)", marginBottom: 10 }}>What you&apos;ll receive</div>
                   <div style={{ display: "flex", flexDirection: "column", gap: 9 }}>
                     {deliverables.slice(0, 4).map((d) => (
                       <div key={d} style={{ display: "flex", alignItems: "flex-start", gap: 9 }}>
-                        <span style={{ width: 18, height: 18, flexShrink: 0, marginTop: 1, borderRadius: "50%", background: "var(--gold-500)", color: "var(--navy-950)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 12, fontWeight: 700 }}>✓</span>
-                        <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-800)", lineHeight: 1.35 }}>{d}</span>
+                        <span style={{ width: 18, height: 18, flexShrink: 0, marginTop: 1, borderRadius: "50%", background: "var(--gold-500)", color: "var(--navy-950)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 13, fontWeight: 700 }}>✓</span>
+                        <span style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-800)", lineHeight: 1.35 }}>{d}</span>
                       </div>
                     ))}
-                    {deliverables.length > 4 && <div style={{ fontFamily: "var(--font-body)", fontSize: 12.5, color: "var(--ink-300)", paddingLeft: 27 }}>+{deliverables.length - 4} more</div>}
+                    {deliverables.length > 4 && <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)", paddingLeft: 27 }}>+{deliverables.length - 4} more</div>}
                   </div>
                 </div>
               </div>
@@ -751,7 +751,7 @@ export default function ServicesApplyPage() {
                     <path d="M13 2L4.5 13.5H11L9.5 22L18 9.5H11.5L13 2Z" fill="var(--gold-400)" stroke="var(--gold-300)" strokeWidth=".6" strokeLinejoin="round" />
                   </svg>
                 </span>
-                <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", lineHeight: 1.4 }}>
+                <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", lineHeight: 1.4 }}>
                   Advisor calls back within working hours (<b style={{ color: "var(--navy-900)" }}>Mon–Sat, 10:00–19:00</b>).
                 </div>
               </div>

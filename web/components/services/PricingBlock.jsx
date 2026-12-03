@@ -5,7 +5,7 @@ import { useBP } from "@/lib/useBP";
 const H2 = { fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: "40px 0 16px" };
 const H3 = { fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", color: "var(--navy-900)", margin: "24px 0 12px" };
 const T = { fontFamily: "var(--font-body)", color: "var(--ink-500)", fontSize: "var(--text-sm)", lineHeight: 1.6, margin: 0 };
-const TAG = { background: "var(--gold-050)", color: "var(--navy-900)", border: "1px solid var(--gold-500)", borderRadius: 6, padding: "1px 8px", fontWeight: 600, fontSize: 12 };
+const TAG = { background: "var(--gold-050)", color: "var(--navy-900)", border: "1px solid var(--gold-500)", borderRadius: 6, padding: "1px 8px", fontWeight: 600, fontSize: 13 };
 
 function Cell({ v }) {
   if (v === "Included") return <span style={{ color: "var(--status-positive)", fontWeight: 600 }}>Included</span>;
@@ -33,10 +33,10 @@ export function PricingBlock({ p }) {
           <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 10, marginBottom: 12 }}>
             {g.plans.map((pl) => (
               <div key={pl.name} style={{ background: "var(--white)", border: pl.recommended ? "2px solid var(--gold-500)" : "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: 14 }}>
-                {pl.recommended && <span style={{ ...TAG, fontSize: 11 }}>Recommended</span>}
+                {pl.recommended && <span style={{ ...TAG, fontSize: 13 }}>Recommended</span>}
                 <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "var(--navy-900)", marginTop: pl.recommended ? 6 : 0 }}>{pl.name}</div>
                 <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 26, color: "var(--navy-900)" }}>{pl.total}</div>
-                <div style={{ ...T, fontSize: 12 }}>incl. GST · {pl.base}</div>
+                <div style={{ ...T, fontSize: 13 }}>incl. GST · {pl.base}</div>
               </div>
             ))}
           </div>
@@ -64,7 +64,7 @@ export function PricingBlock({ p }) {
         </div>
       ))}
       <div style={{ marginTop: 12 }}>
-        {p.footnotes.map((f) => <p key={f} style={{ ...T, fontSize: 13, marginBottom: 6 }}>{f}</p>)}
+        {p.footnotes.map((f) => <p key={f} style={{ ...T, fontSize: 14, marginBottom: 6 }}>{f}</p>)}
       </div>
 
       <div style={{ background: "var(--gold-050)", border: "1px solid var(--gold-200)", borderRadius: "var(--radius-lg)", padding: 16, marginTop: 20 }}>
@@ -74,8 +74,8 @@ export function PricingBlock({ p }) {
 
       <h3 style={H3}>Add-on</h3>
       <div style={{ display: "flex", justifyContent: "space-between", gap: 12, background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: 14 }}>
-        <div><div style={{ fontWeight: 600, color: "var(--navy-900)", fontFamily: "var(--font-display)" }}>{p.addon.name}</div><div style={{ ...T, fontSize: 13 }}>{p.addon.desc}</div></div>
-        <div style={{ textAlign: "right", whiteSpace: "nowrap" }}><div style={{ fontWeight: 700, color: "var(--navy-900)" }}>{p.addon.total}</div><div style={{ ...T, fontSize: 12 }}>{p.addon.fee}</div></div>
+        <div><div style={{ fontWeight: 600, color: "var(--navy-900)", fontFamily: "var(--font-display)" }}>{p.addon.name}</div><div style={{ ...T, fontSize: 14 }}>{p.addon.desc}</div></div>
+        <div style={{ textAlign: "right", whiteSpace: "nowrap" }}><div style={{ fontWeight: 700, color: "var(--navy-900)" }}>{p.addon.total}</div><div style={{ ...T, fontSize: 13 }}>{p.addon.fee}</div></div>
       </div>
 
       <h3 style={H3}>What we need from you</h3>

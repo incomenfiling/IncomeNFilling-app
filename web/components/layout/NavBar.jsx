@@ -55,7 +55,7 @@ export function NavBar({ active }) {
           <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: compact ? 17 : 19, color: "var(--navy-900)", lineHeight: 1.2, whiteSpace: "nowrap" }}>
             Income N <span style={{ color: "var(--gold-600)" }}>Filing</span>
           </div>
-          <div style={{ fontSize: 12, color: "var(--ink-500)", lineHeight: 1.2 }}>Established 2017</div>
+          <div style={{ fontSize: 13, color: "var(--ink-500)", lineHeight: 1.2 }}>Established 2017</div>
         </div>
       </Link>
       {!compact && (
@@ -70,16 +70,16 @@ export function NavBar({ active }) {
             if (it.k !== "services") return <Link key={it.k} href={it.href} style={st}>{it.label}</Link>;
             return (
               <div key={it.k} style={{ position: "relative" }} onMouseEnter={() => setSvcOpen(true)} onMouseLeave={() => setSvcOpen(false)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setSvcOpen(false); }}>
-                <Link href={it.href} aria-haspopup="true" aria-expanded={svcOpen} onFocus={() => setSvcOpen(true)} onClick={() => setSvcOpen(false)} style={{ ...st, display: "inline-block" }}>{it.label} <span aria-hidden="true" style={{ fontSize: 10 }}>▾</span></Link>
+                <Link href={it.href} aria-haspopup="true" aria-expanded={svcOpen} onFocus={() => setSvcOpen(true)} onClick={() => setSvcOpen(false)} style={{ ...st, display: "inline-block" }}>{it.label} <span aria-hidden="true" style={{ fontSize: 13 }}>▾</span></Link>
                 {svcOpen && (
                   <div style={{ position: "absolute", top: "100%", left: "50%", transform: "translateX(-50%)", zIndex: 70, width: 760, maxWidth: "92vw", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", boxShadow: "0 18px 44px rgba(11,31,58,.16)", padding: "18px 20px", display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 18 }}>
                     {SERVICE_MENU.map((g) => (
                       <div key={g.title}>
-                        <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--gold-600)", fontWeight: 600, marginBottom: 6 }}>{g.title}</div>
+                        <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--gold-600)", fontWeight: 600, marginBottom: 6 }}>{g.title}</div>
                         {g.items.map(([name, href]) => (
                           <Link prefetch={false} key={href} href={href} onClick={() => setSvcOpen(false)} style={{ display: "block", padding: "7px 0", fontSize: 14, fontWeight: 500, color: "var(--navy-900)", textDecoration: "none" }}>{name}</Link>
                         ))}
-                        <Link prefetch={false} href={g.all[1]} onClick={() => setSvcOpen(false)} style={{ display: "block", padding: "7px 0", fontSize: 13, fontWeight: 600, color: "var(--navy-700)" }}>{g.all[0]} →</Link>
+                        <Link prefetch={false} href={g.all[1]} onClick={() => setSvcOpen(false)} style={{ display: "block", padding: "7px 0", fontSize: 14, fontWeight: 600, color: "var(--navy-700)" }}>{g.all[0]} →</Link>
                       </div>
                     ))}
                   </div>
@@ -98,7 +98,7 @@ export function NavBar({ active }) {
           onMouseEnter={() => setBookHover(true)}
           onMouseLeave={() => setBookHover(false)}
           style={{
-            fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 13, padding: "11px 22px",
+            fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 14, padding: "11px 22px",
             borderRadius: "var(--radius-pill)", border: "none", background: "var(--gold-500)", color: "var(--navy-950)",
             cursor: "pointer", whiteSpace: "nowrap", textDecoration: "none", display: "inline-block", justifySelf: "end",
             transform: bookHover ? "translateY(-2px)" : "none", boxShadow: bookHover ? "var(--shadow-md)" : "none", transition: "all .15s",
@@ -140,7 +140,7 @@ export function NavBar({ active }) {
               {it.k === "services" && (
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 8, padding: "2px 8px 10px" }}>
                   {SERVICE_MENU.flatMap((g) => g.items.slice(0, 2)).map(([name, href]) => (
-                    <Link prefetch={false} key={href} href={href} onClick={() => setMenuOpen(false)} style={{ fontSize: 13, fontWeight: 500, color: "var(--navy-800)", textDecoration: "none", border: "1px solid var(--ink-100)", borderRadius: 999, padding: "9px 12px" }}>{name}</Link>
+                    <Link prefetch={false} key={href} href={href} onClick={() => setMenuOpen(false)} style={{ fontSize: 14, fontWeight: 500, color: "var(--navy-800)", textDecoration: "none", border: "1px solid var(--ink-100)", borderRadius: 999, padding: "9px 12px" }}>{name}</Link>
                   ))}
                 </div>
               )}

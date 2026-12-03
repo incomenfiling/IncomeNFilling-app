@@ -12,14 +12,14 @@ export function ReviewsSection() {
       <div style={{ maxWidth: "var(--container-max)", margin: "0 auto", padding: "0 24px" }}>
         <div style={{ textAlign: "center", marginBottom: 28 }}>
           <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: 32, color: "var(--navy-900)" }}>{GOOGLE_REVIEWS.rating}★ · {GOOGLE_REVIEWS.count} Google reviews</div>
-          <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginTop: 6 }}>Selected Google reviews, shown as written</div>
+          <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 6 }}>Selected Google reviews, shown as written</div>
         </div>
         <div style={{ display: "flex", gap: 16, overflowX: "auto", scrollSnapType: "x mandatory", paddingBottom: 12, flexWrap: "nowrap" }}>
           {REVIEWS.map((r) => (
             <figure key={r.name} style={{ margin: 0, flex: "0 0 min(320px, 82vw)", scrollSnapAlign: "start", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: 18, display: "flex", flexDirection: "column", gap: 10 }}>
-              <div style={{ color: "var(--gold-500)", fontSize: 14 }} aria-label="5 out of 5 stars">★★★★★</div>
+              <div style={{ color: "var(--gold-600)", fontSize: 15 }} aria-label="5 out of 5 stars">★★★★★</div>
               <blockquote style={{ margin: 0, fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.55, color: "var(--ink-700)" }}>{r.text}</blockquote>
-              <figcaption style={{ marginTop: "auto", display: "flex", alignItems: "center", gap: 10, fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-500)" }}>
+              <figcaption style={{ marginTop: "auto", display: "flex", alignItems: "center", gap: 10, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)" }}>
                 {r.photo ? (
                   <span style={{ width: 40, height: 40, borderRadius: "50%", overflow: "hidden", flexShrink: 0, display: "block", position: "relative", border: "2px solid var(--gold-500)" }}>
                     <Image src={`/images/reviewers/${r.photo}`} alt={`Photo of ${r.name}`} fill sizes="40px" style={{ objectFit: "cover", transform: "scale(1.2)" }} />
@@ -35,7 +35,7 @@ export function ReviewsSection() {
         </div>
         <div style={{ textAlign: "center", marginTop: 20 }}>
           <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--link)" }}>Read all {GOOGLE_REVIEWS.count} reviews on Google</a>
-          <div style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-300)", marginTop: 8 }}>
+          <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)", marginTop: 8 }}>
             Want your review removed from this page? Write to <a href={`mailto:${EMAIL}`} style={{ color: "inherit" }}>{EMAIL}</a>.
           </div>
         </div>

@@ -11,7 +11,7 @@ export function PreferredSource({ source = "footer", dark = false }) {
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => track("preferred_source_click", { source })}
-      style={{ display: "inline-block", padding: "12px 0", fontFamily: "var(--font-body)", fontSize: 13, color: dark ? "var(--navy-300)" : "var(--ink-500)", textDecoration: "underline" }}
+      style={{ display: "inline-block", padding: "12px 0", fontFamily: "var(--font-body)", fontSize: 14, color: dark ? "var(--navy-300)" : "var(--ink-500)", textDecoration: "underline" }}
     >
       See more from Income N Filing in Google results
     </a>

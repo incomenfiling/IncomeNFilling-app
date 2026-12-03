@@ -26,7 +26,7 @@ function WhyCard({ f, i, big }) {
     >
       <div style={{ position: "absolute", inset: 0, opacity: h ? 1 : 0, transition: "opacity .35s", background: `radial-gradient(280px circle at ${pos.x}% ${pos.y}%,rgba(239,168,46,.12),transparent 60%)`, pointerEvents: "none" }} />
       <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 3, background: "linear-gradient(90deg,var(--gold-400),var(--gold-600))", transform: h ? "scaleX(1)" : "scaleX(0)", transformOrigin: "left", transition: "transform .4s var(--ease-standard)" }} />
-      <span style={{ position: "absolute", top: 14, right: 18, fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: 700, color: h ? "var(--gold-500)" : "var(--ink-100)", transition: "color .35s" }}>
+      <span style={{ position: "absolute", top: 14, right: 18, fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 700, color: h ? "var(--gold-500)" : "var(--ink-100)", transition: "color .35s" }}>
         {String(i + 1).padStart(2, "0")}
       </span>
       <div style={{ position: "relative", width: 58, height: 58, margin: "0 auto 18px", borderRadius: "50%", background: h ? "var(--gold-500)" : "var(--navy-950)", color: h ? "var(--navy-950)" : "var(--gold-400)", display: "flex", alignItems: "center", justifyContent: "center", transition: "background .35s,color .35s", transform: h ? "rotate(-6deg) scale(1.06)" : "none" }}>

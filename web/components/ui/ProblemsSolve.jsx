@@ -7,7 +7,7 @@ export function ProblemsSolve({ items, mobile = false }) {
         {items.map((s) => (
           <div key={s.q} style={{ background: "var(--white)", border: "1px solid var(--gold-200)", borderTop: "3px solid var(--navy-900)", borderRadius: "var(--radius-md)", padding: 12 }}>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, color: "var(--navy-900)", fontSize: 14, lineHeight: 1.35 }}>{s.q}</div>
-            <div style={{ fontFamily: "var(--font-body)", fontSize: 13, lineHeight: 1.5, color: "var(--ink-700)", marginTop: 4 }}>{s.a}</div>
+            <div style={{ fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.5, color: "var(--ink-700)", marginTop: 4 }}>{s.a}</div>
           </div>
         ))}
       </div>

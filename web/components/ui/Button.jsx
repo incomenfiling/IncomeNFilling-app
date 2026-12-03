@@ -49,7 +49,7 @@ export function CommandButton({ children, onClick, disabled, href }) {
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => setHover(false)}
       style={{
-        fontFamily: "var(--font-mono)", fontSize: "var(--text-sm)", fontWeight: "var(--weight-medium)",
+        fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", fontWeight: "var(--weight-medium)",
         background: "var(--navy-950)", color: hover ? "var(--status-positive)" : "var(--gold-500)",
         border: `1px solid ${hover ? "var(--status-positive)" : "var(--ink-700)"}`,
         borderRadius: "var(--radius-sm)", padding: "10px 18px",

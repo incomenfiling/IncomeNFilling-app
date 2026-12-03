@@ -63,7 +63,7 @@ export function CityLanding({ path, name, description, eyebrow, h1, lead, proble
           ]}
         />
       </div>
-      <p style={{ ...T, fontSize: 13, marginTop: 14 }}>Prefer to talk? Call or <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp +91 78905 94600</a>. Mon–Sat, 10:00–19:00 IST. Office: Kasba, Kolkata.</p>
+      <p style={{ ...T, fontSize: 14, marginTop: 14 }}>Prefer to talk? Call or <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp +91 78905 94600</a>. Mon–Sat, 10:00–19:00 IST. Office: Kasba, Kolkata.</p>
     </InfoPage>
   );
 }

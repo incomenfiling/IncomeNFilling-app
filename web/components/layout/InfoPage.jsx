@@ -30,7 +30,7 @@ export function InfoPage({ eyebrow, h1, lead, ctas, children }) {
       <NavBar active="" />
       <section style={{ background: "var(--navy-900)", padding: "clamp(40px,7vw,68px) 20px" }}>
         <div style={{ maxWidth: 960, margin: "0 auto" }}>
-          <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--gold-400)", letterSpacing: ".14em", textTransform: "uppercase", marginBottom: 12 }}>{eyebrow}</div>
+          <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--gold-400)", letterSpacing: ".14em", textTransform: "uppercase", marginBottom: 12 }}>{eyebrow}</div>
           <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(28px,5vw,44px)", color: "var(--white)", margin: "0 0 12px" }}>{h1}</h1>
           <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680 }}>{lead}</p>
           {ctas}
@@ -43,7 +43,7 @@ export function InfoPage({ eyebrow, h1, lead, ctas, children }) {
 }
 
 export const Chip = ({ children, gold }) => (
-  <span style={{ background: gold ? "var(--gold-050)" : "var(--paper)", border: "1px solid " + (gold ? "var(--gold-200)" : "var(--ink-100)"), color: "var(--navy-800)", fontFamily: "var(--font-body)", fontSize: 12.5, fontWeight: 600, padding: "3px 10px", borderRadius: 999 }}>{children}</span>
+  <span style={{ background: gold ? "var(--gold-050)" : "var(--paper)", border: "1px solid " + (gold ? "var(--gold-200)" : "var(--ink-100)"), color: "var(--navy-800)", fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, padding: "3px 10px", borderRadius: 999 }}>{children}</span>
 );
 
 

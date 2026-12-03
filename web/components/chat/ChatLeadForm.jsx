@@ -25,12 +25,12 @@ export function ChatLeadForm({ topic }) {
   if (state === "done") return <div style={{ ...box, fontSize: 14, color: "var(--navy-900)" }}>Thank you! ✅ Our advisor will call you in working hours (Mon–Sat, 10 AM – 7 PM).</div>;
   return (
     <form onSubmit={submit} style={box}>
-      <div style={{ fontSize: 13, fontWeight: 600, color: "var(--navy-900)" }}>Want a call back? Leave your details 📞</div>
+      <div style={{ fontSize: 14, fontWeight: 600, color: "var(--navy-900)" }}>Want a call back? Leave your details 📞</div>
       <input name="name" required placeholder="Your name" autoComplete="name" style={input} />
       <input name="phone" required type="tel" inputMode="tel" placeholder="Phone number" autoComplete="tel" style={input} />
       <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: -9999, opacity: 0 }} />
       <button type="submit" disabled={state === "busy"} style={{ marginTop: 10, padding: "10px 18px", borderRadius: 999, border: "none", background: "var(--gold-500)", color: "var(--navy-950)", fontWeight: 600, fontSize: 14, cursor: "pointer" }}>{state === "busy" ? "Sending…" : "Request a call back"}</button>
-      {state === "err" && <div style={{ marginTop: 8, fontSize: 12, color: "var(--status-negative, #b3261e)" }}>Couldn’t send. Please try WhatsApp instead.</div>}
+      {state === "err" && <div style={{ marginTop: 8, fontSize: 13, color: "var(--status-negative, #b3261e)" }}>Couldn’t send. Please try WhatsApp instead.</div>}
       <ConsentNote style={{ textAlign: "left" }} />
     </form>
   );

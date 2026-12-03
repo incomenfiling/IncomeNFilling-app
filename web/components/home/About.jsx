@@ -60,13 +60,13 @@ export function About() {
             </div>
             <div style={{ position: "absolute", left: 0, top: 24, display: "inline-flex", alignItems: "center", gap: 8, background: "var(--white)", borderRadius: "var(--radius-pill)", padding: "8px 15px", boxShadow: "var(--shadow-md)" }}>
               <span style={{ width: 8, height: 8, borderRadius: "50%", background: "var(--status-positive)", animation: "pulse-dot 2s infinite" }} />
-              <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".05em", color: "var(--navy-800)" }}>Since 2017 · pan-India</span>
+              <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".05em", color: "var(--navy-800)" }}>Since 2017 · pan-India</span>
             </div>
             <div style={{ position: "absolute", right: 0, bottom: 6, display: "flex", gap: 0, background: "var(--white)", borderRadius: "var(--radius-lg)", boxShadow: "0 18px 40px rgba(15,42,66,.2)", overflow: "hidden" }}>
               {ABOUT_STATS.map((s, i) => (
                 <div key={s.l} style={{ padding: "14px 18px", textAlign: "center", borderLeft: i ? "1px solid var(--ink-100)" : "none" }}>
                   <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", lineHeight: 1 }}>{s.n}</div>
-                  <div style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-500)", marginTop: 4, whiteSpace: "nowrap" }}>{s.l}</div>
+                  <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginTop: 4, whiteSpace: "nowrap" }}>{s.l}</div>
                 </div>
               ))}
             </div>

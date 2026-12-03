@@ -51,9 +51,9 @@ export default function PricingPage() {
               </div>
               <div style={{ padding: 20, display: "flex", flexDirection: "column", gap: 8, flex: 1 }}>
                 <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 28, color: "var(--navy-900)", lineHeight: 1.2 }}>{c.from}</div>
-                <div style={{ ...T, fontSize: 13, fontWeight: 600 }}>{c.note}</div>
+                <div style={{ ...T, fontSize: 14, fontWeight: 600 }}>{c.note}</div>
                 <p style={T}>{c.text}</p>
-                <span style={{ ...T, fontSize: 13 }}>{count(c.key)} service{count(c.key) > 1 ? "s" : ""} with full inclusions</span>
+                <span style={{ ...T, fontSize: 14 }}>{count(c.key)} service{count(c.key) > 1 ? "s" : ""} with full inclusions</span>
                 <span style={{ marginTop: "auto", alignSelf: "flex-start", background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 14, padding: "9px 18px", borderRadius: 999 }}>See {c.key} prices</span>
               </div>
             </Link>

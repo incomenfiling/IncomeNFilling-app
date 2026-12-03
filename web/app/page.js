@@ -47,7 +47,7 @@ export default function HomePage() {
         <CategoryExplorer categories={HOME_CATEGORIES} onSelect={(path) => router.push(path || "/services")} />
       </section>
 
-      <section className="home-sec" style={{ position: "relative", background: "var(--paper-alt)", padding: "90px 32px" }}>
+      <section className="home-sec" style={{ position: "relative", background: "var(--paper-alt)", borderTop: "1px solid var(--navy-100)", borderBottom: "1px solid var(--navy-100)", padding: "96px 32px" }}>
         <div style={{ maxWidth: "var(--container-max)", margin: "0 auto" }}>
           <SectionHead eyebrow="Simple Process" title="How It Works" sub="Three steps from your first message to the filed proof." />
           <Stepper />
@@ -70,7 +70,7 @@ export default function HomePage() {
 
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/", "Income N Filing: tax and compliance consultants in Kolkata", "ITR, GST, TDS, company registration and accounting from Income N Filing, Kasba, Kolkata.")])} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })) }) }} />
-      <section id="faq" className="home-sec" style={{ background: "var(--white)", padding: "90px 32px" }}>
+      <section id="faq" className="home-sec" style={{ background: "var(--white)", padding: "96px 32px" }}>
         <div style={{ maxWidth: 760, margin: "0 auto" }}>
           <SectionHead eyebrow="Quick Answers" title="Frequently Asked Questions" />
           <Accordion defaultOpenIndex={0} items={FAQ} />

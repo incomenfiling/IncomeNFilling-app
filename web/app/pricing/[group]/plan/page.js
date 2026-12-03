@@ -29,7 +29,7 @@ export default async function Page({ params, searchParams }) {
       <NavBar active="pricing" />
       <section style={{ background: "var(--navy-900)", padding: "clamp(28px,5vw,48px) 20px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
-          <Link href={`/pricing/${group}#${s.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`} style={{ ...T, color: "var(--navy-300)", textDecoration: "none", fontSize: 13 }}>← All {s.name} plans</Link>
+          <Link href={`/pricing/${group}#${s.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`} style={{ ...T, color: "var(--navy-300)", textDecoration: "none", fontSize: 14 }}>← All {s.name} plans</Link>
           <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(24px,4vw,36px)", color: "var(--white)", margin: "10px 0 6px" }}>{s.name}: {p.label}</h1>
           <p style={{ ...T, color: "var(--navy-300)" }}>{s.per}{p.r[3] ? ` · ${p.r[3]}` : ""}</p>
         </div>
@@ -37,19 +37,19 @@ export default async function Page({ params, searchParams }) {
       <main style={{ maxWidth: 1000, margin: "0 auto", padding: "24px 20px 96px", display: "grid", gap: 24 }}>
         <div className="plan-grid" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 20, alignItems: "start" }}>
           <div style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", padding: 22, minWidth: 0 }}>
-            {p.recommended && <span style={{ background: "var(--navy-900)", color: "var(--gold-400)", fontSize: 11, fontWeight: 700, padding: "2px 9px", borderRadius: 999 }}>Recommended</span>}
-            <div style={{ ...T, fontSize: 12, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-800)", marginTop: 8 }}>Your plan</div>
+            {p.recommended && <span style={{ background: "var(--navy-900)", color: "var(--gold-400)", fontSize: 13, fontWeight: 700, padding: "2px 9px", borderRadius: 999 }}>Recommended</span>}
+            <div style={{ ...T, fontSize: 13, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-800)", marginTop: 8 }}>Your plan</div>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 34, color: "var(--navy-900)", margin: "6px 0 2px" }}>{p.fee}</div>
             <p style={T}>{p.final ? "Final price" : p.quoted ? "Quoted in writing after we see your details" : `+ 18% GST · total ${inr(p.total)}`}</p>
-            {s.note && <p style={{ ...T, fontSize: 13, marginTop: 10 }}>{s.note}</p>}
+            {s.note && <p style={{ ...T, fontSize: 14, marginTop: 10 }}>{s.note}</p>}
             {s.rows.length > 1 && (
               <div style={{ marginTop: 16 }}>
-                <div style={{ ...T, fontSize: 13, fontWeight: 700, color: "var(--navy-800)", marginBottom: 8 }}>Switch plan</div>
+                <div style={{ ...T, fontSize: 14, fontWeight: 700, color: "var(--navy-800)", marginBottom: 8 }}>Switch plan</div>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
                   {s.rows.map((r) => {
                     const l = planLabel(r[0]);
                     const on = l === p.label;
-                    return <Link key={l} href={planHref(group, s.name, l)} aria-current={on ? "page" : undefined} style={{ fontFamily: "var(--font-body)", fontSize: 12.5, fontWeight: 600, padding: "6px 12px", borderRadius: 999, textDecoration: "none", background: on ? "var(--navy-900)" : "var(--paper)", color: on ? "var(--white)" : "var(--navy-800)", border: "1px solid var(--ink-100)" }}>{l.split(" (")[0]} · {r[1]}</Link>;
+                    return <Link key={l} href={planHref(group, s.name, l)} aria-current={on ? "page" : undefined} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, padding: "6px 12px", borderRadius: 999, textDecoration: "none", background: on ? "var(--navy-900)" : "var(--paper)", color: on ? "var(--white)" : "var(--navy-800)", border: "1px solid var(--ink-100)" }}>{l.split(" (")[0]} · {r[1]}</Link>;
                   })}
                 </div>
               </div>

@@ -12,7 +12,7 @@ export function Badge({ status = "neutral", children, pulse = false }) {
       style={{
         display: "inline-flex", alignItems: "center", gap: 7, padding: "6px 12px",
         borderRadius: "var(--radius-pill)", background: "var(--paper-alt)",
-        fontFamily: "var(--font-mono)", fontSize: "var(--text-xs)", fontWeight: "var(--weight-medium)",
+        fontFamily: "var(--font-body)", fontSize: "var(--text-xs)", fontWeight: "var(--weight-medium)",
         letterSpacing: "var(--tracking-wide)", textTransform: "uppercase", color: "var(--ink-700)",
       }}
     >

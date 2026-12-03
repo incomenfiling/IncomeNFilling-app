@@ -33,7 +33,7 @@ export function ToolShell({ slug, name, eyebrow = "Free tool", h1, lead, updated
           {sources.length > 0 && <> Sources: {sources.map(([t, u], i) => <span key={u}>{i ? ", " : ""}<a href={u} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 600 }}>{t}</a></span>)}.</>}
         </p>
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 14 }}>
-          <Link href="/contact" style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, padding: "11px 20px", borderRadius: 999, textDecoration: "none" }}>Talk to our team</Link>
+          <Link href="/contact" prefetch={false} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, padding: "11px 20px", borderRadius: 999, textDecoration: "none" }}>Talk to our team</Link>
           <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ border: "1px solid var(--navy-800)", color: "var(--navy-800)", fontWeight: 600, padding: "11px 20px", borderRadius: 999, textDecoration: "none" }}>Book a 20-min call</a>
           <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ border: "1px solid var(--ink-100)", color: "var(--navy-800)", fontWeight: 600, padding: "11px 20px", borderRadius: 999, textDecoration: "none" }}>WhatsApp</a>
         </div>
@@ -43,5 +43,5 @@ export function ToolShell({ slug, name, eyebrow = "Free tool", h1, lead, updated
 }
 
 export const tableWrap = { overflowX: "auto", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-md)", marginBottom: 14 };
-export const th = { textAlign: "left", background: "var(--navy-900)", color: "var(--white)", fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 700, padding: "10px 12px", whiteSpace: "nowrap" };
+export const th = { textAlign: "left", background: "var(--navy-900)", color: "var(--white)", fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 700, padding: "10px 12px", whiteSpace: "nowrap" };
 export const td = { fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-700)", padding: "10px 12px", borderTop: "1px solid var(--ink-100)", verticalAlign: "top" };

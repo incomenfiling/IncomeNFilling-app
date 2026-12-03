@@ -9,7 +9,7 @@ import { WHATSAPP_URL } from "@/data/content";
 // fields: [{ name, label, type: "text"|"tel"|"email"|"select"|"textarea"|"url", options?, required? }]
 // name/phone/email map to the lead; every other field is added to the message. property = value of the field named `propertyField`.
 const input = { width: "100%", boxSizing: "border-box", fontFamily: "var(--font-body)", fontSize: 15, padding: "12px 14px", borderRadius: "var(--radius-md)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-900)", minHeight: 44 };
-const lab = { fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, color: "var(--navy-800)", marginBottom: 5, display: "block" };
+const lab = { fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", marginBottom: 5, display: "block" };
 
 export function SimpleLeadForm({ title, source, fields, propertyField, propertyValue, extraNotes, button = "Send", doneText }) {
   const [state, setState] = useState("idle");
@@ -64,7 +64,7 @@ export function SimpleLeadForm({ title, source, fields, propertyField, propertyV
           )}
         </div>
       ))}
-      {err && <div role="alert" style={{ color: "#B3261E", fontFamily: "var(--font-body)", fontSize: 13.5 }}>{err}</div>}
+      {err && <div role="alert" style={{ color: "#B3261E", fontFamily: "var(--font-body)", fontSize: 14 }}>{err}</div>}
       <button type="submit" disabled={state === "sending"} style={{ background: "var(--navy-900)", color: "var(--white)", border: "none", borderRadius: 999, padding: "13px 22px", fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 15, cursor: "pointer", minHeight: 46 }}>
         {state === "sending" ? "Sending..." : button}
       </button>

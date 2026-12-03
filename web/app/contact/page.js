@@ -21,7 +21,7 @@ const CHANNELS = [
 ];
 
 function Label({ children, htmlFor }) {
-  return <label htmlFor={htmlFor} style={{ fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: 600, letterSpacing: ".05em", textTransform: "uppercase", color: "var(--ink-500)" }}>{children}</label>;
+  return <label htmlFor={htmlFor} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, letterSpacing: ".05em", textTransform: "uppercase", color: "var(--ink-500)" }}>{children}</label>;
 }
 
 export default function ContactPage() {
@@ -81,7 +81,7 @@ export default function ContactPage() {
         <div style={{ position: "absolute", bottom: 20, right: "10%", width: 130, height: 130, border: "2px dashed rgba(212,167,71,.28)", borderRadius: "50%", transform: "rotate(18deg)", animation: "float-y 5.5s ease-in-out infinite", pointerEvents: "none" }} />
         <div style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px)", backgroundSize: "26px 26px", pointerEvents: "none" }} />
         <div style={{ position: "relative", maxWidth: 780, margin: "0 auto" }}>
-          <div style={{ display: "inline-flex", alignItems: "center", gap: 9, fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--gold-400)", letterSpacing: ".14em", textTransform: "uppercase", marginBottom: 18, background: "rgba(212,167,71,.1)", border: "1px solid rgba(212,167,71,.25)", padding: "6px 15px", borderRadius: "var(--radius-pill)" }}>
+          <div style={{ display: "inline-flex", alignItems: "center", gap: 9, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--gold-400)", letterSpacing: ".14em", textTransform: "uppercase", marginBottom: 18, background: "rgba(212,167,71,.1)", border: "1px solid rgba(212,167,71,.25)", padding: "6px 15px", borderRadius: "var(--radius-pill)" }}>
             <span style={{ position: "relative", width: 8, height: 8, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
               <span aria-hidden style={{ position: "absolute", inset: -3, borderRadius: "50%", border: "1.5px solid var(--status-positive)", opacity: 0.5, animation: "pulse-ring 2s infinite" }} />
               <span style={{ width: 8, height: 8, borderRadius: "50%", background: "var(--status-positive)" }} />
@@ -97,7 +97,7 @@ export default function ContactPage() {
           <div style={{ display: "inline-flex", flexWrap: "wrap", gap: 0, justifyContent: "center", alignItems: "center", background: "rgba(255,255,255,.04)", border: "1px solid rgba(255,255,255,.1)", borderRadius: "var(--radius-pill)", padding: "6px 6px" }}>
             {[["First consultation"], ["Replies Mon–Sat, 10:00–19:00"], ["No obligation, ever"]].map((s, i, arr) => (
               <Fragment key={s[0]}>
-                <span style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "8px 16px", fontFamily: "var(--font-body)", fontSize: 13.5, color: "var(--white)" }}>
+                <span style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "8px 16px", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--white)" }}>
                   <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="var(--gold-400)" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M20 6L9 17l-5-5" />
                   </svg>
@@ -119,7 +119,7 @@ export default function ContactPage() {
               <Fragment key={s[1]}>
                 <div style={{ display: "flex", alignItems: "baseline", gap: 8 }}>
                   <span style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 20, color: "var(--gold-400)" }}>{s[0]}</span>
-                  <span style={{ fontFamily: "var(--font-body)", fontSize: 12.5, color: "var(--navy-300)" }}>{s[1]}</span>
+                  <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)" }}>{s[1]}</span>
                 </div>
                 {i < arr.length - 1 && <span aria-hidden style={{ width: 1, height: 22, background: "rgba(255,255,255,.14)" }} />}
               </Fragment>
@@ -153,7 +153,7 @@ export default function ContactPage() {
                   Your request{cat ? " about " + cat : ""} is in. An advisor from our team will get back to you in working hours, Mon–Sat 10:00–19:00 IST.
                 </p>
                 <div style={{ display: "flex", gap: 12, flexWrap: "wrap", justifyContent: "center" }}>
-                  <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, padding: "12px 22px", borderRadius: "var(--radius-pill)", background: "var(--whatsapp-green)", color: "#fff", textDecoration: "none", boxShadow: "0 4px 14px rgba(37,211,102,.32)" }}>
+                  <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, padding: "12px 22px", borderRadius: "var(--radius-pill)", background: "var(--whatsapp-green)", color: "var(--navy-900)", textDecoration: "none", boxShadow: "0 4px 14px rgba(37,211,102,.32)" }}>
                     Continue on WhatsApp ›
                   </a>
                   <button
@@ -174,7 +174,7 @@ export default function ContactPage() {
 <input type="text" name="company_url_2" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
                 <div>
                   <h2 style={{ margin: 0, fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>Request a consultation</h2>
-                  <div style={{ fontFamily: "var(--font-body)", fontSize: 13.5, color: "var(--ink-500)", marginTop: 4 }}>No obligation — we&apos;ll scope it on a quick call.</div>
+                  <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 4 }}>No obligation — we&apos;ll scope it on a quick call.</div>
                 </div>
                 <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
                   <Label>What do you need help with?</Label>
@@ -184,7 +184,7 @@ export default function ContactPage() {
                         type="button"
                         key={c}
                         onClick={() => setCat(c)}
-                        style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, padding: "8px 15px", borderRadius: "var(--radius-pill)", border: "1.5px solid " + (cat === c ? "var(--gold-500)" : "var(--ink-100)"), background: cat === c ? "var(--gold-050)" : "var(--white)", color: cat === c ? "var(--gold-600)" : "var(--navy-700)", cursor: "pointer", transition: "all .15s" }}
+                        style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, padding: "8px 15px", borderRadius: "var(--radius-pill)", border: "1.5px solid " + (cat === c ? "var(--gold-500)" : "var(--ink-100)"), background: cat === c ? "var(--gold-050)" : "var(--white)", color: cat === c ? "var(--gold-600)" : "var(--navy-700)", cursor: "pointer", transition: "all .15s" }}
                       >
                         {cat === c ? "✓ " : ""}
                         {c}
@@ -210,7 +210,7 @@ export default function ContactPage() {
                   <Label htmlFor="c-msg">Briefly describe your requirement</Label>
                   <textarea id="c-msg" value={f.msg} onChange={(e) => set("msg", e.target.value)} onFocus={foc} onBlur={blur} rows={3} placeholder="e.g. need GST registration for a new LLP" style={{ ...iStyle, resize: "vertical", minHeight: 88 }} />
                 </div>
-                <label style={{ display: "flex", alignItems: "flex-start", gap: 10, cursor: "pointer", fontFamily: "var(--font-body)", fontSize: 13.5, lineHeight: 1.5, color: "var(--navy-800)" }}>
+                <label style={{ display: "flex", alignItems: "flex-start", gap: 10, cursor: "pointer", fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.5, color: "var(--navy-800)" }}>
                   <input type="checkbox" required checked={rcs} onChange={(e) => setRcs(e.target.checked)} style={{ marginTop: 2, width: 17, height: 17, flexShrink: 0, accentColor: "var(--gold-600)", cursor: "pointer" }} />
                   <span>
                     I agree that Income N Filing may contact me by phone, WhatsApp or email about this enquiry. See the Privacy Policy.
@@ -238,11 +238,11 @@ export default function ContactPage() {
                   )}
                 </button>
                 {error && (
-                  <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--status-negative,#c0392b)" }}>
+                  <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative,#c0392b)" }}>
                     Something went wrong sending your request — please try again, or reach us on WhatsApp.
                   </div>
                 )}
-                <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-300)" }}>🔒 Your details stay private — used only to contact you back.</div>
+                <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)" }}>🔒 Your details stay private — used only to contact you back.</div>
                 <ConsentNote />
               </form>
             )}

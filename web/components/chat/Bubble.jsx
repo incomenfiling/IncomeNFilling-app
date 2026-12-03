@@ -18,16 +18,16 @@ export function Bubble({ m, onChip }) {
           }}
         >
           <div style={{ fontFamily: "var(--font-body)", fontSize: 14.5, lineHeight: 1.5, color: isUser ? "rgba(255,255,255,.96)" : "var(--navy-900)", whiteSpace: "pre-line" }}>
-            {m.asked && <span style={{ display: "block", fontSize: 12, color: "var(--ink-500)", marginBottom: 4 }}>From our guide: {m.asked}</span>}
+            {m.asked && <span style={{ display: "block", fontSize: 13, color: "var(--ink-500)", marginBottom: 4 }}>From our guide: {m.asked}</span>}
             {m.text}
           </div>
 {m.link && (
-            <Link prefetch={false} href={m.link.href} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, textDecoration: "none", marginTop: 10, minHeight: 44, background: "var(--navy-050)", border: "1px solid var(--ink-100)", borderRadius: 12, padding: "8px 12px", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 13.5, color: "var(--navy-900)" }}>
+            <Link prefetch={false} href={m.link.href} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, textDecoration: "none", marginTop: 10, minHeight: 44, background: "var(--navy-050)", border: "1px solid var(--ink-100)", borderRadius: 12, padding: "8px 12px", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, color: "var(--navy-900)" }}>
               <span>{m.link.label}</span>
               <span aria-hidden="true" style={{ color: "var(--gold-600)", fontSize: 18 }}>›</span>
             </Link>
           )}
-          <div style={{ textAlign: "right", marginTop: 3, fontFamily: "var(--font-body)", fontSize: 12, color: isUser ? "rgba(255,255,255,.55)" : "var(--ink-300)" }}>{m.t}</div>
+          <div style={{ textAlign: "right", marginTop: 3, fontFamily: "var(--font-body)", fontSize: 13, color: isUser ? "rgba(255,255,255,.55)" : "var(--ink-300)" }}>{m.t}</div>
         </div>
       </div>
       {m.tiles && (
@@ -51,8 +51,8 @@ export function Bubble({ m, onChip }) {
               style={{ textAlign: "left", display: "flex", flexDirection: "column", gap: 6, padding: "13px 13px", borderRadius: 14, border: "1px solid var(--ink-100)", background: "var(--white)", cursor: "pointer", boxShadow: "0 2px 8px rgba(11,31,58,.06)", transition: "all .18s var(--ease-standard)" }}
             >
               <span style={{ width: 34, height: 34, borderRadius: 9, background: "linear-gradient(135deg,var(--navy-050),var(--gold-100))", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 18 }}>{t.emoji}</span>
-              <span style={{ fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 13, color: "var(--navy-900)", lineHeight: 1.25 }}>{t.title}</span>
-              <span style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-400)", lineHeight: 1.3 }}>{t.sub}</span>
+              <span style={{ fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 14, color: "var(--navy-900)", lineHeight: 1.25 }}>{t.title}</span>
+              <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-400)", lineHeight: 1.3 }}>{t.sub}</span>
             </button>
           ))}
         </div>
@@ -65,7 +65,7 @@ export function Bubble({ m, onChip }) {
             const href = /book|call/i.test(ch) && !/whatsapp/i.test(ch) ? BOOKING_URL : WHATSAPP_URL;
             if (isWA) {
               return (
-                <a key={ch} href={href} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 6, fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", padding: "9px 17px", borderRadius: "var(--radius-pill)", background: "var(--whatsapp-green)", color: "#fff", textDecoration: "none", boxShadow: "0 3px 10px rgba(37,211,102,.32)" }}>
+                <a key={ch} href={href} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 6, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: "var(--weight-semibold)", padding: "9px 17px", borderRadius: "var(--radius-pill)", background: "var(--whatsapp-green)", color: "var(--navy-900)", textDecoration: "none", boxShadow: "0 3px 10px rgba(37,211,102,.32)" }}>
                   {ch} ›
                 </a>
               );
@@ -84,7 +84,7 @@ export function Bubble({ m, onChip }) {
                   e.currentTarget.style.color = "var(--navy-800)";
                   e.currentTarget.style.borderColor = "var(--gold-300)";
                 }}
-                style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-medium)", padding: "9px 17px", borderRadius: "var(--radius-pill)", border: "1.5px solid var(--gold-300)", background: "var(--white)", color: "var(--navy-800)", cursor: "pointer", transition: "all .18s" }}
+                style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: "var(--weight-medium)", padding: "9px 17px", borderRadius: "var(--radius-pill)", border: "1.5px solid var(--gold-300)", background: "var(--white)", color: "var(--navy-800)", cursor: "pointer", transition: "all .18s" }}
               >
                 {ch}
               </button>

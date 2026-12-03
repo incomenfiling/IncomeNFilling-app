@@ -32,7 +32,7 @@ export default function BlogIndex() {
             <div style={{ minWidth: 0 }}>
               <h2 style={{ margin: 0 }}><Link prefetch={false} href={`/blog/${p.slug}`} style={{ fontFamily: "var(--font-display)", fontSize: "var(--text-xl)", color: "var(--navy-900)", textDecoration: "none", fontWeight: 600 }}>{p.title}</Link></h2>
               <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)", margin: "8px 0 0" }}>{p.description}</p>
-              <time dateTime={p.date} style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--ink-400)" }}>{formatDate(p.date)}</time>
+              <time dateTime={p.date} style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-400)" }}>{formatDate(p.date)}</time>
             </div>
           </article>
         ))}

@@ -41,7 +41,7 @@ export function CallbackForm({ service, source = "callback", title = "Want a cal
         <input name="company_url_2" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: -9999, opacity: 0 }} />
         <button type="submit" disabled={state === "sending"} style={{ flex: "0 0 auto", minHeight: 46, padding: "0 22px", borderRadius: 999, border: "none", background: "var(--gold-500)", color: "var(--navy-950)", fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 15, cursor: "pointer" }}>{state === "sending" ? "Sending…" : "Call me back"}</button>
       </div>
-      {err && <div role="alert" style={{ marginTop: 8, fontSize: 13, color: "#b3261e" }}>{err}</div>}
+      {err && <div role="alert" style={{ marginTop: 8, fontSize: 14, color: "#b3261e" }}>{err}</div>}
       <ConsentNote style={{ textAlign: "left", marginTop: 8 }} />
     </form>
   );

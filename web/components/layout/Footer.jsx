@@ -43,10 +43,10 @@ export function Footer() {
                 <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", color: "var(--white)", lineHeight: 1.1 }}>
                   Income N <span style={{ color: "var(--gold-400)" }}>Filing</span>
                 </div>
-                <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--navy-300)" }}>Established 2017</div>
+                <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)" }}>Established 2017</div>
               </div>
             </div>
-            <p style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", lineHeight: 1.6, maxWidth: 280, marginBottom: 18 }}>
+            <p style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", lineHeight: 1.6, maxWidth: 280, marginBottom: 18 }}>
               Simplifying compliance, empowering business — taxation, GST, incorporation and corporate law, handled end-to-end.
             </p>
             <div style={{ display: "flex", gap: 10 }}>
@@ -57,7 +57,7 @@ export function Footer() {
           </div>
           {columns.map((col) => (
             <div key={col.title}>
-              <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 16 }}>
+              <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 16 }}>
                 {col.title}
               </div>
               <div style={{ display: "flex", flexDirection: "column", gap: 0 }}>
@@ -77,26 +77,26 @@ export function Footer() {
             </div>
           ))}
           <div>
-            <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 16 }}>
+            <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 16 }}>
               Latest guides
             </div>
-            <p style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", lineHeight: 1.5, marginBottom: 12 }}>
+            <p style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", lineHeight: 1.5, marginBottom: 12 }}>
               Due dates and rule changes, explained in plain words.
             </p>
             <Link prefetch={false} href="/blog" style={{ display: "inline-block", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, color: "var(--navy-950)", background: "var(--gold-500)", borderRadius: "var(--radius-md)", padding: "11px 18px", textDecoration: "none" }}>Read our latest guides →</Link>
-            <div style={{ marginTop: 18, fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--navy-300)" }}>☎ {PHONE_DISPLAY}</div>
-            <div style={{ marginTop: 6, fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--navy-300)" }}>✉ {EMAIL}</div>
-            <address style={{ marginTop: 6, fontStyle: "normal", fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--navy-300)", lineHeight: 1.5, maxWidth: 260 }}>⌖ {ADDRESS_LINE}</address>
-            <p style={{ margin: "6px 0 0", fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--navy-300)", maxWidth: 260 }}>Mon–Sat, 10:00–19:00 IST</p>
+            <div style={{ marginTop: 18, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)" }}>☎ {PHONE_DISPLAY}</div>
+            <div style={{ marginTop: 6, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)" }}>✉ {EMAIL}</div>
+            <address style={{ marginTop: 6, fontStyle: "normal", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", lineHeight: 1.5, maxWidth: 260 }}>⌖ {ADDRESS_LINE}</address>
+            <p style={{ margin: "6px 0 0", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", maxWidth: 260 }}>Mon–Sat, 10:00–19:00 IST</p>
           </div>
         </div>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap", paddingTop: 22 }}>
-          <div style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--navy-300)" }}>
+          <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)" }}>
             © {new Date().getFullYear()} Income N Filing. All rights reserved. GSTIN 19ASWPJ9651J1ZQ.
           </div>
           <div style={{ display: "flex", gap: "8px 22px", flexWrap: "wrap" }}>
             {[["Privacy Policy", "privacy"], ["Terms & Conditions", "terms"], ["Tools", "tools"], ["Online sellers", "ecommerce-sellers"], ["Partners", "partners"], ["Careers", "careers"], ["Refund Policy", "refund-policy"], ["Disclaimer", "disclaimer"], ["Cookies", "cookies"]].map(([label, hash]) => (
-              <Link prefetch={false} key={label} href={`/${hash}`} style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--navy-300)", textDecoration: "none", padding: "10px 0", display: "inline-block" }}>
+              <Link prefetch={false} key={label} href={`/${hash}`} style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none", padding: "10px 0", display: "inline-block" }}>
                 {label}
               </Link>
             ))}

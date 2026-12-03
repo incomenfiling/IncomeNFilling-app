@@ -39,7 +39,7 @@ export function ServicePageView({ data }) {
       <WhatsAppButton />
       <NavBar active="services" />
       <section style={{ padding: bp.mobile ? "32px 20px 64px" : "56px 32px 90px", maxWidth: "var(--container-max)", margin: "0 auto" }}>
-        <nav aria-label="Breadcrumb" style={{ fontFamily: "var(--font-mono)", fontSize: "var(--text-xs)", color: "var(--ink-500)", marginBottom: 16 }}>
+        <nav aria-label="Breadcrumb" style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-xs)", color: "var(--ink-500)", marginBottom: 16 }}>
           {crumbs.map((c, i) => (
             <span key={c.name}>
               {i > 0 && " / "}

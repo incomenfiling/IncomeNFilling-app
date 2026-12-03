@@ -23,7 +23,7 @@ export function ServiceFinder({ onSelect }) {
   return (
     <div style={{ position: "relative", borderRadius: "var(--radius-xl)", background: "var(--white)", boxShadow: "var(--shadow-lg)", padding: 26, display: "flex", flexDirection: "column", gap: 14 }}>
       <div>
-        <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-600)", marginBottom: 4 }}>
+        <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-600)", marginBottom: 4 }}>
           Quick Service Finder
         </div>
         <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", color: "var(--navy-900)" }}>
@@ -31,13 +31,13 @@ export function ServiceFinder({ onSelect }) {
         </div>
       </div>
       <div style={{ display: "flex", alignItems: "center", gap: 8, background: "var(--paper-alt)", borderRadius: "var(--radius-pill)", padding: "12px 14px", minHeight: 44 }} className="finder-search">
-        <span aria-hidden="true" style={{ fontSize: 13, color: "var(--ink-300)" }}>⌕</span>
+        <span aria-hidden="true" style={{ fontSize: 14, color: "var(--ink-300)" }}>⌕</span>
         <input
           aria-label="Search a service category"
           value={q}
           onChange={(e) => setQ(e.target.value)}
           placeholder="Search a service category…"
-          style={{ border: "none", background: "none", outline: "none", fontFamily: "var(--font-body)", fontSize: 13, width: "100%", color: "var(--navy-900)" }}
+          style={{ border: "none", background: "none", outline: "none", fontFamily: "var(--font-body)", fontSize: 14, width: "100%", color: "var(--navy-900)" }}
         />
       </div>
       {filtered.length > 0 ? (
@@ -60,12 +60,12 @@ export function ServiceFinder({ onSelect }) {
                     style={{
                       width: 30, height: 30, borderRadius: "50%", background: active === i ? ACCENTS[ri % 4] : "var(--paper-alt)",
                       color: active === i ? "var(--white)" : "var(--ink-500)", display: "flex", alignItems: "center", justifyContent: "center",
-                      fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: "var(--weight-semibold)", transition: "all .2s",
+                      fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", transition: "all .2s",
                     }}
                   >
                     <ServiceIcon code={cat.icon} size={15} />
                   </span>
-                  <span style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--navy-800)", textAlign: "center", lineHeight: 1.2 }}>
+                  <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-800)", textAlign: "center", lineHeight: 1.2 }}>
                     {cat.short}
                   </span>
                 </button>
@@ -74,20 +74,20 @@ export function ServiceFinder({ onSelect }) {
           </div>
           <div key={active + q} style={{ background: tint, borderRadius: "var(--radius-md)", padding: 16, display: "flex", flexDirection: "column", gap: 8, animation: "fade-in-up .35s var(--ease-standard)" }}>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-base)", color: "var(--navy-900)" }}>{c.title}</div>
-            <div style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-500)", lineHeight: 1.5 }}>{c.description}</div>
-            {categoryFrom(c.icon) && <div style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, color: "var(--navy-900)" }}>{categoryFrom(c.icon)}</div>}
+            <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", lineHeight: 1.5 }}>{c.description}</div>
+            {categoryFrom(c.icon) && <div style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-900)" }}>{categoryFrom(c.icon)}</div>}
             <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-              <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: accent, fontWeight: "var(--weight-semibold)" }}>{c.count} services</span>
-              <span role="link" tabIndex={0} onClick={() => onSelect(PRICE_PAGE[c.icon])} onKeyDown={(e) => e.key === "Enter" && onSelect(PRICE_PAGE[c.icon])} style={{ fontFamily: "var(--font-body)", fontSize: 12, fontWeight: "var(--weight-semibold)", color: accent, cursor: "pointer" }}>
+              <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: accent, fontWeight: "var(--weight-semibold)" }}>{c.count} services</span>
+              <span role="link" tabIndex={0} onClick={() => onSelect(PRICE_PAGE[c.icon])} onKeyDown={(e) => e.key === "Enter" && onSelect(PRICE_PAGE[c.icon])} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: accent, cursor: "pointer" }}>
                 View prices →
               </span>
             </div>
           </div>
         </>
       ) : (
-        <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", textAlign: "center", padding: "18px 0" }}>No matches — try a different term.</div>
+        <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", textAlign: "center", padding: "18px 0" }}>No matches — try a different term.</div>
       )}
-      <div role="link" tabIndex={0} onClick={() => onSelect("/services")} onKeyDown={(e) => e.key === "Enter" && onSelect("/services")} style={{ textAlign: "center", fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--ink-300)", cursor: "pointer" }}>
+      <div role="link" tabIndex={0} onClick={() => onSelect("/services")} onKeyDown={(e) => e.key === "Enter" && onSelect("/services")} style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)", cursor: "pointer" }}>
         or see all {SERVICE_COUNT} services →
       </div>
     </div>

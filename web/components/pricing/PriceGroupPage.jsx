@@ -64,10 +64,10 @@ export function PriceGroupPage({ groupKey }) {
         <PriceFocus ids={Object.fromEntries(items.map((s) => [slug(s.name), s.name]))} total={items.length} label={g.tab} />
         {items.length > 1 && (
           <div className="price-chips" style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: "14px 16px", marginBottom: 24 }}>
-            <div style={{ ...T, fontSize: 12, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-800)", marginBottom: 8 }}>{items.length} services on this page</div>
+            <div style={{ ...T, fontSize: 13, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-800)", marginBottom: 8 }}>{items.length} services on this page</div>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
               {items.map((s) => (
-                <a key={s.name} href={`#${slug(s.name)}`} style={{ border: "1px solid var(--navy-800)", background: "var(--white)", borderRadius: 999, padding: "6px 14px", fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, color: "var(--navy-800)", textDecoration: "none" }}>{g.group === "GST" ? s.name.replace("GST ", "") : s.name}</a>
+                <a key={s.name} href={`#${slug(s.name)}`} style={{ border: "1px solid var(--navy-800)", background: "var(--white)", borderRadius: 999, padding: "6px 14px", fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", textDecoration: "none" }}>{g.group === "GST" ? s.name.replace("GST ", "") : s.name}</a>
               ))}
             </div>
           </div>
@@ -77,7 +77,7 @@ export function PriceGroupPage({ groupKey }) {
             <div style={{ background: "var(--navy-900)", padding: "16px 20px", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
               <div>
                 <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--white)", margin: 0 }}>{s.name}</h2>
-                <p style={{ ...T, fontSize: 13, color: "var(--navy-300)", marginTop: 2 }}>{s.per}</p>
+                <p style={{ ...T, fontSize: 14, color: "var(--navy-300)", marginTop: 2 }}>{s.per}</p>
               </div>
               <Link prefetch={false} href={`/contact?group=${groupKey}&service=${encodeURIComponent(s.name)}`} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 14, padding: "10px 18px", borderRadius: 999, textDecoration: "none" }}>Get this quote</Link>
             </div>
@@ -89,17 +89,17 @@ export function PriceGroupPage({ groupKey }) {
                   const final = s.final || r[2] === "Final price";
                   return (
                     <div key={r[0]} style={{ border: rec ? "2px solid var(--gold-500)" : "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: 14, display: "flex", flexDirection: "column", gap: 6, background: rec ? "var(--gold-050)" : "var(--paper)" }}>
-                      {rec && <span style={{ alignSelf: "flex-start", background: "var(--navy-900)", color: "var(--gold-400)", fontSize: 11, fontWeight: 700, padding: "2px 9px", borderRadius: 999 }}>Recommended</span>}
+                      {rec && <span style={{ alignSelf: "flex-start", background: "var(--navy-900)", color: "var(--gold-400)", fontSize: 13, fontWeight: 700, padding: "2px 9px", borderRadius: 999 }}>Recommended</span>}
                       <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: 15, lineHeight: 1.35, color: "var(--navy-900)" }}>{label}</div>
-                      {r[3] && <div style={{ ...T, fontSize: 12.5 }}>{r[3]}</div>}
+                      {r[3] && <div style={{ ...T, fontSize: 13 }}>{r[3]}</div>}
                       <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 26, color: "var(--navy-900)", marginTop: "auto", paddingTop: 4 }}>{r[1]}</div>
-                      <div style={{ ...T, fontSize: 12 }}>{final ? "Final price" : /^(quoted|custom)/i.test(r[2]) ? "Quoted in writing" : `+ 18% GST · total ${r[2]}`}</div>
-                      <Link prefetch={false} href={planHref(groupKey, s.name, label)} style={{ fontSize: 13, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline", padding: "6px 0" }}>Choose this plan →</Link>
+                      <div style={{ ...T, fontSize: 13 }}>{final ? "Final price" : /^(quoted|custom)/i.test(r[2]) ? "Quoted in writing" : `+ 18% GST · total ${r[2]}`}</div>
+                      <Link prefetch={false} href={planHref(groupKey, s.name, label)} style={{ fontSize: 14, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline", padding: "6px 0" }}>Choose this plan →</Link>
                     </div>
                   );
                 })}
               </div>
-              {s.note && <p style={{ ...T, fontSize: 13, marginTop: 12 }}>{s.note}</p>}
+              {s.note && <p style={{ ...T, fontSize: 14, marginTop: 12 }}>{s.note}</p>}
               <PriceDetails name={s.name} />
               {s.href && <p style={{ ...T, marginTop: 12 }}><Link prefetch={false} href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700 }}>Open the full {s.name} page →</Link></p>}
             </div>

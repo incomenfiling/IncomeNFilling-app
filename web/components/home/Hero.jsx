@@ -34,27 +34,25 @@ export function Hero() {
               <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-3xl)", color: "var(--navy-900)" }}>
                 <CountUp to={500} suffix="+" />
               </div>
-              <div style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-500)" }}>Clients served</div>
+              <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)" }}>Clients served</div>
             </div>
             <div>
               <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-3xl)", color: "var(--navy-900)" }}>
                 2017
               </div>
-              <div style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-500)" }}>Serving since</div>
+              <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)" }}>Serving since</div>
             </div>
             <div>
               <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-3xl)", color: "var(--navy-900)" }}>
                 <CountUp to={SERVICE_COUNT} />
               </div>
-              <div style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-500)" }}>Services</div>
+              <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)" }}>Services</div>
             </div>
           </div>
         </div>
         <div className="hero-vis">
           <>
             <div className="hero-m">
-              <div style={{ position: "absolute", left: "50%", top: "50%", transform: "translate(-50%,-50%)", width: "92%", aspectRatio: "1", borderRadius: "50%", border: "2px dashed var(--gold-300,#f5cf82)", animation: "spin-slow 46s linear infinite", opacity: 0.65 }} />
-              <div style={{ position: "absolute", left: "50%", top: "50%", transform: "translate(-50%,-50%)", width: "66%", aspectRatio: "1", borderRadius: "50%", border: "1.5px solid rgba(43,108,214,.2)", animation: "spin-slow 32s linear infinite reverse" }} />
               <div className="hero-m-adv" style={{ position: "absolute", left: "-8%", bottom: 0, width: "56%", height: "96%", zIndex: 2 }}>
                 <Image src="/images/hero-advisor.webp" alt="Illustration of an Income N Filing tax advisor" fill priority fetchPriority="high" sizes="60vw" style={{ objectFit: "contain", objectPosition: "bottom center" }} />
               </div>
@@ -63,12 +61,10 @@ export function Hero() {
               </div>
               <div className="hero-m-float" style={{ position: "absolute", top: "1%", right: "5%", zIndex: 5, display: "inline-flex", alignItems: "center", gap: 6, background: "var(--white)", borderRadius: "var(--radius-pill)", padding: "5px 12px", boxShadow: "var(--shadow-md)" }}>
                 <span style={{ width: 6, height: 6, borderRadius: "50%", background: "var(--status-positive)", animation: "pulse-dot 2s infinite" }} />
-                <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--navy-800)" }}>{SERVICE_COUNT} services</span>
+                <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-800)" }}>{SERVICE_COUNT} services</span>
               </div>
             </div>
             <div className="hero-d">
-              <div style={{ position: "absolute", right: "-4%", top: "50%", transform: "translateY(-50%)", width: 500, height: 500, borderRadius: "50%", border: "2px dashed var(--gold-300,#f5cf82)", animation: "spin-slow 46s linear infinite", opacity: 0.7 }} />
-              <div style={{ position: "absolute", right: "6%", top: "50%", transform: "translateY(-50%)", width: 360, height: 360, borderRadius: "50%", border: "1.5px solid rgba(43,108,214,.2)", animation: "spin-slow 32s linear infinite reverse" }} />
               <div style={{ position: "absolute", left: "-6%", bottom: 0, width: "46%", height: "98%", zIndex: 2 }}>
                 <Image src="/images/hero-advisor.webp" alt="Illustration of an Income N Filing tax advisor" fill priority fetchPriority="high" sizes="400px" style={{ objectFit: "contain", objectPosition: "bottom center" }} />
               </div>
@@ -77,7 +73,7 @@ export function Hero() {
               </div>
               <div style={{ position: "absolute", top: "2%", right: "6%", zIndex: 5, display: "inline-flex", alignItems: "center", gap: 6, background: "var(--white)", borderRadius: "var(--radius-pill)", padding: "6px 14px", boxShadow: "var(--shadow-md)" }}>
                 <span style={{ width: 7, height: 7, borderRadius: "50%", background: "var(--status-positive)", animation: "pulse-dot 2s infinite" }} />
-                <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--navy-800)" }}>{SERVICE_COUNT} services</span>
+                <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-800)" }}>{SERVICE_COUNT} services</span>
               </div>
             </div>
           </>

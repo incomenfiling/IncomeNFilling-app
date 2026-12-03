@@ -35,11 +35,11 @@ export function CategoryExplorer({ categories, onSelect }) {
                 cursor: "pointer", textAlign: "left", fontFamily: "var(--font-body)", flexShrink: bp.ltDesktop ? 0 : 1, whiteSpace: bp.ltDesktop ? "nowrap" : "normal",
               }}
             >
-              <span style={{ width: 34, height: 34, flexShrink: 0, borderRadius: "var(--radius-md)", background: TINTS[i % 4], color: ACCENTS[i % 4], display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-mono)", fontSize: 12, fontWeight: "var(--weight-semibold)" }}>
+              <span style={{ width: 34, height: 34, flexShrink: 0, borderRadius: "var(--radius-md)", background: TINTS[i % 4], color: ACCENTS[i % 4], display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)" }}>
                 <ServiceIcon code={cat.icon} size={15} />
               </span>
               <span style={{ fontSize: "var(--text-sm)", fontWeight: isActive ? "var(--weight-semibold)" : "var(--weight-medium)", color: isActive ? "var(--navy-900)" : "var(--ink-700)", flex: 1 }}>{cat.title}</span>
-              {!bp.ltDesktop && <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--ink-300)" }}>{cat.count}</span>}
+              {!bp.ltDesktop && <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)" }}>{cat.count}</span>}
             </button>
           );
         })}
@@ -48,7 +48,7 @@ export function CategoryExplorer({ categories, onSelect }) {
         <div style={{ position: "absolute", top: 0, right: 0, width: 160, height: 160, background: tint, opacity: 0.55, borderRadius: "0 0 0 100%" }} />
         <div key={active} style={{ position: "relative", display: "flex", flexDirection: "column", gap: 16, animation: "fade-in-up .35s var(--ease-standard)" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-            <div style={{ width: 54, height: 54, borderRadius: "var(--radius-lg)", background: tint, color: accent, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-mono)", fontSize: 13, fontWeight: "var(--weight-semibold)" }}>
+            <div style={{ width: 54, height: 54, borderRadius: "var(--radius-lg)", background: tint, color: accent, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-body)", fontSize: 14, fontWeight: "var(--weight-semibold)" }}>
               <ServiceIcon code={c.icon} size={22} />
             </div>
             <div>
@@ -59,19 +59,19 @@ export function CategoryExplorer({ categories, onSelect }) {
           {categoryFrom(c.icon) && <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: "var(--text-lg)", color: "var(--navy-900)" }}>{categoryFrom(c.icon)}</div>}
           <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 8, background: "var(--paper-alt)", borderRadius: "var(--radius-md)", padding: "8px 14px" }}>
-              <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: "var(--tracking-wide)", textTransform: "uppercase", color: "var(--ink-300)" }}>Turnaround</span>
-              <span style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: 13, color: "var(--navy-900)" }}>{c.turnaround}</span>
+              <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: "var(--tracking-wide)", textTransform: "uppercase", color: "var(--ink-300)" }}>Turnaround</span>
+              <span style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: 14, color: "var(--navy-900)" }}>{c.turnaround}</span>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: 8, background: "var(--paper-alt)", borderRadius: "var(--radius-md)", padding: "8px 14px" }}>
-              <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: "var(--tracking-wide)", textTransform: "uppercase", color: "var(--ink-300)" }}>You&apos;ll need</span>
-              <span style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: 13, color: "var(--navy-900)" }}>{c.docs}</span>
+              <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: "var(--tracking-wide)", textTransform: "uppercase", color: "var(--ink-300)" }}>You&apos;ll need</span>
+              <span style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: 14, color: "var(--navy-900)" }}>{c.docs}</span>
             </div>
           </div>
           <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "1fr 1fr", gap: 8 }}>
             {c.services.map((sv, si) => (
               <div key={sv} style={{ display: "flex", alignItems: "center", gap: 10, padding: "10px 12px", borderRadius: "var(--radius-md)", background: "var(--white)", border: "1px solid var(--ink-100)", animation: `fade-in-up .35s var(--ease-standard) ${si * 0.06}s both` }}>
-                <span style={{ width: 20, height: 20, flexShrink: 0, borderRadius: "50%", background: tint, color: accent, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 12, fontWeight: 700 }}>✓</span>
-                <span style={{ fontFamily: "var(--font-body)", fontSize: 12.5, color: "var(--ink-700)" }}>{sv}</span>
+                <span style={{ width: 20, height: 20, flexShrink: 0, borderRadius: "50%", background: tint, color: accent, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 13, fontWeight: 700 }}>✓</span>
+                <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-700)" }}>{sv}</span>
               </div>
             ))}
           </div>

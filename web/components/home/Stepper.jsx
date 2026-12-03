@@ -7,10 +7,10 @@ function StepVisual({ step }) {
   if (step === 0) {
     return (
       <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-        <div style={{ alignSelf: "flex-start", maxWidth: "80%", background: "rgba(255,255,255,.08)", border: "1px solid rgba(255,255,255,.1)", borderRadius: "14px 14px 14px 4px", padding: "10px 14px", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--white)", animation: "fade-in-up .4s var(--ease-standard) both" }}>
+        <div style={{ alignSelf: "flex-start", maxWidth: "80%", background: "rgba(255,255,255,.08)", border: "1px solid rgba(255,255,255,.1)", borderRadius: "14px 14px 14px 4px", padding: "10px 14px", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--white)", animation: "fade-in-up .4s var(--ease-standard) both" }}>
           Hi, I need GST registration for my new firm 👋
         </div>
-        <div style={{ alignSelf: "flex-end", maxWidth: "80%", background: "var(--whatsapp-green)", borderRadius: "14px 14px 4px 14px", padding: "10px 14px", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--white)", animation: "fade-in-up .4s var(--ease-standard) .5s both" }}>
+        <div style={{ alignSelf: "flex-end", maxWidth: "80%", background: "var(--whatsapp-green)", borderRadius: "14px 14px 4px 14px", padding: "10px 14px", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--white)", animation: "fade-in-up .4s var(--ease-standard) .5s both" }}>
           Sure! Share your PAN &amp; address proof — we&rsquo;ll take it from here.
         </div>
         <div style={{ alignSelf: "flex-start", display: "flex", gap: 4, padding: "10px 14px", background: "rgba(255,255,255,.08)", borderRadius: "14px 14px 14px 4px", animation: "fade-in-up .4s var(--ease-standard) 1s both" }}>
@@ -27,9 +27,9 @@ function StepVisual({ step }) {
       <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
         {rows.map((r, i) => (
           <div key={r[0]} style={{ animation: `fade-in-up .4s var(--ease-standard) ${i * 0.12}s both` }}>
-            <div style={{ display: "flex", justifyContent: "space-between", fontFamily: "var(--font-body)", fontSize: 12, color: "var(--white)", marginBottom: 6 }}>
+            <div style={{ display: "flex", justifyContent: "space-between", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--white)", marginBottom: 6 }}>
               <span>{r[0]}</span>
-              <span style={{ fontFamily: "var(--font-mono)", color: r[1] === 100 ? "var(--status-positive)" : "var(--gold-400)" }}>{r[1] === 100 ? "✓ Done" : r[1] + "%"}</span>
+              <span style={{ fontFamily: "var(--font-body)", color: r[1] === 100 ? "var(--status-positive)" : "var(--gold-400)" }}>{r[1] === 100 ? "✓ Done" : r[1] + "%"}</span>
             </div>
             <div style={{ height: 6, borderRadius: 999, background: "rgba(255,255,255,.1)", overflow: "hidden" }}>
               <div style={{ height: "100%", borderRadius: 999, background: r[1] === 100 ? "var(--status-positive)" : "var(--gold-500)", width: r[1] + "%", animation: `grow-w 1s var(--ease-standard) ${i * 0.12}s both` }} />
@@ -46,9 +46,9 @@ function StepVisual({ step }) {
         <span style={{ position: "absolute", inset: 0, borderRadius: "50%", border: "2px solid var(--status-positive)", animation: "pulse-ring 2s infinite" }} />
       </div>
       <div style={{ background: "var(--white)", borderRadius: "var(--radius-md)", padding: "14px 20px", textAlign: "center", boxShadow: "var(--shadow-md)", animation: "fade-in-up .4s var(--ease-standard) .3s both" }}>
-        <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--ink-300)" }}>Certificate Issued</div>
+        <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--ink-300)" }}>Certificate Issued</div>
         <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 18, color: "var(--navy-900)", margin: "4px 0" }}>GSTIN 19ABCDE1234F1Z5</div>
-        <div style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--status-positive)" }}>● Active · Reminders on</div>
+        <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--status-positive)" }}>● Active · Reminders on</div>
       </div>
     </div>
   );
@@ -86,7 +86,7 @@ export function Stepper() {
             </span>
             <span>
               <span style={{ display: "block", fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-base)", color: active === i ? "var(--navy-900)" : "var(--ink-700)" }}>{st.t}</span>
-              <span style={{ display: "block", fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: active === i ? "var(--gold-600)" : "var(--ink-300)", marginTop: 4 }}>{icons[i]}</span>
+              <span style={{ display: "block", fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: active === i ? "var(--gold-600)" : "var(--ink-300)", marginTop: 4 }}>{icons[i]}</span>
             </span>
           </button>
         ))}
@@ -100,7 +100,7 @@ export function Stepper() {
             </span>
             <div>
               <h3 style={{ margin: 0, fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", letterSpacing: "var(--tracking-tight)" }}>{s.t}</h3>
-              <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginTop: 2, maxWidth: 420 }}>{s.d}</div>
+              <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 2, maxWidth: 420 }}>{s.d}</div>
             </div>
           </div>
           <div className="hide-m" style={{ background: "var(--navy-950)", borderRadius: "var(--radius-lg)", padding: "20px 22px", minHeight: 180, display: "flex", flexDirection: "column", justifyContent: "center" }}>

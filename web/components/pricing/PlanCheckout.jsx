@@ -9,9 +9,9 @@ import { PAY_URL, WHATSAPP_URL } from "@/data/content";
 // Step 2: Razorpay. /api/pay makes a payment link for the exact plan amount; if Razorpay keys are not set yet,
 // it falls back to the Razorpay payment page (PAY_URL) where the customer types the amount shown here.
 const input = { width: "100%", boxSizing: "border-box", fontFamily: "var(--font-body)", fontSize: 15, padding: "12px 14px", borderRadius: "var(--radius-md)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-900)", minHeight: 44 };
-const lab = { fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, color: "var(--navy-800)", marginBottom: 5, display: "block" };
+const lab = { fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", marginBottom: 5, display: "block" };
 const btn = { background: "var(--gold-500)", color: "var(--navy-900)", border: "none", borderRadius: 999, padding: "13px 22px", fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 15, cursor: "pointer", minHeight: 46, textDecoration: "none", textAlign: "center", display: "block" };
-const T = { fontFamily: "var(--font-body)", fontSize: 13.5, lineHeight: 1.6, color: "var(--ink-500)", margin: 0 };
+const T = { fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.6, color: "var(--ink-500)", margin: 0 };
 const inr = (n) => "₹" + n.toLocaleString("en-IN");
 
 export function PlanCheckout({ group, service, plan, total, quoted }) {
@@ -76,12 +76,12 @@ export function PlanCheckout({ group, service, plan, total, quoted }) {
       <div><label htmlFor="pc-phone" style={lab}>Mobile *</label><input id="pc-phone" name="phone" type="tel" inputMode="tel" required maxLength={20} autoComplete="tel" style={input} /></div>
       <div><label htmlFor="pc-email" style={lab}>Email *</label><input id="pc-email" name="email" type="email" required maxLength={120} autoComplete="email" style={input} /></div>
       <div><label htmlFor="pc-gstin" style={lab}>GSTIN or PAN (optional)</label><input id="pc-gstin" name="gstin" maxLength={20} style={input} /></div>
-      {err && <div role="alert" style={{ color: "#B3261E", fontFamily: "var(--font-body)", fontSize: 13.5 }}>{err}</div>}
+      {err && <div role="alert" style={{ color: "#B3261E", fontFamily: "var(--font-body)", fontSize: 14 }}>{err}</div>}
       {payable ? (
         <>
           <button type="submit" name="mode" value="pay" disabled={state === "sending"} style={btn}>{state === "sending" ? "Please wait..." : `Pay ${inr(total)} online`}</button>
           <button type="submit" name="mode" value="talk" disabled={state === "sending"} style={{ ...btn, background: "var(--white)", border: "1px solid var(--navy-800)" }}>Talk to us first</button>
-          <p style={{ ...T, fontSize: 12.5 }}>Secure payment by Razorpay (UPI, cards, net banking). Total includes 18% GST. Government fees, if any, are separate.</p>
+          <p style={{ ...T, fontSize: 13 }}>Secure payment by Razorpay (UPI, cards, net banking). Total includes 18% GST. Government fees, if any, are separate.</p>
         </>
       ) : (
         <button type="submit" name="mode" value="talk" disabled={state === "sending"} style={btn}>{state === "sending" ? "Sending..." : "Request my quote"}</button>

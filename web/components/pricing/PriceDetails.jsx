@@ -8,12 +8,12 @@ const box = { border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg
 function Cell({ v }) {
   if (v === "✓") return <span aria-label="Included" style={{ color: "#0B6E5A", fontWeight: 700, fontSize: 16 }}>✓</span>;
   if (v === "✗") return <span aria-label="Not included" style={{ color: "#8A94A3", fontSize: 16 }}>✗</span>;
-  if (/^(Included\*|FREE|50% OFF)/.test(v)) return <span style={{ background: "var(--gold-050)", border: "1px solid var(--gold-500)", color: "var(--navy-900)", fontSize: 12, fontWeight: 700, padding: "1px 8px", borderRadius: 6 }}>{v}</span>;
-  return <span style={{ fontSize: 13, color: "var(--ink-700)" }}>{v}</span>;
+  if (/^(Included\*|FREE|50% OFF)/.test(v)) return <span style={{ background: "var(--gold-050)", border: "1px solid var(--gold-500)", color: "var(--navy-900)", fontSize: 13, fontWeight: 700, padding: "1px 8px", borderRadius: 6 }}>{v}</span>;
+  return <span style={{ fontSize: 14, color: "var(--ink-700)" }}>{v}</span>;
 }
 
 function Matrix({ m }) {
-  const th = { padding: "10px 12px", textAlign: "center", fontSize: 13, fontWeight: 700, color: "var(--white)", background: "var(--navy-900)", verticalAlign: "bottom" };
+  const th = { padding: "10px 12px", textAlign: "center", fontSize: 14, fontWeight: 700, color: "var(--white)", background: "var(--navy-900)", verticalAlign: "bottom" };
   return (
     <div style={{ marginBottom: 18 }}>
       {m.title && <h5 style={{ ...H, fontSize: 15 }}>{m.title}</h5>}
@@ -25,7 +25,7 @@ function Matrix({ m }) {
               {m.plans.map((p, i) => (
                 <th key={p} style={{ ...th, borderBottom: i === m.recommended ? "3px solid var(--gold-500)" : "3px solid transparent" }}>
                   {p}
-                  {i === m.recommended && <div style={{ fontSize: 11, color: "var(--gold-500)", fontWeight: 600 }}>Recommended</div>}
+                  {i === m.recommended && <div style={{ display: "inline-block", fontSize: 13, background: "var(--gold-500)", color: "var(--navy-950)", fontWeight: 700, padding: "1px 8px", borderRadius: 4 }}>Recommended</div>}
                 </th>
               ))}
             </tr>
@@ -33,11 +33,11 @@ function Matrix({ m }) {
           <tbody>
             {m.groups.map((g, gi) => [
               g.h ? (
-                <tr key={`h${gi}`}><td colSpan={m.plans.length + 1} style={{ background: "var(--paper)", padding: "8px 12px", fontSize: 11, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-800)" }}>{g.h}</td></tr>
+                <tr key={`h${gi}`}><td colSpan={m.plans.length + 1} style={{ background: "var(--paper)", padding: "8px 12px", fontSize: 13, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-800)" }}>{g.h}</td></tr>
               ) : null,
               ...g.rows.map((r, ri) => (
                 <tr key={`${gi}-${ri}`} style={{ borderTop: "1px solid var(--ink-100)" }}>
-                  <td style={{ padding: "9px 12px", fontSize: 13, color: "var(--ink-700)" }}>{r[0]}</td>
+                  <td style={{ padding: "9px 12px", fontSize: 14, color: "var(--ink-700)" }}>{r[0]}</td>
                   {r.slice(1).map((v, vi) => <td key={vi} style={{ padding: "9px 8px", textAlign: "center" }}><Cell v={v} /></td>)}
                 </tr>
               )),
@@ -73,14 +73,14 @@ export function PriceDetails({ name, open = false }) {
       <div style={{ padding: "4px 16px 18px", display: "grid", gap: 18 }}>
         {d.solve && <ProblemsSolve items={d.solve} />}
         {d.matrices && <div>{d.matrices.map((m, i) => <Matrix key={i} m={m} />)}</div>}
-        {d.notes && d.notes.map((n) => <p key={n} style={{ ...T, fontSize: 13 }}>{n}</p>)}
+        {d.notes && d.notes.map((n) => <p key={n} style={{ ...T, fontSize: 14 }}>{n}</p>)}
         {d.includeGroups && (
           <div style={box}>
             <h4 style={H}>What is included</h4>
             {d.includeNote && <p style={{ ...T, marginBottom: 10 }}>{d.includeNote}</p>}
             {d.includeGroups.map((g) => (
               <div key={g.h} style={{ marginBottom: 10 }}>
-                <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-800)", margin: "6px 0" }}>{g.h}</div>
+                <div style={{ fontSize: 13, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-800)", margin: "6px 0" }}>{g.h}</div>
                 <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gap: 6 }}>
                   {g.items.map((t) => <li key={t} style={{ ...T, display: "flex", gap: 8 }}><span aria-hidden="true" style={{ color: "#0B6E5A", fontWeight: 700 }}>✓</span><span>{t}</span></li>)}
                 </ul>
@@ -101,7 +101,7 @@ export function PriceDetails({ name, open = false }) {
             <h4 style={H}>{e.h}</h4>
             {e.table && (
               <div style={{ overflowX: "auto", marginBottom: 10 }}>
-                <table style={{ width: "100%", minWidth: 360, borderCollapse: "collapse", fontFamily: "var(--font-body)", fontSize: 13 }}>
+                <table style={{ width: "100%", minWidth: 360, borderCollapse: "collapse", fontFamily: "var(--font-body)", fontSize: 14 }}>
                   <thead><tr>{e.table.head.map((h) => <th key={h} style={{ textAlign: "left", padding: "8px 10px", background: "var(--paper)", color: "var(--navy-900)" }}>{h}</th>)}</tr></thead>
                   <tbody>{e.table.rows.map((r, i) => <tr key={i} style={{ borderTop: "1px solid var(--ink-100)" }}>{r.map((c, j) => <td key={j} style={{ padding: "8px 10px", color: "var(--ink-700)", fontWeight: j ? 600 : 400 }}>{c}</td>)}</tr>)}</tbody>
                 </table>

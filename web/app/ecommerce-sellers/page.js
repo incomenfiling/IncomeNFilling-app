@@ -81,7 +81,7 @@ export default function Page() {
           ]}
         />
       </div>
-      <p style={{ ...T, fontSize: 13, marginTop: 14 }}>Prefer chat? <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp us</a>. Mon–Sat, 10:00–19:00 IST.</p>
+      <p style={{ ...T, fontSize: 14, marginTop: 14 }}>Prefer chat? <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp us</a>. Mon–Sat, 10:00–19:00 IST.</p>
     </InfoPage>
   );
 }
