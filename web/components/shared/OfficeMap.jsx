@@ -74,7 +74,7 @@ export function OfficeMap({ contactChannels } = {}) {
 
   const offices = geo ? geo.offices : [];
   const cur = offices[sel];
-  const mapsHref = cur ? MAPS_URL : "#";
+  const mapsHref = cur ? (cur.maps || MAPS_URL) : "#";
 
   return (
     <div style={{ display: "grid", gridTemplateColumns: bp.ltDesktop ? "1fr" : "1.2fr 1fr", gap: 16, alignItems: "stretch", height: bp.ltDesktop ? "auto" : 470 }}>
@@ -161,7 +161,7 @@ export function OfficeMap({ contactChannels } = {}) {
             </span>
           </div>
           <div style={{ position: "relative", fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--white)", lineHeight: 1.1 }}>Visit or reach us</div>
-          <div style={{ position: "relative", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", marginTop: 3 }}>Kolkata head office · clients across India</div>
+          <div style={{ position: "relative", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", marginTop: 3 }}>Our offices · clients across India</div>
         </div>
         <div style={{ flex: 1, padding: "16px 18px", display: "flex", flexDirection: "column", gap: 10, overflowY: "auto" }}>
           {offices.map((o, i) => (
@@ -182,7 +182,7 @@ export function OfficeMap({ contactChannels } = {}) {
                 </span>
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-base)", color: "var(--navy-900)" }}>{o.city}</div>
-                  <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)" }}>{o.region}</div>
+                  <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)" }}>{o.region}{o.head ? " · Head office" : ""}</div>
                 </div>
                 <span style={{ fontFamily: "var(--font-body)", fontSize: 16, color: sel === i ? "var(--gold-600)" : "var(--ink-300)", transform: sel === i ? "rotate(90deg)" : "none", transition: "transform .25s" }}>›</span>
               </div>

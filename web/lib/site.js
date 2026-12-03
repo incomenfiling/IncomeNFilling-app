@@ -45,7 +45,11 @@ export function siteGraph() {
         },
         areaServed: [
           { "@type": "City", name: "Kolkata" },
+          { "@type": "City", name: "Ahmedabad" },
+          { "@type": "City", name: "Bhagalpur" },
           { "@type": "AdministrativeArea", name: "West Bengal" },
+          { "@type": "AdministrativeArea", name: "Gujarat" },
+          { "@type": "AdministrativeArea", name: "Bihar" },
           { "@type": "Country", name: "India" },
         ],
         openingHoursSpecification: [

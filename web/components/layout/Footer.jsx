@@ -7,7 +7,7 @@ import { SOCIALS } from "@/components/shared/icons";
 import { HUB_CATEGORIES } from "@/data/categories";
 import { MODULE_SLUGS } from "@/data/serviceSlugs";
 import { POPULAR_SERVICES } from "@/data/menu";
-import { PHONE_DISPLAY, EMAIL, ADDRESS_LINE, SOCIAL_LINKS } from "@/data/content";
+import { PHONE_DISPLAY, EMAIL, OFFICES, SOCIAL_LINKS } from "@/data/content";
 
 const QUICK_LINKS = [
   ["Home", "/"],
@@ -86,7 +86,11 @@ export function Footer() {
             <Link prefetch={false} href="/blog" style={{ display: "inline-block", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, color: "var(--navy-950)", background: "var(--gold-500)", borderRadius: "var(--radius-md)", padding: "11px 18px", textDecoration: "none" }}>Read our latest guides →</Link>
             <div style={{ marginTop: 18, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)" }}>☎ {PHONE_DISPLAY}</div>
             <div style={{ marginTop: 6, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)" }}>✉ {EMAIL}</div>
-            <address style={{ marginTop: 6, fontStyle: "normal", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", lineHeight: 1.5, maxWidth: 260 }}>⌖ {ADDRESS_LINE}</address>
+            {OFFICES.map((o) => (
+              <address key={o.city} style={{ marginTop: 8, fontStyle: "normal", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", lineHeight: 1.5, maxWidth: 260 }}>
+                ⌖ <strong style={{ color: "var(--white)", fontWeight: 600 }}>{o.city}{o.head ? " (head office)" : ""}</strong><br />{o.addr}, {o.city}, {o.region}
+              </address>
+            ))}
             <p style={{ margin: "6px 0 0", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", maxWidth: 260 }}>Mon–Sat, 10:00–19:00 IST</p>
           </div>
         </div>
