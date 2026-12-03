@@ -1,8 +1,11 @@
 "use client";
-import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useBP } from "@/lib/useBP";
 import { HeroCTAButton } from "@/components/ui/HeroCTAButton";
+import Link from "next/link";
+import { serviceLink } from "@/data/serviceLinks";
+
+const ITR_PLANS = ["ITR-1 (Salaried)", "ITR-2 (Capital Gains)", "ITR-3 (Business)", "ITR-4 (Presumptive)"].map(serviceLink).filter((s) => s.price);
 
 export function ITRPromo() {
   const router = useRouter();
@@ -40,8 +43,17 @@ export function ITRPromo() {
             </div>
           </div>
         </div>
-        <div style={{ position: "relative", minHeight: bp.mobile ? 260 : 340, order: bp.ltDesktop ? -1 : 0, display: "block", background: "#f2e3ce" }}>
-          <Image src="/images/itr-refund.webp" alt="Income tax return and refund" fill sizes="(max-width: 900px) 50vw, 600px" style={{ objectFit: "cover", objectPosition: bp.mobile ? "center 32%" : "center" }} />
+        <div style={{ position: "relative", zIndex: 2, padding: bp.mobile ? "0 24px 40px" : "44px 56px 44px 20px", display: "flex", alignItems: "center" }}>
+          <div style={{ width: "100%", background: "var(--white)", borderRadius: "var(--radius-lg)", boxShadow: "var(--shadow-md)", padding: "22px 24px" }}>
+            <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--gold-600)", fontWeight: 600, marginBottom: 6 }}>ITR filing fees</div>
+            {ITR_PLANS.map((s) => (
+              <Link key={s.name} href={s.price.href} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, minHeight: 46, borderTop: "1px solid var(--ink-100)", textDecoration: "none", fontFamily: "var(--font-body)" }}>
+                <span style={{ fontSize: 15, fontWeight: 600, color: "var(--navy-900)" }}>{s.name}</span>
+                <span style={{ fontSize: 14, fontWeight: 600, color: "var(--navy-800)", whiteSpace: "nowrap" }}>{s.price.from} →</span>
+              </Link>
+            ))}
+            <p style={{ margin: "10px 0 0", fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-500)" }}>Fee fixed in writing before we start. One person prepares your return and another checks it.</p>
+          </div>
         </div>
       </div>
     </section>
