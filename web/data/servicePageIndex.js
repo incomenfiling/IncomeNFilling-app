@@ -2,7 +2,7 @@
 // servicePages.js (90 KB). app/services/[slug]/page.js checks at build time that it matches servicePages.js.
 export const SERVICE_PAGE_SLUGS = {
   "GST Registration": "gst-registration",
-  "GSTR-3B Filing": "gst-return-filing",
+  "GST Return Filing (GSTR-1 and 3B)": "gst-return-filing",
   "GST Notice Reply": "gst-notice-reply",
   "Private Limited Company": "private-limited-company-registration",
   "LLP Registration": "llp-registration",

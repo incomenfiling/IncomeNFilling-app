@@ -16,7 +16,7 @@ export const SERVICE_MENU = [
     ["Private Limited Company", "/services/private-limited-company-registration"],
     ["LLP Registration", "/services/llp-registration"],
     ["Annual ROC Filing", "/services/annual-roc-filing"],
-    ["Digital Signature (DSC)", "/pricing/dsc"],
+    ["Digital Signature Certificate (DSC)", "/pricing/dsc"],
   ] },
   { title: "Accounts and licences", all: ["All licences", "/services/licenses-registrations"], items: [
     ["Monthly Bookkeeping", "/services/monthly-bookkeeping"],

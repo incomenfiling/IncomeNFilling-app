@@ -5,29 +5,17 @@ import { PRICE_LIST } from "@/data/pricing";
 
 const GROUP_PATH = { GST: "gst", "Income Tax": "income-tax", DSC: "dsc", Incorporation: "incorporation", ROC: "roc", Accounting: "accounting", "Professional Tax": "professional-tax", "Udyam (MSME)": "udyam" };
 
-// Directory name -> name of its row in PRICE_LIST. Add a line here when a new price is published.
+// Rule: a directory row that opens the pricing page uses the SAME name as its PRICE_LIST row, so what the visitor
+// clicks is what the visitor sees. Only rows with their own service page (or the ITR rows) may differ; list those here.
 const PRICE_FOR = {
-  "GST Registration": "GST Registration",
-  "GSTR-1 Filing": "GST Monthly Filing",
-  "GSTR-3B Filing": "GST Monthly Filing",
-  "GST Reconciliation": "GST Reconciliation only",
-  "GST Refund": "GST Refund",
-  "LUT Filing": "GST LUT Filing",
-  "E-Way Bill": "E-invoice and E-way Bill Desk",
-  "E-Invoicing Setup": "E-invoice and E-way Bill Desk",
-  "GST Amendment": "GST Amendment and Profile Update",
-  "GST Cancellation": "GST Cancellation",
-  "Composition Scheme": "GST Composition Scheme",
+  "GST Return Filing (GSTR-1 and 3B)": "GST Monthly Filing",
   "ITR-1 (Salaried)": "ITR-1 Salaried",
   "ITR-2 (Capital Gains)": "ITR-2 Capital Gains and Investors",
   "ITR-3 (Business)": "ITR-3 Business and Traders",
   "ITR-4 (Presumptive)": "ITR-4 Presumptive Income",
+  "ITR-5 (Firms and LLPs)": "ITR-5 Firms and LLPs",
   "Private Limited Company": "Private Limited Company Registration",
-  "LLP Registration": "LLP Registration",
-  "Partnership Firm": "Partnership Firm Services",
-  "Digital Signature (DSC)": "Digital Signature Certificate (DSC)",
   "Annual Return (MGT-7)": "Private Limited ROC Annual Compliance",
-  "Financial Statements (AOC-4)": "Private Limited ROC Annual Compliance",
   "Monthly Bookkeeping": "Accounting and Cash-Flow Desk",
   "MSME / Udyam": "Udyam (MSME) Registration",
   "Professional Tax": "Professional Tax Registration (PTRC / PTEC)",
@@ -60,7 +48,7 @@ function priceInfo(priceName) {
 export function serviceLink(name) {
   const pageSlug = SERVICE_PAGE_SLUGS[name];
   const href = pageSlug ? `/services/${pageSlug}` : /^ITR-/.test(name) ? "/services/itr-filing" : undefined;
-  const price = priceInfo(PRICE_FOR[name]);
+  const price = priceInfo(PRICE_FOR[name] || name);
   return { name, href, price, quoteHref: `/contact?service=${encodeURIComponent(name)}`, to: href || (price && price.href) || `/contact?service=${encodeURIComponent(name)}` };
 }
 

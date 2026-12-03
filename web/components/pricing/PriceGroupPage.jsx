@@ -8,6 +8,7 @@ import { ldScript, webPage, priceCatalog } from "@/lib/schema";
 import { PriceDetails } from "@/components/pricing/PriceDetails";
 import { planLabel, planHref } from "@/lib/plans";
 import { ReviewStrip } from "@/components/shared/ReviewStrip";
+import { PriceFocus } from "@/components/pricing/PriceFocus";
 
 // One entry per price page. group = the PRICE_LIST group name. Add a new group here, in app/pricing/page.js, sitemap and llms.txt.
 export const PRICE_GROUPS = {
@@ -60,8 +61,9 @@ export function PriceGroupPage({ groupKey }) {
         </div>
       </nav>
       <main style={{ maxWidth: 1000, margin: "0 auto", padding: "24px 20px 96px" }}>
+        <PriceFocus ids={Object.fromEntries(items.map((s) => [slug(s.name), s.name]))} total={items.length} label={g.tab} />
         {items.length > 1 && (
-          <div style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: "14px 16px", marginBottom: 24 }}>
+          <div className="price-chips" style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: "14px 16px", marginBottom: 24 }}>
             <div style={{ ...T, fontSize: 12, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-800)", marginBottom: 8 }}>{items.length} services on this page</div>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
               {items.map((s) => (
@@ -71,7 +73,7 @@ export function PriceGroupPage({ groupKey }) {
           </div>
         )}
         {items.map((s) => (
-          <section key={s.name} id={slug(s.name)} style={{ marginBottom: 28, scrollMarginTop: 120, background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", overflow: "hidden" }}>
+          <section key={s.name} id={slug(s.name)} className="price-svc" style={{ marginBottom: 28, scrollMarginTop: 120, background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", overflow: "hidden" }}>
             <div style={{ background: "var(--navy-900)", padding: "16px 20px", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
               <div>
                 <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--white)", margin: 0 }}>{s.name}</h2>

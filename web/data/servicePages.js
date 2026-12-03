@@ -86,7 +86,7 @@ export const SERVICE_PAGES = [
     name: "GST Return Filing (GSTR-1 & GSTR-3B)",
     h1: "GST Return Filing in Kolkata",
     module: "GST Compliance",
-    listed: "GSTR-3B Filing",
+    listed: "GST Return Filing (GSTR-1 and 3B)",
     metaTitle: "GST Return Filing in Kolkata | Income N Filing",
     metaDescription:
       "GST return filing in Kolkata: GSTR-1, GSTR-3B, QRMP, composition and annual returns. We reconcile your data, one person prepares and another checks, and we file before the due date.",
