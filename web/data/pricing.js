@@ -53,7 +53,7 @@ export const PRICING = {
     ],
     footnotes: [
       "* Udyam / MSME registration: no professional fee when you take Complete. Udyam has no government fee.",
-      "** Month-1 return: 50% off the monthly fee of whichever GST Monthly Filing plan you choose. Plan A ₹1,200 becomes ₹600, Plan B ₹5,000 becomes ₹2,500, and Plan C ₹9,999 becomes ₹4,999.50 (each + 18% GST).",
+      "** Month-1 return: 50% off the monthly fee of whichever GST Return Filing (GSTR-1 and 3B) plan you choose. Plan A ₹1,200 becomes ₹600, Plan B ₹5,000 becomes ₹2,500, and Plan C ₹9,999 becomes ₹4,999.50 (each + 18% GST).",
     ],
     why: "Complete costs ₹1,500 more for individuals and ₹2,000 more for firms and companies. It adds Rule 10A bank updation, re-filing backup, free Udyam registration and 50% off your Month-1 return (corporate also adds the Authorised Signatory Format). If you add bank updation to Essential at ₹499, Complete costs only ₹1,001 more for individuals or ₹1,501 more for corporates. Amounts before GST.",
     addon: { name: "Rule 10A bank updation", desc: "Bank details submitted after registration is granted, which prevents GSTIN cancellation.", fee: "₹499 + 18% GST", total: "₹589" },
@@ -79,7 +79,7 @@ export const PRICE_LIST = [
   { name: "GST Registration", href: "/services/gst-registration", per: "one application", rows: [
     ["Essential (individual / proprietor)", "₹999", "₹1,179"], ["Launchpad Complete (individual / proprietor) (recommended)", "₹2,499", "₹2,949"],
     ["Corporate Essential (partnership, LLP, Pvt Ltd)", "₹1,499", "₹1,769"], ["Corporate Launchpad Complete (recommended)", "₹3,499", "₹4,129"] ] },
-  { name: "GST Monthly Filing", per: "per month, up to 300 documents", rows: [
+  { name: "GST Return Filing (GSTR-1 and 3B)", per: "per month, up to 300 documents", rows: [
     ["A · Ready Excel", "₹1,200", "₹1,416"], ["B · Reconciliation (recommended)", "₹5,000", "₹5,900"], ["C · Tally and Control", "₹9,999", "₹11,799"] ] },
   { name: "GST NIL Return Filing", per: "pay in advance for the lowest rate", rows: [
     ["Monthly NIL return, annual", "₹3,600 / year", "₹4,248 (₹300 / month)"], ["Monthly NIL return, quarterly", "₹1,200 / quarter", "₹1,416"],

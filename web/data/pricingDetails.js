@@ -72,7 +72,7 @@ export const PRICE_DETAILS = {
     terms: reg.terms.filter((t) => !/working hours|rates on the day|Fees are professional/.test(t)),
   },
 
-  "GST Monthly Filing": {
+  "GST Return Filing (GSTR-1 and 3B)": {
     solve: solve(
       ["Data ready, no time?", "We file your returns."],
       ["Mismatch worry?", "We reconcile it, in Plans B and C."],
@@ -136,7 +136,7 @@ export const PRICE_DETAILS = {
       ...COMMON_TERMS.slice(0, 1),
       "GST at 18% is added to every fee, and the totals include it.",
       "Advance plans are paid upfront before filing starts.",
-      "This covers NIL returns only. If a period has any sale, purchase or RCM, tell us before filing. Such returns are filed at our standard filing rates, which start at ₹1,200 + 18% GST per month (see GST Monthly Filing above).",
+      "This covers NIL returns only. If a period has any sale, purchase or RCM, tell us before filing. Such returns are filed at our standard filing rates, which start at ₹1,200 + 18% GST per month (see GST Return Filing (GSTR-1 and 3B) above).",
     ],
   },
 
@@ -147,7 +147,7 @@ export const PRICE_DETAILS = {
       ["Wrong or missing ITC?", "We check blocked credit, time limit and reversals."],
       ["Missing e-invoice or e-way bill?", "We flag the invoices where they were not made."],
     ),
-    includeNote: "The same checks as Plan B in GST Monthly Filing, without the filing.",
+    includeNote: "The same checks as Plan B in GST Return Filing (GSTR-1 and 3B), without the filing.",
     includeGroups: [
       { h: "Sales and outward checks", items: [
         "Sales register vs GSTR-1 reconciliation", "E-invoice vs GSTR-1 matching", "Eligible invoice: e-invoice made or not",
@@ -161,7 +161,7 @@ export const PRICE_DETAILS = {
       { h: "Reporting", items: ["Mismatch report for the month, for you or your filer to act on"] },
     ],
     exclude: [
-      "Filing of GSTR-1 and GSTR-3B (filing is in Plans A, B and C of GST Monthly Filing).",
+      "Filing of GSTR-1 and GSTR-3B (filing is in Plans A, B and C of GST Return Filing (GSTR-1 and 3B)).",
       "Reversal entry prepared in Tally.",
       "Supporting invoice soft copy (PDF) check.",
       "Tally voucher-level GST review.",

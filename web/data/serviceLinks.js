@@ -8,7 +8,6 @@ const GROUP_PATH = { GST: "gst", "Income Tax": "income-tax", DSC: "dsc", Incorpo
 // Rule: a directory row that opens the pricing page uses the SAME name as its PRICE_LIST row, so what the visitor
 // clicks is what the visitor sees. Only rows with their own service page (or the ITR rows) may differ; list those here.
 const PRICE_FOR = {
-  "GST Return Filing (GSTR-1 and 3B)": "GST Monthly Filing",
   "ITR-1 (Salaried)": "ITR-1 Salaried",
   "ITR-2 (Capital Gains)": "ITR-2 Capital Gains and Investors",
   "ITR-3 (Business)": "ITR-3 Business and Traders",
@@ -22,7 +21,7 @@ const PRICE_FOR = {
 };
 // Service page slug -> PRICE_LIST name, for pages whose directory name differs.
 const PRICE_FOR_SLUG = {
-  "gst-return-filing": "GST Monthly Filing",
+  "gst-return-filing": "GST Return Filing (GSTR-1 and 3B)",
   "annual-roc-filing": "Private Limited ROC Annual Compliance",
 };
 
