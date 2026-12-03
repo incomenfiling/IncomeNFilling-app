@@ -56,7 +56,7 @@ def wrap(draw, text, fnt, width):
     return lines
 
 
-def render(headline, sub, tag, out, variant="auto"):
+def render(headline, sub, tag, out, variant="auto", city="Kolkata"):
     for label, txt in (("headline", headline), ("sub", sub), ("tag", tag)):
         if txt and re.search(BANNED, txt, re.I):
             sys.exit(f"FAIL: banned word in {label}: {txt}")
@@ -158,7 +158,7 @@ def render(headline, sub, tag, out, variant="auto"):
             d.text((left, y), ln, font=sf, fill=sub_c)
             y += 50
 
-    d.text((left, H - 100), "Income N Filing, Kasba, Kolkata", font=font("Inter-Regular.otf", 30), fill=brand_c)
+    d.text((left, H - 100), f"Income N Filing, {city}", font=font("Inter-Regular.otf", 30), fill=brand_c)
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     img.save(out, "PNG", optimize=True)
 
@@ -183,5 +183,6 @@ if __name__ == "__main__":
     a.add_argument("--out", required=True)
     a.add_argument("--variant", default="auto", choices=("auto",) + VARIANTS,
                    help="auto rotates the 4 designs post by post (date design only when the text has a date)")
+    a.add_argument("--city", default="Kolkata", help="city only, no locality: Kolkata, Ahmedabad, Bhagalpur")
     o = a.parse_args()
-    render(o.headline, o.sub, o.tag, o.out, o.variant)
+    render(o.headline, o.sub, o.tag, o.out, o.variant, o.city)
