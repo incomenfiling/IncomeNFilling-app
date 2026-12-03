@@ -22,8 +22,8 @@ export default function Page() {
       lead="Keep these ready before you start. Each list is one page, and you can download it as a PDF to print or share."
       updated="December 2026"
       faqs={[
-        { q: "Is this the complete list for my case?", a: "It is the usual list. The exact documents depend on your business type and your situation, so we confirm the list with you before we start." },
-        { q: "How do I send the documents?", a: "Send them on WhatsApp or by email, or upload them to the Google Drive folder we share with you." },
+        ["Is this the complete list for my case?", "It is the usual list. The exact documents depend on your business type and your situation, so we confirm the list with you before we start."],
+        ["How do I send the documents?", "Send them on WhatsApp or by email, or upload them to the Google Drive folder we share with you."],
       ]}
     >
       {CHECKLISTS.map((c) => (
