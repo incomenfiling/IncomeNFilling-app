@@ -125,6 +125,7 @@ export function ServicePageView({ data }) {
               </>
             )}
 
+            {data.checklist && <p style={{ ...P, marginTop: 24 }}><Link href="/tools/document-checklists" style={{ color: "var(--navy-800)", fontWeight: 600 }}>Download the one-page document checklist (PDF) →</Link></p>}
             {data.kind === "service" && <CallbackForm service={data.name} source="service_callback" title="Want a call back about this?" />}
             <ReviewStrip />
 

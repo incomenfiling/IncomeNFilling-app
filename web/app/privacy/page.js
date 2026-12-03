@@ -21,7 +21,7 @@ export default function Page() {
       <H>How long we keep it</H>
       <P>Enquiry details are kept only for as long as we need them to follow up and answer you. Client records and documents are kept for as long as the law requires for the service we did, and for the period we need them to answer notices or queries about that work. After that we delete them or make them anonymous.</P>
       <H>How we protect it</H>
-      <P>Documents are stored in Google Drive and on our own server. Access is limited to the people who work on your file, and one person prepares the work while another checks it. No system is perfectly secure, but we take reasonable steps to protect your data.</P>
+      <P>Documents are stored in Google Drive. Access is limited to the people who work on your file and the owner, and one person prepares the work while another checks it. No system is perfectly secure, but we take reasonable steps to protect your data.</P>
       <H>Your rights</H>
       <P>You can ask us to show you the data we hold about you, correct it, delete it, or stop contacting you, and you can withdraw your consent at any time. Withdrawing consent does not affect work already done. We answer within a reasonable time.</P>
       <H>Children</H>

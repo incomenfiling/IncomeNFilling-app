@@ -40,6 +40,7 @@ Full tables with what each plan includes: ${SITE}/pricing
 - [TDS rate chart FY 2026-27](${SITE}/tools/tds-rate-chart)
 - [Which DSC do I need](${SITE}/tools/dsc-class-guide)
 - [Tax and compliance due dates](${SITE}/tools/due-date-calendar)
+- [Document checklists for GST registration, ITR and company registration](${SITE}/tools/document-checklists)
 - [GST and tax filing for online sellers](${SITE}/ecommerce-sellers)
 
 ## Official sources we rely on

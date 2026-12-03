@@ -48,6 +48,22 @@ export default function AboutPage() {
           <li>You see progress as it happens.</li>
         </ol>
 
+        <h2 style={h2}>Who works on your file</h2>
+        <ul style={{ ...p, paddingLeft: 22 }}>
+          <li>We are a team of 170 people, with our head office in Kasba, Kolkata.</li>
+          <li>Your work goes to the people who handle your kind of case: by department (GST, income tax, company filings, accounts), by type of business and by location.</li>
+          <li>Every file has one person who prepares it and a different person who checks it.</li>
+          <li>We reply in working hours, Monday to Saturday, 10:00 to 19:00 IST. How fast depends on the question, so we do not promise a fixed reply time.</li>
+        </ul>
+
+        <h2 style={h2}>How we keep your documents safe</h2>
+        <ul style={{ ...p, paddingLeft: 22 }}>
+          <li>Your documents are kept in Google Drive, in a folder for your work.</li>
+          <li>Only the team working on your file and the owner can open it, along with the people from your side that you ask us to share it with.</li>
+          <li>You can send documents on WhatsApp, by email, or by uploading them to the Drive folder we share with you.</li>
+          <li>We keep them in that folder after the work is done, so next year&apos;s filing or a notice can be handled without asking you again. Retention and your right to ask for deletion are in our <Link href="/privacy" style={{ color: "var(--navy-700)" }}>Privacy Policy</Link>.</li>
+        </ul>
+
         <h2 style={h2}>Our promise, with its terms</h2>
         <div style={{ background: "var(--navy-050)", border: "1px solid var(--ink-100)", borderLeft: "4px solid var(--gold-500)", borderRadius: "var(--radius-md)", padding: "18px 22px" }}>
           <p style={{ ...p, margin: 0, color: "var(--navy-900)" }}>If our mistake costs you a penalty, we pay it. This applies when you gave us accurate documents before the due date. Full terms are in our <Link href="/#faq" style={{ color: "var(--navy-700)" }}>FAQ</Link>.</p>

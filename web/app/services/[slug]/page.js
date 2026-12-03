@@ -57,6 +57,7 @@ function build(slug) {
     parent: { name: parent.title, href: `/services/${parent.slug}` },
     pricing: PRICING[slug] || null,
     priceFrom: PRICING[slug] ? null : priceForSlug(slug),
+    checklist: ["gst-registration", "private-limited-company-registration", "llp-registration"].includes(slug),
     typicalTime: TIME_SLUGS.has(slug) && /day/i.test(parent.turnaround || "") ? parent.turnaround : null,
     guides: POSTS.filter((b) => b.service === slug).map((b) => ({ name: b.title, href: `/blog/${b.slug}` })),
     related: [{ name: `All ${parent.title} services`, href: `/services/${parent.slug}` }, ...related],

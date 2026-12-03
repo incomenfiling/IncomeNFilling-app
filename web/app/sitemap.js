@@ -36,6 +36,7 @@ export default async function sitemap() {
     { url: `${SITE}/tools/tds-rate-chart`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/tools/dsc-class-guide`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/tools/due-date-calendar`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE}/tools/document-checklists`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/ecommerce-sellers`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/partners`, lastModified: new Date("2026-11-20"), changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/careers`, lastModified: new Date("2026-11-20"), changeFrequency: "monthly", priority: 0.4 },

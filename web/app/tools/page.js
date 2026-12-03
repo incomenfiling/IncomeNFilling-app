@@ -13,6 +13,7 @@ const TOOLS = [
   ["/tools/tds-rate-chart", "TDS rate chart FY 2026-27", "Rates and limits with old and new section numbers."],
   ["/tools/dsc-class-guide", "Which DSC do I need?", "Class 3, signing, encryption, individual or organisation."],
   ["/tools/due-date-calendar", "Tax due dates", "GST, TDS, advance tax, income tax and ROC dates in one list."],
+  ["/tools/document-checklists", "Document checklists", "One-page lists for GST registration, ITR and company registration, with PDFs."],
 ];
 
 export default function Page() {
