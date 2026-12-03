@@ -8,8 +8,19 @@ import { SERVICE_PAGES, SERVICE_BY_SLUG } from "@/data/servicePages";
 import { ServicePageView } from "@/components/services/ServicePageView";
 import { SITE_URL, ORG_ID, jsonLd } from "@/lib/site";
 import { SERVICE_PAGE_SLUGS } from "@/data/servicePageIndex";
+import { OG_SLUGS } from "@/data/ogImages";
 
-const clip = (t, n = 158) => (t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$/, "").replace(/[,;:]$/, "") + ".");
+const clip = (t, n = 158) => {
+  if (t.length <= n) return t;
+  const cut = t.slice(0, n);
+  const dot = cut.lastIndexOf(".");
+  // Prefer ending on a real sentence so a long description never reads "... from 1."
+  return dot > 80 ? cut.slice(0, dot + 1) : cut.replace(/\s+\S*$/, "").replace(/[,;:]$/, "") + ".";
+};
+
+// A slug with no generated image falls back to the default card, so a new
+// service page can never ship a blank WhatsApp/LinkedIn preview.
+const ogFor = (slug) => (OG_SLUGS.has(slug) ? `/og/${slug}.png` : "/og/default.png");
 
 export const dynamicParams = false;
 
@@ -76,8 +87,8 @@ export async function generateMetadata({ params }) {
     title: { absolute: d.metaTitle },
     description: clip(d.metaDescription),
     alternates: { canonical: d.path },
-    openGraph: { url: d.path, title: d.metaTitle, description: clip(d.metaDescription), images: [{ url: `/og/${slug}.png`, width: 1200, height: 630, alt: d.name }] },
-    twitter: { card: "summary_large_image", images: [`/og/${slug}.png`] },
+    openGraph: { url: d.path, title: d.metaTitle, description: clip(d.metaDescription), images: [{ url: ogFor(slug), width: 1200, height: 630, alt: d.name }] },
+    twitter: { card: "summary_large_image", images: [ogFor(slug)] },
   };
 }
 

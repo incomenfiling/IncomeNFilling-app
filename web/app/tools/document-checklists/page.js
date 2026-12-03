@@ -4,7 +4,7 @@ import { Sec, T, Bullets } from "@/components/layout/InfoPage";
 import { CHECKLISTS, CHECKLIST_NOTE } from "@/data/checklists";
 
 export const metadata = {
-  title: { absolute: "Document Checklists: GST, ITR, Company Registration | Income N Filing" },
+  title: { absolute: "Document Checklists for GST and ITR | Income N Filing" },
   description: "One-page document checklists for GST registration, income tax return filing and company or LLP registration. Read them here or download the PDF.",
   alternates: { canonical: "/tools/document-checklists" },
   openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: "/tools/document-checklists", title: "Document Checklists | Income N Filing", description: "Documents to keep ready for GST registration, ITR filing and company registration." },

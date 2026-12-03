@@ -3,6 +3,7 @@ import { Fragment, useEffect, useState } from "react";
 import { postLead } from "@/lib/postLead";
 import { useBP } from "@/lib/useBP";
 import { NavBar } from "@/components/layout/NavBar";
+import { ldScript, webPage } from "@/lib/schema";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { OfficeMap } from "@/components/shared/OfficeMapLazy";
@@ -75,6 +76,13 @@ export default function ContactPage() {
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <WhatsAppButton />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([
+        webPage("/contact", "Contact Income N Filing", "Call, WhatsApp or email Income N Filing, or visit one of our offices in Kolkata, Ahmedabad or Bhagalpur.", "ContactPage"),
+        { "@type": "BreadcrumbList", itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: "https://incomenfiling.com/" },
+          { "@type": "ListItem", position: 2, name: "Contact", item: "https://incomenfiling.com/contact" },
+        ] },
+      ])} />
       <NavBar active="contact" />
       <section style={{ background: "linear-gradient(150deg,var(--navy-950) 0%,var(--navy-900) 55%,var(--navy-800) 100%)", padding: bp.mobile ? "48px 20px 116px" : "70px 32px 128px", position: "relative", overflow: "hidden", textAlign: "center" }}>
         <div style={{ position: "absolute", top: -80, left: "6%", width: 230, height: 230, borderRadius: 46, background: "radial-gradient(circle,rgba(212,167,71,.3),transparent 68%)", transform: "rotate(-14deg)", animation: "float-y 7s ease-in-out infinite", pointerEvents: "none" }} />

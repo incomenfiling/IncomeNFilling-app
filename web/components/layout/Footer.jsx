@@ -17,7 +17,6 @@ const QUICK_LINKS = [
   ["Blog", "/blog"],
   ["Client reviews", "/#testimonials"],
   ["Kolkata office", "/kolkata"],
-  ["GST registration in Kolkata", "/gst-registration-kolkata"],
   ["Tax consultant in Kolkata", "/tax-consultant-kolkata"],
   ["Ask Ira", "/chat"],
   ["Contact", "/contact"],

@@ -11,7 +11,7 @@ export const SERVICE_PAGES = [
     listed: "GST Registration",
     metaTitle: "GST Registration in Kolkata | Income N Filing",
     metaDescription:
-      "GST registration in Kolkata for traders, service providers, e-commerce sellers and companies, including the 3-day simplified route where you qualify. We prepare the application and track it until your GSTIN is issued.",
+      "GST registration in Kolkata for traders, service providers, e-commerce sellers and companies. We prepare the application and track it to your GSTIN.",
     intro:
       "We handle GST registration from application to GSTIN. One person prepares the application and another checks it before it is submitted. Where you qualify, we also use the simplified Rule 14A route, which targets registration within three working days.",
     whoNeeds: [
@@ -89,7 +89,7 @@ export const SERVICE_PAGES = [
     listed: "GST Return Filing (GSTR-1 and 3B)",
     metaTitle: "GST Return Filing in Kolkata | Income N Filing",
     metaDescription:
-      "GST return filing in Kolkata: GSTR-1, GSTR-3B, QRMP, composition and annual returns. We reconcile your data, one person prepares and another checks, and we file before the due date.",
+      "GST return filing in Kolkata: GSTR-1, GSTR-3B, QRMP, composition and annual returns. One person prepares, another checks, and we file on time.",
     intro:
       "We prepare and file GST returns for traders, manufacturers, service providers and e-commerce sellers. We match your sales and purchase records with the GST portal, one person prepares the return and another checks it, and we file before the due date.",
     whoNeeds: [
@@ -180,7 +180,7 @@ export const SERVICE_PAGES = [
     listed: "GST Notice Reply",
     metaTitle: "GST Notice Reply in Kolkata | Income N Filing",
     metaDescription:
-      "GST notice reply in Kolkata: scrutiny, show cause, registration and non-filing notices. We read the notice, collect your records and prepare the reply on the GST portal. One person prepares, another checks.",
+      "GST notice reply in Kolkata for scrutiny, show cause, registration and non-filing notices. We read the notice and prepare the reply on the portal.",
     intro:
       "A GST notice has a form number, a reason and a deadline. We read the notice, match it with your returns and records, and prepare a clear reply on the GST portal before the date given. One person prepares the reply and another checks it.",
     whoNeeds: [
@@ -220,7 +220,7 @@ export const SERVICE_PAGES = [
     listed: "Private Limited Company",
     metaTitle: "Pvt Ltd Company Registration in Kolkata | Income N Filing",
     metaDescription:
-      "Pvt Ltd company registration in Kolkata: name approval, SPICe+ filing, DIN, PAN and TAN, and the first compliance steps. One person prepares, another checks, and we file with the Registrar.",
+      "Pvt Ltd company registration in Kolkata: name approval, SPICe+, DIN, PAN and TAN. One person prepares, another checks, and we file with the Registrar.",
     intro:
       "A private limited company is a separate legal entity with limited liability for its shareholders, and it is the usual structure for startups that plan to raise investment. We handle the name, the incorporation filing and the first compliance steps. One person prepares the application and another checks it before it is filed.",
     whoNeeds: [
@@ -309,7 +309,7 @@ export const SERVICE_PAGES = [
     listed: "LLP Registration",
     metaTitle: "LLP Registration in Kolkata | Income N Filing",
     metaDescription:
-      "LLP registration in Kolkata: name reservation, FiLLiP filing, DPIN, LLP agreement, PAN and TAN, and annual filings. One person prepares, another checks, and we file with the Registrar.",
+      "LLP registration in Kolkata: name reservation, FiLLiP, DPIN, LLP agreement, PAN and TAN. One person prepares and another checks before we file.",
     intro:
       "A limited liability partnership gives partners limited liability with the flexibility of a partnership. We handle the name, the incorporation filing and the LLP agreement. One person prepares the application and another checks it before it is filed.",
     whoNeeds: [
@@ -350,7 +350,7 @@ export const SERVICE_PAGES = [
     listed: "TDS Return Filing",
     metaTitle: "TDS Return Filing in Kolkata | Income N Filing",
     metaDescription:
-      "TDS return filing in Kolkata for salary, non-salary and non-resident payments. Quarterly statements on the current forms, deposit tracking and certificates, prepared by one person and checked by another.",
+      "TDS return filing in Kolkata for salary, non-salary and non-resident payments: quarterly statements, deposit tracking and certificates.",
     intro:
       "If you deduct tax at source from salaries, rent, fees or other payments, you must deposit it and file quarterly statements. We prepare the statements from your payment data, reconcile them with your challans, and file them before the due date. One person prepares and another checks.",
     whoNeeds: [
@@ -391,7 +391,7 @@ export const SERVICE_PAGES = [
     listed: "Income Tax Notice Handling",
     metaTitle: "Income Tax Notice Reply in Kolkata | Income N Filing",
     metaDescription:
-      "Received an income tax notice or intimation? We help you read it, collect your documents and prepare a reply on the e-filing portal. One person prepares and another checks. Based in Kasba, Kolkata.",
+      "Received an income tax notice? We help you read it, collect your documents and prepare a reply on the e-filing portal. Based in Kasba, Kolkata.",
     intro:
       "An income tax notice is not always a sign of trouble. Many are routine intimations or requests for information. We help you understand what the notice says, what the department is asking for, and prepare a clear reply with the right documents before the date on the notice.",
     whoNeeds: [
@@ -431,7 +431,7 @@ export const SERVICE_PAGES = [
     listed: "Monthly Bookkeeping",
     metaTitle: "Monthly Bookkeeping in Kolkata | Income N Filing",
     metaDescription:
-      "Monthly bookkeeping in Kolkata for traders, service providers and companies: entries, bank reconciliation, GST matching and monthly reports in Tally or Excel. One person prepares, another checks.",
+      "Monthly bookkeeping in Kolkata: entries, bank reconciliation, GST matching and monthly reports in Tally or Excel. One person prepares, another checks.",
     intro:
       "Good books make GST, TDS and income tax filings simple, and they show you how your business is doing. We maintain your books every month in Tally or Excel, reconcile your bank and GST data, and send you a short report. One person prepares and another checks.",
     whoNeeds: [
@@ -469,9 +469,9 @@ export const SERVICE_PAGES = [
     h1: "Professional Tax Registration and Return in Kolkata",
     module: "Licenses & Registrations",
     listed: "Professional Tax",
-    metaTitle: "Professional Tax in Kolkata: PTRC, PTEC, Form III | Income N Filing",
+    metaTitle: "Professional Tax in Kolkata: PTRC and PTEC | Income N Filing",
     metaDescription:
-      "West Bengal professional tax in Kolkata: PTRC and PTEC registration, monthly payment by the 21st and annual Form III, with the new salary slabs from 1 October 2026. Fee fixed in writing.",
+      "West Bengal professional tax in Kolkata: PTRC and PTEC registration, monthly payment by the 21st and annual Form III, with the slabs from October 2026.",
     intro:
       "We register you for professional tax in West Bengal, pay it on the state portal every month and file the annual return. One person prepares the working and another checks it before anything is paid. The fee is fixed in writing, and the tax itself goes to the government at actuals.",
     whoNeeds: [
@@ -537,7 +537,7 @@ export const SERVICE_PAGES = [
     listed: "MSME / Udyam",
     metaTitle: "MSME (Udyam) Registration in Kolkata | Income N Filing",
     metaDescription:
-      "Udyam registration in Kolkata: category check, NIC activity code, Udyam number and certificate, plus updates and reprints. The government fee is ₹0. One person prepares, another checks.",
+      "Udyam registration in Kolkata: category check, NIC activity code, Udyam number and certificate, plus updates and reprints. The government fee is zero.",
     intro:
       "We check whether Udyam helps your business, choose the right NIC activity code, file the application and send you the Udyam number and certificate. One person prepares the application and another checks it before it is filed. The government charges nothing for Udyam registration or update. Our fee is only for our work, and it is fixed in writing.",
     whoNeeds: [
@@ -607,9 +607,9 @@ export const SERVICE_PAGES = [
     h1: "Annual ROC Filing in Kolkata for Companies and LLPs",
     module: "Corporate Compliance",
     listed: "Annual Return (MGT-7)",
-    metaTitle: "Annual ROC Filing in Kolkata: AOC-4, MGT-7, LLP Form 8 | Income N Filing",
+    metaTitle: "Annual ROC Filing in Kolkata: AOC-4, MGT-7 | Income N Filing",
     metaDescription:
-      "Annual ROC filing in Kolkata for private limited companies and LLPs: AOC-4, MGT-7 or MGT-7A, LLP Form 11 and Form 8, and DIR-3 KYC. One person prepares, another checks, and we file before the date.",
+      "Annual ROC filing in Kolkata for private limited companies and LLPs: AOC-4, MGT-7 or MGT-7A, LLP Form 11 and Form 8, and DIR-3 KYC.",
     intro:
       "We prepare and file the yearly filings with the Registrar of Companies for private limited companies and LLPs. One person prepares the forms from your approved financial statements and another checks them before filing. The fee is fixed in writing, and the government fees go to the government at actuals.",
     whoNeeds: [
@@ -677,7 +677,7 @@ export const SERVICE_PAGES = [
     listed: "Import Export Code (IEC)",
     metaTitle: "Import Export Code (IEC) in Kolkata | Income N Filing",
     metaDescription:
-      "IEC registration in Kolkata: DGFT application, the ₹500 government fee, and the yearly update in April to June that keeps your code active. One person prepares, another checks.",
+      "IEC registration in Kolkata: the DGFT application, the government fee, and the yearly April to June update that keeps your code active.",
     intro:
       "We apply for your Import Export Code on the DGFT portal and then remind you about the yearly update that keeps it active. One person prepares the application and another checks it before it is filed. The DGFT fee is paid to the government, and our fee is fixed in writing.",
     whoNeeds: [
@@ -744,7 +744,7 @@ export const SERVICE_PAGES = [
     listed: "FSSAI License",
     metaTitle: "FSSAI Registration and License in Kolkata | Income N Filing",
     metaDescription:
-      "FSSAI registration, state licence or central licence in Kolkata, with the turnover limits in force from 1 April 2026. We pick the right category, prepare your application on FoSCoS and follow it up.",
+      "FSSAI registration, state licence or central licence in Kolkata. We pick the right category and prepare your application on FoSCoS, then follow it up.",
     intro:
       "We pick the right FSSAI category for your food business, prepare the application on the FoSCoS portal and follow it up until you receive your registration or licence. One person prepares the application and another checks it. The fee is fixed in writing, and the government fee is paid at actuals.",
     whoNeeds: [
@@ -809,7 +809,7 @@ export const SERVICE_PAGES = [
     listed: "Belated & Revised ITR",
     metaTitle: "Belated and Revised ITR Filing in Kolkata | Income N Filing",
     metaDescription:
-      "Missed the ITR due date or made a mistake? File a belated or revised return in Kolkata for AY 2026-27 before 31 December 2026. We calculate the fee and interest first. One person prepares, another checks.",
+      "File a belated or revised return in Kolkata for AY 2026-27 before 31 December 2026. We calculate the late fee and interest before you commit.",
     intro:
       "If you missed the due date, or filed a return with a mistake, you can still file a belated or revised return. We tell you the late fee and interest first, prepare the return, and file it with the right documents. One person prepares the return and another checks it before filing. The fee is fixed in writing.",
     whoNeeds: [
@@ -875,7 +875,7 @@ export const SERVICE_PAGES = [
     listed: "Late GST Return Filing",
     metaTitle: "Late GST Return Filing in Kolkata | Income N Filing",
     metaDescription:
-      "Behind on GST returns in Kolkata? We tell you the late fee and interest first, then file GSTR-1 and GSTR-3B in order. One person prepares, another checks. Fee fixed in writing.",
+      "Behind on GST returns in Kolkata? We tell you the late fee and interest first, then file GSTR-1 and GSTR-3B in order. Fee fixed in writing.",
     intro:
       "If you have not filed one or more GST returns, we start with a clear picture: which returns are pending, the late fee and interest on each, and the order to file them. Then we file. One person prepares the returns and another checks them before filing. The fee is fixed in writing, and the late fee and interest go to the government.",
     whoNeeds: [

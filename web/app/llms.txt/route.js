@@ -2,7 +2,9 @@ import { SERVICE_PAGES } from "@/data/servicePages";
 import { POSTS } from "@/data/posts";
 import { GOOGLE_REVIEWS } from "@/data/reviews";
 import { PRICE_LIST } from "@/data/pricing";
-import { SERVICE_COUNT } from "@/data/categories";
+import { SERVICE_COUNT, HUB_CATEGORIES } from "@/data/categories";
+import { MODULE_SLUGS } from "@/data/serviceSlugs";
+import { OFFICES } from "@/data/content";
 
 export const dynamic = "force-static";
 const SITE = "https://incomenfiling.com";
@@ -10,6 +12,8 @@ const SITE = "https://incomenfiling.com";
 export function GET() {
   const services = SERVICE_PAGES.map((s) => `- [${s.name}](${SITE}/services/${s.slug}): ${s.metaDescription}`).join("\n");
   const posts = POSTS.map((p) => `- [${p.title}](${SITE}/blog/${p.slug}): ${p.description}`).join("\n");
+  const categories = HUB_CATEGORIES.filter((c) => MODULE_SLUGS[c.title]).map((c) => `- [${c.title}](${SITE}/services/${MODULE_SLUGS[c.title]}): ${c.description}`).join("\n");
+  const offices = OFFICES.map((o) => `- ${o.city}${o.head ? " (head office)" : ""}: ${o.addr}, ${o.city}, ${o.region}, India`).join("\n");
   const clean = (l) => l.replace(/\s*\(?recommended\)?/i, "").trim();
   const prices = PRICE_LIST.map((p) => `- ${p.name} (${p.per}): ` + p.rows.slice(0, 6).map((r) => `${clean(r[0])} ${r[1]}${r[2] === "Final price" ? " (final price)" : ""}`).join("; ")).join("\n");
   const body = `# Income N Filing
@@ -18,10 +22,15 @@ export function GET() {
 
 ## Contact
 - Website: ${SITE}
-- Address: 38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment, Kolkata, West Bengal 700039, India
 - Phone / WhatsApp: +91 78905 94600
 - Email: support@incomenfiling.com
 - Hours: Monday to Saturday, 10:00 to 19:00 IST
+
+## Offices
+${offices}
+
+## Service categories
+${categories}
 
 ## Services
 - [All services](${SITE}/services): full list of ${SERVICE_COUNT} services across GST, income tax, incorporation and compliance
@@ -29,6 +38,7 @@ export function GET() {
 ${services}
 
 ## Blog
+- [All guides](${SITE}/blog): due dates and rule changes explained in plain words
 ${posts || "- Coming soon"}
 
 ## Prices (rupees; fee before 18% GST unless marked final price; government charges are separate and the fee is fixed in writing before work starts)

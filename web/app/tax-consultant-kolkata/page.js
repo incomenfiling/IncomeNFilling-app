@@ -1,7 +1,7 @@
 import { CityLanding } from "@/components/landing/CityLanding";
 
 const path = "/tax-consultant-kolkata";
-const title = "Tax Consultant in Kolkata | Tax & GST Filing Near You | Income N Filing";
+const title = "Tax Consultant in Kolkata | Income N Filing";
 const description = "Tax consultant in Kolkata for income tax, GST, TDS, company and LLP filings. Office in Kasba, fixed fee in writing, made by one and checked by another. Since 2017.";
 
 export const metadata = {
@@ -12,12 +12,12 @@ export const metadata = {
 };
 
 const faqs = [
-  ["Where is your office?", "Our head office is in Kasba, Kolkata: 38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment, Kolkata, West Bengal 700039. We are open Monday to Saturday, 10:00 to 19:00 IST."],
+  ["What should I look for in a tax consultant?", "Ask who prepares the work and who checks it, whether the fee is fixed in writing before the work starts, and whether government charges are quoted separately. Ask what happens if a due date is missed."],
   ["What does a tax consultant do for me?", "We prepare and file your income tax return, GST registration and returns, TDS returns and company or LLP filings, and we reply to notices. We also tell you what is due and when."],
   ["How do you charge?", "The fee is fixed in writing before we start. Government charges are separate. Prices for standard services are on our pricing pages."],
   ["Do I need to visit the office?", "No. Most of the work is done by phone, WhatsApp and shared folders. You can visit the Kasba office if you prefer."],
-  ["How is my work checked?", "Every file is prepared by one person and checked by another, before and after filing."],
-  ["Do you work with clients outside Kolkata?", "Yes. We serve clients across India online."],
+  ["Who will actually work on my file?", "Work is assigned by department, type of business and location, so the person handling your GST is not the person handling your ROC filings. You deal with a named contact either way."],
+  ["Can you take over from my current consultant?", "Yes. We ask for your past returns, login details you are willing to share and any pending notices, then list what is outstanding before we quote."],
 ];
 
 export default function Page() {
