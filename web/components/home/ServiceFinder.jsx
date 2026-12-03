@@ -1,4 +1,5 @@
 "use client";
+import { categoryFrom } from "@/data/categoryPrices";
 import { ServiceIcon } from "@/components/shared/icons";
 import { useState } from "react";
 import { HOME_CATEGORIES, SERVICE_COUNT } from "@/data/categories";
@@ -74,6 +75,7 @@ export function ServiceFinder({ onSelect }) {
           <div key={active + q} style={{ background: tint, borderRadius: "var(--radius-md)", padding: 16, display: "flex", flexDirection: "column", gap: 8, animation: "fade-in-up .35s var(--ease-standard)" }}>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-base)", color: "var(--navy-900)" }}>{c.title}</div>
             <div style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "var(--ink-500)", lineHeight: 1.5 }}>{c.description}</div>
+            {categoryFrom(c.icon) && <div style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, color: "var(--navy-900)" }}>{categoryFrom(c.icon)}</div>}
             <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
               <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, color: accent, fontWeight: "var(--weight-semibold)" }}>{c.count} services</span>
               <span role="link" tabIndex={0} onClick={() => onSelect(PRICE_PAGE[c.icon])} onKeyDown={(e) => e.key === "Enter" && onSelect(PRICE_PAGE[c.icon])} style={{ fontFamily: "var(--font-body)", fontSize: 12, fontWeight: "var(--weight-semibold)", color: accent, cursor: "pointer" }}>

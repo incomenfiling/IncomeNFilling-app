@@ -8,6 +8,8 @@ import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { Button } from "@/components/ui/Button";
 import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
 import { PricingBlock } from "@/components/services/PricingBlock";
+import { CallbackForm } from "@/components/forms/CallbackForm";
+import { ReviewStrip } from "@/components/shared/ReviewStrip";
 
 const H2 = { fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: "40px 0 16px" };
 const P = { fontFamily: "var(--font-body)", color: "var(--ink-500)", fontSize: "var(--text-base)", lineHeight: "var(--leading-base)", margin: 0 };
@@ -50,6 +52,9 @@ export function ServicePageView({ data }) {
             <h1 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-4xl)", color: "var(--navy-900)", margin: "0 0 16px" }}>{data.h1 || data.name}</h1>
             <p style={{ ...P, maxWidth: 640 }}>{data.intro}</p>
 
+            {data.typicalTime && (
+              <p style={{ ...P, fontSize: "var(--text-sm)", marginTop: 12 }}><strong style={{ color: "var(--navy-900)" }}>Typical time once your documents are complete: {data.typicalTime}.</strong> The department decides the final date, so we do not promise one.</p>
+            )}
             {data.pricing && <PricingBlock p={data.pricing} />}
             {data.priceFrom && (
               <Link href={data.priceFrom.href} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap", margin: "20px 0 0", padding: "14px 18px", borderRadius: "var(--radius-lg)", border: "1px solid var(--gold-200)", background: "var(--gold-050)", textDecoration: "none" }}>
@@ -119,6 +124,9 @@ export function ServicePageView({ data }) {
                 </ul>
               </>
             )}
+
+            {data.kind === "service" && <CallbackForm service={data.name} source="service_callback" title="Want a call back about this?" />}
+            <ReviewStrip />
 
             {data.related && data.related.length > 0 && (
               <>

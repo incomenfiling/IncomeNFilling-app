@@ -13,6 +13,8 @@ const clip = (t, n = 158) => (t.length <= n ? t : t.slice(0, n).replace(/\s+\S*$
 export const dynamicParams = false;
 
 const MODULES = HUB_CATEGORIES.map((m) => ({ ...m, slug: MODULE_SLUGS[m.title] }));
+// Registrations where the category's typical time applies to the service itself.
+const TIME_SLUGS = new Set(["gst-registration", "private-limited-company-registration", "llp-registration", "msme-udyam-registration", "import-export-code", "fssai-license", "professional-tax"]);
 const MODULE_BY_SLUG = Object.fromEntries(MODULES.map((m) => [m.slug, m]));
 const MODULE_BY_TITLE = Object.fromEntries(MODULES.map((m) => [m.title, m]));
 
@@ -55,6 +57,7 @@ function build(slug) {
     parent: { name: parent.title, href: `/services/${parent.slug}` },
     pricing: PRICING[slug] || null,
     priceFrom: PRICING[slug] ? null : priceForSlug(slug),
+    typicalTime: TIME_SLUGS.has(slug) && /day/i.test(parent.turnaround || "") ? parent.turnaround : null,
     guides: POSTS.filter((b) => b.service === slug).map((b) => ({ name: b.title, href: `/blog/${b.slug}` })),
     related: [{ name: `All ${parent.title} services`, href: `/services/${parent.slug}` }, ...related],
   };

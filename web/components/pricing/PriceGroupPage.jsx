@@ -7,6 +7,7 @@ import { PRICE_LIST } from "@/data/pricing";
 import { ldScript, webPage, priceCatalog } from "@/lib/schema";
 import { PriceDetails } from "@/components/pricing/PriceDetails";
 import { planLabel, planHref } from "@/lib/plans";
+import { ReviewStrip } from "@/components/shared/ReviewStrip";
 
 // One entry per price page. group = the PRICE_LIST group name. Add a new group here, in app/pricing/page.js, sitemap and llms.txt.
 export const PRICE_GROUPS = {
@@ -112,6 +113,7 @@ export function PriceGroupPage({ groupKey }) {
           <p style={T}>Fees are professional fees only. Government fees, if any, are not included. These are the rates on the day you read this page. If a rate changes before we start work, we will update you. Our working hours are 10:00 to 19:00 IST, Monday to Saturday.</p>
           <p style={{ ...T, marginTop: 8 }}>Notices, appeals and other services depend on your papers. We quote them after we see your details, in writing, before we start.</p>
         </div>
+        <ReviewStrip />
       </main>
       <Footer />
     </div>

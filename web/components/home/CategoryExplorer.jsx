@@ -1,4 +1,5 @@
 "use client";
+import { categoryFrom } from "@/data/categoryPrices";
 import { ServiceIcon } from "@/components/shared/icons";
 import { useState } from "react";
 import { useBP } from "@/lib/useBP";
@@ -55,6 +56,7 @@ export function CategoryExplorer({ categories, onSelect }) {
             </div>
           </div>
           <div style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--ink-500)", lineHeight: "var(--leading-base)", maxWidth: 440 }}>{c.description}</div>
+          {categoryFrom(c.icon) && <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: "var(--text-lg)", color: "var(--navy-900)" }}>{categoryFrom(c.icon)}</div>}
           <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 8, background: "var(--paper-alt)", borderRadius: "var(--radius-md)", padding: "8px 14px" }}>
               <span style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: "var(--tracking-wide)", textTransform: "uppercase", color: "var(--ink-300)" }}>Turnaround</span>

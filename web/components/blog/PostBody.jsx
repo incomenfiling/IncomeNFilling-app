@@ -29,9 +29,32 @@ export function plain(text) {
   return typeof text === "string" ? text.replace(LINK_RE, "$1") : text;
 }
 
+const slugId = (t) => "s-" + String(t).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+// "In this article" list, shown before the first heading when a post has five or more sections.
+function Toc({ heads }) {
+  return (
+    <nav aria-label="In this article" style={{ margin: "0 0 28px", padding: "14px 18px", background: "var(--navy-050)", borderRadius: 12 }}>
+      <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "var(--navy-900)", marginBottom: 6 }}>In this article</div>
+      <ol style={{ margin: 0, paddingLeft: 20 }}>
+        {heads.map((h) => (
+          <li key={h} style={{ fontFamily: "var(--font-body)", fontSize: 15, lineHeight: 1.5 }}><a href={`#${slugId(h)}`} style={{ ...A, display: "inline-block", padding: "5px 0" }}>{h}</a></li>
+        ))}
+      </ol>
+    </nav>
+  );
+}
+
 export function PostBody({ blocks }) {
+  const heads = blocks.filter((b) => b.h2).map((b) => b.h2);
+  const firstH2 = blocks.findIndex((b) => b.h2);
   return blocks.map((b, i) => {
-    if (b.h2) return <h2 key={i} style={H2}>{b.h2}</h2>;
+    if (b.h2) return (
+      <div key={i}>
+        {i === firstH2 && heads.length >= 5 && <Toc heads={heads} />}
+        <h2 id={slugId(b.h2)} style={H2}>{b.h2}</h2>
+      </div>
+    );
     if (b.p) return <p key={i} style={P}>{rich(b.p)}</p>;
     if (b.ul) return <ul key={i} style={{ margin: "0 0 16px", paddingLeft: 22 }}>{b.ul.map((t, j) => <li key={j} style={{ ...P, margin: "0 0 8px" }}>{rich(t)}</li>)}</ul>;
     if (b.takeaways) return (

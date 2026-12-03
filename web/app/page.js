@@ -20,6 +20,7 @@ import { OfficeMap } from "@/components/shared/OfficeMapLazy";
 import { HOME_CATEGORIES } from "@/data/categories";
 import { FAQ } from "@/data/faq";
 import { SERVICE_COUNT } from "@/data/categories";
+import { CallbackForm } from "@/components/forms/CallbackForm";
 
 export default function HomePage() {
   const router = useRouter();
@@ -31,6 +32,7 @@ export default function HomePage() {
       <NavBar active="home" />
 
       <Hero />
+      <div className="show-m" style={{ padding: "0 20px 28px", background: "var(--white)" }}><CallbackForm source="home_callback" /></div>
       <ReviewsSection />
       <About />
 

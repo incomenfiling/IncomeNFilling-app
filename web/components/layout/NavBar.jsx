@@ -5,6 +5,7 @@ import Image from "next/image";
 import { useBP } from "@/lib/useBP";
 import { BOOKING_URL } from "@/data/content";
 import { track } from "@/lib/track";
+import { SERVICE_MENU } from "@/data/menu";
 
 const ITEMS = [
   { k: "home", label: "Home", href: "/" },
@@ -19,6 +20,7 @@ export function NavBar({ active }) {
   const [scrolled, setScrolled] = useState(false);
   const [bookHover, setBookHover] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [svcOpen, setSvcOpen] = useState(false);
   const bp = useBP();
   const compact = bp.ltDesktop;
   const [prevCompact, setPrevCompact] = useState(compact);
@@ -58,20 +60,33 @@ export function NavBar({ active }) {
       </Link>
       {!compact && (
         <div style={{ display: "flex", gap: 28, justifyContent: "center" }}>
-          {ITEMS.map((it) => (
-            <Link
-              key={it.k}
-              href={it.href}
-              style={{
-                fontSize: "var(--text-sm)", fontWeight: "var(--weight-medium)",
-                color: active === it.k ? "var(--gold-600)" : "var(--navy-800)",
-                textDecoration: "none", borderBottom: active === it.k ? "2px solid var(--gold-600)" : "2px solid transparent",
-                padding: "12px 2px", lineHeight: 1.2,
-              }}
-            >
-              {it.label}
-            </Link>
-          ))}
+          {ITEMS.map((it) => {
+            const st = {
+              fontSize: "var(--text-sm)", fontWeight: "var(--weight-medium)",
+              color: active === it.k ? "var(--gold-600)" : "var(--navy-800)",
+              textDecoration: "none", borderBottom: active === it.k ? "2px solid var(--gold-600)" : "2px solid transparent",
+              padding: "12px 2px", lineHeight: 1.2,
+            };
+            if (it.k !== "services") return <Link key={it.k} href={it.href} style={st}>{it.label}</Link>;
+            return (
+              <div key={it.k} style={{ position: "relative" }} onMouseEnter={() => setSvcOpen(true)} onMouseLeave={() => setSvcOpen(false)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setSvcOpen(false); }}>
+                <Link href={it.href} aria-haspopup="true" aria-expanded={svcOpen} onFocus={() => setSvcOpen(true)} onClick={() => setSvcOpen(false)} style={{ ...st, display: "inline-block" }}>{it.label} <span aria-hidden="true" style={{ fontSize: 10 }}>▾</span></Link>
+                {svcOpen && (
+                  <div style={{ position: "absolute", top: "100%", left: "50%", transform: "translateX(-50%)", zIndex: 70, width: 760, maxWidth: "92vw", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", boxShadow: "0 18px 44px rgba(11,31,58,.16)", padding: "18px 20px", display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 18 }}>
+                    {SERVICE_MENU.map((g) => (
+                      <div key={g.title}>
+                        <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--gold-600)", fontWeight: 600, marginBottom: 6 }}>{g.title}</div>
+                        {g.items.map(([name, href]) => (
+                          <Link key={href} href={href} onClick={() => setSvcOpen(false)} style={{ display: "block", padding: "7px 0", fontSize: 14, fontWeight: 500, color: "var(--navy-900)", textDecoration: "none" }}>{name}</Link>
+                        ))}
+                        <Link href={g.all[1]} onClick={() => setSvcOpen(false)} style={{ display: "block", padding: "7px 0", fontSize: 13, fontWeight: 600, color: "var(--navy-700)" }}>{g.all[0]} →</Link>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
+            );
+          })}
         </div>
       )}
       {!compact && (
@@ -110,18 +125,26 @@ export function NavBar({ active }) {
       {compact && menuOpen && (
         <div style={{ gridColumn: "1 / -1", display: "flex", flexDirection: "column", gap: 2, paddingTop: 10, marginTop: 4, borderTop: "1px solid var(--ink-100)" }}>
           {ITEMS.map((it) => (
-            <Link
-              key={it.k}
-              href={it.href}
-              onClick={() => setMenuOpen(false)}
-              style={{
-                fontSize: "var(--text-base)", fontWeight: "var(--weight-medium)",
-                color: active === it.k ? "var(--gold-600)" : "var(--navy-800)",
-                textDecoration: "none", padding: "12px 8px", borderRadius: "var(--radius-md)", lineHeight: 1.2,
-              }}
-            >
-              {it.label}
-            </Link>
+            <div key={it.k}>
+              <Link
+                href={it.href}
+                onClick={() => setMenuOpen(false)}
+                style={{
+                  display: "block", fontSize: "var(--text-base)", fontWeight: "var(--weight-medium)",
+                  color: active === it.k ? "var(--gold-600)" : "var(--navy-800)",
+                  textDecoration: "none", padding: "12px 8px", borderRadius: "var(--radius-md)", lineHeight: 1.2,
+                }}
+              >
+                {it.label}
+              </Link>
+              {it.k === "services" && (
+                <div style={{ display: "flex", flexWrap: "wrap", gap: 8, padding: "2px 8px 10px" }}>
+                  {SERVICE_MENU.flatMap((g) => g.items.slice(0, 2)).map(([name, href]) => (
+                    <Link key={href} href={href} onClick={() => setMenuOpen(false)} style={{ fontSize: 13, fontWeight: 500, color: "var(--navy-800)", textDecoration: "none", border: "1px solid var(--ink-100)", borderRadius: 999, padding: "9px 12px" }}>{name}</Link>
+                  ))}
+                </div>
+              )}
+            </div>
           ))}
           <a
             href={BOOKING_URL}

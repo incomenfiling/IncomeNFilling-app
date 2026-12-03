@@ -8,6 +8,7 @@ import { SocialIcon } from "@/components/shared/SocialIcon";
 import { SOCIALS } from "@/components/shared/icons";
 import { HUB_CATEGORIES } from "@/data/categories";
 import { MODULE_SLUGS } from "@/data/serviceSlugs";
+import { POPULAR_SERVICES } from "@/data/menu";
 import { PHONE_DISPLAY, EMAIL, ADDRESS_LINE, SOCIAL_LINKS } from "@/data/content";
 import { track } from "@/lib/track";
 import { ConsentNote } from "@/components/ui/ConsentNote";
@@ -33,14 +34,15 @@ export function Footer() {
   const bp = useBP();
   const columns = [
     { title: "Quick Links", items: QUICK_LINKS },
-    { title: "Services", items: HUB_CATEGORIES.map((c) => [c.title, `/services/${MODULE_SLUGS[c.title]}`]) },
+    { title: "Service categories", items: HUB_CATEGORIES.map((c) => [c.title, `/services/${MODULE_SLUGS[c.title]}`]) },
+    { title: "Popular services", items: POPULAR_SERVICES },
   ];
 
   return (
     <footer style={{ background: "var(--navy-950)", color: "var(--white)", padding: bp.mobile ? "48px 20px 88px" : "64px 32px 26px", position: "relative", overflow: "hidden" }}>
       <div style={{ position: "absolute", top: -80, left: -40, width: 260, height: 260, borderRadius: "50%", background: "var(--gold-500)", opacity: 0.06 }} />
       <div style={{ maxWidth: "var(--container-max)", margin: "0 auto", position: "relative" }}>
-        <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : bp.tablet ? "1fr 1fr" : "1.4fr 1fr 1fr 1.2fr", gap: bp.mobile ? 32 : 40, paddingBottom: 40, borderBottom: "1px solid rgba(255,255,255,.1)" }}>
+        <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : bp.tablet ? "1fr 1fr" : "1.3fr 1fr 1fr 1fr 1.2fr", gap: bp.mobile ? 32 : 40, paddingBottom: 40, borderBottom: "1px solid rgba(255,255,255,.1)" }}>
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 16 }}>
               <Image src="/logo.jpg" alt="Income N Filing" width={40} height={40} style={{ borderRadius: "50%" }} />
