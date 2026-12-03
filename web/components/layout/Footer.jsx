@@ -1,6 +1,4 @@
 "use client";
-import { useState } from "react";
-import { postLead } from "@/lib/postLead";
 import Link from "next/link";
 import Image from "next/image";
 import { useBP } from "@/lib/useBP";
@@ -10,8 +8,6 @@ import { HUB_CATEGORIES } from "@/data/categories";
 import { MODULE_SLUGS } from "@/data/serviceSlugs";
 import { POPULAR_SERVICES } from "@/data/menu";
 import { PHONE_DISPLAY, EMAIL, ADDRESS_LINE, SOCIAL_LINKS } from "@/data/content";
-import { track } from "@/lib/track";
-import { ConsentNote } from "@/components/ui/ConsentNote";
 
 const QUICK_LINKS = [
   ["Home", "/"],
@@ -28,9 +24,6 @@ const QUICK_LINKS = [
 ];
 
 export function Footer() {
-  const [email, setEmail] = useState("");
-  const [ok, setOk] = useState(false);
-  const [subErr, setSubErr] = useState(false);
   const bp = useBP();
   const columns = [
     { title: "Quick Links", items: QUICK_LINKS },
@@ -45,7 +38,7 @@ export function Footer() {
         <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : bp.tablet ? "1fr 1fr" : "1.3fr 1fr 1fr 1fr 1.2fr", gap: bp.mobile ? 32 : 40, paddingBottom: 40, borderBottom: "1px solid rgba(255,255,255,.1)" }}>
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 16 }}>
-              <Image src="/logo.jpg" alt="Income N Filing" width={40} height={40} style={{ borderRadius: "50%" }} />
+              <Image src="/logo-mark.webp" alt="Income N Filing" width={48} height={48} />
               <div>
                 <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", color: "var(--white)", lineHeight: 1.1 }}>
                   Income N <span style={{ color: "var(--gold-400)" }}>Filing</span>
@@ -85,56 +78,12 @@ export function Footer() {
           ))}
           <div>
             <div style={{ fontFamily: "var(--font-mono)", fontSize: 12, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 16 }}>
-              Stay Updated
+              Latest guides
             </div>
-            <p style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", lineHeight: 1.5, marginBottom: 14 }}>
-              Compliance deadlines &amp; tips in your inbox.
+            <p style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", lineHeight: 1.5, marginBottom: 12 }}>
+              Due dates and rule changes, explained in plain words.
             </p>
-            {ok ? (
-              <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--status-positive)" }}>✓ Subscribed — thank you!</div>
-            ) : (
-              <form
-                onSubmit={async (e) => {
-                  e.preventDefault();
-                  if (!email) return;
-                  setSubErr(false);
-                  try {
-                    const res = await postLead({ name: "Newsletter subscriber", email, property: "Newsletter", source: "newsletter" });
-                    if (!res.ok) throw new Error("failed");
-                    track("newsletter_signup", { source: "footer" });
-                    setOk(true);
-                  } catch {
-                    setSubErr(true);
-                  }
-                }}
-                style={{ display: "flex", gap: 8 }}
-              >
-                <input
-                  value={email}
-                  onChange={(e) => setEmail(e.target.value)}
-                  type="email"
-                  aria-label="Email address for updates"
-                  required
-                  placeholder="Email address"
-                  style={{
-                    flex: 1, minWidth: 0, fontFamily: "var(--font-body)", fontSize: 13, padding: "10px 12px",
-                    borderRadius: "var(--radius-md)", border: "1px solid rgba(255,255,255,.45)", background: "rgba(255,255,255,.06)",
-                    color: "var(--white)", outline: "none",
-                  }}
-                />
-                <button
-                  type="submit" aria-label="Subscribe"
-                  style={{
-                    flexShrink: 0, minHeight: 44, fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 16, width: 42,
-                    borderRadius: "var(--radius-md)", border: "none", background: "var(--gold-500)", color: "var(--navy-950)", cursor: "pointer",
-                  }}
-                >
-                  <span aria-hidden="true">→</span>
-                </button>
-              </form>
-            )}
-            {!ok && <ConsentNote dark style={{ textAlign: "left", marginTop: 8 }} />}
-            {subErr && !ok && <div role="alert" style={{ fontFamily: "var(--font-body)", fontSize: 12, color: "#ffb4a9", marginTop: 8 }}>Couldn&apos;t subscribe right now. Please try again.</div>}
+            <Link prefetch={false} href="/blog" style={{ display: "inline-block", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, color: "var(--navy-950)", background: "var(--gold-500)", borderRadius: "var(--radius-md)", padding: "11px 18px", textDecoration: "none" }}>Read our latest guides →</Link>
             <div style={{ marginTop: 18, fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--navy-300)" }}>☎ {PHONE_DISPLAY}</div>
             <div style={{ marginTop: 6, fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--navy-300)" }}>✉ {EMAIL}</div>
             <address style={{ marginTop: 6, fontStyle: "normal", fontFamily: "var(--font-mono)", fontSize: 12, color: "var(--navy-300)", lineHeight: 1.5, maxWidth: 260 }}>⌖ {ADDRESS_LINE}</address>

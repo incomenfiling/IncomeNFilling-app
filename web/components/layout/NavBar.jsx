@@ -50,9 +50,9 @@ export function NavBar({ active }) {
       }}
     >
       <Link href="/" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", gap: 10, textDecoration: "none" }}>
-        <Image src="/logo.jpg" alt="Income N Filing" width={compact ? 44 : 52} height={compact ? 44 : 52} style={{ borderRadius: "50%", flexShrink: 0 }} />
+        <Image src="/logo-mark.webp" alt="Income N Filing" width={compact ? 48 : 60} height={compact ? 48 : 60} priority style={{ flexShrink: 0 }} />
         <div>
-          <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", color: "var(--navy-900)", lineHeight: 1.2, whiteSpace: "nowrap" }}>
+          <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: compact ? 17 : 19, color: "var(--navy-900)", lineHeight: 1.2, whiteSpace: "nowrap" }}>
             Income N <span style={{ color: "var(--gold-600)" }}>Filing</span>
           </div>
           <div style={{ fontSize: 12, color: "var(--ink-500)", lineHeight: 1.2 }}>Established 2017</div>
