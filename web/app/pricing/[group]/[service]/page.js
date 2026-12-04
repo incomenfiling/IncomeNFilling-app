@@ -1,0 +1,108 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { NavBar } from "@/components/layout/NavBar";
+import { Footer } from "@/components/layout/Footer";
+import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
+import { PRICE_GROUPS } from "@/components/pricing/PriceGroupPage";
+import { PriceDetails } from "@/components/pricing/PriceDetails";
+import { PRICE_LIST } from "@/data/pricing";
+import { PRICE_DETAILS } from "@/data/pricingDetails";
+import { ldScript, webPage } from "@/lib/schema";
+import { planLabel, planHref } from "@/lib/plans";
+import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
+
+// One page per priced service: the plans, then everything that is included, not
+// included, what we need and the terms. The group page links here instead of
+// carrying all of this for every service at once.
+const slug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+const T = { fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.6, color: "var(--ink-500)", margin: 0 };
+
+function resolve(group, service) {
+  const g = PRICE_GROUPS[group];
+  if (!g) return null;
+  const s = PRICE_LIST.filter((x) => (x.group || "GST") === g.group).find((x) => slug(x.name) === service);
+  if (!s || !PRICE_DETAILS[s.name]) return null;
+  return { g, s };
+}
+
+export async function generateMetadata({ params }) {
+  const { group, service } = await params;
+  const r = resolve(group, service);
+  if (!r) return {};
+  const from = r.s.rows && r.s.rows[0] ? r.s.rows[0][1] : "";
+  const desc = `${r.s.name} price${from ? ` from ${from}` : ""}: plans, what is included, what is not, what we need from you and our terms. Income N Filing, Kolkata.`;
+  const brand = " | Income N Filing";
+  let title = `${r.s.name} Price${brand}`;
+  if (title.length > 62) title = `${r.s.name} Price`;
+  if (title.length > 62) title = `${r.s.name.slice(0, 55).trim()} Price`;
+  return {
+    title: { absolute: title },
+    description: desc.slice(0, 158),
+    alternates: { canonical: `/pricing/${group}/${service}` },
+  };
+}
+
+export default async function Page({ params }) {
+  const { group, service } = await params;
+  const r = resolve(group, service);
+  if (!r) notFound();
+  const { g, s } = r;
+  const url = `/pricing/${group}/${service}`;
+  return (
+    <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
+      <WhatsAppButton />
+      <NavBar active="pricing" />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage(url, `${s.name} price and inclusions`, `${s.name} plans, inclusions and terms.`)])} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://incomenfiling.com/" },
+        { "@type": "ListItem", position: 2, name: "Pricing", item: "https://incomenfiling.com/pricing" },
+        { "@type": "ListItem", position: 3, name: g.tab, item: `https://incomenfiling.com/pricing/${group}` },
+        { "@type": "ListItem", position: 4, name: s.name, item: `https://incomenfiling.com${url}` },
+      ] }) }} />
+
+      <section style={{ background: "var(--navy-900)", padding: "clamp(28px,5vw,56px) 20px" }}>
+        <div style={{ maxWidth: 1000, margin: "0 auto" }}>
+          <Link prefetch={false} href={`/pricing/${group}`} style={{ ...T, color: "var(--navy-300)", textDecoration: "none" }}>← All {g.tab} prices</Link>
+          <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(24px,4.4vw,38px)", color: "var(--white)", margin: "10px 0 8px" }}>{s.name}</h1>
+          <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680 }}>{s.per}</p>
+          <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680, marginTop: 4 }}>{s.final ? "Final price." : "Our fee + 18% GST, fixed in writing before we start."}</p>
+          <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 18 }}>
+            <Link prefetch={false} href={`/contact?group=${group}&service=${encodeURIComponent(s.name)}`} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 22px", borderRadius: 999, textDecoration: "none" }}>Get this quote</Link>
+            <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ border: "1px solid var(--navy-300)", color: "var(--white)", fontWeight: 600, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 22px", borderRadius: 999, textDecoration: "none" }}>Book a 20-min call</a>
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ border: "1px solid var(--navy-300)", color: "var(--white)", fontWeight: 600, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 22px", borderRadius: 999, textDecoration: "none" }}>Talk on WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
+      <main style={{ maxWidth: 1000, margin: "0 auto", padding: "28px 20px 96px", display: "grid", gap: 24 }}>
+        <section>
+          <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: "0 0 12px" }}>Plans and prices</h2>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))", gap: 12 }}>
+            {s.rows.map((row) => {
+              const rec = /recommended/i.test(row[0]);
+              const label = planLabel(row[0]);
+              const final = s.final || row[2] === "Final price";
+              return (
+                <div key={row[0]} style={{ border: rec ? "2px solid var(--gold-500)" : "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: 14, display: "flex", flexDirection: "column", gap: 6, background: rec ? "var(--gold-050)" : "var(--white)" }}>
+                  {rec && <span style={{ alignSelf: "flex-start", background: "var(--navy-900)", color: "var(--gold-400)", fontSize: 13, fontWeight: 700, padding: "2px 9px", borderRadius: 999 }}>Recommended</span>}
+                  <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: 15, lineHeight: 1.35, color: "var(--navy-900)" }}>{label}</div>
+                  {row[3] && <div style={{ ...T, fontSize: 13 }}>{row[3]}</div>}
+                  <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 26, color: "var(--navy-900)", marginTop: "auto", paddingTop: 4 }}>{row[1]}</div>
+                  <div style={{ ...T, fontSize: 13 }}>{final ? "Final price" : /^(quoted|custom)/i.test(row[2]) ? "Quoted in writing" : `+ 18% GST · total ${row[2]}`}</div>
+                  <Link prefetch={false} href={planHref(group, s.name, label)} style={{ fontSize: 14, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline", minHeight: 44, display: "inline-flex", alignItems: "center" }}>Choose this plan →</Link>
+                </div>
+              );
+            })}
+          </div>
+          {s.note && <p style={{ ...T, marginTop: 12 }}>{s.note}</p>}
+        </section>
+
+        <PriceDetails name={s.name} variant="full" />
+
+        {s.href && <p style={{ ...T }}><Link prefetch={false} href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700 }}>Read the full {s.name} guide →</Link></p>}
+        <p style={{ ...T }}><Link prefetch={false} href={`/pricing/${group}`} style={{ color: "var(--navy-800)", fontWeight: 700 }}>← Back to all {g.tab} prices</Link></p>
+      </main>
+      <Footer />
+    </div>
+  );
+}

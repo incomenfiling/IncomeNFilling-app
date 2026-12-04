@@ -6,6 +6,21 @@ import { SERVICE_COUNT, HUB_CATEGORIES } from "@/data/categories";
 import { MODULE_SLUGS } from "@/data/serviceSlugs";
 import { OFFICES } from "@/data/content";
 
+import { PRICE_GROUPS } from "@/components/pricing/PriceGroupPage";
+import { PRICE_DETAILS } from "@/data/pricingDetails";
+
+const priceSlug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+// Each priced service has its own page with inclusions, exclusions and terms.
+function servicePriceLines() {
+  const out = [];
+  for (const [key, g] of Object.entries(PRICE_GROUPS)) {
+    for (const s of PRICE_LIST.filter((x) => (x.group || "GST") === g.group)) {
+      if (PRICE_DETAILS[s.name]) out.push(`- [${s.name}: price, inclusions and terms](${SITE}/pricing/${key}/${priceSlug(s.name)})`);
+    }
+  }
+  return out.join("\n");
+}
+
 export const dynamic = "force-static";
 const SITE = "https://incomenfiling.com";
 
@@ -69,6 +84,7 @@ Full tables with what each plan includes: ${SITE}/pricing
 - [Professional tax prices, West Bengal](${SITE}/pricing/professional-tax)
 - [Udyam (MSME) registration prices](${SITE}/pricing/udyam)
 - [ROC annual compliance prices](${SITE}/pricing/roc)
+${servicePriceLines()}
 - [Kolkata office and services](${SITE}/kolkata)
 - [Tax consultant in Kolkata](${SITE}/tax-consultant-kolkata)
 - [Contact](${SITE}/contact)

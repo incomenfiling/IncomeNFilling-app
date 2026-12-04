@@ -6,6 +6,7 @@ import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
 import { PRICE_LIST } from "@/data/pricing";
 import { ldScript, webPage, priceCatalog } from "@/lib/schema";
 import { PriceDetails } from "@/components/pricing/PriceDetails";
+import { PRICE_DETAILS } from "@/data/pricingDetails";
 import { planLabel, planHref } from "@/lib/plans";
 import { ReviewStrip } from "@/components/shared/ReviewStrip";
 import { PriceFocus } from "@/components/pricing/PriceFocus";
@@ -100,7 +101,14 @@ export function PriceGroupPage({ groupKey }) {
                 })}
               </div>
               {s.note && <p style={{ ...T, fontSize: 14, marginTop: 12 }}>{s.note}</p>}
-              <PriceDetails name={s.name} />
+              <PriceDetails name={s.name} variant="solve" />
+              {PRICE_DETAILS[s.name] && (
+                <p style={{ ...T, marginTop: 12 }}>
+                  <Link prefetch={false} href={`/pricing/${groupKey}/${slug(s.name)}`} style={{ color: "var(--navy-800)", fontWeight: 700, textDecoration: "underline", minHeight: 44, display: "inline-flex", alignItems: "center" }}>
+                    What is included, what is not, and our terms →
+                  </Link>
+                </p>
+              )}
               {s.href && <p style={{ ...T, marginTop: 12 }}><Link prefetch={false} href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700 }}>Open the full {s.name} page →</Link></p>}
             </div>
           </section>

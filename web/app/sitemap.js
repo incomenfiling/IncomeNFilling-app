@@ -6,6 +6,22 @@ import { getOpenings } from "@/lib/careers";
 
 const SITE = "https://incomenfiling.com";
 
+import { PRICE_GROUPS } from "@/components/pricing/PriceGroupPage";
+import { PRICE_LIST } from "@/data/pricing";
+import { PRICE_DETAILS } from "@/data/pricingDetails";
+
+const priceSlug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+// Every priced service that has its own inclusions-and-terms page.
+function servicePriceUrls(now) {
+  const out = [];
+  for (const [key, g] of Object.entries(PRICE_GROUPS)) {
+    for (const s of PRICE_LIST.filter((x) => (x.group || "GST") === g.group)) {
+      if (PRICE_DETAILS[s.name]) out.push({ url: `${SITE}/pricing/${key}/${priceSlug(s.name)}`, lastModified: now, changeFrequency: "monthly", priority: 0.7 });
+    }
+  }
+  return out;
+}
+
 export default async function sitemap() {
   const jobs = (await getOpenings()).map((o) => ({ url: `${SITE}/careers/${o.slug}`, lastModified: new Date("2026-12-03"), changeFrequency: "weekly", priority: 0.5 }));
   // Real last-edit date for static pages. Update this when page content changes; do not use the build time.
@@ -26,6 +42,7 @@ export default async function sitemap() {
     { url: `${SITE}/pricing/professional-tax`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/pricing/udyam`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/pricing/roc`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    ...servicePriceUrls(now),
     { url: `${SITE}/kolkata`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/tax-consultant-kolkata`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/contact`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },

@@ -62,15 +62,27 @@ function List({ title, items, mark, color }) {
   );
 }
 
-export function PriceDetails({ name, open = false }) {
+export function PriceDetails({ name, open = false, variant = "collapsed" }) {
   const d = PRICE_DETAILS[name];
   if (!d) return null;
+  if (variant === "solve") return d.solve ? <ProblemsSolve items={d.solve} /> : null;
+  const body = <Body d={d} />;
+  if (variant === "full") return <div style={{ display: "grid", gap: 18 }}>{body}</div>;
   return (
     <details className="price-details" open={open} style={{ minWidth: 0, maxWidth: "100%", marginTop: 16, border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", background: "var(--paper)" }}>
       <summary style={{ cursor: "pointer", padding: "14px 16px", fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 15, color: "var(--navy-900)", listStyle: "revert" }}>
         View inclusions, exclusions, what we need and terms
       </summary>
       <div style={{ padding: "4px 16px 18px", display: "grid", gap: 18 }}>
+        {body}
+      </div>
+    </details>
+  );
+}
+
+function Body({ d }) {
+  return (
+    <>
         {d.solve && <ProblemsSolve items={d.solve} />}
         {d.matrices && <div>{d.matrices.map((m, i) => <Matrix key={i} m={m} />)}</div>}
         {d.notes && d.notes.map((n) => <p key={n} style={{ ...T, fontSize: 14 }}>{n}</p>)}
@@ -118,7 +130,6 @@ export function PriceDetails({ name, open = false }) {
             {[...d.terms, "Our working hours are 10:00 to 19:00 IST, Monday to Saturday.", d.ratesLine || "These are the rates on the day you read this page. If a rate changes before we start work, we will update you."].map((t) => <li key={t} style={T}>{t}</li>)}
           </ul>
         </div>
-      </div>
-    </details>
+    </>
   );
 }
