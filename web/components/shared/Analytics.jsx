@@ -31,7 +31,11 @@ export default function Analytics() {
 
   return (
     <>
-      <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+      {/* The gtag library is 161 KB and ran 176 ms of script before the page settled
+          (Lighthouse mobile, 4 Dec 2026). The inline ga4-init below still runs early, so
+          window.gtag exists from the start and every event queues in dataLayer; the library
+          loads after window load and flushes the queue. */}
+      <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="lazyOnload" />
       <Script id="ga4-init" strategy="afterInteractive">{`
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
