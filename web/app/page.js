@@ -63,8 +63,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="home-sec hide-m" style={{ padding: "90px 32px", maxWidth: "var(--container-max)", margin: "0 auto" }}>
-        <SectionHead eyebrow="Pan-India Compliance Services" title="Our Office" sub="Our Kolkata head office serves clients across India — click the pin to explore." />
+      <section className="home-sec" style={{ padding: "90px 32px", maxWidth: "var(--container-max)", margin: "0 auto" }}>
+        <SectionHead eyebrow="Pan-India Compliance Services" title="Our Office" sub="Kolkata head office plus Ahmedabad and Bhagalpur. Full address, phone and directions for each are listed beside the map." />
         <OfficeMap />
       </section>
 

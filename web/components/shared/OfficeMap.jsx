@@ -73,16 +73,14 @@ export function OfficeMap({ contactChannels } = {}) {
   }, [bp.ltDesktop]);
 
   const offices = geo ? geo.offices : [];
-  const cur = offices[sel];
-  const mapsHref = cur ? (cur.maps || MAPS_URL) : "#";
 
   return (
-    <div style={{ display: "grid", gridTemplateColumns: bp.ltDesktop ? "1fr" : "1.2fr 1fr", gap: 16, alignItems: "stretch", height: bp.ltDesktop ? "auto" : 470 }}>
+    <div style={{ display: "grid", gridTemplateColumns: bp.ltDesktop ? "1fr" : "1.2fr 1fr", gap: 16, alignItems: "stretch" }}>
       <div
         role="group" aria-label="Map of India showing our Kolkata head office and cities we serve. Office details are listed beside the map."
         ref={wrap}
         style={{
-          position: "relative", height: bp.ltDesktop ? 340 : "100%", boxSizing: "border-box", borderRadius: "var(--radius-xl)", overflow: "hidden",
+          position: "relative", height: bp.ltDesktop ? 340 : 540, boxSizing: "border-box", borderRadius: "var(--radius-xl)", overflow: "hidden",
           background: "var(--white)", border: "1px solid var(--ink-100)",
           backgroundImage: "radial-gradient(var(--navy-050) 1.2px,transparent 1.2px)", backgroundSize: "24px 24px", boxShadow: "var(--shadow-md)",
         }}
@@ -107,9 +105,11 @@ export function OfficeMap({ contactChannels } = {}) {
           geo.metros.map((m, i) => (
             <div key={m.city} aria-hidden="true" onMouseEnter={() => setHoverMetro(i)} onMouseLeave={() => setHoverMetro(null)} style={{ position: "absolute", left: m.x, top: m.y, transform: "translate(-50%,-50%)", zIndex: 3 }}>
               <span style={{ display: "block", width: 6, height: 6, borderRadius: "50%", background: "var(--navy-400)", cursor: "default" }} />
-              <span style={{ position: "absolute", left: "50%", top: 11, transform: "translateX(-50%)", fontFamily: "var(--font-body)", fontSize: 13, color: hoverMetro === i ? "var(--navy-900)" : "var(--ink-300)", whiteSpace: "nowrap", transition: "color .2s" }}>
-                {m.city}
-              </span>
+              {!bp.ltDesktop && (
+                <span style={{ position: "absolute", left: "50%", top: 11, transform: "translateX(-50%)", fontFamily: "var(--font-body)", fontSize: 13, color: hoverMetro === i ? "var(--navy-900)" : "var(--ink-300)", whiteSpace: "nowrap", transition: "color .2s" }}>
+                  {m.city}
+                </span>
+              )}
             </div>
           ))}
         {offices.map((o, i) => (
@@ -135,7 +135,9 @@ export function OfficeMap({ contactChannels } = {}) {
             </span>
             <span
               style={{
-                position: "absolute", left: "50%", top: sel === i ? 26 : 20, transform: "translateX(-50%)", fontFamily: "var(--font-display)",
+                position: "absolute", left: "50%",
+                top: offices.some((q, j) => j !== i && Math.abs(q.x - o.x) < 95 && Math.abs(q.y - o.y) < 55 && q.y > o.y) ? (sel === i ? -30 : -24) : (sel === i ? 26 : 20),
+                transform: "translateX(-50%)", fontFamily: "var(--font-display)",
                 fontWeight: "var(--weight-semibold)", fontSize: 13, color: "var(--navy-900)", whiteSpace: "nowrap", background: "var(--white)",
                 padding: "2px 8px", borderRadius: "var(--radius-pill)", boxShadow: "var(--shadow-sm)",
               }}
@@ -149,7 +151,7 @@ export function OfficeMap({ contactChannels } = {}) {
           <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-800)", letterSpacing: ".04em" }}>Serving clients across India</span>
         </div>
       </div>
-      <div style={{ height: bp.ltDesktop ? "auto" : "100%", boxSizing: "border-box", borderRadius: "var(--radius-xl)", background: "var(--white)", border: "1px solid var(--ink-100)", display: "flex", flexDirection: "column", boxShadow: "var(--shadow-md)", position: "relative", overflow: "hidden" }}>
+      <div style={{ height: "auto", boxSizing: "border-box", borderRadius: "var(--radius-xl)", background: "var(--white)", border: "1px solid var(--ink-100)", display: "flex", flexDirection: "column", boxShadow: "var(--shadow-md)", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "relative", padding: "20px 22px 18px", background: "var(--navy-900)", overflow: "hidden" }}>
           <div style={{ position: "absolute", top: -30, right: -20, width: 120, height: 120, borderRadius: "50%", border: "18px solid rgba(255,255,255,.07)" }} />
           <span style={{ position: "absolute", right: 20, bottom: 16, opacity: 0.25 }}>
@@ -161,18 +163,18 @@ export function OfficeMap({ contactChannels } = {}) {
             </span>
           </div>
           <div style={{ position: "relative", fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--white)", lineHeight: 1.1 }}>Visit or reach us</div>
-          <div style={{ position: "relative", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", marginTop: 3 }}>Our offices · clients across India</div>
+          <div style={{ position: "relative", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", marginTop: 3 }}>All three offices · clients across India</div>
         </div>
-        <div style={{ flex: 1, padding: "16px 18px", display: "flex", flexDirection: "column", gap: 10, overflowY: "auto" }}>
+        <div style={{ flex: 1, padding: "16px 18px", display: "flex", flexDirection: "column", gap: 10 }}>
           {offices.map((o, i) => (
             <button
               key={o.city}
-              aria-expanded={sel === i}
+              aria-pressed={sel === i}
               onClick={() => setSel(i)}
               style={{
                 textAlign: "left", position: "relative", overflow: "hidden", borderRadius: "var(--radius-lg)",
                 border: "1.5px solid " + (sel === i ? "var(--gold-500)" : "var(--ink-100)"), background: sel === i ? "var(--navy-050)" : "var(--white)",
-                boxShadow: sel === i ? "var(--shadow-sm)" : "none", padding: "13px 15px", cursor: "pointer", transition: "all .25s var(--ease-standard)",
+                boxShadow: sel === i ? "var(--shadow-sm)" : "none", padding: "13px 15px", cursor: "pointer", transition: "all .25s var(--ease-standard)", flexShrink: 0,
               }}
             >
               <div style={{ display: "flex", alignItems: "center", gap: 11 }}>
@@ -184,9 +186,9 @@ export function OfficeMap({ contactChannels } = {}) {
                   <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-base)", color: "var(--navy-900)" }}>{o.city}</div>
                   <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)" }}>{o.region}{o.head ? " · Head office" : ""}</div>
                 </div>
-                <span style={{ fontFamily: "var(--font-body)", fontSize: 16, color: sel === i ? "var(--gold-600)" : "var(--ink-300)", transform: sel === i ? "rotate(90deg)" : "none", transition: "transform .25s" }}>›</span>
+                <span aria-hidden="true" style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: sel === i ? "var(--gold-600)" : "var(--ink-300)" }}>{sel === i ? "Shown on map" : "Show on map"}</span>
               </div>
-              <div style={{ overflow: "hidden", maxHeight: sel === i ? 130 : 0, opacity: sel === i ? 1 : 0, transition: "all .3s var(--ease-standard)" }}>
+              <div style={{ overflow: "hidden" }}>
                 <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", lineHeight: 1.5, margin: "12px 0 10px" }}>{o.addr}</div>
                 <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
                   {!contactChannels && (
@@ -195,7 +197,7 @@ export function OfficeMap({ contactChannels } = {}) {
                       {o.phone}
                     </span>
                   )}
-                  <a href={mapsHref} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 6, fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 13, color: "var(--white)", background: "var(--navy-900)", padding: "6px 12px", borderRadius: "var(--radius-pill)", textDecoration: "none" }}>
+                  <a href={o.maps || MAPS_URL} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 6, fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 13, color: "var(--white)", background: "var(--navy-900)", padding: "6px 12px", borderRadius: "var(--radius-pill)", textDecoration: "none" }}>
                     Directions →
                   </a>
                 </div>
