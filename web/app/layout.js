@@ -1,4 +1,4 @@
-import { Space_Grotesk, IBM_Plex_Sans, JetBrains_Mono } from "next/font/google";
+import { Space_Grotesk, IBM_Plex_Sans } from "next/font/google";
 import "./globals.css";
 import { siteGraph, jsonLd } from "@/lib/site";
 import Analytics from "@/components/shared/Analytics";
@@ -12,12 +12,6 @@ const display = Space_Grotesk({
 
 const body = IBM_Plex_Sans({
   variable: "--font-body-face",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-});
-
-const mono = JetBrains_Mono({
-  variable: "--font-mono-face",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
 });
@@ -54,7 +48,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en-IN" className={`${display.variable} ${body.variable} ${mono.variable}`}>
+    <html lang="en-IN" className={`${display.variable} ${body.variable}`}>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(siteGraph()) }} />
         <main>{children}</main>

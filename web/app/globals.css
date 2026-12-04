@@ -14,7 +14,6 @@
   /* Typography (font faces are self-hosted via next/font in app/layout.js, exposed as --font-*-face) */
   --font-display: var(--font-display-face), ui-sans-serif, 'Segoe UI', sans-serif;
   --font-body: var(--font-body-face), ui-sans-serif, 'Segoe UI', sans-serif;
-  --font-mono: var(--font-mono-face), ui-monospace, 'SFMono-Regular', Menlo, monospace;
   --text-xs: .75rem; --leading-xs: 1rem;
   --text-sm: .875rem; --leading-sm: 1.3rem;
   --text-base: 1rem; --leading-base: 1.6rem;

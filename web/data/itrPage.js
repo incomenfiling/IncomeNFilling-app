@@ -10,4 +10,4 @@ export const ITR_FAQ = [
 ];
 
 export const ITR_META_TITLE = "ITR Filing in Kolkata | Income N Filing";
-export const ITR_META_DESC = "ITR filing in Kolkata for salaried people, professionals and businesses. Every return is prepared by one person and checked by another. Share your documents on WhatsApp.";
+export const ITR_META_DESC = "ITR filing in Kolkata for salaried people, professionals and businesses. Prepared by one person and checked by another before filing.";

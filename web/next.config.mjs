@@ -12,7 +12,13 @@ const nextConfig = {
   // Images are already small WebP files in /public; serving them directly skips a slow image-resize hop on Workers.
   images: { unoptimized: true },
   async headers() {
-    return [{ source: "/:path*", headers: securityHeaders }];
+    return [
+      { source: "/:path*", headers: securityHeaders },
+      // Google Business Profile post images live in public/gbp so GBP can fetch
+      // them by URL. They are not part of the site, so keep them out of the
+      // index while still letting Google's fetcher read them.
+      { source: "/gbp/:path*", headers: [{ key: "X-Robots-Tag", value: "noindex" }] },
+    ];
   },
   async redirects() {
     return [

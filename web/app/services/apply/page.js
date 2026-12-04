@@ -398,7 +398,7 @@ export default function ServicesApplyPage() {
                           )}
                           {done && <span aria-hidden style={{ position: "absolute", inset: -5, borderRadius: "50%", border: "2px solid rgba(52,168,110,.32)" }} />}
                           {cur && <span aria-hidden style={{ position: "absolute", inset: -6, borderRadius: "50%", border: "2px solid var(--gold-400)", animation: "pulse-ring 2s infinite" }} />}
-                          <span style={{ position: "absolute", top: -4, right: -4, minWidth: 20, height: 20, padding: "0 5px", borderRadius: 10, background: cur ? "var(--gold-500)" : done ? "var(--white)" : "var(--paper-alt)", color: cur ? "var(--navy-950)" : done ? "var(--status-positive)" : "var(--ink-300)", border: done ? "1.5px solid var(--status-positive)" : "none", fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 13, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 2px 6px rgba(11,31,58,.15)" }}>
+                          <span style={{ position: "absolute", top: -4, right: -4, minWidth: 20, height: 20, padding: "0 5px", borderRadius: 10, background: cur ? "var(--gold-500)" : done ? "var(--white)" : "var(--paper-alt)", color: cur ? "var(--navy-950)" : done ? "var(--status-positive)" : "var(--ink-300)", border: done ? "1.5px solid var(--status-positive)" : "none", fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 13, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 2px 6px rgba(11,31,58,.15)" }}>
                             {i + 1}
                           </span>
                         </span>
@@ -472,7 +472,7 @@ export default function ServicesApplyPage() {
                               <div aria-hidden style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(rgba(255,255,255,.14) 1px,transparent 1px)", backgroundSize: "12px 12px", opacity: 0.4 }} />
                               <div style={{ position: "relative", fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".3em", textTransform: "uppercase", color: "rgba(255,255,255,.7)", writingMode: "vertical-rl", transform: "rotate(180deg)" }}>Module</div>
                               <div style={{ position: "relative", textAlign: "center", lineHeight: 1 }}>
-                                <div style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 38, color: "#fff", letterSpacing: "-.02em" }}>{services.length}</div>
+                                <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 38, color: "#fff", letterSpacing: "-.02em" }}>{services.length}</div>
                                 <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".14em", textTransform: "uppercase", color: "rgba(255,255,255,.65)", marginTop: 5 }}>picked</div>
                               </div>
                               <div aria-hidden style={{ position: "relative", width: 6, height: 6, borderRadius: "50%", background: "rgba(255,255,255,.45)" }} />
@@ -685,7 +685,7 @@ export default function ServicesApplyPage() {
                   <div style={{ position: "relative", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 14 }}>
                     <div>
                       <div style={{ display: "flex", alignItems: "baseline", gap: 9 }}>
-                        <span style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 52, color: "var(--navy-950)", lineHeight: 0.85, letterSpacing: "-.03em" }}>{serviceNames.length}</span>
+                        <span style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 52, color: "var(--navy-950)", lineHeight: 0.85, letterSpacing: "-.03em" }}>{serviceNames.length}</span>
                         <span style={{ fontFamily: "var(--font-body)", fontSize: 15, color: "var(--navy-800)" }}>service{serviceNames.length > 1 ? "s" : ""}</span>
                       </div>
                       <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "rgba(11,31,58,.6)", marginTop: 6 }}>across {grouped.length} module{grouped.length > 1 ? "s" : ""}</div>
@@ -707,7 +707,7 @@ export default function ServicesApplyPage() {
                         <circle cx="56" cy="56" r="44" fill="none" stroke="var(--gold-400)" strokeWidth="6" strokeLinecap="round" strokeDasharray={2 * Math.PI * 44} strokeDashoffset={2 * Math.PI * 44 * (1 - docPct)} transform="rotate(-90 56 56)" style={{ transition: "stroke-dashoffset .6s var(--ease-standard)", filter: "drop-shadow(0 0 5px rgba(212,167,71,.7))" }} />
                       </svg>
                       <div style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
-                        <span style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 26, color: "#fff", lineHeight: 1 }}>{Math.round(docPct * 100)}%</span>
+                        <span style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 26, color: "#fff", lineHeight: 1 }}>{Math.round(docPct * 100)}%</span>
                         <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".14em", color: "var(--gold-400)", textTransform: "uppercase", marginTop: 3 }}>docs</span>
                       </div>
                     </div>

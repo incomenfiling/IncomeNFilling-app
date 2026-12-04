@@ -2,7 +2,7 @@ import { LegalShell, H, P } from "@/components/legal/LegalShell";
 
 export const metadata = {
   title: 'Disclaimer',
-  description: 'Income N Filing is a private professional firm, not a government body. Website information is general, not advice for your case, and outcomes depend on authorities.',
+  description: 'Income N Filing is a private professional firm, not a government body. Information here is general, not advice for your case.',
   alternates: { canonical: "/disclaimer" },
   openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: "/disclaimer", title: 'Disclaimer', description: 'Income N Filing is a private professional firm, not a government body. Website information is general, not advice for your case, and outcomes depend on authorities.' },
 };

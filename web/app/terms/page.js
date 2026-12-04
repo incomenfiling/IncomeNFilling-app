@@ -2,7 +2,7 @@ import { LegalShell, H, P, ConsentBox } from "@/components/legal/LegalShell";
 
 export const metadata = {
   title: 'Terms & Conditions',
-  description: 'Terms for using the Income N Filing website and services: scope, fees and payment, client responsibilities, limits of liability, confidentiality, cancellation and governing law.',
+  description: 'Terms for the Income N Filing website and services: scope, fees and payment, client responsibilities, liability, confidentiality and cancellation.',
   alternates: { canonical: "/terms" },
   openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: "/terms", title: 'Terms & Conditions', description: 'Terms for using the Income N Filing website and services: scope, fees and payment, client responsibilities, limits of liability, confidentiality, cancellation and governing law.' },
 };

@@ -109,7 +109,7 @@ export function ContactCTA() {
               ].map((s, i, arr) => (
                 <div key={s.t} style={{ display: "flex", gap: 15, alignItems: "flex-start" }}>
                   <div style={{ display: "flex", flexDirection: "column", alignItems: "center", flexShrink: 0 }}>
-                    <span style={{ width: 34, height: 34, borderRadius: "50%", background: "var(--navy-950)", color: "var(--gold-400)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-display)", fontWeight: 800, fontSize: 14, boxShadow: "0 4px 12px rgba(15,42,66,.25)" }}>
+                    <span style={{ width: 34, height: 34, borderRadius: "50%", background: "var(--navy-950)", color: "var(--gold-400)", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 14, boxShadow: "0 4px 12px rgba(15,42,66,.25)" }}>
                       {i + 1}
                     </span>
                     {i < arr.length - 1 && <span style={{ width: 2, flex: 1, minHeight: 22, background: "repeating-linear-gradient(to bottom,rgba(15,42,66,.35) 0 4px,transparent 4px 9px)" }} />}
