@@ -42,6 +42,6 @@ export function ToolShell({ slug, name, eyebrow = "Free tool", h1, lead, updated
   );
 }
 
-export const tableWrap = { overflowX: "auto", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-md)", marginBottom: 14 };
+export const tableWrap = { overflowX: "auto", outlineOffset: 2, background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-md)", marginBottom: 14 };
 export const th = { textAlign: "left", background: "var(--navy-900)", color: "var(--white)", fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 700, padding: "10px 12px", whiteSpace: "nowrap" };
 export const td = { fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-700)", padding: "10px 12px", borderTop: "1px solid var(--ink-100)", verticalAlign: "top" };

@@ -17,7 +17,7 @@ function Matrix({ m }) {
   return (
     <div style={{ marginBottom: 18 }}>
       {m.title && <h5 style={{ ...H, fontSize: 15 }}>{m.title}</h5>}
-      <div style={{ overflowX: "auto", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)" }}>
+      <div tabIndex={0} role="region" aria-label="Price table, scroll sideways" style={{ overflowX: "auto", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)" }}>
         <table style={{ width: "100%", minWidth: 480, borderCollapse: "collapse", fontFamily: "var(--font-body)" }}>
           <thead>
             <tr>
@@ -100,7 +100,7 @@ export function PriceDetails({ name, open = false }) {
           <div key={e.h} style={box}>
             <h4 style={H}>{e.h}</h4>
             {e.table && (
-              <div style={{ overflowX: "auto", marginBottom: 10 }}>
+              <div tabIndex={0} role="region" aria-label="Table, scroll sideways" style={{ overflowX: "auto", marginBottom: 10 }}>
                 <table style={{ width: "100%", minWidth: 360, borderCollapse: "collapse", fontFamily: "var(--font-body)", fontSize: 14 }}>
                   <thead><tr>{e.table.head.map((h) => <th key={h} style={{ textAlign: "left", padding: "8px 10px", background: "var(--paper)", color: "var(--navy-900)" }}>{h}</th>)}</tr></thead>
                   <tbody>{e.table.rows.map((r, i) => <tr key={i} style={{ borderTop: "1px solid var(--ink-100)" }}>{r.map((c, j) => <td key={j} style={{ padding: "8px 10px", color: "var(--ink-700)", fontWeight: j ? 600 : 400 }}>{c}</td>)}</tr>)}</tbody>

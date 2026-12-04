@@ -37,7 +37,7 @@ export default function Page() {
   return (
     <ToolShell slug="tds-rate-chart" name="TDS rate chart" h1="TDS rate chart for FY 2026-27" lead="Common TDS rates and limits, with the old section number next to the new one, so you can match your books and your return." updated="November 2026" faqs={faqs} sources={[["Income Tax Department", "https://incometaxindia.gov.in"]]}>
       <Sec h="Rates and limits at a glance">
-        <div style={tableWrap}>
+        <div tabIndex={0} role="region" aria-label="Table, scroll sideways" style={tableWrap}>
           <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 640 }}>
             <thead><tr><th style={th}>Payment</th><th style={th}>Old section</th><th style={th}>New section</th><th style={th}>Rate</th><th style={th}>Limit</th></tr></thead>
             <tbody>

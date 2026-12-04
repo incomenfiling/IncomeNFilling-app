@@ -7,7 +7,7 @@ export const dynamic = "force-dynamic";
 
 export const metadata = {
   title: { absolute: "Careers at Income N Filing: Sales, HR and Accountant Jobs" },
-  description: "Open roles at Income N Filing: Sales Executive (work from home), HR Executive and Accountant in Kolkata and Bengaluru. Apply online or email hr@incomenfiling.com.",
+  description: "Open roles at Income N Filing: Sales Executive (work from home), HR Executive and Accountant in Kolkata and Bengaluru. Apply online or email us.",
   alternates: { canonical: "/careers" },
   openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: "/careers", title: "Careers | Income N Filing", description: "Sales, HR and Accountant roles in Kolkata, Bengaluru and work from home." },
 };

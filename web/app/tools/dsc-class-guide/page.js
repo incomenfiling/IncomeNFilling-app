@@ -30,7 +30,7 @@ export default function Page() {
         ]} />
       </Sec>
       <Sec h="The classes, in one table">
-        <div style={tableWrap}>
+        <div tabIndex={0} role="region" aria-label="Table, scroll sideways" style={tableWrap}>
           <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 520 }}>
             <thead><tr><th style={th}>Class</th><th style={th}>Status</th><th style={th}>Where it works</th></tr></thead>
             <tbody>

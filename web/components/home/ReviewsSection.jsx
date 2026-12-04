@@ -14,7 +14,7 @@ export function ReviewsSection() {
           <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: 32, color: "var(--navy-900)" }}>{GOOGLE_REVIEWS.rating}★ · {GOOGLE_REVIEWS.count} Google reviews</div>
           <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 6 }}>Selected Google reviews, shown as written</div>
         </div>
-        <div style={{ display: "flex", gap: 16, overflowX: "auto", scrollSnapType: "x mandatory", paddingBottom: 12, flexWrap: "nowrap" }}>
+        <div tabIndex={0} role="region" aria-label="Google reviews, scroll sideways" style={{ display: "flex", gap: 16, overflowX: "auto", scrollSnapType: "x mandatory", paddingBottom: 12, flexWrap: "nowrap" }}>
           {REVIEWS.map((r) => (
             <figure key={r.name} style={{ margin: 0, flex: "0 0 min(320px, 82vw)", scrollSnapAlign: "start", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: 18, display: "flex", flexDirection: "column", gap: 10 }}>
               <div style={{ color: "var(--gold-600)", fontSize: 15 }} aria-label="5 out of 5 stars">★★★★★</div>

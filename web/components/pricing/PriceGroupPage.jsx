@@ -73,13 +73,13 @@ export function PriceGroupPage({ groupKey }) {
           </div>
         )}
         {items.map((s) => (
-          <section key={s.name} id={slug(s.name)} className="price-svc" style={{ marginBottom: 28, scrollMarginTop: 120, background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", overflow: "hidden" }}>
+          <section key={s.name} id={slug(s.name)} className="price-svc" style={{ marginBottom: 28, scrollMarginTop: 120, contentVisibility: "auto", containIntrinsicSize: "0 900px", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", overflow: "hidden" }}>
             <div style={{ background: "var(--navy-900)", padding: "16px 20px", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
               <div>
                 <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--white)", margin: 0 }}>{s.name}</h2>
                 <p style={{ ...T, fontSize: 14, color: "var(--navy-300)", marginTop: 2 }}>{s.per}</p>
               </div>
-              <Link prefetch={false} href={`/contact?group=${groupKey}&service=${encodeURIComponent(s.name)}`} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 14, padding: "10px 18px", borderRadius: 999, textDecoration: "none" }}>Get this quote</Link>
+              <Link prefetch={false} href={`/contact?group=${groupKey}&service=${encodeURIComponent(s.name)}`} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 14, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 18px", borderRadius: 999, textDecoration: "none" }}>Get this quote</Link>
             </div>
             <div style={{ padding: 20 }}>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))", gap: 12 }}>
@@ -94,7 +94,7 @@ export function PriceGroupPage({ groupKey }) {
                       {r[3] && <div style={{ ...T, fontSize: 13 }}>{r[3]}</div>}
                       <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 26, color: "var(--navy-900)", marginTop: "auto", paddingTop: 4 }}>{r[1]}</div>
                       <div style={{ ...T, fontSize: 13 }}>{final ? "Final price" : /^(quoted|custom)/i.test(r[2]) ? "Quoted in writing" : `+ 18% GST · total ${r[2]}`}</div>
-                      <Link prefetch={false} href={planHref(groupKey, s.name, label)} style={{ fontSize: 14, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline", padding: "6px 0" }}>Choose this plan →</Link>
+                      <Link prefetch={false} href={planHref(groupKey, s.name, label)} style={{ fontSize: 14, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline", minHeight: 44, display: "inline-flex", alignItems: "center" }}>Choose this plan →</Link>
                     </div>
                   );
                 })}

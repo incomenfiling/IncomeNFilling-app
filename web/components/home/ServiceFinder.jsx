@@ -2,6 +2,7 @@
 import { categoryFrom } from "@/data/categoryPrices";
 import { ServiceIcon } from "@/components/shared/icons";
 import { useState } from "react";
+import Link from "next/link";
 import { HOME_CATEGORIES, SERVICE_COUNT } from "@/data/categories";
 import { ACCENTS, TINTS } from "@/data/theme";
 
@@ -19,6 +20,8 @@ export function ServiceFinder({ onSelect }) {
   const c = filtered[active];
   const realIndex = c ? HOME_CATEGORIES.indexOf(c) : 0;
   const accent = ACCENTS[realIndex % 4], tint = TINTS[realIndex % 4];
+  // gold-500 on the soft gold tint is 1.86:1 - use the dark gold for text
+  const accentText = realIndex % 4 === 0 ? "var(--gold-600)" : accent;
 
   return (
     <div style={{ position: "relative", borderRadius: "var(--radius-xl)", background: "var(--white)", boxShadow: "var(--shadow-lg)", padding: 26, display: "flex", flexDirection: "column", gap: 14 }}>
@@ -77,10 +80,10 @@ export function ServiceFinder({ onSelect }) {
             <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", lineHeight: 1.5 }}>{c.description}</div>
             {categoryFrom(c.icon) && <div style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-900)" }}>{categoryFrom(c.icon)}</div>}
             <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-              <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: accent, fontWeight: "var(--weight-semibold)" }}>{c.count} services</span>
-              <span role="link" tabIndex={0} onClick={() => onSelect(PRICE_PAGE[c.icon])} onKeyDown={(e) => e.key === "Enter" && onSelect(PRICE_PAGE[c.icon])} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: accent, cursor: "pointer" }}>
+              <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: accentText, fontWeight: "var(--weight-semibold)" }}>{c.count} services</span>
+              <Link href={PRICE_PAGE[c.icon] || "/services"} prefetch={false} onClick={() => onSelect && onSelect(PRICE_PAGE[c.icon])} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: accentText, textDecoration: "underline" }}>
                 View prices →
-              </span>
+              </Link>
             </div>
           </div>
         </>

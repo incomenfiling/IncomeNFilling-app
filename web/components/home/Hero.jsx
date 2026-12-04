@@ -25,7 +25,7 @@ const FLOATS_D = [
 
 function FloatBadges({ set, size, cls }) {
   return set.map((b, i) => {
-    const ac = ACCENTS[i % 4];
+    const ac = i % 4 === 0 ? "var(--gold-700,#8a5a00)" : ACCENTS[i % 4];
     return (
       <div
         key={b.icon}

@@ -44,7 +44,7 @@ export default function Page() {
     <ToolShell slug="due-date-calendar" name="Tax due dates" h1="Tax and compliance due dates, in one list" lead="Monthly, quarterly and yearly dates for GST, TDS, PF, ESI, advance tax, income tax and ROC filings." updated="November 2026" faqs={faqs} sources={[["GST portal", "https://www.gst.gov.in"], ["Income Tax Department", "https://incometaxindia.gov.in"], ["MCA", "https://www.mca.gov.in"]]}>
       {GROUPS.map((g) => (
         <Sec key={g.h} h={g.h}>
-          <div style={tableWrap}>
+          <div tabIndex={0} role="region" aria-label="Table, scroll sideways" style={tableWrap}>
             <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 560 }}>
               <thead><tr><th style={th}>Date</th><th style={th}>What</th><th style={th}>Form</th></tr></thead>
               <tbody>{g.rows.map((r) => (<tr key={r[0] + r[1]}><td style={{ ...td, fontWeight: 700, color: "var(--navy-900)", whiteSpace: "nowrap" }}>{r[0]}</td><td style={td}>{r[1]}</td><td style={td}>{r[2]}</td></tr>))}</tbody>

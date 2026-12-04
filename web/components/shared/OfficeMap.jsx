@@ -167,14 +167,12 @@ export function OfficeMap({ contactChannels } = {}) {
         </div>
         <div style={{ flex: 1, padding: "16px 18px", display: "flex", flexDirection: "column", gap: 10 }}>
           {offices.map((o, i) => (
-            <button
+            <div
               key={o.city}
-              aria-pressed={sel === i}
-              onClick={() => setSel(i)}
               style={{
-                textAlign: "left", position: "relative", overflow: "hidden", borderRadius: "var(--radius-lg)",
+                position: "relative", overflow: "hidden", borderRadius: "var(--radius-lg)",
                 border: "1.5px solid " + (sel === i ? "var(--gold-500)" : "var(--ink-100)"), background: sel === i ? "var(--navy-050)" : "var(--white)",
-                boxShadow: sel === i ? "var(--shadow-sm)" : "none", padding: "13px 15px", cursor: "pointer", transition: "all .25s var(--ease-standard)", flexShrink: 0,
+                boxShadow: sel === i ? "var(--shadow-sm)" : "none", padding: "13px 15px", transition: "all .25s var(--ease-standard)", flexShrink: 0,
               }}
             >
               <div style={{ display: "flex", alignItems: "center", gap: 11 }}>
@@ -186,7 +184,14 @@ export function OfficeMap({ contactChannels } = {}) {
                   <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-base)", color: "var(--navy-900)" }}>{o.city}</div>
                   <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)" }}>{o.region}{o.head ? " · Head office" : ""}</div>
                 </div>
-                <span aria-hidden="true" style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: sel === i ? "var(--gold-600)" : "var(--ink-300)" }}>{sel === i ? "Shown on map" : "Show on map"}</span>
+                <button
+                  type="button"
+                  aria-pressed={sel === i}
+                  onClick={() => setSel(i)}
+                  style={{ flexShrink: 0, fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: sel === i ? "var(--gold-700,#8a5a00)" : "var(--navy-700)", background: "none", border: "none", padding: "8px 4px", cursor: "pointer", textDecoration: "underline" }}
+                >
+                  {sel === i ? "Shown on map" : "Show on map"}
+                </button>
               </div>
               <div style={{ overflow: "hidden" }}>
                 <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", lineHeight: 1.5, margin: "12px 0 10px" }}>{o.addr}</div>
@@ -202,7 +207,7 @@ export function OfficeMap({ contactChannels } = {}) {
                   </a>
                 </div>
               </div>
-            </button>
+            </div>
           ))}
         </div>
         {contactChannels ? (

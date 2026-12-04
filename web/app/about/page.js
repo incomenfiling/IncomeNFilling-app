@@ -7,7 +7,7 @@ import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
 
 export const metadata = {
   title: "About Us: Tax and Compliance in Kolkata",
-  description: "Income N Filing is a tax and compliance firm in Kasba, Kolkata, founded in 2017. Every file is made by one person and checked by another, before and after filing.",
+  description: "Income N Filing is a tax and compliance firm in Kasba, Kolkata, founded in 2017. Every file is made by one person and checked by another before filing.",
   alternates: { canonical: "/about" },
   openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: "/about", title: "About Income N Filing", description: "Tax and compliance in Kolkata since 2017. Every file is made by one person and checked by another." },
 };
@@ -61,32 +61,32 @@ export default function AboutPage() {
           <li>Your documents are kept in Google Drive, in a folder for your work.</li>
           <li>Only the team working on your file and the owner can open it, along with the people from your side that you ask us to share it with.</li>
           <li>You can send documents on WhatsApp, by email, or by uploading them to the Drive folder we share with you.</li>
-          <li>We keep them in that folder after the work is done, so next year&apos;s filing or a notice can be handled without asking you again. Retention and your right to ask for deletion are in our <Link prefetch={false} href="/privacy" style={{ color: "var(--navy-700)" }}>Privacy Policy</Link>.</li>
+          <li>We keep them in that folder after the work is done, so next year&apos;s filing or a notice can be handled without asking you again. Retention and your right to ask for deletion are in our <Link prefetch={false} href="/privacy" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Privacy Policy</Link>.</li>
         </ul>
 
         <h2 style={h2}>Our promise, with its terms</h2>
         <div style={{ background: "var(--navy-050)", border: "1px solid var(--ink-100)", borderLeft: "4px solid var(--gold-500)", borderRadius: "var(--radius-md)", padding: "18px 22px" }}>
-          <p style={{ ...p, margin: 0, color: "var(--navy-900)" }}>If our mistake costs you a penalty, we pay it. This applies when you gave us accurate documents before the due date. Full terms are in our <Link prefetch={false} href="/#faq" style={{ color: "var(--navy-700)" }}>FAQ</Link>.</p>
+          <p style={{ ...p, margin: 0, color: "var(--navy-900)" }}>If our mistake costs you a penalty, we pay it. This applies when you gave us accurate documents before the due date. Full terms are in our <Link prefetch={false} href="/#faq" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>FAQ</Link>.</p>
         </div>
 
         <h2 style={h2}>What we do</h2>
         <ul style={{ ...p, paddingLeft: 22 }}>
-          <li><Link prefetch={false} href="/services/income-tax" style={{ color: "var(--navy-700)" }}>Income tax</Link>: ITR filing, notices and planning</li>
-          <li><Link prefetch={false} href="/services/gst-compliance" style={{ color: "var(--navy-700)" }}>GST</Link>: registration, returns and notices</li>
-          <li><Link prefetch={false} href="/services/incorporation-registrations" style={{ color: "var(--navy-700)" }}>Company registration</Link>: Pvt Ltd, LLP, OPC and more</li>
-          <li><Link prefetch={false} href="/services/accounting-bookkeeping" style={{ color: "var(--navy-700)" }}>Accounting and bookkeeping</Link>, plus TDS, ROC and other compliance</li>
+          <li><Link prefetch={false} href="/services/income-tax" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Income tax</Link>: ITR filing, notices and planning</li>
+          <li><Link prefetch={false} href="/services/gst-compliance" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>GST</Link>: registration, returns and notices</li>
+          <li><Link prefetch={false} href="/services/incorporation-registrations" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Company registration</Link>: Pvt Ltd, LLP, OPC and more</li>
+          <li><Link prefetch={false} href="/services/accounting-bookkeeping" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Accounting and bookkeeping</Link>, plus TDS, ROC and other compliance</li>
         </ul>
 
         <h2 style={h2}>Where we work</h2>
         <p style={p}>Our head office is in Kasba, Kolkata. We also have branch teams in Bengaluru, Mumbai, Ahmedabad and Hyderabad. We serve clients across India.</p>
 
         <h2 style={h2}>Your data</h2>
-        <p style={p}>Documents you share are stored in Google Drive and on our own server. Access is limited to authorised people working on your file. Read our <Link prefetch={false} href="/privacy" style={{ color: "var(--navy-700)" }}>Privacy Policy</Link>.</p>
+        <p style={p}>Documents you share are stored in Google Drive and on our own server. Access is limited to authorised people working on your file. Read our <Link prefetch={false} href="/privacy" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Privacy Policy</Link>.</p>
 
         <h2 style={h2}>Talk to us</h2>
         <p style={p}>Tell us your service and we will explain the process, documents and fees. We reply Monday to Saturday, 10:00 to 19:00.</p>
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 8 }}>
-          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ ...btn, background: "#25D366", color: "#fff" }}>Chat on WhatsApp</a>
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ ...btn, background: "#25D366", color: "var(--navy-900)" }}>Chat on WhatsApp</a>
           <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ ...btn, background: "var(--gold-500)", color: "var(--navy-950)" }}>Book a 20-min call</a>
         </div>
       </main>

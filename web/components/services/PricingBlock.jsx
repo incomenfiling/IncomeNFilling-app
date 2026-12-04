@@ -40,7 +40,7 @@ export function PricingBlock({ p }) {
               </div>
             ))}
           </div>
-          <div style={{ overflowX: "auto" }}>
+          <div tabIndex={0} role="region" aria-label="Price table, scroll sideways" style={{ overflowX: "auto" }}>
             <table style={{ width: "100%", borderCollapse: "collapse", fontFamily: "var(--font-body)", fontSize: 14, background: "var(--white)" }}>
               <caption style={{ position: "absolute", left: -9999 }}>{g.title} plan comparison</caption>
               <thead>

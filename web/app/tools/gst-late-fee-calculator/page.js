@@ -4,7 +4,7 @@ import { Sec, T } from "@/components/layout/InfoPage";
 
 export const metadata = {
   title: { absolute: "GST Late Fee and Interest Calculator | Income N Filing" },
-  description: "Estimate the late fee and interest for a delayed GSTR-3B or GSTR-1: per-day rate, nil return rate, turnover-based maximum and 18% interest. By Income N Filing, Kolkata.",
+  description: "Estimate late fee and interest on a delayed GSTR-3B or GSTR-1: per-day rate, nil rate, turnover-based maximum and 18% interest. By Income N Filing, Kolkata.",
   alternates: { canonical: "/tools/gst-late-fee-calculator" },
   openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: "/tools/gst-late-fee-calculator", title: "GST Late Fee Calculator | Income N Filing", description: "Estimate the late fee and interest on a delayed GSTR-3B or GSTR-1." },
 };
@@ -22,7 +22,7 @@ export default function Page() {
     <ToolShell slug="gst-late-fee-calculator" name="GST late fee calculator" h1="GST late fee and interest calculator" lead="Enter the due date and the date you filed. See the estimated late fee, its CGST and SGST split, and interest on tax paid late." updated="November 2026" faqs={faqs} sources={[["GST portal", "https://www.gst.gov.in"], ["CBIC", "https://www.cbic.gov.in"]]}>
       <GstLateFeeCalc />
       <Sec h="The rates this calculator uses">
-        <div style={tableWrap}>
+        <div tabIndex={0} role="region" aria-label="Table, scroll sideways" style={tableWrap}>
           <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 480 }}>
             <thead><tr><th style={th}>Case</th><th style={th}>Per day</th><th style={th}>Maximum per return</th></tr></thead>
             <tbody>

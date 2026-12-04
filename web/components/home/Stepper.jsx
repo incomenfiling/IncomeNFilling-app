@@ -10,7 +10,7 @@ function StepVisual({ step }) {
         <div style={{ alignSelf: "flex-start", maxWidth: "80%", background: "rgba(255,255,255,.08)", border: "1px solid rgba(255,255,255,.1)", borderRadius: "14px 14px 14px 4px", padding: "10px 14px", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--white)", animation: "fade-in-up .4s var(--ease-standard) both" }}>
           Hi, I need GST registration for my new firm 👋
         </div>
-        <div style={{ alignSelf: "flex-end", maxWidth: "80%", background: "var(--whatsapp-green)", borderRadius: "14px 14px 4px 14px", padding: "10px 14px", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--white)", animation: "fade-in-up .4s var(--ease-standard) .5s both" }}>
+        <div style={{ alignSelf: "flex-end", maxWidth: "80%", background: "var(--whatsapp-green)", borderRadius: "14px 14px 4px 14px", padding: "10px 14px", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-900)", animation: "fade-in-up .4s var(--ease-standard) .5s both" }}>
           Sure! Share your PAN &amp; address proof — we&rsquo;ll take it from here.
         </div>
         <div style={{ alignSelf: "flex-start", display: "flex", gap: 4, padding: "10px 14px", background: "rgba(255,255,255,.08)", borderRadius: "14px 14px 14px 4px", animation: "fade-in-up .4s var(--ease-standard) 1s both" }}>
