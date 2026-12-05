@@ -13,7 +13,7 @@ export function About() {
   const [hovImg, setHovImg] = useState(false);
   const bp = useBP();
   return (
-    <section id="about" style={{ position: "relative", background: "var(--white)", padding: bp.mobile ? "64px 20px" : "100px 32px", overflow: "hidden" }}>
+    <section id="about" className="ab-shell" style={{ position: "relative", background: "var(--white)", overflow: "hidden" }}>
       <div
         style={{
           position: "absolute", inset: 0, backgroundImage: "radial-gradient(rgba(43,108,214,.13) 1px,transparent 1px)", backgroundSize: "26px 26px",

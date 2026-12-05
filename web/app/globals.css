@@ -166,3 +166,28 @@ html{scroll-padding-top:90px}
   .nav-desktop,.nav-desktop-cta{display:none}
   .nav-burger{display:flex}
 }
+
+/* More useBP layout branches moved to CSS (see the useBP rule). Each pair is
+   the desktop value, then the phone/tablet value in its media query. */
+.ft-shell{padding:64px 32px 26px}
+.ft-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr 1.2fr;gap:40px}
+.ct-hero{padding:70px 32px 128px}
+.ct-h1{font-size:var(--text-5xl)}
+.ct-card{padding:var(--space-8,32px)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cta-shell{padding:96px 32px}
+.cta-grid{display:grid;grid-template-columns:0.92fr 1.08fr}
+.cta-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ab-shell{padding:100px 32px}
+@media(max-width:1023px){.cta-grid{grid-template-columns:1fr}}
+@media(max-width:1023px) and (min-width:640px){.ft-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:639px){
+  .ft-shell{padding:48px 20px 88px}
+  .ft-grid{grid-template-columns:1fr;gap:32px}
+  .ct-hero{padding:48px 20px 116px}
+  .ct-h1{font-size:var(--text-4xl)}
+  .ct-card{padding:28px 22px}
+  .two-col,.cta-two{grid-template-columns:1fr}
+  .cta-shell{padding:64px 20px}
+  .ab-shell{padding:64px 20px}
+}
