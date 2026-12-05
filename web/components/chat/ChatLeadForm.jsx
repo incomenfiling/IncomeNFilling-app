@@ -7,16 +7,22 @@ import { ConsentNote } from "@/components/ui/ConsentNote";
 // Small name + phone card shown under Ira's answers. Posts to /api/leads (Google Sheet + email).
 export function ChatLeadForm({ topic }) {
   const [state, setState] = useState("idle"); // idle | busy | done | err
+  const [err, setErr] = useState("");
   const submit = async (e) => {
     e.preventDefault();
     const fd = new FormData(e.currentTarget);
     setState("busy");
+    setErr("");
     try {
       const res = await postLead({ name: fd.get("name"), phone: fd.get("phone"), property: topic || "Ira chat", notes: "Lead from Ira chat", website: fd.get("website"), source: "ira_chat" });
-      if (!res.ok) throw new Error("failed");
+      if (!res.ok) {
+        const j = await res.json().catch(() => ({}));
+        throw new Error(j.error || "Could not send");
+      }
       track("generate_lead", { source: "ira_chat" });
       setState("done");
-    } catch {
+    } catch (x) {
+      setErr(x.message || "Could not send");
       setState("err");
     }
   };
@@ -30,7 +36,7 @@ export function ChatLeadForm({ topic }) {
       <input name="phone" required type="tel" inputMode="tel" placeholder="Phone number" autoComplete="tel" style={input} />
       <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: -9999, opacity: 0 }} />
       <button type="submit" disabled={state === "busy"} style={{ marginTop: 10, padding: "10px 18px", borderRadius: 999, border: "none", background: "var(--gold-500)", color: "var(--navy-950)", fontWeight: 600, fontSize: 14, cursor: "pointer" }}>{state === "busy" ? "Sending…" : "Request a call back"}</button>
-      {state === "err" && <div style={{ marginTop: 8, fontSize: 13, color: "var(--status-negative)" }}>Couldn’t send. Please try WhatsApp instead.</div>}
+      {state === "err" && <div role="alert" style={{ marginTop: 8, fontSize: 13, color: "var(--status-negative)" }}>{err} Or try WhatsApp instead.</div>}
       <ConsentNote style={{ textAlign: "left" }} />
     </form>
   );

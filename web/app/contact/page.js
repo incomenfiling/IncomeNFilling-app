@@ -32,7 +32,7 @@ export default function ContactPage() {
   const [sent, setSent] = useState(false);
   const [rcs, setRcs] = useState(false);
   const [submitting, setSubmitting] = useState(false);
-  const [error, setError] = useState(false);
+  const [error, setError] = useState("");
   useEffect(() => {
     const id = requestAnimationFrame(() => {
       const q = new URLSearchParams(window.location.search);
@@ -59,15 +59,18 @@ export default function ContactPage() {
   const submit = async (e) => {
     e.preventDefault();
     if (!rcs || submitting) return;
-    setError(false);
+    setError("");
     setSubmitting(true);
     try {
       const res = await postLead({ name: f.name, phone: f.phone, email: f.email, property: cat, notes: f.msg, source: "contact", consent: rcs, website: e?.target?.elements?.company_url_2?.value || "" });
-      if (!res.ok) throw new Error("failed");
+      if (!res.ok) {
+        const j = await res.json().catch(() => ({}));
+        throw new Error(j.error || "Could not send");
+      }
       track("generate_lead", { source: "contact" });
       setSent(true);
-    } catch {
-      setError(true);
+    } catch (x) {
+      setError(x.message || "Could not send");
     } finally {
       setSubmitting(false);
     }
@@ -246,8 +249,8 @@ export default function ContactPage() {
                   )}
                 </button>
                 {error && (
-                  <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative)" }}>
-                    Something went wrong sending your request — please try again, or reach us on WhatsApp.
+                  <div role="alert" style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative)" }}>
+                    {error}
                   </div>
                 )}
                 <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)" }}>🔒 Your details stay private — used only to contact you back.</div>

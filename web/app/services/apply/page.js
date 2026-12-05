@@ -73,7 +73,7 @@ export default function ServicesApplyPage() {
   const [sentSummary, setSentSummary] = useState(null);
   const [submitting, setSubmitting] = useState(false);
   const [submitPhase, setSubmitPhase] = useState(0);
-  const [submitError, setSubmitError] = useState(false);
+  const [submitError, setSubmitError] = useState("");
 
   useEffect(() => {
     const id = requestAnimationFrame(() => setServiceNames(loadSelection()));
@@ -130,7 +130,7 @@ export default function ServicesApplyPage() {
 
   const submit = (e) => {
     e.preventDefault();
-    setSubmitError(false);
+    setSubmitError("");
     setSentSummary({ names: serviceNames || [], name: f.name });
     setSubmitPhase(0);
     setSubmitting(true);
@@ -144,8 +144,11 @@ export default function ServicesApplyPage() {
       notes: f.notes,
       source: "apply",
       website: e?.target?.elements?.company_url_2?.value || "",
-    }).then((res) => {
-      if (!res.ok) throw new Error("Lead submission failed");
+    }).then(async (res) => {
+      if (!res.ok) {
+        const j = await res.json().catch(() => ({}));
+        throw new Error(j.error || "Could not send");
+      }
     });
 
     (async () => {
@@ -156,8 +159,8 @@ export default function ServicesApplyPage() {
         track("generate_lead", { source: "apply" });
         clearSelection();
         setSent(true);
-      } catch {
-        setSubmitError(true);
+      } catch (x) {
+        setSubmitError(x.message || "Could not send");
       } finally {
         setSubmitting(false);
         window.scrollTo({ top: 0, behavior: "smooth" });
@@ -611,8 +614,8 @@ export default function ServicesApplyPage() {
                         <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 4 }}>No obligation — an advisor calls to confirm scope, no payment needed to submit.</div>
                       </div>
                       {submitError && (
-                        <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative)", background: "rgba(192,57,43,.08)", border: "1px solid rgba(192,57,43,.25)", borderRadius: "var(--radius-md)", padding: "10px 14px" }}>
-                          Something went wrong sending your request — please try again, or reach us on WhatsApp.
+                        <div role="alert" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative)", background: "rgba(192,57,43,.08)", border: "1px solid rgba(192,57,43,.25)", borderRadius: "var(--radius-md)", padding: "10px 14px" }}>
+                          {submitError} You can also reach us on WhatsApp.
                         </div>
                       )}
                       <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "1fr 1fr", gap: 12 }}>

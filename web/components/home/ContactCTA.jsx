@@ -42,7 +42,7 @@ function Field({ id, label, children }) {
 export function ContactCTA() {
   const [sent, setSent] = useState(false);
   const [busy, setBusy] = useState(false);
-  const [err, setErr] = useState(false);
+  const [err, setErr] = useState("");
   const bp = useBP();
 
   const submit = async (e) => {
@@ -50,7 +50,7 @@ export function ContactCTA() {
     if (busy) return;
     const fd = new FormData(e.currentTarget);
     setBusy(true);
-    setErr(false);
+    setErr("");
     try {
       const res = await postLead({
         name: fd.get("name"),
@@ -61,11 +61,14 @@ export function ContactCTA() {
         website: fd.get("website"),
         source: "home",
       });
-      if (!res.ok) throw new Error("failed");
+      if (!res.ok) {
+        const j = await res.json().catch(() => ({}));
+        throw new Error(j.error || "Could not send");
+      }
       track("generate_lead", { source: "home" });
       setSent(true);
-    } catch {
-      setErr(true);
+    } catch (x) {
+      setErr(x.message || "Could not send");
     } finally {
       setBusy(false);
     }
@@ -173,7 +176,7 @@ export function ContactCTA() {
                   </div>
                   {err && (
                     <div role="alert" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative)" }}>
-                      Sorry, we couldn&apos;t send that. Please check your details or{" "}
+                      {err} Or{" "}
                       <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ color: "var(--whatsapp-green)", fontWeight: "var(--weight-semibold)" }}>message us on WhatsApp</a>.
                     </div>
                   )}
