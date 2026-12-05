@@ -17,7 +17,9 @@ export function ServiceCard({ c, i, selCount, onPick }) {
   const all = `/services/${MODULE_SLUGS[c.title]}`;
   const rows = c.services.map(serviceLink);
   const priced = rows.filter((s) => s.price);
-  const from = priced.length ? priced.reduce((a, b) => (amount(a.price.from) <= amount(b.price.from) ? a : b)).price.from : null;
+  // "Prices from", not "From": the figure is the cheapest service in the category, and
+// a bare "From ₹499" on a GST card would read as the price of GST registration.
+const from = priced.length ? priced.reduce((a, b) => (amount(a.price.from) <= amount(b.price.from) ? a : b)).price.from.replace(/^From /, "Prices from ") : null;
 
   return (
     <div style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderTop: `4px solid ${ac}`, borderRadius: "var(--radius-lg)", boxShadow: "var(--shadow-sm)", padding: "20px 20px 16px", display: "flex", flexDirection: "column", animation: `fade-in-up .4s var(--ease-standard) ${i * 0.04}s both` }}>
