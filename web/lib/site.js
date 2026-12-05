@@ -3,7 +3,7 @@ export const SITE_NAME = "Income N Filing";
 export const PHONE_E164 = "+917890594600";
 export const EMAIL_ADDR = "support@incomenfiling.com";
 
-// Address and coordinates come from the Google Business Profile (Kasba, Kolkata).
+// Address and coordinates come from the Google Business Profile (New Ballygunge Palace, Kolkata).
 const ADDRESS = {
   "@type": "PostalAddress",
   streetAddress: "38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment",
@@ -29,7 +29,7 @@ export function siteGraph() {
         logo: `${SITE_URL}/logo.jpg`,
         image: `${SITE_URL}/logo.jpg`,
         description:
-          "Income N Filing is a tax and compliance firm in Kasba, Kolkata, founded in 2017 by Anish Jhunjhunwala. Every client file has a maker and a separate checker, reviewed before and after filing. Services: ITR and GST filing, TDS, company registration and accounting for individuals and businesses across India.",
+          "Income N Filing is a tax and compliance firm at New Ballygunge Palace, Kolkata, founded in 2017 by Anish Jhunjhunwala. Every client file has a maker and a separate checker, reviewed before and after filing. Services: ITR and GST filing, TDS, company registration and accounting for individuals and businesses across India.",
         telephone: PHONE_E164,
         email: EMAIL_ADDR,
         foundingDate: "2017",

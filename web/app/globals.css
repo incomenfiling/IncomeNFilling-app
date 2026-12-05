@@ -124,21 +124,21 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--navy-700)
 @media(min-width:640px){.blog-row{flex-direction:row;gap:22px;align-items:flex-start}.blog-thumb{width:260px}}
 .show-m{display:none}
 @media(max-width:639px){.show-m{display:block}}
-html{scroll-padding-top:90px}
+html{scroll-padding-top:100px}
 
 /* Service page layout. These were JS branches on useBP(), which starts at 1440px:
    the server sent a desktop two-column layout, then the phone re-laid it out after
    hydration. Measured CLS on /services/* was 0.965 (poor is 0.25). CSS decides it now. */
 .svc-shell{padding:56px 32px 90px}
 .svc-grid{display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:start}
-.svc-aside{position:sticky;top:24px}
+.svc-aside{position:sticky;top:100px}
 @media(max-width:1023px){.svc-grid{grid-template-columns:1fr}.svc-aside{position:static}}
 @media(max-width:639px){.svc-shell{padding:32px 20px 64px}.svc-aside{display:none}}
 
 /* Same hydration-reflow fix for the ITR page, the services hub and the office map:
    layout decided in CSS, not by useBP()'s 1440px starting guess. */
 .itr-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start}
-.itr-aside{position:sticky;top:24px}
+.itr-aside{position:sticky;top:100px}
 .svc-hub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;align-items:start}
 .map-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;align-items:stretch}
 .map-canvas{height:540px}
@@ -220,4 +220,18 @@ html{scroll-padding-top:90px}
   .ft-links{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
   .ft-shell{padding:36px 20px 80px}
   .ft-grid{gap:24px}
+}
+
+/* Home "Why I started" block. It branched on useBP for the grid and rendered only one of
+   the two pictures, so the server sent the desktop column pair and the 520px photo panel,
+   then a phone deleted that whole block and inserted a 96px avatar after hydration. Every
+   section below it jumped. Both pictures are in the HTML now and CSS picks one, the same
+   way .hero-m / .hero-d already works. */
+.ab-grid{grid-template-columns:1.02fr .98fr;gap:64px;align-items:center}
+.ab-pic-m{display:none}
+.ab-pic-d{display:block}
+@media(max-width:1023px){
+  .ab-grid{grid-template-columns:1fr;gap:36px}
+  .ab-pic-m{display:block}
+  .ab-pic-d{display:none}
 }

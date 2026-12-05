@@ -29,4 +29,10 @@ for (const c of HOME_CATEGORIES) c.count = HUB_COUNT[c.icon];
 
 export const GROUPS = ["Taxation", "Corporate", "Finance", "Advisory"];
 export const GROUP_ACCENT = { Taxation: "var(--gold-500)", Corporate: "var(--navy-700)", Finance: "var(--status-positive)", Advisory: "var(--gold-600)" };
+
+// Text colour for a group. gold-500 is the group's accent, but as TEXT it is 2.04:1 on
+// white and 1.86:1 on the gold tint, both far under the 4.5 and 3 minimums. Borders,
+// dots and backgrounds keep the accent; anything a reader has to read uses this.
+export const GROUP_TEXT = { Taxation: "var(--navy-800)" };
+export const groupText = (group) => GROUP_TEXT[group] || GROUP_ACCENT[group] || "var(--navy-800)";
 export const GROUP_TINT = { Taxation: "var(--gold-050)", Corporate: "var(--navy-050)", Finance: "var(--paper-alt)", Advisory: "var(--gold-050)" };

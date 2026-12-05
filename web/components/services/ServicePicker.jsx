@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useBP } from "@/lib/useBP";
 import { ServiceIcon } from "@/components/shared/icons";
-import { HUB_CATEGORIES, GROUP_ACCENT, GROUP_TINT } from "@/data/categories";
+import { HUB_CATEGORIES, GROUP_ACCENT, GROUP_TINT, groupText } from "@/data/categories";
 import { saveSelection, clearSelection } from "@/lib/selectionStorage";
 
 export function ServicePicker({ startCat, selected, setSelected, onClose }) {
@@ -50,7 +50,7 @@ export function ServicePicker({ startCat, selected, setSelected, onClose }) {
     });
 
   return (
-    <div onClick={onClose} style={{ position: "fixed", inset: 0, zIndex: 200, background: "rgba(10,22,40,.55)", backdropFilter: "blur(4px)", display: "flex", alignItems: "center", justifyContent: "center", padding: bp.mobile ? 0 : "28px", opacity: mounted ? 1 : 0, transition: "opacity .25s" }}>
+    <div role="presentation" onClick={onClose} style={{ position: "fixed", inset: 0, zIndex: 200, background: "rgba(10,22,40,.55)", backdropFilter: "blur(4px)", display: "flex", alignItems: "center", justifyContent: "center", padding: bp.mobile ? 0 : "28px", opacity: mounted ? 1 : 0, transition: "opacity .25s" }}>
       <div
         onClick={(e) => e.stopPropagation()}
         style={{
@@ -102,13 +102,13 @@ export function ServicePicker({ startCat, selected, setSelected, onClose }) {
             <div style={{ flex: 1 }}>
               <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>{cat.title}</div>
               <div style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--ink-500)", marginTop: 2 }}>
-                {cat.description} · <b style={{ color: ac }}>{cat.services.length} services</b>
+                {cat.description} · <b style={{ color: groupText(cat.group) }}>{cat.services.length} services</b>
               </div>
             </div>
             <button onClick={toggleAll} style={{ flexShrink: 0, fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", padding: "8px 14px", borderRadius: "var(--radius-pill)", border: "1px solid " + ac, background: allOn ? ac : "var(--white)", color: allOn ? "var(--white)" : ac, cursor: "pointer", whiteSpace: "nowrap" }}>
               {allOn ? "Deselect all" : "Select all"}
             </button>
-            <button onClick={onClose} style={{ flexShrink: 0, width: 34, height: 34, borderRadius: "50%", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--ink-500)", cursor: "pointer", fontSize: 18, lineHeight: 1 }}>×</button>
+            <button onClick={onClose} style={{ flexShrink: 0, width: 34, height: 34, borderRadius: "50%", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--ink-500)", cursor: "pointer", fontSize: 18, lineHeight: 1 }} aria-label="Close">×</button>
           </div>
           <div style={{ flex: 1, overflowY: "auto", padding: bp.mobile ? "16px" : "20px 26px", background: "var(--paper)" }}>
             <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "1fr 1fr", gap: 10 }}>

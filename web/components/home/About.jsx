@@ -1,7 +1,6 @@
 "use client";
 import { useState } from "react";
 import Image from "next/image";
-import { useBP } from "@/lib/useBP";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { ABOUT_STATS } from "@/data/content";
 
@@ -11,7 +10,6 @@ function HL({ c, children }) {
 
 export function About() {
   const [hovImg, setHovImg] = useState(false);
-  const bp = useBP();
   return (
     <section id="about" className="ab-shell" style={{ position: "relative", background: "var(--white)", overflow: "hidden" }}>
       <div
@@ -21,11 +19,11 @@ export function About() {
         }}
       />
       <div style={{ position: "absolute", top: -140, left: -120, width: 520, height: 520, borderRadius: "50%", background: "radial-gradient(circle,rgba(239,168,46,.12),transparent 66%)", pointerEvents: "none" }} />
-      <div style={{ position: "relative", maxWidth: "var(--container-max)", margin: "0 auto", display: "grid", gridTemplateColumns: bp.ltDesktop ? "1fr" : "1.02fr .98fr", gap: bp.mobile ? 36 : 64, alignItems: "center" }}>
+      <div className="ab-grid" style={{ position: "relative", maxWidth: "var(--container-max)", margin: "0 auto", display: "grid", alignItems: "center" }}>
         <div>
           <Eyebrow>Who We Are</Eyebrow>
-          {bp.ltDesktop && (
-            <div style={{ position: "relative", width: 96, height: 96, borderRadius: "50%", overflow: "hidden", border: "3px solid var(--gold-500)", margin: "18px 0 0" }}>
+          {(
+            <div className="ab-pic-m" style={{ position: "relative", width: 96, height: 96, borderRadius: "50%", overflow: "hidden", border: "3px solid var(--gold-500)", margin: "18px 0 0" }}>
               <Image src="/images/anish-jhunjhunwala.webp" alt="Anish Jhunjhunwala, founder of Income N Filing" fill sizes="96px" style={{ objectFit: "cover", objectPosition: "center top" }} />
             </div>
           )}
@@ -42,8 +40,8 @@ export function About() {
             And when something still slips through, we tell you and fix it. Since 2017, <HL>500+ clients</HL> have trusted us with their tax and compliance.
           </p>
         </div>
-        {!bp.ltDesktop && (
-          <div style={{ position: "relative", height: 520 }}>
+        {(
+          <div className="ab-pic-d" style={{ position: "relative", height: 520 }}>
             <div style={{ position: "absolute", right: 12, top: 24, bottom: 24, width: "74%", borderRadius: "var(--radius-xl)", background: "linear-gradient(150deg,var(--navy-050),var(--navy-100))" }} />
             <div style={{ position: "absolute", left: 0, top: "50%", transform: "translateY(-50%)", width: 210, height: 210, borderRadius: "50%", border: "2px dashed var(--gold-300)", animation: "spin-slow 40s linear infinite", pointerEvents: "none" }} />
             <div

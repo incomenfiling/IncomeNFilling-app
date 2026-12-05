@@ -1,7 +1,6 @@
 "use client";
 import { useState } from "react";
 import { postLead } from "@/lib/postLead";
-import { useBP } from "@/lib/useBP";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { HeroCTAButton } from "@/components/ui/HeroCTAButton";
 import { HOME_CATEGORIES } from "@/data/categories";
@@ -43,7 +42,6 @@ export function ContactCTA() {
   const [sent, setSent] = useState(false);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
-  const bp = useBP();
 
   const submit = async (e) => {
     e.preventDefault();

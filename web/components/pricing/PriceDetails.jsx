@@ -16,7 +16,7 @@ function Matrix({ m }) {
   const th = { padding: "10px 12px", textAlign: "center", fontSize: 14, fontWeight: 700, color: "var(--white)", background: "var(--navy-900)", verticalAlign: "bottom" };
   return (
     <div style={{ marginBottom: 18 }}>
-      {m.title && <h5 style={{ ...H, fontSize: 15 }}>{m.title}</h5>}
+      {m.title && <h4 style={{ ...H, fontSize: 15 }}>{m.title}</h4>}
       <div tabIndex={0} role="region" aria-label="Price table, scroll sideways" style={{ overflowX: "auto", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)" }}>
         <table style={{ width: "100%", minWidth: 480, borderCollapse: "collapse", fontFamily: "var(--font-body)" }}>
           <thead>
@@ -52,7 +52,7 @@ function Matrix({ m }) {
 function List({ title, items, mark, color }) {
   return (
     <div style={box}>
-      <h4 style={H}>{title}</h4>
+      <h3 style={H}>{title}</h3>
       <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gap: 8 }}>
         {items.map((t) => (
           <li key={t} style={{ ...T, display: "flex", gap: 8 }}><span aria-hidden="true" style={{ color, fontWeight: 700 }}>{mark}</span><span>{t}</span></li>
@@ -88,7 +88,7 @@ function Body({ d }) {
         {d.notes && d.notes.map((n) => <p key={n} style={{ ...T, fontSize: 14 }}>{n}</p>)}
         {d.includeGroups && (
           <div style={box}>
-            <h4 style={H}>What is included</h4>
+            <h3 style={H}>What is included</h3>
             {d.includeNote && <p style={{ ...T, marginBottom: 10 }}>{d.includeNote}</p>}
             {d.includeGroups.map((g) => (
               <div key={g.h} style={{ marginBottom: 10 }}>
@@ -110,7 +110,7 @@ function Body({ d }) {
         {!d.include && !d.includeGroups && d.exclude && <List title="What is not included" items={d.exclude} mark="✗" color="var(--ink-500)" />}
         {d.extras && d.extras.map((e) => (
           <div key={e.h} style={box}>
-            <h4 style={H}>{e.h}</h4>
+            <h3 style={H}>{e.h}</h3>
             {e.table && (
               <div tabIndex={0} role="region" aria-label="Table, scroll sideways" style={{ overflowX: "auto", marginBottom: 10 }}>
                 <table style={{ width: "100%", minWidth: 360, borderCollapse: "collapse", fontFamily: "var(--font-body)", fontSize: 14 }}>
@@ -125,7 +125,7 @@ function Body({ d }) {
         ))}
         {d.need && <List title="What we need from you" items={d.need} mark="•" color="var(--navy-800)" />}
         <div style={{ background: "var(--gold-050)", border: "1px solid var(--gold-200)", borderRadius: "var(--radius-lg)", padding: 16 }}>
-          <h4 style={H}>Terms</h4>
+          <h3 style={H}>Terms</h3>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 6 }}>
             {[...d.terms, "Our working hours are 10:00 to 19:00 IST, Monday to Saturday.", d.ratesLine || "These are the rates on the day you read this page. If a rate changes before we start work, we will update you."].map((t) => <li key={t} style={T}>{t}</li>)}
           </ul>

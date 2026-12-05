@@ -45,8 +45,8 @@ function findCategoryFor(name) {
   return HUB_CATEGORIES.find((c) => c.services.includes(name));
 }
 
-function ApplyLabel({ children }) {
-  return <label style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, letterSpacing: ".05em", textTransform: "uppercase", color: "var(--ink-500)" }}>{children}</label>;
+function ApplyLabel({ children, htmlFor }) {
+  return <label htmlFor={htmlFor} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, letterSpacing: ".05em", textTransform: "uppercase", color: "var(--ink-500)" }}>{children}</label>;
 }
 
 function CheckCircle({ size = 72, color = "var(--gold-600)" }) {
@@ -435,7 +435,7 @@ export default function ServicesApplyPage() {
                             <div style={{ position: "relative", flex: 1, minWidth: 0, background: "var(--white)", border: "1px solid var(--ink-100)", borderRight: "none", borderRadius: "var(--radius-lg) 0 0 var(--radius-lg)", padding: "16px 20px", display: "flex", flexDirection: "column", overflow: "hidden" }}>
                               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".12em", textTransform: "uppercase", color: "var(--ink-300)", marginBottom: 14 }}>
                                 <span>Module No. {String(gi + 1).padStart(2, "0")}</span>
-                                <span style={{ display: "inline-flex", alignItems: "center", gap: 5, color: ac, fontWeight: "var(--weight-semibold)" }}>
+                                <span style={{ display: "inline-flex", alignItems: "center", gap: 5, color: "var(--navy-800)", fontWeight: "var(--weight-semibold)" }}>
                                   <span style={{ width: 5, height: 5, borderRadius: "50%", background: ac }} />
                                   {cat.turnaround}
                                 </span>
@@ -620,21 +620,21 @@ export default function ServicesApplyPage() {
                       )}
                       <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "1fr 1fr", gap: 12 }}>
                         <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
-                          <ApplyLabel>Full name</ApplyLabel>
-                          <input required value={f.name} onChange={(e) => set("name", e.target.value)} onFocus={foc} onBlur={blur} placeholder="Jane Doe" style={iStyle} />
+                          <ApplyLabel htmlFor="ap-name">Full name</ApplyLabel>
+                          <input id="ap-name" name="name" autoComplete="name" required value={f.name} onChange={(e) => set("name", e.target.value)} onFocus={foc} onBlur={blur} placeholder="Jane Doe" style={iStyle} />
                         </div>
                         <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
-                          <ApplyLabel>Phone</ApplyLabel>
-                          <input required value={f.phone} onChange={(e) => set("phone", e.target.value)} onFocus={foc} onBlur={blur} placeholder="+91 …" style={iStyle} />
+                          <ApplyLabel htmlFor="ap-phone">Phone</ApplyLabel>
+                          <input id="ap-phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" required value={f.phone} onChange={(e) => set("phone", e.target.value)} onFocus={foc} onBlur={blur} placeholder="+91 …" style={iStyle} />
                         </div>
                       </div>
                       <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
-                        <ApplyLabel>Email address</ApplyLabel>
-                        <input required type="email" value={f.email} onChange={(e) => set("email", e.target.value)} onFocus={foc} onBlur={blur} placeholder="jane@company.com" style={iStyle} />
+                        <ApplyLabel htmlFor="ap-email">Email address</ApplyLabel>
+                        <input id="ap-email" name="email" autoComplete="email" required type="email" value={f.email} onChange={(e) => set("email", e.target.value)} onFocus={foc} onBlur={blur} placeholder="jane@company.com" style={iStyle} />
                       </div>
                       <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
-                        <ApplyLabel>Anything specific we should know?</ApplyLabel>
-                        <textarea value={f.notes} onChange={(e) => set("notes", e.target.value)} onFocus={foc} onBlur={blur} rows={3} placeholder="e.g. entity type, existing GSTIN, preferred business name…" style={{ ...iStyle, resize: "vertical", minHeight: 80 }} />
+                        <ApplyLabel htmlFor="ap-notes">Anything specific we should know?</ApplyLabel>
+                        <textarea id="ap-notes" name="notes" value={f.notes} onChange={(e) => set("notes", e.target.value)} onFocus={foc} onBlur={blur} rows={3} placeholder="e.g. entity type, existing GSTIN, preferred business name…" style={{ ...iStyle, resize: "vertical", minHeight: 80 }} />
                       </div>
                       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, marginTop: 4, flexWrap: "wrap" }}>
                         <button type="button" onClick={() => goStep(1)} style={{ ...pillBtn(false), padding: "11px 20px" }}>← Back</button>

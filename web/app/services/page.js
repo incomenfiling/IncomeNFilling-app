@@ -80,7 +80,7 @@ export default function ServicesPage() {
                 style={{ flex: 1, minWidth: 0, border: "none", outline: "none", background: "none", fontFamily: "var(--font-body)", fontSize: "var(--text-base)", minHeight: 44, color: "var(--navy-900)" }}
               />
               {q && (
-                <button onClick={() => setQ("")} style={{ flexShrink: 0, width: 32, height: 32, borderRadius: "50%", border: "none", background: "var(--paper-alt)", color: "var(--ink-500)", cursor: "pointer", fontSize: 15 }}>×</button>
+                <button onClick={() => setQ("")} style={{ flexShrink: 0, width: 32, height: 32, borderRadius: "50%", border: "none", background: "var(--paper-alt)", color: "var(--ink-500)", cursor: "pointer", fontSize: 15 }} aria-label="Clear search">×</button>
               )}
               <span style={{ flexShrink: 0, fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 700, color: "var(--navy-950)", background: "var(--gold-500)", borderRadius: "var(--radius-pill)", padding: "9px 16px" }}>{shown} found</span>
             </div>
@@ -177,7 +177,7 @@ export default function ServicesPage() {
             position: "fixed", zIndex: 85, display: "flex", alignItems: "center", background: "var(--navy-950)", color: "var(--white)",
             boxShadow: "0 20px 50px rgba(6,18,36,.4)", fontFamily: "var(--font-body)",
             ...(bp.ltDesktop
-              ? { left: 12, right: 12, bottom: 12, borderRadius: "var(--radius-lg)", justifyContent: "space-between", gap: 10, padding: "11px 11px 11px 18px" }
+              ? { left: 12, right: 12, bottom: "calc(60px + env(safe-area-inset-bottom))", borderRadius: "var(--radius-lg)", justifyContent: "space-between", gap: 10, padding: "11px 11px 11px 18px" }
               : { bottom: 26, left: "50%", transform: "translateX(-50%)", gap: 16, borderRadius: "var(--radius-pill)", padding: "12px 14px 12px 22px" }),
           }}
         >
@@ -199,7 +199,7 @@ export default function ServicesPage() {
                 setSelected({});
                 clearSelection();
               }}
-              style={{ flexShrink: 0, width: 30, height: 30, borderRadius: "50%", border: "1px solid rgba(255,255,255,.2)", background: "transparent", color: "var(--navy-300)", cursor: "pointer", fontSize: 16, lineHeight: 1 }}
+              aria-label="Clear selection" style={{ flexShrink: 0, width: 44, height: 44, borderRadius: "50%", border: "1px solid rgba(255,255,255,.2)", background: "transparent", color: "var(--navy-300)", cursor: "pointer", fontSize: 16, lineHeight: 1 }}
             >
               ×
             </button>

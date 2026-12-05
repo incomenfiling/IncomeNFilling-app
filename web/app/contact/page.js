@@ -157,9 +157,9 @@ export default function ContactPage() {
                     <CheckCircleIcon size={88} color="var(--gold-600)" />
                   </span>
                 </div>
-                <h3 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: "0 0 10px" }}>
+                <h2 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: "0 0 10px" }}>
                   Thanks{f.name ? ", " + f.name.split(" ")[0] : ""}! 🎉
-                </h3>
+                </h2>
                 <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--ink-500)", margin: "0 0 26px", maxWidth: 360, lineHeight: 1.55 }}>
                   Your request{cat ? " about " + cat : ""} is in. An advisor from our team will get back to you in working hours, Mon–Sat 10:00–19:00 IST.
                 </p>

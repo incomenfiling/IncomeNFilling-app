@@ -1,7 +1,6 @@
 "use client";
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
-import { useBP } from "@/lib/useBP";
 
 // The map carries precomputed outline paths (data/mapGeometry.js). Load it
 // only when the section is about to scroll into view, and reserve its height
@@ -13,7 +12,6 @@ const OfficeMapInner = dynamic(() => import("@/components/shared/OfficeMap").the
 export function OfficeMap(props) {
   const ref = useRef(null);
   const [show, setShow] = useState(false);
-  const bp = useBP();
 
   useEffect(() => {
     const el = ref.current;

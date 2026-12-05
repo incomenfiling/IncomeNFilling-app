@@ -15,5 +15,8 @@ export const SERVICE_PAGE_SLUGS = {
   "Import Export Code (IEC)": "import-export-code",
   "FSSAI License": "fssai-license",
   "Belated & Revised ITR": "belated-revised-itr-filing",
-  "Late GST Return Filing": "late-gst-return-filing"
+  "Late GST Return Filing": "late-gst-return-filing",
+  "TCS Return": "tcs-return-filing",
+  "Capital Gains Computation": "capital-gains-advisory",
+  "NRI Advisory": "nri-income-tax-filing",
 };

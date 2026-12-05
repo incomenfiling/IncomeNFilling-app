@@ -1,7 +1,6 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
-import { useBP } from "@/lib/useBP";
 import { SocialIcon } from "@/components/shared/SocialIcon";
 import { SOCIALS } from "@/components/shared/icons";
 import { HUB_CATEGORIES } from "@/data/categories";
@@ -24,7 +23,6 @@ const QUICK_LINKS = [
 ];
 
 export function Footer() {
-  const bp = useBP();
   const columns = [
     { title: "Quick Links", items: QUICK_LINKS },
     { title: "Service categories", items: HUB_CATEGORIES.map((c) => [c.title, `/services/${MODULE_SLUGS[c.title]}`]) },
