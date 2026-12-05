@@ -77,7 +77,7 @@ export default function ServicesPage() {
                 onFocus={() => setFocus(true)}
                 onBlur={() => setFocus(false)}
                 placeholder={`Search ${total} services, e.g. GST refund or company registration`}
-                style={{ flex: 1, minWidth: 0, border: "none", outline: "none", background: "none", fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--navy-900)" }}
+                style={{ flex: 1, minWidth: 0, border: "none", outline: "none", background: "none", fontFamily: "var(--font-body)", fontSize: "var(--text-base)", minHeight: 44, color: "var(--navy-900)" }}
               />
               {q && (
                 <button onClick={() => setQ("")} style={{ flexShrink: 0, width: 32, height: 32, borderRadius: "50%", border: "none", background: "var(--paper-alt)", color: "var(--ink-500)", cursor: "pointer", fontSize: 15 }}>×</button>
@@ -106,7 +106,7 @@ export default function ServicesPage() {
                 <button
                   key={ch}
                   onClick={() => setGrp(ch)}
-                  style={{ display: "inline-flex", alignItems: "center", gap: 7, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: "var(--weight-medium)", padding: "8px 14px", borderRadius: "var(--radius-pill)", border: "1px solid " + (on ? ac : "var(--ink-100)"), background: on ? ac : "var(--white)", color: on ? "var(--white)" : "var(--navy-800)", cursor: "pointer", transition: "all .2s" }}
+                  style={{ display: "inline-flex", alignItems: "center", gap: 7, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: "var(--weight-medium)", padding: "0 14px", minHeight: 44, borderRadius: "var(--radius-pill)", border: "1px solid " + (on ? ac : "var(--ink-100)"), background: on ? ac : "var(--white)", color: on ? "var(--white)" : "var(--navy-800)", cursor: "pointer", transition: "all .2s" }}
                 >
                   {ch}
                   <span style={{ fontFamily: "var(--font-body)", fontSize: 13, padding: "1px 6px", borderRadius: "var(--radius-pill)", background: on ? "rgba(255,255,255,.2)" : "var(--paper-alt)", color: on ? "var(--white)" : "var(--ink-500)" }}>{n}</span>
@@ -116,7 +116,7 @@ export default function ServicesPage() {
           </div>
           <div className="svc-sort">
             <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--ink-300)" }}>Sort</span>
-            <select aria-label="Sort services" value={sort} onChange={(e) => setSort(e.target.value)} style={{ fontFamily: "var(--font-body)", fontSize: 14, padding: "8px 12px", borderRadius: "var(--radius-md)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-900)", cursor: "pointer", outline: "none" }}>
+            <select aria-label="Sort services" value={sort} onChange={(e) => setSort(e.target.value)} style={{ fontFamily: "var(--font-body)", fontSize: 14, padding: "8px 12px", minHeight: 44, borderRadius: "var(--radius-md)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-900)", cursor: "pointer", outline: "none" }}>
               <option value="recommended">Recommended</option>
               <option value="most">Most services</option>
               <option value="az">A – Z</option>

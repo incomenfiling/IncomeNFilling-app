@@ -14,7 +14,7 @@ import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
 // One page per priced service: the plans, then everything that is included, not
 // included, what we need and the terms. The group page links here instead of
 // carrying all of this for every service at once.
-const slug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+import { priceSlug as slug } from "@/lib/slug";
 const T = { fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.6, color: "var(--ink-500)", margin: 0 };
 
 function resolve(group, service) {

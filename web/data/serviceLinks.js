@@ -25,7 +25,7 @@ const PRICE_FOR_SLUG = {
   "annual-roc-filing": "Private Limited ROC Annual Compliance",
 };
 
-const slug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+import { priceSlug as slug } from "@/lib/slug";
 const PRICE_BY_NAME = Object.fromEntries(PRICE_LIST.map((p) => [p.name, p]));
 const LISTED_BY_SLUG = Object.fromEntries(Object.entries(SERVICE_PAGE_SLUGS).map(([listed, slug]) => [slug, listed]));
 

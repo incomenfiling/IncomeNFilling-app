@@ -40,7 +40,7 @@ export default function KolkataPage() {
         <h2 style={h2}>Services we offer in Kolkata</h2>
         <ul style={{ ...p, paddingLeft: 22 }}>
           {services.map((s) => (
-            <li key={s.slug}><Link prefetch={false} href={`/services/${s.slug}`} style={{ color: "var(--link)" }}>{s.name}</Link></li>
+            <li key={s.slug}><Link prefetch={false} href={`/services/${s.slug}`} style={{ color: "var(--link)", display: "inline-block", padding: "7px 0" }}>{s.name}</Link></li>
           ))}
         </ul>
         <p style={p}>Popular in Kolkata: <Link prefetch={false} href="/gst-registration-kolkata" style={{ color: "var(--link)" }}>GST registration</Link>, <Link prefetch={false} href="/income-tax-return-filing-kolkata" style={{ color: "var(--link)" }}>income tax return filing</Link> and <Link prefetch={false} href="/tax-consultant-kolkata" style={{ color: "var(--link)" }}>tax consultant in Kolkata</Link>.</p>
@@ -59,7 +59,7 @@ export default function KolkataPage() {
         <h2 style={h2}>Questions about our Kolkata office</h2>
         {city.faqs.map((f) => (
           <details key={f.q} open style={{ marginBottom: 12 }}>
-            <summary style={{ ...p, fontWeight: 600, color: "var(--navy-900)", cursor: "pointer", margin: 0 }}>{f.q}</summary>
+            <summary style={{ ...p, fontWeight: 600, color: "var(--navy-900)", cursor: "pointer", margin: 0, minHeight: 44, display: "flex", alignItems: "center" }}>{f.q}</summary>
             <p style={{ ...p, marginTop: 8 }}>{f.a}</p>
           </details>
         ))}

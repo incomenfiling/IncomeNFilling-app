@@ -47,6 +47,11 @@ const nextConfig = {
       { source: "/legal", destination: "/privacy", permanent: true },
       { source: "/pricing/company", destination: "/pricing/incorporation", permanent: true },
       { source: "/blog/west-bengal-professional-tax-october-2026", destination: "/blog/west-bengal-professional-tax-new-slabs-october-2026", permanent: true },
+      // The slug rule used to leave a trailing hyphen on names ending in a
+      // bracket. These two URLs were in the sitemap for a day, so keep them
+      // reachable.
+      { source: "/pricing/gst/gst-return-filing-gstr-1-and-3b-", destination: "/pricing/gst/gst-return-filing-gstr-1-and-3b", permanent: true },
+      { source: "/pricing/dsc/digital-signature-certificate-dsc-", destination: "/pricing/dsc/digital-signature-certificate-dsc", permanent: true },
       {
         source: "/:path*",
         has: [{ type: "host", value: "www.incomenfiling.com" }],

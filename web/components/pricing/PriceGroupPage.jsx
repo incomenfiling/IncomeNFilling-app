@@ -31,7 +31,7 @@ export const PRICE_GROUPS = {
     title: "Monthly Accounting Prices in Kolkata | Income N Filing", description: "Monthly accounting plans in Tally with GST and TDS filing and cash-flow reports, by number of entries. Income N Filing, Kolkata. Fixed in writing." },
 };
 
-const slug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+import { priceSlug as slug } from "@/lib/slug";
 const T = { fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", lineHeight: 1.6, color: "var(--ink-500)", margin: 0 };
 
 export function PriceGroupPage({ groupKey }) {

@@ -10,7 +10,7 @@ import { PRICE_GROUPS } from "@/components/pricing/PriceGroupPage";
 import { PRICE_LIST } from "@/data/pricing";
 import { PRICE_DETAILS } from "@/data/pricingDetails";
 
-const priceSlug = (n) => n.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+import { priceSlug } from "@/lib/slug";
 // Every priced service that has its own inclusions-and-terms page.
 function servicePriceUrls(now) {
   const out = [];
