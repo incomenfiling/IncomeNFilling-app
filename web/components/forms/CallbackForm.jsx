@@ -37,7 +37,7 @@ export function CallbackForm({ service, source = "callback", title = "Want a cal
       <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: "var(--text-lg)", color: "var(--navy-900)", marginBottom: 10 }}>{title}</div>
       <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
         <input name="name" required aria-label="Your name" placeholder="Your name" autoComplete="name" style={input} />
-        <input name="phone" required type="tel" inputMode="tel" aria-label="Mobile number" placeholder="Mobile number" autoComplete="tel" style={input} />
+        <input name="phone" required type="tel" inputMode="tel" aria-label="Phone number" placeholder="Phone or landline" autoComplete="tel" style={input} />
         <input name="company_url_2" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: -9999, opacity: 0 }} />
         <button type="submit" disabled={state === "sending"} style={{ flex: "0 0 auto", minHeight: 46, padding: "0 22px", borderRadius: 999, border: "none", background: "var(--gold-500)", color: "var(--navy-950)", fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 15, cursor: "pointer" }}>{state === "sending" ? "Sending…" : "Call me back"}</button>
       </div>

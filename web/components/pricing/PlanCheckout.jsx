@@ -73,7 +73,7 @@ export function PlanCheckout({ group, service, plan, total, quoted }) {
       <input type="text" name="company_url_2" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
       <h2 style={{ margin: 0, fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 20, color: "var(--navy-900)" }}>{payable ? "Start this plan" : "Get your written quote"}</h2>
       <div><label htmlFor="pc-name" style={lab}>Name *</label><input id="pc-name" name="name" required maxLength={120} autoComplete="name" style={input} /></div>
-      <div><label htmlFor="pc-phone" style={lab}>Mobile *</label><input id="pc-phone" name="phone" type="tel" inputMode="tel" required maxLength={20} autoComplete="tel" style={input} /></div>
+      <div><label htmlFor="pc-phone" style={lab}>Phone *</label><input id="pc-phone" name="phone" type="tel" inputMode="tel" required maxLength={20} autoComplete="tel" style={input} /></div>
       <div><label htmlFor="pc-email" style={lab}>Email *</label><input id="pc-email" name="email" type="email" required maxLength={120} autoComplete="email" style={input} /></div>
       <div><label htmlFor="pc-gstin" style={lab}>GSTIN or PAN (optional)</label><input id="pc-gstin" name="gstin" maxLength={20} style={input} /></div>
       {err && <div role="alert" style={{ color: "var(--status-negative)", fontFamily: "var(--font-body)", fontSize: 14 }}>{err}</div>}

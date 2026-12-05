@@ -81,8 +81,13 @@ export async function POST(request) {
     if (d.length === 12 && d.startsWith("91")) d = d.slice(2);
     if (d.length === 11 && d.startsWith("0")) d = d.slice(1);
     const intl = phone.trim().startsWith("+") && !phone.trim().startsWith("+91");
-    if ((intl && (d.length < 8 || d.length > 15)) || (!intl && !/^[6-9]\d{9}$/.test(d))) {
-      return NextResponse.json({ error: "Please enter a valid 10-digit mobile number" }, { status: 400 });
+    // Once the 0 or the +91 is off, an Indian number is 10 digits: a mobile
+    // starts 6-9, a landline starts with its STD code (1-8). The old rule
+    // allowed mobiles only, so a client who gave the office landline was
+    // turned away with no way through and the lead was simply lost.
+    const repeated = /^(\d)\1{9}$/.test(d);
+    if ((intl && (d.length < 8 || d.length > 15)) || (!intl && (!/^[1-9]\d{9}$/.test(d) || repeated))) {
+      return NextResponse.json({ error: "Please enter a valid 10-digit phone number — a mobile, or a landline with its STD code" }, { status: 400 });
     }
   }
 
