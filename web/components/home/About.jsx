@@ -44,8 +44,8 @@ export function About() {
         </div>
         {!bp.ltDesktop && (
           <div style={{ position: "relative", height: 520 }}>
-            <div style={{ position: "absolute", right: 12, top: 24, bottom: 24, width: "74%", borderRadius: "var(--radius-xl)", background: "linear-gradient(150deg,var(--navy-050),#dbe6fb)" }} />
-            <div style={{ position: "absolute", left: 0, top: "50%", transform: "translateY(-50%)", width: 210, height: 210, borderRadius: "50%", border: "2px dashed var(--gold-300,#f5cf82)", animation: "spin-slow 40s linear infinite", pointerEvents: "none" }} />
+            <div style={{ position: "absolute", right: 12, top: 24, bottom: 24, width: "74%", borderRadius: "var(--radius-xl)", background: "linear-gradient(150deg,var(--navy-050),var(--navy-100))" }} />
+            <div style={{ position: "absolute", left: 0, top: "50%", transform: "translateY(-50%)", width: 210, height: 210, borderRadius: "50%", border: "2px dashed var(--gold-300)", animation: "spin-slow 40s linear infinite", pointerEvents: "none" }} />
             <div
               onMouseEnter={() => setHovImg(true)}
               onMouseLeave={() => setHovImg(false)}

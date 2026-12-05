@@ -101,7 +101,7 @@ export function Hero() {
               <FloatBadges set={FLOATS_M} size={46} cls="hero-m-float" />
             </div>
             <div className="hero-d">
-              <div aria-hidden="true" style={{ position: "absolute", right: "-4%", top: "50%", transform: "translateY(-50%)", width: 500, height: 500, borderRadius: "50%", border: "2px dashed var(--gold-300,#f5cf82)", animation: "spin-slow 46s linear infinite", opacity: 0.7 }} />
+              <div aria-hidden="true" style={{ position: "absolute", right: "-4%", top: "50%", transform: "translateY(-50%)", width: 500, height: 500, borderRadius: "50%", border: "2px dashed var(--gold-300)", animation: "spin-slow 46s linear infinite", opacity: 0.7 }} />
               <div aria-hidden="true" style={{ position: "absolute", right: "6%", top: "50%", transform: "translateY(-50%)", width: 360, height: 360, borderRadius: "50%", border: "1.5px solid rgba(43,108,214,.2)", animation: "spin-slow 32s linear infinite reverse" }} />
               <div style={{ position: "absolute", left: "-6%", bottom: 0, width: "46%", height: "98%", zIndex: 2 }}>
                 <Image src="/images/hero-advisor.webp" alt="Illustration of an Income N Filing tax advisor" fill priority fetchPriority="high" sizes="400px" style={{ objectFit: "contain", objectPosition: "bottom center" }} />

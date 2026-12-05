@@ -385,7 +385,7 @@ export default function ServicesApplyPage() {
                         <span
                           style={{
                             position: "relative", width: 58, height: 58, borderRadius: "50%", display: "flex", alignItems: "center", justifyContent: "center",
-                            background: cur ? "linear-gradient(150deg,var(--navy-950),var(--navy-800))" : done ? "radial-gradient(circle at 35% 28%,#4fd897,var(--status-positive))" : "var(--white)",
+                            background: cur ? "linear-gradient(150deg,var(--navy-950),var(--navy-800))" : done ? "radial-gradient(circle at 35% 28%,var(--status-positive-300),var(--status-positive))" : "var(--white)",
                             border: cur ? "none" : done ? "none" : "2px solid var(--ink-100)", color: cur || done ? "#fff" : hov ? "var(--gold-600)" : "var(--ink-300)",
                             boxShadow: cur ? "0 0 0 6px rgba(212,167,71,.20),0 10px 24px rgba(11,31,58,.22)" : done ? "0 8px 22px rgba(52,168,110,.42),inset 0 2px 3px rgba(255,255,255,.4)" : hov ? "0 6px 16px rgba(11,31,58,.12)" : "none",
                             transform: cur ? "scale(1.08)" : hov ? "translateY(-3px)" : "none", transition: "all .3s var(--ease-standard)",
@@ -746,7 +746,7 @@ export default function ServicesApplyPage() {
                 </div>
               </div>
               <div style={{ display: "flex", alignItems: "center", gap: 14, background: "var(--white)", borderRadius: "var(--radius-lg)", border: "1px solid var(--ink-100)", padding: "15px 18px" }}>
-                <span style={{ position: "relative", width: 44, height: 44, flexShrink: 0, borderRadius: "50%", background: "radial-gradient(circle at 50% 40%,#1c3a5e,var(--navy-950))", display: "flex", alignItems: "center", justifyContent: "center", overflow: "visible" }}>
+                <span style={{ position: "relative", width: 44, height: 44, flexShrink: 0, borderRadius: "50%", background: "radial-gradient(circle at 50% 40%,var(--navy-700),var(--navy-950))", display: "flex", alignItems: "center", justifyContent: "center", overflow: "visible" }}>
                   <span aria-hidden style={{ position: "absolute", inset: -3, borderRadius: "50%", background: "radial-gradient(circle,rgba(255,214,102,.55),transparent 65%)", animation: "boltGlow 3.2s ease-in-out infinite" }} />
                   <span aria-hidden style={{ position: "absolute", inset: 0, borderRadius: "50%", border: "2px solid var(--gold-400)", animation: "lightningBurst 3.2s ease-out infinite" }} />
                   <span aria-hidden style={{ position: "absolute", inset: 0, borderRadius: "50%", background: "rgba(255,240,200,.9)", animation: "badgeFlash 3.2s ease-out infinite", pointerEvents: "none" }} />

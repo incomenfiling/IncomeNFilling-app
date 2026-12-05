@@ -55,7 +55,7 @@ export default function LiveChatPage() {
             <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--ink-500)", margin: "0 auto", maxWidth: 460 }}>Ask about GST, income tax, company registration, notices, documents or prices. Ira answers from our published guides and price list. For your own case, an advisor takes over.</p>
           </div>
           <div style={{ borderRadius: 22, overflow: "hidden", boxShadow: "0 30px 70px rgba(6,18,36,.32)", display: "flex", flexDirection: "column", height: bp.mobile ? "76vh" : 620, border: "1px solid rgba(255,255,255,.5)", background: "var(--white)" }}>
-            <div style={{ position: "relative", display: "flex", alignItems: "center", gap: 14, padding: "18px 20px", background: "linear-gradient(135deg,var(--gold-400) 0%,var(--gold-500) 58%,#DA9A1E 100%)", overflow: "hidden" }}>
+            <div style={{ position: "relative", display: "flex", alignItems: "center", gap: 14, padding: "18px 20px", background: "linear-gradient(135deg,var(--gold-400) 0%,var(--gold-500) 58%,var(--gold-550) 100%)", overflow: "hidden" }}>
               <div style={{ position: "absolute", inset: 0, background: "radial-gradient(130% 150% at 88% -30%,rgba(255,255,255,.5),transparent 55%)", pointerEvents: "none" }} />
               <div style={{ position: "absolute", bottom: -40, left: -30, width: 190, height: 190, borderRadius: "50%", background: "radial-gradient(circle,rgba(11,31,58,.09),transparent 70%)", pointerEvents: "none" }} />
               <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: "52%", background: "linear-gradient(180deg,rgba(255,255,255,.28),transparent)", pointerEvents: "none" }} />

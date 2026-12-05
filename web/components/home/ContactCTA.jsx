@@ -89,7 +89,7 @@ export function ContactCTA() {
           </p>
         </div>
         <div className="cta-grid" style={{ background: "var(--white)", borderRadius: "var(--radius-xl)", overflow: "hidden", border: "1px solid var(--ink-100)", boxShadow: "0 30px 60px rgba(15,42,66,.16)" }}>
-          <div style={{ position: "relative", overflow: "hidden", background: "linear-gradient(155deg,var(--gold-300,#f7cf82),var(--gold-500) 52%,var(--gold-600,#d8901f))", padding: "34px 30px", display: "flex", flexDirection: "column", gap: 20 }}>
+          <div style={{ position: "relative", overflow: "hidden", background: "linear-gradient(155deg,var(--gold-300),var(--gold-500) 52%,var(--gold-600))", padding: "34px 30px", display: "flex", flexDirection: "column", gap: 20 }}>
             <div style={{ position: "absolute", top: -70, right: -60, width: 210, height: 210, borderRadius: "50%", border: "22px solid rgba(15,42,66,.1)" }} />
             <div style={{ position: "absolute", bottom: -80, left: -60, width: 190, height: 190, borderRadius: "50%", background: "rgba(255,255,255,.16)" }} />
             <div style={{ position: "relative", display: "inline-flex", alignSelf: "flex-start", alignItems: "center", gap: 7, background: "rgba(15,42,66,.14)", borderRadius: "var(--radius-pill)", padding: "6px 13px" }}>

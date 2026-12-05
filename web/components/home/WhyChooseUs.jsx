@@ -19,7 +19,7 @@ function WhyCard({ f, i, big }) {
       onMouseMove={onMove}
       style={{
         position: "relative", background: big ? "var(--navy-950)" : "var(--white)", borderRadius: "var(--radius-xl)", padding: big ? "44px 32px 40px" : "34px 26px 30px", flex: 1,
-        border: "1px solid " + (h ? "var(--gold-300,#f5cf82)" : "var(--ink-100)"), overflow: "hidden", textAlign: "center", cursor: "default", ...(big ? { borderColor: "var(--gold-500)" } : {}),
+        border: "1px solid " + (h ? "var(--gold-300)" : "var(--ink-100)"), overflow: "hidden", textAlign: "center", cursor: "default", ...(big ? { borderColor: "var(--gold-500)" } : {}),
         transform: h ? "translateY(-6px)" : "none", boxShadow: h ? "0 24px 46px rgba(15,42,66,.14)" : "var(--shadow-sm)",
         transition: "transform .35s var(--ease-standard),box-shadow .35s,border-color .35s",
       }}

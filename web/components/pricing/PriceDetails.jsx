@@ -7,7 +7,7 @@ const box = { border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg
 
 function Cell({ v }) {
   if (v === "✓") return <span aria-label="Included" style={{ color: "var(--brand-whatsapp)", fontWeight: 700, fontSize: 16 }}>✓</span>;
-  if (v === "✗") return <span aria-label="Not included" style={{ color: "#8A94A3", fontSize: 16 }}>✗</span>;
+  if (v === "✗") return <span aria-label="Not included" style={{ color: "var(--ink-500)", fontSize: 16 }}>✗</span>;
   if (/^(Included\*|FREE|50% OFF)/.test(v)) return <span style={{ background: "var(--gold-050)", border: "1px solid var(--gold-500)", color: "var(--navy-900)", fontSize: 13, fontWeight: 700, padding: "1px 8px", borderRadius: 6 }}>{v}</span>;
   return <span style={{ fontSize: 14, color: "var(--ink-700)" }}>{v}</span>;
 }
@@ -103,11 +103,11 @@ function Body({ d }) {
         {(d.include || d.exclude) && (
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 12 }}>
             {d.include && <List title="What is included" items={d.include} mark="✓" color="var(--brand-whatsapp)" />}
-            {d.exclude && !d.includeGroups && <List title="What is not included" items={d.exclude} mark="✗" color="#8A94A3" />}
+            {d.exclude && !d.includeGroups && <List title="What is not included" items={d.exclude} mark="✗" color="var(--ink-500)" />}
           </div>
         )}
-        {d.includeGroups && d.exclude && <List title="What is not included" items={d.exclude} mark="✗" color="#8A94A3" />}
-        {!d.include && !d.includeGroups && d.exclude && <List title="What is not included" items={d.exclude} mark="✗" color="#8A94A3" />}
+        {d.includeGroups && d.exclude && <List title="What is not included" items={d.exclude} mark="✗" color="var(--ink-500)" />}
+        {!d.include && !d.includeGroups && d.exclude && <List title="What is not included" items={d.exclude} mark="✗" color="var(--ink-500)" />}
         {d.extras && d.extras.map((e) => (
           <div key={e.h} style={box}>
             <h4 style={H}>{e.h}</h4>

@@ -8,7 +8,7 @@ export function ConsentBanner() {
   const btn = { fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 14, padding: "10px 18px", borderRadius: 999, cursor: "pointer", minHeight: 44 };
   return (
     <div className="cc-bar" role="region" aria-label="Cookie choice" style={{ position: "fixed", left: 12, right: 12, margin: "0 auto", maxWidth: 620, zIndex: 150, background: "var(--navy-900)", color: "var(--white)", borderRadius: "var(--radius-lg)", padding: "14px 16px", boxShadow: "var(--shadow-lg)", display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap" }}>
-      <p style={{ margin: 0, flex: "1 1 260px", fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.5, color: "var(--navy-100, #dbe4f0)" }}>
+      <p style={{ margin: 0, flex: "1 1 260px", fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.5, color: "var(--navy-100)" }}>
         We use cookies for site analytics. Allow them, or keep only what the site needs. See our <Link href="/cookies" prefetch={false} style={{ color: "var(--gold-400)", textDecoration: "underline" }}>Cookie Policy</Link>.
       </p>
       <div style={{ display: "flex", gap: 8 }}>

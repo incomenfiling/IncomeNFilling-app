@@ -86,7 +86,7 @@ export default function AboutPage() {
         <h2 style={h2}>Talk to us</h2>
         <p style={p}>Tell us your service and we will explain the process, documents and fees. We reply Monday to Saturday, 10:00 to 19:00.</p>
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 8 }}>
-          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ ...btn, background: "#25D366", color: "var(--navy-900)" }}>Chat on WhatsApp</a>
+          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ ...btn, background: "var(--whatsapp-green)", color: "var(--navy-900)" }}>Chat on WhatsApp</a>
           <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ ...btn, background: "var(--gold-500)", color: "var(--navy-950)" }}>Book a 20-min call</a>
         </div>
       </main>

@@ -51,7 +51,7 @@ export default function ServicesPage() {
     <div style={{ background: "var(--paper)", minHeight: "100vh", paddingBottom: bp.ltDesktop && totalSel > 0 && picker === null ? 86 : 0 }}>
       <WhatsAppButton bottom={bp.ltDesktop && totalSel > 0 && picker === null ? 92 : undefined} />
       <NavBar active="services" />
-      <section className="svc-hub-hero" style={{ background: "linear-gradient(150deg,var(--navy-950) 40%,var(--navy-800,#1c3a5e))", position: "relative", overflow: "hidden" }}>
+      <section className="svc-hub-hero" style={{ background: "linear-gradient(150deg,var(--navy-950) 40%,var(--navy-800))", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px)", backgroundSize: "26px 26px", opacity: 0.6 }} />
         <div style={{ position: "absolute", top: -70, right: "6%", width: 280, height: 280, background: "var(--gold-500)", opacity: 0.16, borderRadius: 46, transform: "rotate(18deg)" }} />
         <div style={{ position: "absolute", bottom: -90, left: "-4%", width: 320, height: 320, borderRadius: "50%", border: "2px dashed rgba(255,255,255,.12)", animation: "spin-slow 50s linear infinite" }} />
