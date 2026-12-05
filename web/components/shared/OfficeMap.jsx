@@ -1,11 +1,9 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { geoMercator, geoPath } from "d3-geo";
-import { feature } from "topojson-client";
-import atlas from "world-atlas/countries-110m.json";
 import { useBP } from "@/lib/useBP";
 import { PinIcon } from "@/components/shared/icons";
 import { OFFICES, METROS, MAPS_URL } from "@/data/content";
+import { MAP_GEOMETRY as G } from "@/data/mapGeometry";
 
 function arc(a, b) {
   const mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2;
@@ -13,6 +11,36 @@ function arc(a, b) {
   const nx = -dy, ny = dx, len = Math.hypot(nx, ny) || 1;
   const k = 0.22;
   return "M" + a[0] + " " + a[1] + " Q" + (mx + (nx / len) * len * k) + " " + (my + (ny / len) * len * k) + " " + b[0] + " " + b[1];
+}
+
+// The outlines are projected once at build time into a fixed reference box
+// (scripts/make-map-geometry.mjs writes data/mapGeometry.js). At runtime we
+// only scale and translate that box, so no projection library is sent to the
+// browser. Re-run that script if OFFICES, METROS or the projection change.
+const SVG_BODY =
+  '<path d="' + G.others + '" fill="rgba(15,42,66,0.04)" stroke="rgba(15,42,66,0.1)" stroke-width="0.5" vector-effect="non-scaling-stroke"/>' +
+  '<path d="' + G.india + '" fill="rgba(239,168,46,0.16)" stroke="#EFA82E" stroke-width="1.4" vector-effect="non-scaling-stroke"/>';
+
+const GEO_OFFICES = new Map(G.offices.map((o) => [o.city, o]));
+const GEO_METROS = new Map(G.metros.map((m) => [m.city, m]));
+
+function fitBox(w, h) {
+  const pad = G.ref.pad;
+  const iw = Math.max(w - pad * 2, 1), ih = Math.max(h - pad * 2, 1);
+  const s = Math.min(iw / G.bbox.w, ih / G.bbox.h);
+  return {
+    s,
+    tx: pad + (iw - G.bbox.w * s) / 2 - G.bbox.x * s,
+    ty: pad + (ih - G.bbox.h * s) / 2 - G.bbox.y * s,
+  };
+}
+
+function place(list, lookup, s, tx, ty) {
+  return list.map((p) => {
+    const g = lookup.get(p.city);
+    // A city with no precomputed point still shows in the list beside the map.
+    return g ? { ...p, x: g.x * s + tx, y: g.y * s + ty, onMap: true } : { ...p, x: 0, y: 0, onMap: false };
+  });
 }
 
 export function OfficeMap({ contactChannels } = {}) {
@@ -24,49 +52,34 @@ export function OfficeMap({ contactChannels } = {}) {
   const bp = useBP();
 
   useEffect(() => {
-    let cancelled = false;
-    const draw = () => {
+    const compute = () => {
       const w = wrap.current ? wrap.current.clientWidth : 620;
       const h = wrap.current && wrap.current.clientHeight ? wrap.current.clientHeight : 468;
-      try {
-        const countries = feature(atlas, atlas.objects.countries);
-        const india = countries.features.find((f) => String(f.id) === "356");
-        if (!india) throw new Error("india not found");
-        const proj = geoMercator().fitExtent([[46, 46], [w - 46, h - 46]], india);
-        const path = geoPath(proj);
-        const others = countries.features.filter((f) => String(f.id) !== "356");
-        const svg =
-          '<svg viewBox="0 0 ' + w + " " + h + '" width="' + w + '" height="' + h + '" style="display:block"><g>' +
-          others.map((f) => '<path d="' + (path(f) || "") + '" fill="rgba(15,42,66,0.04)" stroke="rgba(15,42,66,0.1)" stroke-width="0.5"/>').join("") +
-          '</g><path d="' + (path(india) || "") + '" fill="rgba(239,168,46,0.16)" stroke="#EFA82E" stroke-width="1.4"/></svg>';
-        if (mapRef.current) mapRef.current.innerHTML = svg;
-        const offices = OFFICES.map((o) => {
-          const p = proj(o.lnglat);
-          return { ...o, x: p[0], y: p[1] };
-        });
-        const metros = METROS.map((m) => {
-          const p = proj(m.lnglat);
-          return { ...m, x: p[0], y: p[1] };
-        });
-        const src = offices[0];
-        const arcs = metros.map((m) => arc([src.x, src.y], [m.x, m.y]));
-        if (!cancelled) setGeo({ offices, metros, arcs });
-      } catch {
-        if (!cancelled) {
-          const offices = OFFICES.map((o, i) => ({ ...o, x: w * (0.52 + i * 0.06), y: h * (0.42 + i * 0.12) }));
-          setGeo({ offices, metros: [], arcs: [] });
-        }
+      const { s, tx, ty } = fitBox(w, h);
+      if (mapRef.current) {
+        mapRef.current.innerHTML =
+          '<svg viewBox="0 0 ' + w + " " + h + '" width="' + w + '" height="' + h + '" style="display:block">' +
+          '<g transform="translate(' + tx + "," + ty + ") scale(" + s + ')">' + SVG_BODY + "</g></svg>";
       }
+      const offices = place(OFFICES, GEO_OFFICES, s, tx, ty);
+      const metros = place(METROS, GEO_METROS, s, tx, ty).filter((m) => m.onMap);
+      // Two city labels sitting side by side ran into each other (Bengaluru and
+      // Chennai, Mumbai and Pune). Lift the right-hand one above its dot.
+      metros.forEach((m, i) => {
+        m.above = metros.some((n, j) => j < i && Math.abs(n.x - m.x) < 78 && Math.abs(n.y - m.y) < 24);
+      });
+      const src = offices.find((o) => o.onMap);
+      const arcs = src ? metros.map((m) => arc([src.x, src.y], [m.x, m.y])) : [];
+      setGeo({ offices, metros, arcs });
     };
-    draw();
+    compute();
     let raf = null;
     const onResize = () => {
       if (raf) cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(draw);
+      raf = requestAnimationFrame(compute);
     };
     window.addEventListener("resize", onResize);
     return () => {
-      cancelled = true;
       window.removeEventListener("resize", onResize);
       if (raf) cancelAnimationFrame(raf);
     };
@@ -107,13 +120,13 @@ export function OfficeMap({ contactChannels } = {}) {
             <div key={m.city} aria-hidden="true" onMouseEnter={() => setHoverMetro(i)} onMouseLeave={() => setHoverMetro(null)} style={{ position: "absolute", left: m.x, top: m.y, transform: "translate(-50%,-50%)", zIndex: 3 }}>
               <span style={{ display: "block", width: 6, height: 6, borderRadius: "50%", background: "var(--navy-400)", cursor: "default" }} />
               {!bp.ltDesktop && (
-                <span style={{ position: "absolute", left: "50%", top: 11, transform: "translateX(-50%)", fontFamily: "var(--font-body)", fontSize: 13, color: hoverMetro === i ? "var(--navy-900)" : "var(--ink-300)", whiteSpace: "nowrap", transition: "color .2s" }}>
+                <span style={{ position: "absolute", left: "50%", top: m.above ? -20 : 11, transform: "translateX(-50%)", fontFamily: "var(--font-body)", fontSize: 13, color: hoverMetro === i ? "var(--navy-900)" : "var(--ink-300)", whiteSpace: "nowrap", transition: "color .2s" }}>
                   {m.city}
                 </span>
               )}
             </div>
           ))}
-        {offices.map((o, i) => (
+        {offices.map((o, i) => (!o.onMap ? null : (
           <div key={o.city} aria-hidden="true" onClick={() => setSel(i)} style={{ position: "absolute", left: o.x, top: o.y, transform: "translate(-50%,-50%)", zIndex: sel === i ? 6 : 5, cursor: "pointer" }}>
             <span style={{ position: "absolute", left: "50%", top: "50%", transform: "translate(-50%,-50%)", width: 18, height: 18, borderRadius: "50%", border: "2px solid var(--gold-500)", animation: "pulse-ring 2s infinite" }} />
             {sel === i && (
@@ -146,7 +159,7 @@ export function OfficeMap({ contactChannels } = {}) {
               {o.city}
             </span>
           </div>
-        ))}
+        )))}
         <div style={{ position: "absolute", left: 16, top: 16, zIndex: 7, display: "inline-flex", alignItems: "center", gap: 7, background: "var(--white)", borderRadius: "var(--radius-pill)", padding: "6px 13px", boxShadow: "var(--shadow-sm)" }}>
           <span style={{ width: 7, height: 7, borderRadius: "50%", background: "var(--status-positive)", animation: "pulse-dot 2s infinite" }} />
           <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-800)", letterSpacing: ".04em" }}>Serving clients across India</span>

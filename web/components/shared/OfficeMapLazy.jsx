@@ -3,9 +3,9 @@ import dynamic from "next/dynamic";
 import { useEffect, useRef, useState } from "react";
 import { useBP } from "@/lib/useBP";
 
-// The map pulls in d3-geo, topojson and the world atlas (~100 KB+ of JS).
-// Load it only when the section is about to scroll into view, and reserve its
-// height so the page does not shift (CLS).
+// The map carries precomputed outline paths (data/mapGeometry.js). Load it
+// only when the section is about to scroll into view, and reserve its height
+// so the page does not shift (CLS).
 const OfficeMapInner = dynamic(() => import("@/components/shared/OfficeMap").then((m) => m.OfficeMap), {
   ssr: false,
 });
