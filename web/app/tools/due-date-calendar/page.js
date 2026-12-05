@@ -18,7 +18,8 @@ const GROUPS = [
     ["20th", "GSTR-3B, summary return and payment (monthly filers)", "GSTR-3B"],
   ] },
   { h: "Every quarter", rows: [
-    ["31 Jul, 31 Oct, 31 Jan, 31 May", "TDS returns for the quarter ended June, September, December, March", "Form 138 (salary), Form 140 (other)"],
+    ["31 Jul, 31 Oct, 31 Jan, 31 May", "TDS returns for the quarter ended June, September, December, March", "Form 138 (salary), Form 140 (other), Form 144 (non-residents)"],
+    ["31 Jul, 31 Oct, 31 Jan, 31 May", "TCS statement for the quarter ended June, September, December, March", "Form 143 (earlier 27EQ)"],
     ["15 Jun, 15 Sep, 15 Dec, 15 Mar", "Advance tax instalments", "Challan 280"],
   ] },
   { h: "Every year", rows: [
@@ -36,6 +37,7 @@ const GROUPS = [
 const faqs = [
   ["Are these dates fixed?", "These are the usual statutory dates. The government often extends a date by notification for a month, a state or a class of taxpayer. Always check the portal for the period you are filing."],
   ["What if a date falls on a holiday?", "For most income tax and GST dates the next working day applies where the law says so. Do not rely on it; file earlier."],
+  ["Has the TCS return date changed?", "Yes. Up to March 2026 the TCS statement in Form 27EQ was due on the 15th of the month after the quarter. From the quarter ended June 2026 it is Form 143 and the date is the same as the TDS statements: 31 July, 31 October, 31 January and 31 May. Many printed calendars still show the 15th."],
   ["Who tracks these for me?", "For the returns we file, our team tracks the due dates and tells you what we need from you."],
 ];
 
