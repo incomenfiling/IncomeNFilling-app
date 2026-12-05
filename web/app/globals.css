@@ -142,10 +142,27 @@ html{scroll-padding-top:90px}
 .svc-hub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;align-items:start}
 .map-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;align-items:stretch}
 .map-canvas{height:540px}
-.map-slot{min-height:470px}
-@media(max-width:1023px){.itr-grid{grid-template-columns:1fr}.itr-aside{position:relative}.map-grid{grid-template-columns:1fr}.map-canvas{height:340px}.map-slot{min-height:620px}}
+.map-slot{min-height:560px}
+@media(max-width:1023px){.itr-grid{grid-template-columns:1fr}.itr-aside{position:relative}.map-grid{grid-template-columns:1fr}.map-canvas{height:340px}.map-slot{min-height:1145px}}
 .svc-hub-hero{padding:66px 32px 120px}
 .svc-hub-h1{font-size:var(--text-5xl)}
 .svc-sort{display:flex;align-items:center;gap:8px;flex-shrink:0}
 .svc-sort select{flex:none}
 @media(max-width:639px){.svc-hub-grid{grid-template-columns:1fr}.svc-hub-hero{padding:44px 20px 110px}.svc-hub-h1{font-size:var(--text-4xl)}.svc-sort{width:100%;justify-content:space-between;border-top:1px solid var(--ink-100);padding-top:12px}.svc-sort select{flex:1}}
+
+/* Header layout. These were JS branches on useBP(), so the server sent the
+   desktop header (60px logo, three columns) and every phone re-laid it out after
+   hydration - a shift at the very top of all 80 pages. CSS decides it now. */
+.site-nav{display:grid;grid-template-columns:auto 1fr auto;gap:24px;padding:16px 32px}
+.nav-logo{width:60px;height:60px}
+.nav-brand{font-size:19px}
+.nav-desktop{display:flex}
+.nav-desktop-cta{display:inline-block}
+.nav-burger{display:none}
+@media(max-width:1023px){
+  .site-nav{grid-template-columns:1fr auto;gap:12px;padding:12px 18px}
+  .nav-logo{width:48px;height:48px}
+  .nav-brand{font-size:17px}
+  .nav-desktop,.nav-desktop-cta{display:none}
+  .nav-burger{display:flex}
+}

@@ -20,8 +20,10 @@ export function ServiceFinder({ onSelect }) {
   const c = filtered[active];
   const realIndex = c ? HOME_CATEGORIES.indexOf(c) : 0;
   const accent = ACCENTS[realIndex % 4], tint = TINTS[realIndex % 4];
-  // gold-500 on the soft gold tint is 1.86:1 - use the dark gold for text
-  const accentText = realIndex % 4 === 0 ? "var(--gold-600)" : accent;
+  // On the soft gold tint, gold-500 is 1.86:1 and even gold-600 only reaches
+  // 4.46:1, just under the 4.5 minimum. Navy carries the text instead; the
+  // category colour still shows on the tile and its icon.
+  const accentText = realIndex % 4 === 0 ? "var(--navy-800)" : accent;
 
   return (
     <div style={{ position: "relative", borderRadius: "var(--radius-xl)", background: "var(--white)", boxShadow: "var(--shadow-lg)", padding: 26, display: "flex", flexDirection: "column", gap: 14 }}>

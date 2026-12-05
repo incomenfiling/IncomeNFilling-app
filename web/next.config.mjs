@@ -6,6 +6,24 @@ const securityHeaders = [
   { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
   { key: "Content-Security-Policy", value: "object-src 'none'; base-uri 'self'; frame-ancestors 'self'" },
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+  // The enforced policy above has no script-src, so it does not limit script
+  // sources. This report-only policy names every script host the site really
+  // uses; read the violation reports before promoting it to the enforced one.
+  {
+    key: "Content-Security-Policy-Report-Only",
+    value: [
+      "default-src 'self'",
+      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://www.clarity.ms https://*.clarity.ms https://maps.googleapis.com https://maps.gstatic.com",
+      "style-src 'self' 'unsafe-inline'",
+      "img-src 'self' data: blob: https:",
+      "font-src 'self' data:",
+      "frame-src https://maps.google.com https://www.google.com",
+      "connect-src 'self' https://www.google-analytics.com https://*.clarity.ms https://connect.facebook.net https://maps.googleapis.com",
+      "object-src 'none'",
+      "base-uri 'self'",
+      "frame-ancestors 'self'",
+    ].join("; "),
+  },
 ];
 
 const nextConfig = {

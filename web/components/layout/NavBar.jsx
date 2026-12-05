@@ -38,9 +38,9 @@ export function NavBar({ active }) {
 
   return (
     <nav
+      className="site-nav"
       style={{
-        position: "sticky", top: 0, zIndex: 60, display: "grid", gridTemplateColumns: compact ? "1fr auto" : "auto 1fr auto",
-        alignItems: "center", gap: compact ? 12 : 24, padding: compact ? "12px 18px" : "16px 32px",
+        position: "sticky", top: 0, zIndex: 60, alignItems: "center",
         background: scrolled || menuOpen ? "rgba(255,255,255,.92)" : "var(--white)",
         backdropFilter: scrolled ? "saturate(180%) blur(18px)" : "none",
         WebkitBackdropFilter: scrolled ? "saturate(180%) blur(18px)" : "none",
@@ -50,16 +50,15 @@ export function NavBar({ active }) {
       }}
     >
       <Link href="/" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", gap: 10, textDecoration: "none" }}>
-        <Image src="/logo-mark.webp" alt="Income N Filing" width={compact ? 48 : 60} height={compact ? 48 : 60} priority style={{ flexShrink: 0 }} />
+        <Image className="nav-logo" src="/logo-mark.webp" alt="Income N Filing" width={60} height={60} priority style={{ flexShrink: 0 }} />
         <div>
-          <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: compact ? 17 : 19, color: "var(--navy-900)", lineHeight: 1.2, whiteSpace: "nowrap" }}>
+          <div className="nav-brand" style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", color: "var(--navy-900)", lineHeight: 1.2, whiteSpace: "nowrap" }}>
             Income N <span style={{ color: "var(--gold-600)" }}>Filing</span>
           </div>
           <div style={{ fontSize: 13, color: "var(--ink-500)", lineHeight: 1.2 }}>Established 2017</div>
         </div>
       </Link>
-      {!compact && (
-        <div style={{ display: "flex", gap: 28, justifyContent: "center" }}>
+      <div className="nav-desktop" style={{ gap: 28, justifyContent: "center" }}>
           {ITEMS.map((it) => {
             const st = {
               fontSize: "var(--text-sm)", fontWeight: "var(--weight-medium)",
@@ -88,9 +87,8 @@ export function NavBar({ active }) {
             );
           })}
         </div>
-      )}
-      {!compact && (
         <a
+          className="nav-desktop-cta"
           href={BOOKING_URL}
           target="_blank"
           rel="noopener noreferrer"
@@ -100,19 +98,18 @@ export function NavBar({ active }) {
           style={{
             fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 14, padding: "11px 22px",
             borderRadius: "var(--radius-pill)", border: "none", background: "var(--gold-500)", color: "var(--navy-950)",
-            cursor: "pointer", whiteSpace: "nowrap", textDecoration: "none", display: "inline-block", justifySelf: "end",
+            cursor: "pointer", whiteSpace: "nowrap", textDecoration: "none", justifySelf: "end",
             transform: bookHover ? "translateY(-2px)" : "none", boxShadow: bookHover ? "var(--shadow-md)" : "none", transition: "all .15s",
           }}
         >
           Book a 20-min call
         </a>
-      )}
-      {compact && (
         <button
+          className="nav-burger"
           aria-label="Menu"
           onClick={() => setMenuOpen((o) => !o)}
           style={{
-            width: 44, height: 44, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center",
+            width: 44, height: 44, flexDirection: "column", alignItems: "center", justifyContent: "center",
             gap: 5, borderRadius: "var(--radius-md)", border: "1px solid var(--ink-100)", background: "var(--white)",
             cursor: "pointer", padding: 0, justifySelf: "end",
           }}
@@ -121,9 +118,8 @@ export function NavBar({ active }) {
           <span style={{ width: 20, height: 2, borderRadius: 2, background: "var(--navy-900)", opacity: menuOpen ? 0 : 1, transition: "opacity .2s" }} />
           <span style={{ width: 20, height: 2, borderRadius: 2, background: "var(--navy-900)", transition: "transform .25s", transform: menuOpen ? "translateY(-7px) rotate(-45deg)" : "none" }} />
         </button>
-      )}
-      {compact && menuOpen && (
-        <div style={{ gridColumn: "1 / -1", display: "flex", flexDirection: "column", gap: 2, paddingTop: 10, marginTop: 4, borderTop: "1px solid var(--ink-100)" }}>
+      {menuOpen && (
+        <div className="nav-burger" style={{ gridColumn: "1 / -1", display: "flex", flexDirection: "column", gap: 2, paddingTop: 10, marginTop: 4, borderTop: "1px solid var(--ink-100)" }}>
           {ITEMS.map((it) => (
             <div key={it.k}>
               <Link

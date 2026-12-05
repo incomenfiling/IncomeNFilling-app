@@ -16,6 +16,15 @@ export function middleware(request) {
     url.port = "";
     return NextResponse.redirect(url, 301);
   }
+  // A tracking-tagged URL is a copy of a real page. The Google Business Profile
+  // link carries utm_source, and Google indexed /?utm_source=google... as its own
+  // URL: 433 impressions over 1 Nov - 1 Dec 2026, competing with the clean home
+  // page. The tags still reach analytics; only indexing of the tagged copy stops.
+  if (request.nextUrl.searchParams.has("utm_source")) {
+    const res = NextResponse.next();
+    res.headers.set("X-Robots-Tag", "noindex, follow");
+    return res;
+  }
   return NextResponse.next();
 }
 
