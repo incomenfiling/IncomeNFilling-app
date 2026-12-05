@@ -18,7 +18,11 @@ const securityHeaders = [
       "img-src 'self' data: blob: https:",
       "font-src 'self' data:",
       "frame-src https://maps.google.com https://www.google.com",
-      "connect-src 'self' https://www.google-analytics.com https://*.clarity.ms https://connect.facebook.net https://maps.googleapis.com",
+      // GA4 posts hits to a regional host (region1.google-analytics.com and
+      // friends), not to www.google-analytics.com. The report-only policy
+      // caught this on the live site: enforcing the old list would have
+      // silently stopped analytics.
+      "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://connect.facebook.net https://maps.googleapis.com",
       "object-src 'none'",
       "base-uri 'self'",
       "frame-ancestors 'self'",
