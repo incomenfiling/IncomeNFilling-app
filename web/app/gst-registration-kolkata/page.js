@@ -2,7 +2,7 @@ import { CityLanding } from "@/components/landing/CityLanding";
 
 const path = "/gst-registration-kolkata";
 const title = "GST Registration in Kolkata | From ₹999 + GST | Income N Filing";
-const description = "GST registration in Kolkata for proprietors, firms, LLPs and companies. Fee fixed in writing, documents checked first, ARN tracked. Office in Kasba.";
+const description = "GST registration in Kolkata for proprietors, firms, LLPs and companies. Fee fixed in writing, documents checked first, ARN tracked. Office at New Ballygunge Palace, Kolkata.";
 
 export const metadata = {
   title: { absolute: title },
@@ -20,7 +20,7 @@ const faqs = [
   ["How long does it take?", "It depends on the department's verification, which we do not control. Once your documents are complete we file the application, track the ARN and tell you the status at each step."],
   ["What happens if the department raises a query?", "We read it, tell you what it asks and prepare the reply for your approval. A routine registration query reply is part of the plans listed under Fees."],
   ["What is Rule 10A bank updation?", "After registration is granted, the bank account details must be added on the GST portal within the time the rule allows. Without it the GSTIN can be cancelled. It is included in our Business Launchpad plan."],
-  ["Do I need to visit your Kolkata office?", "No. Most work is done by phone, WhatsApp and shared folders. You are welcome to visit our office in Kasba, Monday to Saturday, 10:00 to 19:00 IST."],
+  ["Do I need to visit your Kolkata office?", "No. Most work is done by phone, WhatsApp and shared folders. You are welcome to visit our office at New Ballygunge Palace, Kolkata, Monday to Saturday, 10:00 to 19:00 IST."],
 ];
 
 export default function Page() {

@@ -8,7 +8,7 @@ import { ACCENTS, TINTS } from "@/data/theme";
 
 const PRICE_PAGE = { GST: "/pricing/gst", ITR: "/pricing/income-tax", INC: "/pricing/incorporation", ROC: "/pricing/roc", ACC: "/pricing/accounting" };
 
-export function ServiceFinder({ onSelect }) {
+export function ServiceFinder() {
   const [q, setQ] = useState("");
   const [active, setActive] = useState(0);
   const [prevQ, setPrevQ] = useState(q);
@@ -83,7 +83,7 @@ export function ServiceFinder({ onSelect }) {
             {categoryFrom(c.icon) && <div style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-900)" }}>{categoryFrom(c.icon)}</div>}
             <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
               <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: accentText, fontWeight: "var(--weight-semibold)" }}>{c.count} services</span>
-              <Link href={PRICE_PAGE[c.icon] || "/services"} prefetch={false} onClick={() => onSelect && onSelect(PRICE_PAGE[c.icon])} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: accentText, textDecoration: "underline" }}>
+              <Link href={PRICE_PAGE[c.icon] || "/services"} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: accentText, textDecoration: "underline" }}>
                 View prices →
               </Link>
             </div>
@@ -92,9 +92,9 @@ export function ServiceFinder({ onSelect }) {
       ) : (
         <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", textAlign: "center", padding: "18px 0" }}>No matches — try a different term.</div>
       )}
-      <div role="link" tabIndex={0} onClick={() => onSelect("/services")} onKeyDown={(e) => e.key === "Enter" && onSelect("/services")} style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)", cursor: "pointer" }}>
+      <Link href="/services" style={{ display: "block", textDecoration: "none", textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)", minHeight: 44, lineHeight: "44px" }}>
         or see all {SERVICE_COUNT} services →
-      </div>
+      </Link>
     </div>
   );
 }

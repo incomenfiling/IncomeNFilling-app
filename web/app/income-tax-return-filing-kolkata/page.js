@@ -2,7 +2,7 @@ import { CityLanding } from "@/components/landing/CityLanding";
 
 const path = "/income-tax-return-filing-kolkata";
 const title = "Income Tax Return Filing in Kolkata | ITR from ₹799 + GST | Income N Filing";
-const description = "ITR filing in Kolkata for salaried people, investors, traders and small businesses. Fixed fee in writing, made by one and checked by another. Office in Kasba.";
+const description = "ITR filing in Kolkata for salaried people, investors, traders and small businesses. Fixed fee in writing, made by one and checked by another. Office at New Ballygunge Palace, Kolkata.";
 
 export const metadata = {
   title: { absolute: title },
@@ -20,7 +20,7 @@ const faqs = [
   ["Old regime or new regime?", "It depends on your deductions and income. Our Tax Optimization Pack compares both for your numbers before you choose."],
   ["I missed the due date. Can I still file?", "In many cases a belated or revised return is still possible, with a late fee and interest where they apply. Message us with the assessment year and we tell you the options."],
   ["Do you also handle income tax notices?", "Yes. We read the notice, check it against your records and prepare the reply. Fees for notices are quoted in writing after we see the papers."],
-  ["Do I have to come to your Kolkata office?", "No. Most work is done by phone, WhatsApp and shared folders. You are welcome to visit our office in Kasba, Monday to Saturday, 10:00 to 19:00 IST."],
+  ["Do I have to come to your Kolkata office?", "No. Most work is done by phone, WhatsApp and shared folders. You are welcome to visit our office at New Ballygunge Palace, Kolkata, Monday to Saturday, 10:00 to 19:00 IST."],
 ];
 
 export default function Page() {

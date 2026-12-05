@@ -53,7 +53,7 @@ export function PriceGroupPage({ groupKey }) {
           </div>
         </div>
       </section>
-      <nav aria-label="Price groups" style={{ background: "var(--white)", borderBottom: "1px solid var(--ink-100)", position: "sticky", top: 0, zIndex: 5 }}>
+      <nav aria-label="Price groups" style={{ background: "var(--white)", borderBottom: "1px solid var(--ink-100)", position: "sticky", top: 72, zIndex: 5 }}>
         <div style={{ maxWidth: 1000, margin: "0 auto", padding: "10px 20px", display: "flex", gap: 8, overflowX: "auto" }}>
           <Link prefetch={false} href="/pricing" style={{ whiteSpace: "nowrap", padding: "8px 14px", borderRadius: 999, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", textDecoration: "none" }}>All prices</Link>
           {Object.entries(PRICE_GROUPS).map(([k, v]) => (

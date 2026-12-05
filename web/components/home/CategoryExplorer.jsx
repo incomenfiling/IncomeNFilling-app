@@ -4,8 +4,12 @@ import { ServiceIcon } from "@/components/shared/icons";
 import { useState } from "react";
 import { useBP } from "@/lib/useBP";
 import { ACCENTS, TINTS } from "@/data/theme";
+import Link from "next/link";
 
 const PRICE_PAGE = { GST: "/pricing/gst", ITR: "/pricing/income-tax", INC: "/pricing/incorporation", ROC: "/pricing/roc", ACC: "/pricing/accounting" };
+// Categories with no published price list still need somewhere to go: the button
+// used to call onSelect(undefined) for them, which navigated nowhere.
+const HUB_PAGE = { LIC: "/services/licenses-registrations", ADV: "/services/advisory-notices" };
 
 export function CategoryExplorer({ categories, onSelect }) {
   const [active, setActive] = useState(0);
@@ -76,9 +80,9 @@ export function CategoryExplorer({ categories, onSelect }) {
             ))}
           </div>
           <div>
-            <button onClick={() => onSelect(PRICE_PAGE[c.icon])} style={{ fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-sm)", padding: "12px 22px", borderRadius: "var(--radius-pill)", border: "none", background: accent, color: active === 0 || active % 4 === 2 ? "var(--navy-900)" : "var(--white)", cursor: "pointer" }}>
+            <Link href={PRICE_PAGE[c.icon] || HUB_PAGE[c.icon] || "/services"} style={{ fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-sm)", padding: "12px 22px", borderRadius: "var(--radius-pill)", border: "none", background: accent, color: active === 0 || active % 4 === 2 ? "var(--navy-900)" : "var(--white)", cursor: "pointer", display: "inline-flex", alignItems: "center", minHeight: 44, textDecoration: "none" }}>
               {PRICE_PAGE[c.icon] ? `See ${c.title} prices →` : `View all ${c.title} services →`}
-            </button>
+            </Link>
           </div>
         </div>
       </div>

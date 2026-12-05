@@ -105,7 +105,7 @@ export default function ITRFilingPage() {
             <h2 style={H2}>Common mistakes to avoid</h2>
             <List items={MISTAKES} />
             <h2 style={H2}>In Kolkata</h2>
-            <p style={P}>We are based in Kasba, Kolkata and file returns for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00. Missed the due date? Read our guide to the <Link href="/blog/missed-itr-deadline-belated-return-31-december-2026" style={{ color: "var(--navy-800)", fontWeight: 600 }}>belated return</Link>.</p>
+            <p style={P}>We are based at New Ballygunge Palace, Kolkata and file returns for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00. Missed the due date? Read our guide to the <Link href="/blog/missed-itr-deadline-belated-return-31-december-2026" style={{ color: "var(--navy-800)", fontWeight: 600 }}>belated return</Link>.</p>
             <h2 style={H2}>Questions and answers</h2>
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {ITR_FAQ.map((f) => (

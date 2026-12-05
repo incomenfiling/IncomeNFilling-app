@@ -68,7 +68,7 @@ export default function HomePage() {
         <OfficeMap />
       </section>
 
-      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/", "Income N Filing: tax and compliance consultants in Kolkata", "ITR, GST, TDS, company registration and accounting from Income N Filing, Kasba, Kolkata.")])} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/", "Income N Filing: tax and compliance consultants in Kolkata", "ITR, GST, TDS, company registration and accounting from Income N Filing, New Ballygunge Palace, Kolkata.")])} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })) }) }} />
       <section id="faq" className="home-sec" style={{ background: "var(--white)", padding: "96px 32px" }}>
         <div style={{ maxWidth: 760, margin: "0 auto" }}>

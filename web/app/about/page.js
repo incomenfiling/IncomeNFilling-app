@@ -7,7 +7,7 @@ import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
 
 export const metadata = {
   title: "About Us: Tax and Compliance in Kolkata",
-  description: "Income N Filing is a tax and compliance firm in Kasba, Kolkata, founded in 2017. Every file is made by one person and checked by another before filing.",
+  description: "Income N Filing is a tax and compliance firm at New Ballygunge Palace, Kolkata, founded in 2017. Every file is made by one person and checked by another before filing.",
   alternates: { canonical: "/about" },
   openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: "/about", title: "About Income N Filing", description: "Tax and compliance in Kolkata since 2017. Every file is made by one person and checked by another." },
 };
@@ -50,7 +50,7 @@ export default function AboutPage() {
 
         <h2 style={h2}>Who works on your file</h2>
         <ul style={{ ...p, paddingLeft: 22 }}>
-          <li>We are a team of 50+ people, with our head office in Kasba, Kolkata.</li>
+          <li>We are a team of 50+ people, with our head office at New Ballygunge Palace, Kolkata.</li>
           <li>Your work goes to the people who handle your kind of case: by department (GST, income tax, company filings, accounts), by type of business and by location.</li>
           <li>Every file has one person who prepares it and a different person who checks it.</li>
           <li>We reply in working hours, Monday to Saturday, 10:00 to 19:00 IST. How fast depends on the question, so we do not promise a fixed reply time.</li>
@@ -78,7 +78,7 @@ export default function AboutPage() {
         </ul>
 
         <h2 style={h2}>Where we work</h2>
-        <p style={p}>Our head office is in Kasba, Kolkata. We also have branch teams in Bengaluru, Mumbai, Ahmedabad and Hyderabad. We serve clients across India.</p>
+        <p style={p}>Our head office is at New Ballygunge Palace, Kolkata. We also have branch teams in Bengaluru, Mumbai, Ahmedabad and Hyderabad. We serve clients across India.</p>
 
         <h2 style={h2}>Your data</h2>
         <p style={p}>Documents you share are stored in Google Drive and on our own server. Access is limited to authorised people working on your file. Read our <Link prefetch={false} href="/privacy" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Privacy Policy</Link>.</p>

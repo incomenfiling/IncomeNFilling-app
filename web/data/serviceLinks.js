@@ -26,6 +26,7 @@ const PRICE_FOR_SLUG = {
 };
 
 import { priceSlug as slug } from "@/lib/slug";
+import { PRICE_DETAILS } from "@/data/pricingDetails";
 const PRICE_BY_NAME = Object.fromEntries(PRICE_LIST.map((p) => [p.name, p]));
 const LISTED_BY_SLUG = Object.fromEntries(Object.entries(SERVICE_PAGE_SLUGS).map(([listed, slug]) => [slug, listed]));
 
@@ -39,7 +40,12 @@ function priceInfo(priceName) {
   return {
     name: p.name,
     from: `From ₹${min.toLocaleString("en-IN")}${p.final ? "" : " + GST"}`,
-    href: `/pricing/${GROUP_PATH[p.group || "GST"]}#${slug(p.name)}`,
+    // Prefer the static one-service page where it exists. The group URL with a hash
+    // paints the whole group, jumps to the anchor, hides every other card from a
+    // client effect and then scrolls back to the top: four visible steps for one tap.
+    href: PRICE_DETAILS[p.name]
+      ? `/pricing/${GROUP_PATH[p.group || "GST"]}/${slug(p.name)}`
+      : `/pricing/${GROUP_PATH[p.group || "GST"]}#${slug(p.name)}`,
   };
 }
 

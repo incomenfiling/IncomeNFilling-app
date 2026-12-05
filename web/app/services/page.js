@@ -95,8 +95,8 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
-      <section style={{ padding: "0 32px 96px", maxWidth: "var(--container-max)", margin: "0 auto", marginTop: -64 }}>
-        <div style={{ position: "sticky", top: 78, zIndex: 40, background: "var(--white)", borderRadius: "var(--radius-xl)", boxShadow: "var(--shadow-md)", border: "1px solid var(--ink-100)", padding: "14px 18px", marginBottom: 30, display: "flex", flexDirection: bp.mobile ? "column" : "row", alignItems: bp.mobile ? "stretch" : "center", gap: bp.mobile ? 12 : 14, flexWrap: "wrap" }}>
+      <section className="svc-list" style={{ maxWidth: "var(--container-max)", margin: "0 auto", marginTop: -64 }}>
+        <div className="svc-filter" style={{ background: "var(--white)", borderRadius: "var(--radius-xl)", boxShadow: "var(--shadow-md)", border: "1px solid var(--ink-100)", padding: "14px 18px", marginBottom: 30 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", flex: 1, minWidth: 0 }}>
             {chips.map((ch) => {
               const n = ch === "All" ? HUB_CATEGORIES.length : HUB_CATEGORIES.filter((c) => c.group === ch).length;

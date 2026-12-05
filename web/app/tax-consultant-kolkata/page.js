@@ -2,7 +2,7 @@ import { CityLanding } from "@/components/landing/CityLanding";
 
 const path = "/tax-consultant-kolkata";
 const title = "Tax Consultant in Kolkata | Income N Filing";
-const description = "Tax consultant in Kolkata for income tax, GST, TDS, company and LLP filings. Office in Kasba, fixed fee in writing. Since 2017.";
+const description = "Tax consultant in Kolkata for income tax, GST, TDS, company and LLP filings. Office at New Ballygunge Palace, Kolkata, fixed fee in writing. Since 2017.";
 
 export const metadata = {
   title: { absolute: title },
@@ -15,7 +15,7 @@ const faqs = [
   ["What should I look for in a tax consultant?", "Ask who prepares the work and who checks it, whether the fee is fixed in writing before the work starts, and whether government charges are quoted separately. Ask what happens if a due date is missed."],
   ["What does a tax consultant do for me?", "We prepare and file your income tax return, GST registration and returns, TDS returns and company or LLP filings, and we reply to notices. We also tell you what is due and when."],
   ["How do you charge?", "The fee is fixed in writing before we start. Government charges are separate. Prices for standard services are on our pricing pages."],
-  ["Do I need to visit the office?", "No. Most of the work is done by phone, WhatsApp and shared folders. You can visit the Kasba office if you prefer."],
+  ["Do I need to visit the office?", "No. Most of the work is done by phone, WhatsApp and shared folders. You can visit the New Ballygunge Palace office if you prefer."],
   ["Who will actually work on my file?", "Work is assigned by department, type of business and location, so the person handling your GST is not the person handling your ROC filings. You deal with a named contact either way."],
   ["Can you take over from my current consultant?", "Yes. We ask for your past returns, login details you are willing to share and any pending notices, then list what is outstanding before we quote."],
 ];
@@ -26,7 +26,7 @@ export default function Page() {
       path={path}
       name="Tax Consultant in Kolkata"
       description={description}
-      eyebrow="Kasba, Kolkata · Since 2017"
+      eyebrow="New Ballygunge Palace, Kolkata · Since 2017"
       h1="Tax consultant in Kolkata"
       lead="Income tax, GST, TDS and company filings from a Kolkata office. Fees fixed in writing. Every file made by one person and checked by another."
       problems={[

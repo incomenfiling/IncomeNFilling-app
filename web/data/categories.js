@@ -1,10 +1,14 @@
-// The Home page shows 5 headline modules ("Service Categories" explorer).
+// The Home page explorer. It carried 5 modules while the hub had 7, so the two
+// categories holding every licence service and every notice service were invisible
+// from the home page even though the button beside it promises all 77.
 export const HOME_CATEGORIES = [
   { icon: "GST", short: "GST", title: "GST Compliance", description: "End-to-end GST from registration to refunds — prepared by one person and checked by another.", turnaround: "3–7 days", docs: "PAN, address proof, bank", services: ["New GST registration", "Monthly GSTR-1 & 3B filing", "Annual return GSTR-9", "Input tax credit reconciliation", "GST refund applications", "Notice & mismatch handling"] },
   { icon: "ITR", short: "Income tax", title: "Income Tax", description: "Returns, assessments and planning for individuals and businesses — every eligible deduction checked.", turnaround: "2–5 days", docs: "Form 16, bank, investments", services: ["ITR filing (all forms)", "Capital gains computation", "TDS/TCS returns", "Scrutiny & assessment support", "Advance tax planning", "Notice response u/s 143"] },
   { icon: "INC", short: "New company", title: "Company Registration", description: "Launch your entity the right way — company, LLP or OPC with PAN, TAN and GST ready to go.", turnaround: "7–14 days", docs: "ID, address, photos", services: ["Private Limited company", "LLP formation", "One Person Company", "DIN & DSC procurement", "Startup India registration", "MOA & AOA drafting"] },
   { icon: "ROC", short: "Company filings", title: "Company Annual Filings", description: "Stay clean with the Registrar — every annual filing, resolution and record maintained.", turnaround: "Ongoing", docs: "Financials, registers", services: ["Annual ROC returns", "Board & AGM resolutions", "Director appointments", "Statutory register upkeep", "Charge registration", "Compliance calendar"] },
   { icon: "ACC", short: "Accounts", title: "Accounting & Bookkeeping", description: "Clean books, on time — accounting, payroll and MIS with records ready for review.", turnaround: "Monthly", docs: "Invoices, statements", services: ["Monthly bookkeeping", "Payroll processing", "MIS reporting", "Bank reconciliation", "Year-end review support", "Financial statements"] },
+  { icon: "LIC", short: "Licences", title: "Licenses & Registrations", description: "Trade, labour, MSME and sector licences, applied for and tracked to the certificate.", turnaround: "5–10 days", docs: "PAN, address proof, photos", services: ["MSME / Udyam", "Trade License", "Shop & Establishment", "FSSAI License", "Import Export Code (IEC)", "PF & ESI Registration"] },
+  { icon: "ADV", short: "Notices", title: "Advisory & Notices", description: "Tax notices read, answered and followed through, plus scrutiny and NRI advisory.", turnaround: "1–3 days", docs: "The notice, filed returns", services: ["Income Tax Notice Handling", "GST Scrutiny", "Tax Planning", "NRI Advisory", "Assessment Representation", "Appeal Filing"] },
 ];
 
 // The Services Hub is the full searchable directory of 7 categories; the count is computed below.

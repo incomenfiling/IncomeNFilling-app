@@ -25,7 +25,7 @@ export const metadata = {
     template: "%s | Income N Filing",
   },
   description:
-    "Tax and compliance in Kasba, Kolkata since 2017. 500+ clients. Every file made by one, checked by another, before and after filing. Get a fixed quote.",
+    "Tax and compliance at New Ballygunge Palace, Kolkata since 2017. 500+ clients. Every file made by one, checked by another, before and after filing. Get a fixed quote.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",

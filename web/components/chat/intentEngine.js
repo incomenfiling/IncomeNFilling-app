@@ -145,7 +145,7 @@ export function botReply(raw) {
     return { text: "Sure. An advisor replies on WhatsApp in working hours (Mon–Sat, 10 AM – 7 PM), or you can book a 20-minute call.", wa: true, lead: true, chips: ["Chat on WhatsApp", "Book a call"] };
   }
   if (/\b(address|location|office|where are you|kahan|kaha|map)\b/.test(s)) {
-    return { text: `Our office is in Kasba, Kolkata: ${ADDRESS_LINE}. We serve clients across India online.`, link: { label: "Kolkata office and map", href: "/kolkata" } };
+    return { text: `Our office is at ${ADDRESS_LINE}. We serve clients across India online.`, link: { label: "Kolkata office and map", href: "/kolkata" } };
   }
   if (/\b(timing|timings|working hours|office hours|open|khula|khule)\b/.test(s)) {
     return { text: "We work Monday to Saturday, 10 AM – 7 PM. Message any time and we reply in working hours." };

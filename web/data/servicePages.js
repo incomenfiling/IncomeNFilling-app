@@ -67,7 +67,7 @@ export const SERVICE_PAGES = [
         "Not registering in time after crossing the limit",
       ] },
       { h: "After registration", text: "You must file GST returns on time, even when there are no sales. We also offer monthly GST return filing and bookkeeping; see the related services below." },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and register businesses across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and register businesses across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "Is GST registration mandatory for me?", a: "It depends on your turnover, what you supply and where you supply it. Send us your details and we will tell you." },
@@ -158,7 +158,7 @@ export const SERVICE_PAGES = [
         "Ignoring a notice or reminder from the portal",
         "Waiting until the last day, when the portal is slow",
       ] },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and file GST returns for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and file GST returns for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "Do I have to file if I had no sales?", a: "Yes. You file a nil return. The late fee for a nil return is lower, but it still applies." },
@@ -198,7 +198,7 @@ export const SERVICE_PAGES = [
       { h: "Timeline", text: "The reply date is the one in your notice. Some notices allow as little as 7 working days and others around 30 days. Send us the notice as soon as you receive it." },
       { h: "What affects the fee", items: ["The type of notice and the stage it has reached", "The number of periods and issues involved", "How much reconciliation and documentation is needed", "Whether returns have to be filed or corrected", "Whether further replies or hearings follow"], note: "The fee is fixed and quoted in writing before we start. Government charges, such as tax, interest or penalty, are separate." },
       { h: "Common mistakes to avoid", items: ["Ignoring the notice or missing the reply date", "Replying without reconciling GSTR-1, GSTR-3B and GSTR-2B", "Paying a demand without checking whether it is correct", "Replying on the wrong form", "A reply that does not address the exact point raised", "Not keeping invoices and records for the period"] },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and handle GST notices for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and handle GST notices for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "I received a GST notice. What should I do first?", a: "Read the form number and the reply date on the notice, and send us a copy. We tell you what it means and what is needed." },
@@ -291,7 +291,7 @@ export const SERVICE_PAGES = [
         "Missing the 180-day commencement deadline",
         "Not appointing the first auditor on time",
       ] },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and register companies for founders across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and register companies for founders across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "How many directors and shareholders do I need?", a: "A private limited company needs at least two directors and two shareholders, and the same persons can hold both roles. At least one director must be resident in India." },
@@ -336,7 +336,7 @@ export const SERVICE_PAGES = [
       { h: "What affects the fee", items: ["The number of partners and designated partners", "Whether partners are NRIs or foreign nationals", "How detailed the LLP agreement needs to be", "Stamp duty on the LLP agreement, which differs by state", "Whether you want GST, MSME or other registrations at the same time"], note: "Our fee is fixed and quoted in writing before we start. Government fees and stamp duty are separate." },
       { h: "Annual filings after registration", items: ["Form 11, the annual return, is due by 30 May each year.", "Form 8, the statement of account and solvency, is due by 30 October each year.", "Both must be filed even if the LLP did no business.", "The LLP's income tax return and, if registered, GST returns are separate filings.", "Late filing of the MCA forms carries a late fee of ₹100 per day."], note: "We can handle these through our corporate compliance and bookkeeping services." },
       { h: "Common mistakes to avoid", items: ["Filing Form 3 late, because the LLP agreement must be filed within 30 days", "Stamping the LLP agreement after filing instead of before", "Choosing a name close to an existing company or trademark", "Registered office proof without the owner's consent", "Not having a resident Indian designated partner", "Missing the annual Form 8 and Form 11 in a year with no business", "Not updating the Registrar when a partner joins or leaves"] },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and register LLPs for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and register LLPs for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "How many partners do I need for an LLP?", a: "At least two partners. At least two of them must be designated partners who are individuals, and at least one designated partner must be resident in India." },
@@ -381,7 +381,7 @@ export const SERVICE_PAGES = [
       { h: "What affects the fee", items: ["The number of deductees and payments in each quarter", "The forms involved: salary, non-salary, non-resident or TCS", "The number of quarters pending", "Whether your records are ready or need cleaning up first", "Any default notice or correction statement needed"], note: "The fee is fixed and quoted in writing before we start. Government charges, such as late fees and interest, are separate." },
       { h: "Late fee and interest", items: ["A late filing fee of ₹200 per day applies to a late statement, capped at the amount of tax deducted or collected.", "Interest applies on tax deducted late or deposited late.", "A TDS default can also lead to a disallowance of the expense in your own return."], note: "Rates and caps come from the Act and notifications. Check the portal for what applies to you." },
       { h: "Common mistakes to avoid", items: ["Using the old form numbers for a period that needs the new ones", "Wrong PAN or no PAN for a deductee", "Wrong section or rate for a payment", "Depositing the tax but not matching the challan to the statement", "Missing a deduction on a payment that crossed the threshold", "Not filing a correction statement after an error", "Waiting until the last day"] },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and file TDS returns for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and file TDS returns for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "What are the new TDS return form numbers?", a: "From April 2026, Form 138 replaces 24Q, Form 140 replaces 26Q, Form 144 replaces 27Q and Form 143 replaces 27EQ. Statements for earlier periods still use the old forms." },
@@ -406,7 +406,7 @@ export const SERVICE_PAGES = [
     listed: "Income Tax Notice Handling",
     metaTitle: "Income Tax Notice Reply in Kolkata | Income N Filing",
     metaDescription:
-      "Received an income tax notice? We help you read it, collect your documents and prepare a reply on the e-filing portal. Based in Kasba, Kolkata.",
+      "Received an income tax notice? We help you read it, collect your documents and prepare a reply on the e-filing portal. Based at New Ballygunge Palace, Kolkata.",
     intro:
       "An income tax notice is not always a sign of trouble. Many are routine intimations or requests for information. We help you understand what the notice says, what the department is asking for, and prepare a clear reply with the right documents before the date on the notice.",
     whoNeeds: [
@@ -424,7 +424,7 @@ export const SERVICE_PAGES = [
       { h: "Timeline", text: "The deadline is the one written in your notice. Some notices allow around 15 days and some around 30 days, but you should follow the date on yours. Send us the notice as soon as you receive it, because collecting documents takes time." },
       { h: "What affects the fee", items: ["The type of notice", "The number of years and issues involved", "How much documentation has to be collected", "Whether a revised or corrected return is needed", "Whether personal appearance or further replies are needed"], note: "The fee is fixed and quoted in writing before we start. Government charges, such as tax, interest or a fee, are separate." },
       { h: "Common mistakes to avoid", items: ["Ignoring the notice or missing the response date", "Replying without checking your AIS and Form 26AS", "Agreeing to a demand without checking the figures", "Sending a reply that does not answer the exact point raised", "Uploading unclear or incomplete documents", "Treating a fake email or message as a notice"] },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and handle notices for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and handle notices for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "I received an income tax notice. Should I be worried?", a: "Not necessarily. Many notices are routine intimations. Read it, check the deadline, and send us a copy so we can tell you what it needs." },
@@ -464,7 +464,7 @@ export const SERVICE_PAGES = [
       { h: "Timeline", text: "We agree a fixed date each month for you to send records, and the date by which we send your report. If your books are behind, we give a catch-up plan when we confirm the scope." },
       { h: "What affects the fee", items: ["The number of entries each month", "The number of bank accounts and GST registrations", "Whether you use Tally or Excel", "Whether payroll or TDS is included", "How far behind your books are"], note: "The fee is fixed and quoted in writing before we start." },
       { h: "Common mistakes to avoid", items: ["Mixing personal and business payments", "Not recording cash payments", "Not reconciling the bank every month", "Claiming GST credit on purchases that do not appear in GSTR-2B", "Keeping bills in the wrong period", "Doing the books only at year end", "Not keeping invoices and proofs for the period"] },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and keep books for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and keep books for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "Do you work in Tally or Excel?", a: "Both. We work in Tally if you use it, or we maintain your books in Excel." },
@@ -602,7 +602,7 @@ export const SERVICE_PAGES = [
         "Forgetting to update Udyam when your business details change",
         "Paying a non-official site a 'government fee'",
       ] },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and register businesses for Udyam across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and register businesses for Udyam across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "Is Udyam registration compulsory?", a: "Udyam is not needed to run a business. It is needed to claim MSME benefits such as many loan schemes and delayed-payment protection. We tell you in plain words whether it helps you." },
@@ -674,7 +674,7 @@ export const SERVICE_PAGES = [
         "Letting a director's DIN lapse by missing DIR-3 KYC",
         "Waiting for the last day, when the portal is slow",
       ] },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and file ROC returns for companies and LLPs across India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and file ROC returns for companies and LLPs across India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "Do I have to file ROC returns if the company has no business?", a: "Yes. A company or LLP with no business still files its yearly forms. The late fee applies even when there is no activity." },
@@ -741,7 +741,7 @@ export const SERVICE_PAGES = [
         "Applying for a new code when the old one only needs an update",
         "Paying more than the government fee to a non-official site",
       ] },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and apply for IEC for clients across India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and apply for IEC for clients across India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "Do I need an IEC to export?", a: "For exporting or importing goods, yes. For services only, it is generally not required, but a bank or marketplace may ask for it. We tell you what applies to you." },
@@ -806,7 +806,7 @@ export const SERVICE_PAGES = [
         "Forgetting to change your details or category when your business grows",
         "Selling or running without any registration",
       ] },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and help food businesses across West Bengal and India with FSSAI. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and help food businesses across West Bengal and India with FSSAI. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "Do I need FSSAI to sell food?", a: "Food businesses need a registration or a licence. Which one depends on your turnover and your activity. We tell you what applies." },
@@ -872,7 +872,7 @@ export const SERVICE_PAGES = [
         "Forgetting to e-verify the return after filing",
         "Ignoring a defective return notice",
       ] },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and file belated and revised returns for clients across India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and file belated and revised returns for clients across India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "What is the last date for a belated return for AY 2026-27?", a: "31 December 2026, or before assessment is completed, whichever is earlier." },
@@ -937,7 +937,7 @@ export const SERVICE_PAGES = [
         "Ignoring a reminder or notice",
         "Paying the tax but forgetting the late fee and interest",
       ] },
-      { h: "In Kolkata", text: "We are based in Kasba, Kolkata and file GST returns for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and file GST returns for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
       { q: "What is the late fee for GST returns?", a: "₹50 a day for GSTR-1 and GSTR-3B, or ₹20 a day for a nil return, up to a cap that depends on your turnover." },

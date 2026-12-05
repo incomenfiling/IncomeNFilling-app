@@ -196,3 +196,28 @@ html{scroll-padding-top:90px}
    a pin the reader cannot see and looks broken. Phones get Call and Directions
    instead; desktop keeps the button, where map and list are visible together. */
 @media (max-width: 639px) { .map-showbtn { display: none !important; } }
+
+/* Services hub filter. It used to be sticky at top:78 with a bp.mobile branch, which
+   matched neither nav height (92px desktop, 72px below 1024) and, once it wrapped on a
+   phone, parked ~240px of chips over the list for the whole scroll. Sticky is kept where
+   it is one tidy row and dropped on phones; the layout branch moves here so the panel
+   stops jumping after hydration, the same fix the rest of the page already had. */
+.svc-list{padding:0 32px 96px}
+.svc-filter{position:sticky;top:100px;z-index:40;display:flex;flex-direction:row;align-items:center;gap:14px;flex-wrap:wrap}
+@media(max-width:1023px){.svc-filter{top:80px}}
+@media(max-width:639px){
+  .svc-list{padding:0 20px 72px}
+  .svc-filter{position:static;flex-direction:column;align-items:stretch;gap:12px}
+}
+
+/* Footer height. 34 stacked links at a 44px tap minimum, one column on a phone and a
+   17-item Popular services list made the mobile footer about 2,600px, three screens of
+   scrolling. Rows are 36px now (still well over the 24px AA minimum) and the link lists
+   run two-up on a phone. The 88px bottom padding stays: it clears the fixed Call /
+   WhatsApp / Book bar. */
+.ft-links{display:flex;flex-direction:column;gap:0}
+@media(max-width:639px){
+  .ft-links{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+  .ft-shell{padding:36px 20px 80px}
+  .ft-grid{gap:24px}
+}

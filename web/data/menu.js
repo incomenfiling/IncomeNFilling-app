@@ -26,4 +26,7 @@ export const SERVICE_MENU = [
     ["Professional Tax", "/services/professional-tax"],
   ] },
 ];
-export const POPULAR_SERVICES = SERVICE_MENU.flatMap((g) => g.items);
+// The footer used to carry every item of every menu group: 17 links in one column,
+// 781px of scrolling on a phone on its own. Two per group keeps the footer useful
+// without turning it into a second navigation.
+export const POPULAR_SERVICES = SERVICE_MENU.flatMap((g) => g.items.slice(0, 2));

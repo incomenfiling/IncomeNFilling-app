@@ -34,7 +34,7 @@ export function Footer() {
     <footer className="ft-shell" style={{ background: "var(--navy-950)", color: "var(--white)", position: "relative", overflow: "hidden" }}>
       <div style={{ position: "absolute", top: -80, left: -40, width: 260, height: 260, borderRadius: "50%", background: "var(--gold-500)", opacity: 0.06 }} />
       <div style={{ maxWidth: "var(--container-max)", margin: "0 auto", position: "relative" }}>
-        <div className="ft-grid" style={{ paddingBottom: 40, borderBottom: "1px solid rgba(255,255,255,.1)" }}>
+        <div className="ft-grid" style={{ paddingBottom: 28, borderBottom: "1px solid rgba(255,255,255,.1)" }}>
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 16 }}>
               <Image src="/logo-mark.webp" alt="Income N Filing" width={48} height={48} />
@@ -59,13 +59,13 @@ export function Footer() {
               <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 16 }}>
                 {col.title}
               </div>
-              <div style={{ display: "flex", flexDirection: "column", gap: 0 }}>
+              <div className="ft-links">
                 {col.items.map((it, i) => (
                   <Link
                     prefetch={false}
                     key={it[0] + i}
                     href={it[1]}
-                    style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", textDecoration: "none", transition: "color .15s", width: "fit-content", minWidth: 44, minHeight: 44, display: "flex", alignItems: "center" }}
+                    style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", textDecoration: "none", transition: "color .15s", width: "fit-content", minWidth: 44, minHeight: 36, display: "flex", alignItems: "center" }}
                     onMouseEnter={(e) => (e.currentTarget.style.color = "var(--white)")}
                     onMouseLeave={(e) => (e.currentTarget.style.color = "var(--navy-300)")}
                   >
@@ -99,7 +99,7 @@ export function Footer() {
           </div>
           <div style={{ display: "flex", gap: "8px 22px", flexWrap: "wrap" }}>
             {[["Privacy Policy", "privacy"], ["Terms & Conditions", "terms"], ["Tools", "tools"], ["Online sellers", "ecommerce-sellers"], ["Partners", "partners"], ["Careers", "careers"], ["Refund Policy", "refund-policy"], ["Disclaimer", "disclaimer"], ["Cookies", "cookies"]].map(([label, hash]) => (
-              <Link prefetch={false} key={label} href={`/${hash}`} style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none", minWidth: 44, minHeight: 44, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
+              <Link prefetch={false} key={label} href={`/${hash}`} style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none", minWidth: 44, minHeight: 36, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
                 {label}
               </Link>
             ))}

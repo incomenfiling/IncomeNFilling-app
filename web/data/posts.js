@@ -74,7 +74,7 @@ export const POSTS = [
       "GST login, if you are registered."
     ] },
     { h2: "How we help at Income N Filing" },
-    { p: "We check which route fits your work, estimate advance tax, [file ITR-3 or ITR-4](/services/itr-filing), and [register you for GST](/services/gst-registration) when you cross the limit. One person prepares the work and another checks it before submission. We confirm the scope and fee in writing first, and government charges are separate. Our office is in Kasba, Kolkata." },
+    { p: "We check which route fits your work, estimate advance tax, [file ITR-3 or ITR-4](/services/itr-filing), and [register you for GST](/services/gst-registration) when you cross the limit. One person prepares the work and another checks it before submission. We confirm the scope and fee in writing first, and government charges are separate. Our office is at New Ballygunge Palace, Kolkata." },
     { h2: "How we checked this" },
     { p: "Specified professions come from Section 62(4) of the Income-tax Act, 2025. Advance tax dates come from Section 408 and the department's advance tax FAQ. TDS thresholds come from Section 393 as summarised by several practitioners. The GST threshold relies on Notification 10/2017-Integrated Tax. The export declaration comes from RBI's FEMA (Export and Import of Goods and Services) Regulations, 2026. We could not open the official Section 58 page on the department site on 21 November 2026, so the presumptive limits rest on the department's ITR-4 FAQ and published analysis. This is general information, so confirm on the portal before you act." },
     { sources: [
@@ -177,7 +177,7 @@ export const POSTS = [
       "Keep every GRIPS challan with the month it belongs to."
     ] },
     { h2: "How we help at Income N Filing" },
-    { p: "We check whether your business needs [registration, enrolment or both](/services/professional-tax), set up the payments, and flag where your payroll table is out of date. One person prepares the work and another checks it before submission. We confirm the scope and fee in writing first, and government charges are separate. Our office is in Kasba, Kolkata. Our fees are on the [professional tax price page](/pricing/professional-tax)." },
+    { p: "We check whether your business needs [registration, enrolment or both](/services/professional-tax), set up the payments, and flag where your payroll table is out of date. One person prepares the work and another checks it before submission. We confirm the scope and fee in writing first, and government charges are separate. Our office is at New Ballygunge Palace, Kolkata. Our fees are on the [professional tax price page](/pricing/professional-tax)." },
     { h2: "How we checked this" },
     { p: "Rates come from the West Bengal notifications: the draft schedule (No. 1407-F.T., 18 August 2026) and the final one (No. 1607-F.T., 16 September 2026). We could not find the final Gazette copy on the department websites on 20 November 2026. The rates we have match the official draft and the summaries published by several practitioners. Due dates, interest and registration rules come from the Act and the department's FAQ. This is general information, so confirm the current position on the portal before you act." },
     { sources: [
@@ -251,7 +251,7 @@ export const POSTS = [
       "A realistic estimate of your monthly B2B output tax."
     ] },
     { h2: "How we help at Income N Filing" },
-    { p: "We check whether you qualify, tell you before we opt you in, and prepare the application. One person prepares it and another checks it before submission. We confirm the scope and fee in writing first, and government charges, if any, are separate. Our office is in Kasba, Kolkata, and we register businesses across India. Plans and fees are on the [GST price page](/pricing/gst). If you sell services as a freelancer, our guide on [which taxes apply to a freelancer in Kolkata](/blog/freelancer-in-kolkata-which-taxes-apply-2026-27) covers when GST registration becomes compulsory." },
+    { p: "We check whether you qualify, tell you before we opt you in, and prepare the application. One person prepares it and another checks it before submission. We confirm the scope and fee in writing first, and government charges, if any, are separate. Our office is at New Ballygunge Palace, Kolkata, and we register businesses across India. Plans and fees are on the [GST price page](/pricing/gst). If you sell services as a freelancer, our guide on [which taxes apply to a freelancer in Kolkata](/blog/freelancer-in-kolkata-which-taxes-apply-2026-27) covers when GST registration becomes compulsory." },
     { sources: [
       { name: "GST Council newsletter, November 2025 (simplified registration under Rule 14A)", url: "https://www.gstcouncil.gov.in/sites/default/files/2025-12/newsletter_november_2025.pdf" }
     ] },
@@ -301,7 +301,7 @@ export const POSTS = [
     { h2: "What happens if you do not reply?" },
     { p: "Ignoring a notice can lead to an assessment made without your input, and for some notices a separate penalty can apply for not complying. The consequences depend on the section, which is why the date and the section matter." },
     { h2: "What we do at Income N Filing" },
-    { p: "We [read the notice](/services/income-tax-notice-handling), check it against your return and records, and tell you in writing what is being asked and what we need from you. One person prepares the reply and another checks it before it is submitted. No one can promise the outcome of a notice, because it depends on the facts and the department's view. We are in Kasba, Kolkata, and we reply to notices for clients across India." },
+    { p: "We [read the notice](/services/income-tax-notice-handling), check it against your return and records, and tell you in writing what is being asked and what we need from you. One person prepares the reply and another checks it before it is submitted. No one can promise the outcome of a notice, because it depends on the facts and the department's view. We are at New Ballygunge Palace, Kolkata, and we reply to notices for clients across India." },
     { faq: [
       { q: "Should I pay the demand straight away?", a: "Not before you have understood it. Check whether the demand is correct against your return and records. If it is wrong, reply with proof. If it is right, pay by the date stated." },
       { q: "Can I reply without visiting an office?", a: "Yes. Most replies are submitted online through e-Proceedings on the e-filing portal." },
@@ -371,7 +371,7 @@ export const POSTS = [
     { h2: "If you miss 31 December too" },
     { p: "The belated window does not reopen. What remains is the updated return (ITR-U) under Section 139(8A), which for AY 2026-27 can be filed until 31 March 2031. It carries additional tax that rises the later you file, and it can't be used to claim a refund or increase one. It's a way to report income and pay tax, not a second chance at a normal return." },
     { h2: "How we handle it at Income N Filing" },
-    { p: "Every file is prepared by one person and verified by another, before and after filing. We confirm the scope and fee in writing before we start, and you can see progress as it happens. If the department has already written to you about the missing return, read our guide on [what to do first with an income tax notice](/blog/income-tax-notice-received-what-to-do-first). Our office is in Kasba, Kolkata, and we file for clients across India." },
+    { p: "Every file is prepared by one person and verified by another, before and after filing. We confirm the scope and fee in writing before we start, and you can see progress as it happens. If the department has already written to you about the missing return, read our guide on [what to do first with an income tax notice](/blog/income-tax-notice-received-what-to-do-first). Our office is at New Ballygunge Palace, Kolkata, and we file for clients across India." },
     { sources: [
       { name: "Income Tax Department: income tax returns help page (belated and revised returns)", url: "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns" },
       { name: "Income Tax Department: interest and fees (Sections 234A and 234F)", url: "https://www.incometaxindia.gov.in/w/interest-and-fees" },

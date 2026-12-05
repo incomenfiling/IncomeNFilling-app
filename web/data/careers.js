@@ -10,7 +10,7 @@ export const FALLBACK_OPENINGS = [
     responsibilities: ["Call and follow up enquiries from the website, ads and WhatsApp", "Explain services and fees exactly as quoted in writing", "Update every lead in the tracker the same day", "Share quotations approved by the team"],
     requirements: ["Clear spoken English and Hindi", "Own laptop or phone and a stable internet connection", "Basic understanding of tax or compliance services is a plus"] },
   { ...common, slug: "hr-executive-kolkata", role: "HR Executive", department: "HR", city: "Kolkata", mode: "WFO",
-    summary: "Run hiring and day-to-day people work for our Kolkata team from the Kasba office.", responsibilities: hr,
+    summary: "Run hiring and day-to-day people work for our Kolkata team from the New Ballygunge Palace office.", responsibilities: hr,
     requirements: ["Good communication in English and Hindi", "Comfort with Google Sheets and email", "Ability to keep clean records"] },
   { ...common, slug: "hr-executive-bengaluru", role: "HR Executive", department: "HR", city: "Bengaluru", mode: "WFO",
     summary: "Run hiring and day-to-day people work for our Bengaluru team.", responsibilities: hr,

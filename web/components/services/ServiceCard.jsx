@@ -5,12 +5,19 @@ import { GROUP_ACCENT, GROUP_TINT } from "@/data/categories";
 import { MODULE_SLUGS } from "@/data/serviceSlugs";
 import { serviceLink } from "@/data/serviceLinks";
 
-// One category card: every service name is a link (own page, price or quote form), with its price where published.
+const amount = (t) => Number(String(t).replace(/[^0-9]/g, "")) || Infinity;
+
+// One category card. The rows carry service names only: a price beside all 77 rows
+// read as a rate card, and no comparable Indian compliance site does it. The card
+// shows one honest "from" figure for the category instead, taken from the cheapest
+// published price inside it, and the service page still shows its own price.
 export function ServiceCard({ c, i, selCount, onPick }) {
   const ac = GROUP_ACCENT[c.group] || "var(--gold-500)";
   const tint = GROUP_TINT[c.group] || "var(--gold-050)";
   const all = `/services/${MODULE_SLUGS[c.title]}`;
   const rows = c.services.map(serviceLink);
+  const priced = rows.filter((s) => s.price);
+  const from = priced.length ? priced.reduce((a, b) => (amount(a.price.from) <= amount(b.price.from) ? a : b)).price.from : null;
 
   return (
     <div style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderTop: `4px solid ${ac}`, borderRadius: "var(--radius-lg)", boxShadow: "var(--shadow-sm)", padding: "20px 20px 16px", display: "flex", flexDirection: "column", animation: `fade-in-up .4s var(--ease-standard) ${i * 0.04}s both` }}>
@@ -23,11 +30,14 @@ export function ServiceCard({ c, i, selCount, onPick }) {
         </h2>
       </div>
       <p style={{ margin: "0 0 10px", fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--ink-500)", lineHeight: "var(--leading-sm)" }}>{c.description}</p>
+      {from && (
+        <p style={{ margin: "0 0 10px", fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", fontWeight: 600, color: "var(--navy-900)" }}>{from}</p>
+      )}
       <div>
         {rows.map((s) => (
           <Link prefetch={false} key={s.name} href={s.to} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, minHeight: 44, padding: "6px 0", borderTop: "1px solid var(--ink-100)", textDecoration: "none", fontFamily: "var(--font-body)" }}>
             <span style={{ fontSize: "var(--text-sm)", fontWeight: 600, color: "var(--navy-800)" }}>{s.name}</span>
-            <span style={{ flexShrink: 0, fontSize: 14, color: s.price ? "var(--navy-900)" : "var(--ink-500)", fontWeight: s.price ? 600 : 400, whiteSpace: "nowrap" }}>{s.price ? s.price.from : "Get a quote"} →</span>
+            <span aria-hidden="true" style={{ flexShrink: 0, fontSize: 15, color: "var(--ink-300)" }}>→</span>
           </Link>
         ))}
       </div>

@@ -1,6 +1,5 @@
 "use client";
 import Image from "next/image";
-import { useRouter } from "next/navigation";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { CountUp } from "@/components/ui/CountUp";
 import { HeroCTAButton } from "@/components/ui/HeroCTAButton";
@@ -45,10 +44,8 @@ function FloatBadges({ set, size, cls }) {
 }
 
 export function Hero() {
-  const router = useRouter();
   const wa = () => { track("whatsapp_click", { source: "hero" }); window.open(WHATSAPP_URL, "_blank", "noopener"); };
   const book = () => { track("booking_click", { source: "hero" }); window.open(BOOKING_URL, "_blank", "noopener"); };
-  const go = (path) => router.push(path === "contact" ? "/contact" : "/services");
 
   return (
     <section style={{ position: "relative", background: "var(--white)" }}>
@@ -92,7 +89,7 @@ export function Hero() {
                 <Image src="/images/hero-advisor.webp" alt="Illustration of an Income N Filing tax advisor" fill priority fetchPriority="high" sizes="60vw" style={{ objectFit: "contain", objectPosition: "bottom center" }} />
               </div>
               <div className="hero-m-find" style={{ position: "absolute", right: 0, top: "7%", zIndex: 6, width: "74%", minWidth: 248 }}>
-                <ServiceFinder onSelect={(path) => router.push(path || "/services")} />
+                <ServiceFinder />
               </div>
               <div className="hero-m-float" style={{ position: "absolute", top: "1%", right: "5%", zIndex: 5, display: "inline-flex", alignItems: "center", gap: 6, background: "var(--white)", borderRadius: "var(--radius-pill)", padding: "5px 12px", boxShadow: "var(--shadow-md)" }}>
                 <span style={{ width: 6, height: 6, borderRadius: "50%", background: "var(--status-positive)", animation: "pulse-dot 2s infinite" }} />
@@ -107,7 +104,7 @@ export function Hero() {
                 <Image src="/images/hero-advisor.webp" alt="Illustration of an Income N Filing tax advisor" fill priority fetchPriority="high" sizes="400px" style={{ objectFit: "contain", objectPosition: "bottom center" }} />
               </div>
               <div style={{ position: "absolute", right: 0, top: "8%", zIndex: 6, width: "56%", minWidth: 290 }}>
-                <ServiceFinder onSelect={(path) => router.push(path || "/services")} />
+                <ServiceFinder />
               </div>
               <div style={{ position: "absolute", top: "2%", right: "6%", zIndex: 5, display: "inline-flex", alignItems: "center", gap: 6, background: "var(--white)", borderRadius: "var(--radius-pill)", padding: "6px 14px", boxShadow: "var(--shadow-md)" }}>
                 <span style={{ width: 7, height: 7, borderRadius: "50%", background: "var(--status-positive)", animation: "pulse-dot 2s infinite" }} />
