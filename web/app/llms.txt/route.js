@@ -76,6 +76,8 @@ Full tables with what each plan includes: ${SITE}/pricing
 
 ## About and policies
 - [Prices overview](${SITE}/pricing)
+- [Frequently asked questions](${SITE}/faq)
+- [Client reviews](${SITE}/reviews)
 - [GST service prices](${SITE}/pricing/gst)
 - [DSC prices](${SITE}/pricing/dsc)
 - [Accounting prices](${SITE}/pricing/accounting)

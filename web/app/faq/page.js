@@ -1,0 +1,64 @@
+import Link from "next/link";
+import { NavBar } from "@/components/layout/NavBar";
+import { Footer } from "@/components/layout/Footer";
+import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
+import { Accordion } from "@/components/ui/Accordion";
+import { FAQ } from "@/data/faq";
+import { SERVICE_PAGES } from "@/data/servicePages";
+import { ldScript, webPage } from "@/lib/schema";
+import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
+
+const description = "Answers to the questions we are asked most: who checks your file, what it costs, what happens if we make a mistake, and what we need from you.";
+
+export const metadata = {
+  title: { absolute: "Frequently Asked Questions | Income N Filing" },
+  description,
+  alternates: { canonical: "/faq" },
+  openGraph: { url: "/faq", title: "Frequently Asked Questions", description, images: [{ url: "/og/default.png", width: 1200, height: 630 }] },
+};
+
+const h2 = { fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: "48px 0 14px" };
+const p = { fontFamily: "var(--font-body)", fontSize: "var(--text-base)", lineHeight: 1.7, color: "var(--ink-500)", margin: "0 0 14px" };
+const btn = { display: "inline-flex", alignItems: "center", minHeight: 44, fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 15, padding: "0 26px", borderRadius: "var(--radius-pill)", textDecoration: "none" };
+
+// Every service page carries its own nine answers. Repeating them all here would make one
+// unreadable page and compete with those pages in search, so this page answers the questions
+// that are about the firm and points at the service page for the rest.
+export default function FaqPage() {
+  const faqLd = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })) };
+  return (
+    <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/faq", "Frequently Asked Questions", description)])} />
+      <WhatsAppButton />
+      <NavBar />
+      <main className="ct-hero" style={{ background: "var(--navy-950)", color: "var(--white)" }}>
+        <div style={{ maxWidth: 760, margin: "0 auto" }}>
+          <h1 className="ct-h1" style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", margin: 0 }}>Frequently asked questions</h1>
+          <p style={{ ...p, color: "var(--navy-300)", marginTop: 14 }}>{description}</p>
+        </div>
+      </main>
+      <section style={{ padding: "56px 20px 88px", maxWidth: 760, margin: "0 auto" }}>
+        <Accordion defaultOpenIndex={0} items={FAQ} />
+
+        <h2 style={h2}>Questions about one service</h2>
+        <p style={p}>Each service page answers nine questions about that service: what it covers, what we need from you, how long it takes and what it costs.</p>
+        <ul style={{ ...p, paddingLeft: 20, display: "grid", gap: 6 }}>
+          {SERVICE_PAGES.map((s) => (
+            <li key={s.slug}>
+              <Link href={`/services/${s.slug}`} style={{ color: "var(--navy-800)", fontWeight: 600 }}>{s.name}</Link>
+            </li>
+          ))}
+        </ul>
+
+        <h2 style={h2}>Still not answered?</h2>
+        <p style={p}>Ask us directly. We reply Monday to Saturday, 10:00 to 19:00 IST.</p>
+        <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 18 }}>
+          <a href={BOOKING_URL} target="_blank" rel="noreferrer" style={{ ...btn, background: "var(--gold-500)", color: "var(--navy-950)" }}>Book a 20-min call</a>
+          <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ ...btn, background: "var(--brand-whatsapp)", color: "var(--white)" }}>Chat on WhatsApp</a>
+        </div>
+      </section>
+      <Footer />
+    </div>
+  );
+}

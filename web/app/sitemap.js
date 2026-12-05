@@ -33,6 +33,8 @@ export default async function sitemap() {
     { url: `${SITE}/`, lastModified: now, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE}/services`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE}/services/itr-filing`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE}/faq`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE}/reviews`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/pricing`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/pricing/gst`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/pricing/dsc`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
