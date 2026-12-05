@@ -4,7 +4,7 @@
 export const CLIENT_LOGOS = [
   { name: "SMND Developers (OPC) Pvt Ltd", logo: "/clients/smnd-developers.webp" },
   { name: "Farming India Pvt. Ltd.", logo: "/clients/farming-india.webp" },
-  { name: "Kesharvani Interiors", logo: "/clients/kesharwani-interiors.webp" },
+  { name: "Kesharwani Interiors", logo: "/clients/kesharwani-interiors.webp" },
   { name: "Gowebbly", logo: "/clients/gowebbly.webp" },
   { name: "Sher Bazzar", logo: "/clients/sher-bazzar.webp" },
   { name: "Vulmac Electrical Industries", logo: "/clients/vulmac-electrical.webp" },
