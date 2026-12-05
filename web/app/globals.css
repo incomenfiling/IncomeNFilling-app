@@ -125,3 +125,27 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--navy-700)
 .show-m{display:none}
 @media(max-width:639px){.show-m{display:block}}
 html{scroll-padding-top:90px}
+
+/* Service page layout. These were JS branches on useBP(), which starts at 1440px:
+   the server sent a desktop two-column layout, then the phone re-laid it out after
+   hydration. Measured CLS on /services/* was 0.965 (poor is 0.25). CSS decides it now. */
+.svc-shell{padding:56px 32px 90px}
+.svc-grid{display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:start}
+.svc-aside{position:sticky;top:24px}
+@media(max-width:1023px){.svc-grid{grid-template-columns:1fr}.svc-aside{position:static}}
+@media(max-width:639px){.svc-shell{padding:32px 20px 64px}.svc-aside{display:none}}
+
+/* Same hydration-reflow fix for the ITR page, the services hub and the office map:
+   layout decided in CSS, not by useBP()'s 1440px starting guess. */
+.itr-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start}
+.itr-aside{position:sticky;top:24px}
+.svc-hub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;align-items:start}
+.map-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;align-items:stretch}
+.map-canvas{height:540px}
+.map-slot{min-height:470px}
+@media(max-width:1023px){.itr-grid{grid-template-columns:1fr}.itr-aside{position:relative}.map-grid{grid-template-columns:1fr}.map-canvas{height:340px}.map-slot{min-height:620px}}
+.svc-hub-hero{padding:66px 32px 120px}
+.svc-hub-h1{font-size:var(--text-5xl)}
+.svc-sort{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.svc-sort select{flex:none}
+@media(max-width:639px){.svc-hub-grid{grid-template-columns:1fr}.svc-hub-hero{padding:44px 20px 110px}.svc-hub-h1{font-size:var(--text-4xl)}.svc-sort{width:100%;justify-content:space-between;border-top:1px solid var(--ink-100);padding-top:12px}.svc-sort select{flex:1}}

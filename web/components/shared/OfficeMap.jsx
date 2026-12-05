@@ -75,12 +75,13 @@ export function OfficeMap({ contactChannels } = {}) {
   const offices = geo ? geo.offices : [];
 
   return (
-    <div style={{ display: "grid", gridTemplateColumns: bp.ltDesktop ? "1fr" : "1.2fr 1fr", gap: 16, alignItems: "stretch" }}>
+    <div className="map-grid">
       <div
+        className="map-canvas"
         role="group" aria-label="Map of India showing our Kolkata head office and cities we serve. Office details are listed beside the map."
         ref={wrap}
         style={{
-          position: "relative", height: bp.ltDesktop ? 340 : 540, boxSizing: "border-box", borderRadius: "var(--radius-xl)", overflow: "hidden",
+          position: "relative", boxSizing: "border-box", borderRadius: "var(--radius-xl)", overflow: "hidden",
           background: "var(--white)", border: "1px solid var(--ink-100)",
           backgroundImage: "radial-gradient(var(--navy-050) 1.2px,transparent 1.2px)", backgroundSize: "24px 24px", boxShadow: "var(--shadow-md)",
         }}

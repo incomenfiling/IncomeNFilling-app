@@ -75,11 +75,11 @@ export default function ITRFilingPage() {
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <WhatsAppButton />
       <NavBar active="itr" />
-      <section style={{ padding: bp.mobile ? "32px 20px 64px" : "56px 32px 90px", maxWidth: "var(--container-max)", margin: "0 auto" }}>
+      <section className="svc-shell" style={{ maxWidth: "var(--container-max)", margin: "0 auto" }}>
         <div style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-xs)", color: "var(--ink-500)", marginBottom: 16 }}>
           services / income-tax / <span style={{ color: "var(--navy-900)" }}>itr-filing</span>
         </div>
-        <div style={{ display: "grid", gridTemplateColumns: bp.ltDesktop ? "1fr" : "1.5fr 1fr", gap: 40, alignItems: "start" }}>
+        <div className="itr-grid">
           <div>
             <h1 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-4xl)", color: "var(--navy-900)", margin: "0 0 16px" }}>ITR Filing in Kolkata</h1>
             <p style={{ ...P, maxWidth: 640 }}>
@@ -116,7 +116,7 @@ export default function ITRFilingPage() {
               ))}
             </div>
           </div>
-          <div style={{ position: bp.ltDesktop ? "relative" : "sticky", top: 24, background: "var(--navy-900)", borderRadius: "var(--radius-xl)", padding: bp.mobile ? 24 : 32, color: "var(--white)", overflow: "hidden" }}>
+          <div className="itr-aside" style={{ background: "var(--navy-900)", borderRadius: "var(--radius-xl)", padding: bp.mobile ? 24 : 32, color: "var(--white)", overflow: "hidden" }}>
             <div style={{ position: "absolute", top: -40, right: -40, width: 150, height: 150, background: "var(--gold-500)", opacity: 0.15, borderRadius: "50%" }} />
             <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 10, position: "relative" }}>Get started</div>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", marginBottom: 14, position: "relative" }}>Book your ITR filing</div>

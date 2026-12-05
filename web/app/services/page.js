@@ -51,7 +51,7 @@ export default function ServicesPage() {
     <div style={{ background: "var(--paper)", minHeight: "100vh", paddingBottom: bp.ltDesktop && totalSel > 0 && picker === null ? 86 : 0 }}>
       <WhatsAppButton bottom={bp.ltDesktop && totalSel > 0 && picker === null ? 92 : undefined} />
       <NavBar active="services" />
-      <section style={{ background: "linear-gradient(150deg,var(--navy-950) 40%,var(--navy-800,#1c3a5e))", padding: bp.mobile ? "44px 20px 110px" : "66px 32px 120px", position: "relative", overflow: "hidden" }}>
+      <section className="svc-hub-hero" style={{ background: "linear-gradient(150deg,var(--navy-950) 40%,var(--navy-800,#1c3a5e))", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px)", backgroundSize: "26px 26px", opacity: 0.6 }} />
         <div style={{ position: "absolute", top: -70, right: "6%", width: 280, height: 280, background: "var(--gold-500)", opacity: 0.16, borderRadius: 46, transform: "rotate(18deg)" }} />
         <div style={{ position: "absolute", bottom: -90, left: "-4%", width: 320, height: 320, borderRadius: "50%", border: "2px dashed rgba(255,255,255,.12)", animation: "spin-slow 50s linear infinite" }} />
@@ -60,7 +60,7 @@ export default function ServicesPage() {
             <span style={{ width: 6, height: 6, borderRadius: "50%", background: "var(--status-positive)", animation: "pulse-dot 2s infinite" }} />
             Services Directory
           </div>
-          <h1 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: bp.mobile ? "var(--text-4xl)" : "var(--text-5xl)", color: "var(--white)", margin: "0 0 12px", letterSpacing: "var(--tracking-tight)", lineHeight: 1.08 }}>
+          <h1 className="svc-hub-h1" style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", color: "var(--white)", margin: "0 0 12px", letterSpacing: "var(--tracking-tight)", lineHeight: 1.08 }}>
             Find the right service
             <br />
             in <span style={{ color: "var(--gold-400)" }}>seconds</span>.
@@ -114,9 +114,9 @@ export default function ServicesPage() {
               );
             })}
           </div>
-          <div style={{ display: "flex", alignItems: "center", gap: 8, flexShrink: 0, ...(bp.mobile ? { width: "100%", justifyContent: "space-between", borderTop: "1px solid var(--ink-100)", paddingTop: 12 } : {}) }}>
+          <div className="svc-sort">
             <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--ink-300)" }}>Sort</span>
-            <select aria-label="Sort services" value={sort} onChange={(e) => setSort(e.target.value)} style={{ fontFamily: "var(--font-body)", fontSize: 14, padding: "8px 12px", borderRadius: "var(--radius-md)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-900)", cursor: "pointer", outline: "none", flex: bp.mobile ? 1 : "none" }}>
+            <select aria-label="Sort services" value={sort} onChange={(e) => setSort(e.target.value)} style={{ fontFamily: "var(--font-body)", fontSize: 14, padding: "8px 12px", borderRadius: "var(--radius-md)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-900)", cursor: "pointer", outline: "none" }}>
               <option value="recommended">Recommended</option>
               <option value="most">Most services</option>
               <option value="az">A – Z</option>
@@ -147,7 +147,7 @@ export default function ServicesPage() {
           )}
         </div>
         {filtered.length > 0 ? (
-          <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "repeat(2,1fr)", gap: 20, alignItems: "start" }}>
+          <div className="svc-hub-grid">
             {filtered.map((c, i) => (
               <ServiceCard key={c.title} c={c} i={i} selCount={catSelCount(c)} onPick={() => setPicker(HUB_CATEGORIES.indexOf(c))} />
             ))}

@@ -1,7 +1,6 @@
 "use client";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useBP } from "@/lib/useBP";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
@@ -27,7 +26,6 @@ function List({ items }) {
 //         group?, services?: [{name, href?}], faqs?: [{q,a}], parent?: {name, href}, related?: [{name, href}] }
 export function ServicePageView({ data }) {
   const router = useRouter();
-  const bp = useBP();
   const crumbs = [
     { name: "Home", href: "/" },
     { name: "Services", href: "/services" },
@@ -38,7 +36,7 @@ export function ServicePageView({ data }) {
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <WhatsAppButton />
       <NavBar active="services" />
-      <section style={{ padding: bp.mobile ? "32px 20px 64px" : "56px 32px 90px", maxWidth: "var(--container-max)", margin: "0 auto" }}>
+      <section className="svc-shell" style={{ maxWidth: "var(--container-max)", margin: "0 auto" }}>
         <nav aria-label="Breadcrumb" style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-xs)", color: "var(--ink-500)", marginBottom: 16 }}>
           {crumbs.map((c, i) => (
             <span key={c.name}>
@@ -47,7 +45,7 @@ export function ServicePageView({ data }) {
             </span>
           ))}
         </nav>
-        <div style={{ display: "grid", gridTemplateColumns: bp.ltDesktop ? "1fr" : "1fr 280px", gap: 40, alignItems: "start" }}>
+        <div className="svc-grid">
           <article style={{ minWidth: 0 }}>
             <h1 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-4xl)", color: "var(--navy-900)", margin: "0 0 16px" }}>{data.h1 || data.name}</h1>
             <p style={{ ...P, maxWidth: 640 }}>{data.intro}</p>
@@ -150,15 +148,13 @@ export function ServicePageView({ data }) {
               ))}
             </ul>
           </article>
-          {!bp.mobile && (
-            <aside style={{ position: bp.ltDesktop ? "static" : "sticky", top: 24, background: "var(--navy-900)", borderRadius: "var(--radius-xl)", padding: 20, color: "var(--white)" }}>
+          <aside className="svc-aside" style={{ background: "var(--navy-900)", borderRadius: "var(--radius-xl)", padding: 20, color: "var(--white)" }}>
               <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", marginBottom: 12 }}>Talk to an advisor</div>
               <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
                 <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 14, textAlign: "center", padding: "10px 16px", borderRadius: 999, textDecoration: "none" }}>Book a call</a>
                 <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ border: "1px solid var(--navy-300)", color: "var(--white)", fontWeight: 600, fontSize: 14, textAlign: "center", padding: "10px 16px", borderRadius: 999, textDecoration: "none" }}>WhatsApp us</a>
               </div>
-            </aside>
-          )}
+          </aside>
         </div>
       </section>
       <Footer />
