@@ -64,7 +64,7 @@ export function SimpleLeadForm({ title, source, fields, propertyField, propertyV
           )}
         </div>
       ))}
-      {err && <div role="alert" style={{ color: "#B3261E", fontFamily: "var(--font-body)", fontSize: 14 }}>{err}</div>}
+      {err && <div role="alert" style={{ color: "var(--status-negative)", fontFamily: "var(--font-body)", fontSize: 14 }}>{err}</div>}
       <button type="submit" disabled={state === "sending"} style={{ background: "var(--navy-900)", color: "var(--white)", border: "none", borderRadius: 999, padding: "13px 22px", fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 15, cursor: "pointer", minHeight: 46 }}>
         {state === "sending" ? "Sending..." : button}
       </button>

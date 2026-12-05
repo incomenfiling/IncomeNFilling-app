@@ -22,11 +22,14 @@ export default function BlogIndex() {
         <h1 style={{ fontFamily: "var(--font-display)", fontSize: "var(--text-3xl)", color: "var(--navy-900)", margin: "0 0 12px" }}>Tax & Compliance Blog</h1>
         <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)", margin: "0 0 32px" }}>Plain-language guides on income tax, GST and company compliance, by Anish Jhunjhunwala and the Income N Filing team in Kolkata.</p>
         {POSTS.length === 0 && <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)" }}>Our first guides are coming soon.</p>}
-        {POSTS.map((p) => (
+        {POSTS.map((p, i) => (
           <article key={p.slug} className="blog-row" style={{ padding: "20px 0", borderTop: "1px solid var(--ink-100)" }}>
             {p.image && (
               <Link prefetch={false} href={`/blog/${p.slug}`} aria-hidden="true" tabIndex={-1} className="blog-thumb" style={{ position: "relative", display: "block", aspectRatio: "1200 / 630", borderRadius: 12, overflow: "hidden", flexShrink: 0 }}>
-                <Image src={p.image} alt="" fill sizes="(max-width: 640px) 100vw, 260px" style={{ objectFit: "cover" }} />
+                {/* The first cover is the largest thing painted on a phone. Left
+                    lazy it was only fetched after hydration and took 3.6s to
+                    arrive; priority preloads it so it starts with the page. */}
+                <Image src={p.image} alt="" fill priority={i === 0} sizes="(max-width: 640px) 100vw, 260px" style={{ objectFit: "cover" }} />
               </Link>
             )}
             <div style={{ minWidth: 0 }}>

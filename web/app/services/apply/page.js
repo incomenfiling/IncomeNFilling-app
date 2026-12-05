@@ -451,7 +451,7 @@ export default function ServicesApplyPage() {
                                       onClick={() => removeService(s)}
                                       title={`Remove ${s}`}
                                       onMouseEnter={(e) => {
-                                        e.currentTarget.style.background = "#e5484d";
+                                        e.currentTarget.style.background = "var(--status-negative)";
                                         e.currentTarget.style.color = "#fff";
                                         e.currentTarget.style.borderColor = "transparent";
                                       }}
@@ -481,7 +481,7 @@ export default function ServicesApplyPage() {
                               onClick={() => removeModule(services)}
                               title="Remove this module"
                               onMouseEnter={(e) => {
-                                e.currentTarget.style.background = "#e5484d";
+                                e.currentTarget.style.background = "var(--status-negative)";
                                 e.currentTarget.style.borderColor = "transparent";
                               }}
                               onMouseLeave={(e) => {
@@ -611,7 +611,7 @@ export default function ServicesApplyPage() {
                         <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 4 }}>No obligation — an advisor calls to confirm scope, no payment needed to submit.</div>
                       </div>
                       {submitError && (
-                        <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative,#c0392b)", background: "rgba(192,57,43,.08)", border: "1px solid rgba(192,57,43,.25)", borderRadius: "var(--radius-md)", padding: "10px 14px" }}>
+                        <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative)", background: "rgba(192,57,43,.08)", border: "1px solid rgba(192,57,43,.25)", borderRadius: "var(--radius-md)", padding: "10px 14px" }}>
                           Something went wrong sending your request — please try again, or reach us on WhatsApp.
                         </div>
                       )}

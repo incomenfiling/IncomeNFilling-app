@@ -172,7 +172,7 @@ export function ContactCTA() {
                     </span>
                   </div>
                   {err && (
-                    <div role="alert" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "#b42318" }}>
+                    <div role="alert" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative)" }}>
                       Sorry, we couldn&apos;t send that. Please check your details or{" "}
                       <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ color: "var(--whatsapp-green)", fontWeight: "var(--weight-semibold)" }}>message us on WhatsApp</a>.
                     </div>

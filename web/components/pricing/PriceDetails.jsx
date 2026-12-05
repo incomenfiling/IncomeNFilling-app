@@ -6,7 +6,7 @@ const H = { fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 16, co
 const box = { border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: 16, background: "var(--white)" };
 
 function Cell({ v }) {
-  if (v === "✓") return <span aria-label="Included" style={{ color: "#0B6E5A", fontWeight: 700, fontSize: 16 }}>✓</span>;
+  if (v === "✓") return <span aria-label="Included" style={{ color: "var(--brand-whatsapp)", fontWeight: 700, fontSize: 16 }}>✓</span>;
   if (v === "✗") return <span aria-label="Not included" style={{ color: "#8A94A3", fontSize: 16 }}>✗</span>;
   if (/^(Included\*|FREE|50% OFF)/.test(v)) return <span style={{ background: "var(--gold-050)", border: "1px solid var(--gold-500)", color: "var(--navy-900)", fontSize: 13, fontWeight: 700, padding: "1px 8px", borderRadius: 6 }}>{v}</span>;
   return <span style={{ fontSize: 14, color: "var(--ink-700)" }}>{v}</span>;
@@ -94,7 +94,7 @@ function Body({ d }) {
               <div key={g.h} style={{ marginBottom: 10 }}>
                 <div style={{ fontSize: 13, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-800)", margin: "6px 0" }}>{g.h}</div>
                 <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gap: 6 }}>
-                  {g.items.map((t) => <li key={t} style={{ ...T, display: "flex", gap: 8 }}><span aria-hidden="true" style={{ color: "#0B6E5A", fontWeight: 700 }}>✓</span><span>{t}</span></li>)}
+                  {g.items.map((t) => <li key={t} style={{ ...T, display: "flex", gap: 8 }}><span aria-hidden="true" style={{ color: "var(--brand-whatsapp)", fontWeight: 700 }}>✓</span><span>{t}</span></li>)}
                 </ul>
               </div>
             ))}
@@ -102,7 +102,7 @@ function Body({ d }) {
         )}
         {(d.include || d.exclude) && (
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 12 }}>
-            {d.include && <List title="What is included" items={d.include} mark="✓" color="#0B6E5A" />}
+            {d.include && <List title="What is included" items={d.include} mark="✓" color="var(--brand-whatsapp)" />}
             {d.exclude && !d.includeGroups && <List title="What is not included" items={d.exclude} mark="✗" color="#8A94A3" />}
           </div>
         )}

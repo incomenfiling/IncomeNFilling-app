@@ -134,9 +134,15 @@ export function NavBar({ active }) {
                 {it.label}
               </Link>
               {it.k === "services" && (
-                <div style={{ display: "flex", flexWrap: "wrap", gap: 8, padding: "2px 8px 10px" }}>
-                  {SERVICE_MENU.flatMap((g) => g.items.slice(0, 2)).map(([name, href]) => (
-                    <Link prefetch={false} key={href} href={href} onClick={() => setMenuOpen(false)} style={{ fontSize: 14, fontWeight: 500, color: "var(--navy-800)", textDecoration: "none", border: "1px solid var(--ink-100)", borderRadius: 999, padding: "9px 12px" }}>{name}</Link>
+                // Categories, not individual services: a visitor knows they have a
+                // GST problem, not whether they need registration or return filing.
+                // Each row opens that category page, which lists its services.
+                <div style={{ display: "flex", flexDirection: "column", gap: 2, padding: "2px 8px 10px" }}>
+                  {SERVICE_MENU.map((g) => (
+                    <Link prefetch={false} key={g.all[1]} href={g.all[1]} onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", minHeight: 44, fontSize: 15, fontWeight: 600, color: "var(--navy-800)", textDecoration: "none", padding: "0 4px" }}>
+                      <span>{g.title}</span>
+                      <span aria-hidden="true" style={{ color: "var(--ink-300)" }}>→</span>
+                    </Link>
                   ))}
                 </div>
               )}

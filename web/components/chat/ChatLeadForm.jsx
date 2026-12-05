@@ -30,7 +30,7 @@ export function ChatLeadForm({ topic }) {
       <input name="phone" required type="tel" inputMode="tel" placeholder="Phone number" autoComplete="tel" style={input} />
       <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: -9999, opacity: 0 }} />
       <button type="submit" disabled={state === "busy"} style={{ marginTop: 10, padding: "10px 18px", borderRadius: 999, border: "none", background: "var(--gold-500)", color: "var(--navy-950)", fontWeight: 600, fontSize: 14, cursor: "pointer" }}>{state === "busy" ? "Sending…" : "Request a call back"}</button>
-      {state === "err" && <div style={{ marginTop: 8, fontSize: 13, color: "var(--status-negative, #b3261e)" }}>Couldn’t send. Please try WhatsApp instead.</div>}
+      {state === "err" && <div style={{ marginTop: 8, fontSize: 13, color: "var(--status-negative)" }}>Couldn’t send. Please try WhatsApp instead.</div>}
       <ConsentNote style={{ textAlign: "left" }} />
     </form>
   );

@@ -76,7 +76,7 @@ export function PlanCheckout({ group, service, plan, total, quoted }) {
       <div><label htmlFor="pc-phone" style={lab}>Mobile *</label><input id="pc-phone" name="phone" type="tel" inputMode="tel" required maxLength={20} autoComplete="tel" style={input} /></div>
       <div><label htmlFor="pc-email" style={lab}>Email *</label><input id="pc-email" name="email" type="email" required maxLength={120} autoComplete="email" style={input} /></div>
       <div><label htmlFor="pc-gstin" style={lab}>GSTIN or PAN (optional)</label><input id="pc-gstin" name="gstin" maxLength={20} style={input} /></div>
-      {err && <div role="alert" style={{ color: "#B3261E", fontFamily: "var(--font-body)", fontSize: 14 }}>{err}</div>}
+      {err && <div role="alert" style={{ color: "var(--status-negative)", fontFamily: "var(--font-body)", fontSize: 14 }}>{err}</div>}
       {payable ? (
         <>
           <button type="submit" name="mode" value="pay" disabled={state === "sending"} style={btn}>{state === "sending" ? "Please wait..." : `Pay ${inr(total)} online`}</button>

@@ -19,7 +19,7 @@ function arc(a, b) {
 // browser. Re-run that script if OFFICES, METROS or the projection change.
 const SVG_BODY =
   '<path d="' + G.others + '" fill="rgba(15,42,66,0.04)" stroke="rgba(15,42,66,0.1)" stroke-width="0.5" vector-effect="non-scaling-stroke"/>' +
-  '<path d="' + G.india + '" fill="rgba(239,168,46,0.16)" stroke="#EFA82E" stroke-width="1.4" vector-effect="non-scaling-stroke"/>';
+  '<path d="' + G.india + '" fill="rgba(239,168,46,0.16)" stroke="var(--gold-500)" stroke-width="1.4" vector-effect="non-scaling-stroke"/>';
 
 const GEO_OFFICES = new Map(G.offices.map((o) => [o.city, o]));
 const GEO_METROS = new Map(G.metros.map((m) => [m.city, m]));
@@ -202,7 +202,8 @@ export function OfficeMap({ contactChannels } = {}) {
                   type="button"
                   aria-pressed={sel === i}
                   onClick={() => setSel(i)}
-                  style={{ flexShrink: 0, fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: sel === i ? "var(--gold-700,#8a5a00)" : "var(--navy-700)", background: "none", border: "none", padding: "0 4px", minHeight: 44, cursor: "pointer", textDecoration: "underline" }}
+                  className="map-showbtn"
+                  style={{ flexShrink: 0, fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: sel === i ? "var(--gold-700)" : "var(--navy-700)", background: "none", border: "none", padding: "0 4px", minHeight: 44, cursor: "pointer", textDecoration: "underline" }}
                 >
                   {sel === i ? "Shown on map" : "Show on map"}
                 </button>
@@ -210,11 +211,11 @@ export function OfficeMap({ contactChannels } = {}) {
               <div style={{ overflow: "hidden" }}>
                 <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", lineHeight: 1.5, margin: "12px 0 10px" }}>{o.addr}</div>
                 <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
-                  {!contactChannels && (
-                    <span style={{ display: "inline-flex", alignItems: "center", gap: 6, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-700)", background: "var(--paper-alt)", padding: "6px 11px", borderRadius: "var(--radius-pill)" }}>
-                      <span>☎</span>
-                      {o.phone}
-                    </span>
+                  {o.phone && (
+                    <a href={`tel:${String(o.phone).replace(/[^+0-9]/g, "")}`} style={{ display: "inline-flex", alignItems: "center", gap: 6, fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 13, color: "var(--navy-800)", background: "var(--paper-alt)", padding: "0 14px", minHeight: 44, borderRadius: "var(--radius-pill)", textDecoration: "none" }}>
+                      <span aria-hidden="true">☎</span>
+                      Call {o.city}
+                    </a>
                   )}
                   <a href={o.maps || MAPS_URL} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 6, fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 13, color: "var(--white)", background: "var(--navy-900)", padding: "0 14px", minHeight: 44, borderRadius: "var(--radius-pill)", textDecoration: "none" }}>
                     Directions →

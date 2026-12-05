@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { InfoPage, Sec, T, Chip, Bullets } from "@/components/layout/InfoPage";
+import { WHATSAPP_URL } from "@/data/content";
 import { SimpleLeadForm } from "@/components/forms/SimpleLeadForm";
 import { getOpenings, modeLabel } from "@/lib/careers";
 
@@ -35,7 +36,9 @@ export default async function Page({ params }) {
       {o.responsibilities.length > 0 && <Sec h="What you will do"><Bullets items={o.responsibilities} /></Sec>}
       {o.requirements.length > 0 && <Sec h="What we look for"><Bullets items={o.requirements} /></Sec>}
       <Sec h="How to apply">
-        <p style={T}>Fill in the form below, or email your resume to <a href={`mailto:${o.email}?subject=${encodeURIComponent(o.role + " - " + o.city)}`} style={{ color: "var(--navy-800)", fontWeight: 700 }}>{o.email}</a> with the role in the subject. We call shortlisted candidates during working hours, Monday to Saturday, 10:00 to 19:00 IST. We never ask a candidate for money.</p>
+        <p style={T}>Fill in the form below. Only your name and mobile number are needed to apply.</p>
+        <p style={T}>Easier on a phone: <a href={`${WHATSAPP_URL}?text=${encodeURIComponent("Applying for " + o.role + " - " + o.city)}`} target="_blank" rel="noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>send your resume on WhatsApp</a>, or email it to <a href={`mailto:${o.email}?subject=${encodeURIComponent(o.role + " - " + o.city)}`} style={{ color: "var(--navy-800)", fontWeight: 700 }}>{o.email}</a> with the role in the subject.</p>
+        <p style={T}>We call shortlisted candidates during working hours, Monday to Saturday, 10:00 to 19:00 IST. We never ask a candidate for money.</p>
       </Sec>
       <SimpleLeadForm
         title={`Apply for ${o.role}, ${o.city}`}
@@ -47,10 +50,10 @@ export default async function Page({ params }) {
         fields={[
           { name: "name", label: "Full name", required: true },
           { name: "phone", label: "Mobile number", type: "tel", required: true },
-          { name: "email", label: "Email", type: "email", required: true },
-          { name: "experience", label: "Experience", type: "select", required: true, options: ["Fresher", "Under 1 year", "1 to 3 years", "3 to 5 years", "More than 5 years"] },
-          { name: "city", label: "Current city", required: true },
-          { name: "resume", label: "Resume link (Google Drive or LinkedIn)", type: "url" },
+          { name: "email", label: "Email", type: "email" },
+          { name: "experience", label: "Experience", type: "select", options: ["Fresher", "Under 1 year", "1 to 3 years", "3 to 5 years", "More than 5 years"] },
+          { name: "city", label: "Current city" },
+          { name: "resume", label: "Resume link or LinkedIn (optional)" },
           { name: "about", label: "Anything you want us to know", type: "textarea" },
         ]}
       />

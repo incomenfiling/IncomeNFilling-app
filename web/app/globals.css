@@ -1,10 +1,10 @@
 :root {
   /* Colors */
   --navy-950: #0A1826; --navy-900: #0F2338; --navy-800: #153048; --navy-700: #1D4162; --navy-600: #2A5478; --navy-500: #3E6E93; --navy-400: #5b6b82; --navy-300: #9CBED8; --navy-200: #b9c6da; --navy-100: #E3EDF5; --navy-050: #F4F8FB;
-  --gold-600: #8F6410; --gold-500: #EFA82E; --gold-400: #F5BF5C; --gold-300: #F8D48C; --gold-200: #f6e2b8; --gold-100: #FCEBC7; --gold-050: #FDF4E0;
+  --gold-600: #8F6410; --gold-700: #8A5A00; --gold-500: #EFA82E; --gold-400: #F5BF5C; --gold-300: #F8D48C; --gold-200: #f6e2b8; --gold-100: #FCEBC7; --gold-050: #FDF4E0;
   --ink-900: #0F2030; --ink-700: #33475A; --ink-500: #5B6E80; --ink-400: #627386; --ink-300: #5B6E80; --ink-100: #E4E9EE;
   --paper: #FAFBFC; --paper-alt: #EEF3F8; --white: #FFFFFF;
-  --status-positive: #157A47; --status-warning: var(--gold-600); --status-critical: #C62B33; --status-neutral: var(--ink-500); --status-negative: #C62B33;
+  --status-positive: #157A47; --brand-whatsapp: #0B6E5A; --status-warning: var(--gold-600); --status-critical: #C62B33; --status-neutral: var(--ink-500); --status-negative: #C62B33;
   --whatsapp-green: #25D366;
   --surface-page: var(--paper); --surface-page-alt: var(--paper-alt); --surface-card: var(--white); --surface-inverse: var(--navy-900); --surface-inverse-raised: var(--navy-800);
   --text-heading: var(--navy-900); --text-body: var(--ink-700); --text-muted: var(--ink-500); --text-on-inverse: var(--white); --text-on-inverse-muted: var(--navy-300); --text-accent: var(--gold-600);
@@ -191,3 +191,8 @@ html{scroll-padding-top:90px}
   .cta-shell{padding:64px 20px}
   .ab-shell{padding:64px 20px}
 }
+
+/* The office map sits above the office list, so on a phone "Show on map" moves
+   a pin the reader cannot see and looks broken. Phones get Call and Directions
+   instead; desktop keeps the button, where map and list are visible together. */
+@media (max-width: 639px) { .map-showbtn { display: none !important; } }

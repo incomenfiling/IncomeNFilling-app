@@ -222,7 +222,7 @@ export default function ContactPage() {
                   <input type="checkbox" required checked={rcs} onChange={(e) => setRcs(e.target.checked)} style={{ marginTop: 2, width: 17, height: 17, flexShrink: 0, accentColor: "var(--gold-600)", cursor: "pointer" }} />
                   <span>
                     I agree that Income N Filing may contact me by phone, WhatsApp or email about this enquiry. See the Privacy Policy.
-                    <span style={{ color: "var(--status-negative,#c0392b)" }}> *</span>
+                    <span style={{ color: "var(--status-negative)" }}> *</span>
                   </span>
                 </label>
                 <button
@@ -246,7 +246,7 @@ export default function ContactPage() {
                   )}
                 </button>
                 {error && (
-                  <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative,#c0392b)" }}>
+                  <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative)" }}>
                     Something went wrong sending your request — please try again, or reach us on WhatsApp.
                   </div>
                 )}
