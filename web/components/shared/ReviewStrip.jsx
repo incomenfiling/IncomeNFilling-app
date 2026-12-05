@@ -10,7 +10,7 @@ export function ReviewStrip({ pick = ["Vaibhav Gupta", "SURAJ KUMAR"] }) {
         <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>
           <span style={{ color: "var(--gold-600)" }} aria-hidden="true">★</span> {GOOGLE_REVIEWS.rating} on Google · {GOOGLE_REVIEWS.count} reviews
         </div>
-        <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", padding: "8px 0" }}>Read them on Google →</a>
+        <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", minHeight: 44, display: "inline-flex", alignItems: "center" }}>Read them on Google →</a>
       </div>
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 14 }}>
         {shown.map((r) => (

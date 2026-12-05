@@ -202,7 +202,7 @@ export function OfficeMap({ contactChannels } = {}) {
                   type="button"
                   aria-pressed={sel === i}
                   onClick={() => setSel(i)}
-                  style={{ flexShrink: 0, fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: sel === i ? "var(--gold-700,#8a5a00)" : "var(--navy-700)", background: "none", border: "none", padding: "8px 4px", cursor: "pointer", textDecoration: "underline" }}
+                  style={{ flexShrink: 0, fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: sel === i ? "var(--gold-700,#8a5a00)" : "var(--navy-700)", background: "none", border: "none", padding: "0 4px", minHeight: 44, cursor: "pointer", textDecoration: "underline" }}
                 >
                   {sel === i ? "Shown on map" : "Show on map"}
                 </button>
@@ -216,7 +216,7 @@ export function OfficeMap({ contactChannels } = {}) {
                       {o.phone}
                     </span>
                   )}
-                  <a href={o.maps || MAPS_URL} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 6, fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 13, color: "var(--white)", background: "var(--navy-900)", padding: "6px 12px", borderRadius: "var(--radius-pill)", textDecoration: "none" }}>
+                  <a href={o.maps || MAPS_URL} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 6, fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 13, color: "var(--white)", background: "var(--navy-900)", padding: "0 14px", minHeight: 44, borderRadius: "var(--radius-pill)", textDecoration: "none" }}>
                     Directions →
                   </a>
                 </div>

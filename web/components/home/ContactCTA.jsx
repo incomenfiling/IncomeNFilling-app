@@ -18,7 +18,7 @@ function CField({ tag = "input", children, ...props }) {
       onFocus={() => setF(true)}
       onBlur={() => setF(false)}
       style={{
-        fontFamily: "var(--font-body)", fontSize: 14, padding: "12px 14px", borderRadius: "var(--radius-md)",
+        fontFamily: "var(--font-body)", fontSize: 14, padding: "12px 14px", minHeight: 44, borderRadius: "var(--radius-md)",
         border: "1.5px solid " + (f ? "var(--gold-500)" : "var(--ink-100)"), background: f ? "var(--white)" : "var(--paper-alt)",
         color: "var(--navy-900)", outline: "none", width: "100%", boxSizing: "border-box",
         boxShadow: f ? "0 0 0 3px rgba(239,168,46,.16)" : "none", transition: "all .15s",

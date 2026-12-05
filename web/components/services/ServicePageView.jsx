@@ -41,7 +41,7 @@ export function ServicePageView({ data }) {
           {crumbs.map((c, i) => (
             <span key={c.name}>
               {i > 0 && " / "}
-              {c.href ? <Link prefetch={false} href={c.href} style={{ color: "var(--ink-500)" }}>{c.name}</Link> : <span style={{ color: "var(--navy-900)" }}>{c.name}</span>}
+              {c.href ? <Link prefetch={false} href={c.href} style={{ color: "var(--ink-500)", display: "inline-block", padding: "6px 0" }}>{c.name}</Link> : <span style={{ color: "var(--navy-900)" }}>{c.name}</span>}
             </span>
           ))}
         </nav>
@@ -104,7 +104,7 @@ export function ServicePageView({ data }) {
                 <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
                   {data.faqs.map((f) => (
                     <details key={f.q} open style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: "16px 20px" }}>
-                      <summary style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", color: "var(--navy-900)", cursor: "pointer" }}>{f.q}</summary>
+                      <summary style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", color: "var(--navy-900)", cursor: "pointer", minHeight: 44, display: "flex", alignItems: "center" }}>{f.q}</summary>
                       <p style={{ ...P, marginTop: 10 }}>{f.a}</p>
                     </details>
                   ))}
@@ -117,7 +117,7 @@ export function ServicePageView({ data }) {
                 <h2 style={H2}>Guides from our blog</h2>
                 <ul style={{ margin: 0, paddingLeft: 22 }}>
                   {data.guides.map((g) => (
-                    <li key={g.href} style={LI}><Link prefetch={false} href={g.href} style={{ color: "var(--navy-800)", fontWeight: 600 }}>{g.name}</Link></li>
+                    <li key={g.href} style={LI}><Link prefetch={false} href={g.href} style={{ color: "var(--navy-800)", fontWeight: 600, display: "inline-block", padding: "7px 0" }}>{g.name}</Link></li>
                   ))}
                 </ul>
               </>
@@ -132,7 +132,7 @@ export function ServicePageView({ data }) {
                 <h2 style={H2}>Related services</h2>
                 <ul style={{ margin: 0, paddingLeft: 22 }}>
                   {data.related.map((r) => (
-                    <li key={r.href} style={LI}><Link prefetch={false} href={r.href} style={{ color: "var(--navy-800)", fontWeight: 600 }}>{r.name}</Link></li>
+                    <li key={r.href} style={LI}><Link prefetch={false} href={r.href} style={{ color: "var(--navy-800)", fontWeight: 600, display: "inline-block", padding: "7px 0" }}>{r.name}</Link></li>
                   ))}
                 </ul>
               </>
@@ -144,7 +144,7 @@ export function ServicePageView({ data }) {
                 ["Income tax return filing in Kolkata", "/income-tax-return-filing-kolkata"],
                 ["Tax consultant in Kolkata", "/tax-consultant-kolkata"],
               ].map(([name, href]) => (
-                <li key={href} style={LI}><Link prefetch={false} href={href} style={{ color: "var(--navy-800)", fontWeight: 600 }}>{name}</Link></li>
+                <li key={href} style={LI}><Link prefetch={false} href={href} style={{ color: "var(--navy-800)", fontWeight: 600, display: "inline-block", padding: "7px 0" }}>{name}</Link></li>
               ))}
             </ul>
           </article>

@@ -35,14 +35,14 @@ export function ServiceFinder({ onSelect }) {
           Not sure where to start?
         </div>
       </div>
-      <div style={{ display: "flex", alignItems: "center", gap: 8, background: "var(--paper-alt)", borderRadius: "var(--radius-pill)", padding: "12px 14px", minHeight: 44 }} className="finder-search">
+      <div style={{ display: "flex", alignItems: "center", gap: 8, background: "var(--paper-alt)", borderRadius: "var(--radius-pill)", padding: "0 14px", minHeight: 44 }} className="finder-search">
         <span aria-hidden="true" style={{ fontSize: 14, color: "var(--ink-300)" }}>⌕</span>
         <input
           aria-label="Search a service category"
           value={q}
           onChange={(e) => setQ(e.target.value)}
           placeholder="Search a service category…"
-          style={{ border: "none", background: "none", outline: "none", fontFamily: "var(--font-body)", fontSize: 14, width: "100%", color: "var(--navy-900)" }}
+          style={{ border: "none", background: "none", outline: "none", fontFamily: "var(--font-body)", fontSize: 14, width: "100%", minHeight: 44, color: "var(--navy-900)" }}
         />
       </div>
       {filtered.length > 0 ? (

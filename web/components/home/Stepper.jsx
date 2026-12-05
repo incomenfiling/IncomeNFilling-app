@@ -109,7 +109,7 @@ export function Stepper() {
         </div>
         <div style={{ position: "relative", display: "flex", gap: 8, marginTop: 24 }}>
           {STEPS.map((_, i) => (
-            <button key={i} aria-label={`Go to step ${i + 1}`} aria-current={active === i ? "step" : undefined} onClick={() => setActive(i)} style={{ width: active === i ? 44 : 28, height: 24, borderRadius: 999, border: "none", padding: 0, backgroundClip: "content-box", borderTop: "9px solid transparent", borderBottom: "9px solid transparent", background: active === i ? "var(--gold-500)" : "var(--ink-100)", cursor: "pointer", transition: "all .3s" }} />
+            <button key={i} aria-label={`Go to step ${i + 1}`} aria-current={active === i ? "step" : undefined} onClick={() => setActive(i)} style={{ width: active === i ? 44 : 28, height: 44, borderRadius: 999, border: "none", padding: 0, backgroundClip: "content-box", borderTop: "19px solid transparent", borderBottom: "19px solid transparent", background: active === i ? "var(--gold-500)" : "var(--ink-100)", cursor: "pointer", transition: "all .3s" }} />
           ))}
         </div>
       </div>

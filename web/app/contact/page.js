@@ -45,7 +45,7 @@ export default function ContactPage() {
     return () => cancelAnimationFrame(id);
   }, []);
   const set = (k, v) => setF((o) => ({ ...o, [k]: v }));
-  const iStyle = { width: "100%", boxSizing: "border-box", fontFamily: "var(--font-body)", fontSize: 14.5, padding: "13px 16px", borderRadius: "var(--radius-md)", border: "1.5px solid var(--ink-100)", background: "var(--navy-050)", color: "var(--navy-900)", outline: "none", transition: "border-color .15s,box-shadow .15s" };
+  const iStyle = { width: "100%", boxSizing: "border-box", fontFamily: "var(--font-body)", fontSize: 14.5, padding: "13px 16px", minHeight: 44, borderRadius: "var(--radius-md)", border: "1.5px solid var(--ink-100)", background: "var(--navy-050)", color: "var(--navy-900)", outline: "none", transition: "border-color .15s,box-shadow .15s" };
   const foc = (e) => {
     e.currentTarget.style.borderColor = "var(--gold-500)";
     e.currentTarget.style.boxShadow = "0 0 0 4px rgba(212,167,71,.15)";
@@ -192,7 +192,7 @@ export default function ContactPage() {
                         type="button"
                         key={c}
                         onClick={() => setCat(c)}
-                        style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, padding: "8px 15px", borderRadius: "var(--radius-pill)", border: "1.5px solid " + (cat === c ? "var(--gold-500)" : "var(--ink-100)"), background: cat === c ? "var(--gold-050)" : "var(--white)", color: cat === c ? "var(--gold-600)" : "var(--navy-700)", cursor: "pointer", transition: "all .15s" }}
+                        style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, padding: "0 15px", minHeight: 44, display: "inline-flex", alignItems: "center", borderRadius: "var(--radius-pill)", border: "1.5px solid " + (cat === c ? "var(--gold-500)" : "var(--ink-100)"), background: cat === c ? "var(--gold-050)" : "var(--white)", color: cat === c ? "var(--gold-600)" : "var(--navy-700)", cursor: "pointer", transition: "all .15s" }}
                       >
                         {cat === c ? "✓ " : ""}
                         {c}

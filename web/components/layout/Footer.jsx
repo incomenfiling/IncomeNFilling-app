@@ -65,7 +65,7 @@ export function Footer() {
                     prefetch={false}
                     key={it[0] + i}
                     href={it[1]}
-                    style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", textDecoration: "none", transition: "color .15s", width: "fit-content", padding: "9px 0" }}
+                    style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", textDecoration: "none", transition: "color .15s", width: "fit-content", minWidth: 44, minHeight: 44, display: "flex", alignItems: "center" }}
                     onMouseEnter={(e) => (e.currentTarget.style.color = "var(--white)")}
                     onMouseLeave={(e) => (e.currentTarget.style.color = "var(--navy-300)")}
                   >
@@ -82,7 +82,7 @@ export function Footer() {
             <p style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", lineHeight: 1.5, marginBottom: 12 }}>
               Due dates and rule changes, explained in plain words.
             </p>
-            <Link prefetch={false} href="/blog" style={{ display: "inline-block", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, color: "var(--navy-950)", background: "var(--gold-500)", borderRadius: "var(--radius-md)", padding: "11px 18px", textDecoration: "none" }}>Read our latest guides →</Link>
+            <Link prefetch={false} href="/blog" style={{ display: "inline-block", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, color: "var(--navy-950)", background: "var(--gold-500)", borderRadius: "var(--radius-md)", padding: "0 18px", minHeight: 44, display: "inline-flex", alignItems: "center", textDecoration: "none" }}>Read our latest guides →</Link>
             <div style={{ marginTop: 18, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)" }}>☎ {PHONE_DISPLAY}</div>
             <div style={{ marginTop: 6, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)" }}>✉ {EMAIL}</div>
             {OFFICES.map((o) => (
@@ -99,7 +99,7 @@ export function Footer() {
           </div>
           <div style={{ display: "flex", gap: "8px 22px", flexWrap: "wrap" }}>
             {[["Privacy Policy", "privacy"], ["Terms & Conditions", "terms"], ["Tools", "tools"], ["Online sellers", "ecommerce-sellers"], ["Partners", "partners"], ["Careers", "careers"], ["Refund Policy", "refund-policy"], ["Disclaimer", "disclaimer"], ["Cookies", "cookies"]].map(([label, hash]) => (
-              <Link prefetch={false} key={label} href={`/${hash}`} style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none", padding: "10px 0", display: "inline-block" }}>
+              <Link prefetch={false} key={label} href={`/${hash}`} style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none", minWidth: 44, minHeight: 44, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
                 {label}
               </Link>
             ))}

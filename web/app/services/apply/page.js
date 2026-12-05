@@ -166,7 +166,7 @@ export default function ServicesApplyPage() {
   };
 
   const set = (k, v) => setF((o) => ({ ...o, [k]: v }));
-  const iStyle = { width: "100%", boxSizing: "border-box", fontFamily: "var(--font-body)", fontSize: 14.5, padding: "13px 16px", borderRadius: "var(--radius-md)", border: "1.5px solid var(--ink-100)", background: "var(--navy-050)", color: "var(--navy-900)", outline: "none", transition: "border-color .15s,box-shadow .15s" };
+  const iStyle = { width: "100%", boxSizing: "border-box", fontFamily: "var(--font-body)", fontSize: 14.5, padding: "13px 16px", minHeight: 44, borderRadius: "var(--radius-md)", border: "1.5px solid var(--ink-100)", background: "var(--navy-050)", color: "var(--navy-900)", outline: "none", transition: "border-color .15s,box-shadow .15s" };
   const foc = (e) => {
     e.currentTarget.style.borderColor = "var(--gold-500)";
     e.currentTarget.style.boxShadow = "0 0 0 4px rgba(212,167,71,.15)";

@@ -57,7 +57,7 @@ export function PriceGroupPage({ groupKey }) {
         <div style={{ maxWidth: 1000, margin: "0 auto", padding: "10px 20px", display: "flex", gap: 8, overflowX: "auto" }}>
           <Link prefetch={false} href="/pricing" style={{ whiteSpace: "nowrap", padding: "8px 14px", borderRadius: 999, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", textDecoration: "none" }}>All prices</Link>
           {Object.entries(PRICE_GROUPS).map(([k, v]) => (
-            <Link prefetch={false} key={k} href={`/pricing/${k}`} aria-current={k === groupKey ? "page" : undefined} style={{ whiteSpace: "nowrap", padding: "8px 16px", borderRadius: 999, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 700, textDecoration: "none", background: k === groupKey ? "var(--navy-900)" : "var(--paper)", color: k === groupKey ? "var(--white)" : "var(--navy-800)", border: k === groupKey ? "1px solid var(--navy-900)" : "1px solid var(--ink-100)" }}>{v.tab}</Link>
+            <Link prefetch={false} key={k} href={`/pricing/${k}`} aria-current={k === groupKey ? "page" : undefined} style={{ whiteSpace: "nowrap", padding: "0 16px", minHeight: 44, display: "inline-flex", alignItems: "center", borderRadius: 999, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 700, textDecoration: "none", background: k === groupKey ? "var(--navy-900)" : "var(--paper)", color: k === groupKey ? "var(--white)" : "var(--navy-800)", border: k === groupKey ? "1px solid var(--navy-900)" : "1px solid var(--ink-100)" }}>{v.tab}</Link>
           ))}
         </div>
       </nav>
@@ -68,7 +68,7 @@ export function PriceGroupPage({ groupKey }) {
             <div style={{ ...T, fontSize: 13, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-800)", marginBottom: 8 }}>{items.length} services on this page</div>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
               {items.map((s) => (
-                <a key={s.name} href={`#${slug(s.name)}`} style={{ border: "1px solid var(--navy-800)", background: "var(--white)", borderRadius: 999, padding: "6px 14px", fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", textDecoration: "none" }}>{g.group === "GST" ? s.name.replace("GST ", "") : s.name}</a>
+                <a key={s.name} href={`#${slug(s.name)}`} style={{ border: "1px solid var(--navy-800)", background: "var(--white)", borderRadius: 999, padding: "0 14px", minHeight: 44, display: "inline-flex", alignItems: "center", fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", textDecoration: "none" }}>{g.group === "GST" ? s.name.replace("GST ", "") : s.name}</a>
               ))}
             </div>
           </div>
