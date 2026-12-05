@@ -114,7 +114,7 @@ export function ServicePageView({ data }) {
 
             {data.guides && data.guides.length > 0 && (
               <>
-                <h2 style={H2}>Guides from our blog</h2>
+                <h2 style={H2}>Helpful guides and tools</h2>
                 <ul style={{ margin: 0, paddingLeft: 22 }}>
                   {data.guides.map((g) => (
                     <li key={g.href} style={LI}><Link prefetch={false} href={g.href} style={{ color: "var(--navy-800)", fontWeight: 600, display: "inline-block", padding: "7px 0" }}>{g.name}</Link></li>

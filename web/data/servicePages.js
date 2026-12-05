@@ -214,6 +214,10 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "private-limited-company-registration",
+    guides: [
+      { name: "Digital Signature Certificate: prices and what is included", href: "/pricing/dsc" },
+      { name: "Which DSC class do you need?", href: "/tools/dsc-class-guide" },
+    ],
     name: "Private Limited Company Registration",
     h1: "Private Limited Company Registration in Kolkata",
     module: "Incorporation & Registrations",
@@ -303,6 +307,10 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "llp-registration",
+    guides: [
+      { name: "Digital Signature Certificate: prices and what is included", href: "/pricing/dsc" },
+      { name: "Which DSC class do you need?", href: "/tools/dsc-class-guide" },
+    ],
     name: "LLP Registration",
     h1: "LLP Registration in Kolkata",
     module: "Incorporation & Registrations",
@@ -344,6 +352,10 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "tds-return-filing",
+    guides: [
+      { name: "TDS rate chart: every section, rate and threshold", href: "/tools/tds-rate-chart" },
+      { name: "TDS return due dates and late fees", href: "/tools/due-date-calendar" },
+    ],
     name: "TDS Return Filing",
     h1: "TDS Return Filing in Kolkata",
     module: "Income Tax",
@@ -385,6 +397,9 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "income-tax-notice-handling",
+    guides: [
+      { name: "TDS rate chart: every section, rate and threshold", href: "/tools/tds-rate-chart" },
+    ],
     name: "Income Tax Notice Handling",
     h1: "Income Tax Notice Reply in Kolkata",
     module: "Advisory & Notices",
@@ -603,6 +618,10 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "annual-roc-filing",
+    guides: [
+      { name: "Digital Signature Certificate: prices and what is included", href: "/pricing/dsc" },
+      { name: "ROC and compliance due dates", href: "/tools/due-date-calendar" },
+    ],
     name: "Annual ROC Filing",
     h1: "Annual ROC Filing in Kolkata for Companies and LLPs",
     module: "Corporate Compliance",

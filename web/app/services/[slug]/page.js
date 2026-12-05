@@ -74,7 +74,13 @@ function build(slug) {
     priceFrom: PRICING[slug] ? null : priceForSlug(slug),
     checklist: ["gst-registration", "private-limited-company-registration", "llp-registration"].includes(slug),
     typicalTime: TIME_SLUGS.has(slug) && /day/i.test(parent.turnaround || "") ? parent.turnaround : null,
-    guides: POSTS.filter((b) => b.service === slug).map((b) => ({ name: b.title, href: `/blog/${b.slug}` })),
+    // Blog posts for this service, plus any tool or price page named on the
+    // service entry itself. Those hand-picked links are how /tools/tds-rate-chart
+    // and /pricing/dsc get reached from pages that already rank.
+    guides: [
+      ...POSTS.filter((b) => b.service === slug).map((b) => ({ name: b.title, href: `/blog/${b.slug}` })),
+      ...(svc.guides || []),
+    ],
     related: [{ name: `All ${parent.title} services`, href: `/services/${parent.slug}` }, ...related],
   };
 }
