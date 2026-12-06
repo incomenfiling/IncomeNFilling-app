@@ -81,7 +81,7 @@ export default function ITRFilingPage() {
         </div>
         <div className="itr-grid">
           <div>
-            <h1 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-4xl)", color: "var(--navy-900)", margin: "0 0 16px" }}>ITR Filing in Kolkata</h1>
+            <h1 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-4xl)", color: "var(--navy-900)", margin: "0 0 16px" }}>Income Tax Return (ITR) Filing</h1>
             <p style={{ ...P, maxWidth: 640 }}>
               We prepare and file income tax returns for salaried people, professionals, traders and businesses. Every return is prepared by one person and checked by another, before and after filing.
             </p>

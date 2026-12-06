@@ -9,5 +9,5 @@ export const ITR_FAQ = [
   { q: "What if you make a mistake in my return?", a: "We tell you, fix it, and cover any penalty or late fee that arises from our error, provided you gave accurate documents before the due date. Terms apply." },
 ];
 
-export const ITR_META_TITLE = "ITR Filing in Kolkata | Income N Filing";
-export const ITR_META_DESC = "ITR filing in Kolkata for salaried people, professionals and businesses. Prepared by one person and checked by another before filing.";
+export const ITR_META_TITLE = "Income Tax Return (ITR) Filing Online | Income N Filing";
+export const ITR_META_DESC = "ITR filing from \u20b9799 + GST for salaried people, professionals, traders and firms. Prepared by one person and checked by another before filing.";
