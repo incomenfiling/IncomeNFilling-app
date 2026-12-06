@@ -11,7 +11,11 @@ export const metadata = {
   openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: "/ecommerce-sellers", title: "GST and tax for online sellers | Income N Filing", description: "GST, reconciliation and income tax for marketplace and website sellers." },
 };
 
+const thS = { fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 700, color: "var(--navy-900)", textAlign: "left", padding: "10px 12px", borderBottom: "2px solid var(--ink-100)", background: "var(--sand-50, #faf8f4)" };
+const td = { fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", padding: "10px 12px", borderBottom: "1px solid var(--ink-100)", verticalAlign: "top" };
+
 const faqs = [
+  ["How much does monthly GST filing cost for an online seller?", "Plans run from \u20b9799 + 18% GST a month for 3 platforms and up to 500 orders, to \u20b93,499 + 18% GST for 5 platforms plus a website and up to 4,000 orders. Above that we quote. The fee is fixed in writing before we start and government charges are separate."],
   ["Do I need a GST number to sell on Amazon, Flipkart or Meesho?", "In most cases yes, because marketplaces ask for a GSTIN at onboarding. Some small sellers of goods have a way to sell without one. Tell us what you sell and where, and we confirm what applies to you."],
   ["What is TCS on my marketplace payouts?", "The marketplace collects a small percentage of your net sales as GST TCS and deposits it with the government. It shows against your GSTIN and you claim it in your returns. It is not an extra cost if it is matched correctly."],
   ["Does the marketplace deduct income tax as well?", "Yes. Marketplaces deduct a small TDS on the sale amount, and it appears in your tax credit statement. We match it when we file your income tax return."],
@@ -49,13 +53,32 @@ export default function Page() {
           ["Income tax and books", "Your return, advance tax and a simple monthly view of profit, kept in line with GST."],
         ]} />
       </Sec>
+      <Sec h="What it costs">
+        <p style={T}>Monthly GST filing for marketplace sellers. Pick the row that matches your platforms and your orders a month. Our fee is fixed in writing before we start; government charges are separate.</p>
+        <div tabIndex={0} role="region" aria-label="Table, scroll sideways" style={{ overflowX: "auto", WebkitOverflowScrolling: "touch", minWidth: 0 }}>
+          <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 560 }}>
+            <thead><tr>
+              <th style={thS}>Plan, per month</th><th style={thS}>Our fee</th><th style={thS}>With 18&#37; GST</th>
+            </tr></thead>
+            <tbody>
+              <tr><td style={td}>Marketplace Standard (3 platforms, 500 orders)</td><td style={td}>&#8377;799</td><td style={td}>&#8377;943</td></tr>
+              <tr><td style={td}>Marketplace Pro (8 platforms, 1,000 orders)</td><td style={td}>&#8377;999</td><td style={td}>&#8377;1,179</td></tr>
+              <tr><td style={td}>Marketplace + B2C Sales (3 platforms, 1,000 orders)</td><td style={td}>&#8377;1,199</td><td style={td}>&#8377;1,415</td></tr>
+              <tr><td style={td}>Marketplace Pro + B2C Sales (8 platforms, 2,000 orders)</td><td style={td}>&#8377;1,399</td><td style={td}>&#8377;1,651</td></tr>
+              <tr><td style={td}>Growth (5 platforms + 1 website, 4,000 orders)</td><td style={td}>&#8377;3,499</td><td style={td}>&#8377;4,129</td></tr>
+              <tr><td style={td}>Enterprise (more than 5 platforms or 4,000 orders)</td><td style={td}>From &#8377;4,999</td><td style={td}>Custom quote</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style={{ ...T, marginTop: 10 }}>What each plan includes and excludes, what we need from you and our terms: <Link href="/pricing/gst/e-commerce-gst-filing" style={{ color: "var(--navy-800)", fontWeight: 700 }}>E-commerce GST filing prices in full</Link>. GST registration, annual returns and income tax are priced separately on the <Link href="/pricing/gst" style={{ color: "var(--navy-800)", fontWeight: 700 }}>GST price list</Link>.</p>
+      </Sec>
       <Sec h="What we need from you each month">
         <ul style={{ ...T, paddingLeft: 20, display: "grid", gap: 6 }}>
           <li>Sales, returns and settlement reports from each marketplace, or a login we can use with your approval.</li>
           <li>Invoices for stock, packaging, ads and other business costs.</li>
           <li>Bank statements for the account that receives payouts.</li>
         </ul>
-        <p style={{ ...T, marginTop: 10 }}>Send the complete data by the 5th of the month so we can file before the due date. The fee is fixed in writing before we start; government charges are separate. See <Link href="/pricing/gst" style={{ color: "var(--navy-800)", fontWeight: 700 }}>GST prices</Link>.</p>
+        <p style={{ ...T, marginTop: 10 }}>Send the complete data by the 5th of the month so we can file before the due date. The fee is fixed in writing before we start; government charges are separate. Prices are above.</p>
       </Sec>
       <Sec h="Questions">
         {faqs.map(([q, a]) => (
