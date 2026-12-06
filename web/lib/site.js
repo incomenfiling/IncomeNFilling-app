@@ -47,6 +47,8 @@ export function siteGraph() {
           { "@type": "City", name: "Kolkata" },
           { "@type": "City", name: "Ahmedabad" },
           { "@type": "City", name: "Bhagalpur" },
+          { "@type": "City", name: "Bengaluru" },
+          { "@type": "City", name: "Hyderabad" },
           { "@type": "AdministrativeArea", name: "West Bengal" },
           { "@type": "AdministrativeArea", name: "Gujarat" },
           { "@type": "AdministrativeArea", name: "Bihar" },

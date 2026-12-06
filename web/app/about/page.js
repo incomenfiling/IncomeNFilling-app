@@ -80,7 +80,7 @@ export default function AboutPage() {
         </ul>
 
         <h2 style={h2}>Where we work</h2>
-        <p style={p}>Our head office is at New Ballygunge Palace, Kolkata. We also have branch teams in Bengaluru, Mumbai, Ahmedabad and Hyderabad. We serve clients across India.</p>
+        <p style={p}>Our head office is at New Ballygunge Palace, Kolkata. We also have branch teams in Bengaluru, Hyderabad, Ahmedabad and Bhagalpur. We serve clients across India.</p>
 
         <h2 style={h2}>Your data</h2>
         <p style={p}>Documents you share are stored in Google Drive and on our own server. Access is limited to authorised people working on your file. Read our <Link prefetch={false} href="/privacy" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Privacy Policy</Link>.</p>
