@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { TURNSTILE_SITE_KEY } from "@/lib/turnstile";
 import { sendLeadToCRM } from "@/lib/crm";
 import { sendMetaLead } from "@/lib/capi";
 
@@ -20,8 +21,11 @@ export async function POST(request) {
     return NextResponse.json({ ok: true });
   }
 
-  // Cloudflare Turnstile: enforced only when TURNSTILE_SECRET_KEY is set as a Worker secret.
-  const secretKey = process.env.TURNSTILE_SECRET_KEY;
+  // Cloudflare Turnstile: enforced only when BOTH halves are configured - the Worker
+  // secret AND the site key the browser needs to mint a token. With the secret alone the
+  // route would demand a token no page ever sends and reject every genuine enquiry with
+  // a 403, silently. See lib/turnstile.js for the order to switch it on.
+  const secretKey = TURNSTILE_SITE_KEY ? process.env.TURNSTILE_SECRET_KEY : null;
   if (secretKey) {
     const token = clip(body?.turnstileToken, 2048);
     let pass = false;

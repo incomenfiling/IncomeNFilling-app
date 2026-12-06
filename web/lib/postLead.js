@@ -1,6 +1,9 @@
 // Posts a lead to /api/leads with a Cloudflare Turnstile token (invisible; a challenge
-// only appears for suspicious visitors). Until TURNSTILE_SITE_KEY is set it sends no token.
-export const TURNSTILE_SITE_KEY = ""; // disabled: widget did not return a token in real browsers (key 0x4AAAAAAGFlivQ27t0neXIO)
+// only appears for suspicious visitors). The key lives in lib/turnstile.js, which the
+// API route reads too, so the browser and the server can never disagree about whether
+// Turnstile is on. Read that file before switching it on.
+export { TURNSTILE_SITE_KEY } from "@/lib/turnstile";
+import { TURNSTILE_SITE_KEY } from "@/lib/turnstile";
 
 let scriptPromise;
 function loadTurnstile() {
