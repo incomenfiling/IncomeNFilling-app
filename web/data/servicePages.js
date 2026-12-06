@@ -5,6 +5,10 @@
 export const SERVICE_PAGES = [
   {
     slug: "gst-registration",
+    guides: [
+      { name: "GST Rule 14A: 3-day simplified registration", href: "/blog/gst-rule-14a-simplified-registration-explained" },
+      { name: "Monthly GST return filing: plans and prices", href: "/services/gst-return-filing" },
+    ],
     name: "GST Registration",
     h1: "GST Registration",
     module: "GST Compliance",
@@ -83,6 +87,11 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "gst-return-filing",
+    guides: [
+      { name: "Missed a GST return? Late filing and the fee", href: "/services/late-gst-return-filing" },
+      { name: "GST late fee and interest calculator", href: "/tools/gst-late-fee-calculator" },
+      { name: "Selling on Amazon, Flipkart or Meesho", href: "/ecommerce-sellers" },
+    ],
     name: "GST Return Filing (GSTR-1 & GSTR-3B)",
     h1: "GST Return Filing",
     module: "GST Compliance",
@@ -174,6 +183,10 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "gst-notice-reply",
+    guides: [
+      { name: "Monthly GST return filing: plans and prices", href: "/services/gst-return-filing" },
+      { name: "GST late fee and interest calculator", href: "/tools/gst-late-fee-calculator" },
+    ],
     name: "GST Notice Reply",
     h1: "GST Notice Reply",
     module: "GST Compliance",
@@ -440,6 +453,10 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "monthly-bookkeeping",
+    guides: [
+      { name: "GST returns, included in the accounting plans", href: "/services/gst-return-filing" },
+      { name: "TDS return filing (26Q), included in the plans", href: "/services/tds-return-filing" },
+    ],
     name: "Monthly Bookkeeping",
     h1: "Monthly Bookkeeping",
     module: "Accounting & Bookkeeping",
@@ -480,6 +497,9 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "professional-tax",
+    guides: [
+      { name: "West Bengal P-Tax: new slabs from October 2026", href: "/blog/west-bengal-professional-tax-new-slabs-october-2026" },
+    ],
     name: "Professional Tax West Bengal",
     h1: "Professional Tax Registration and Return in West Bengal",
     module: "Licenses & Registrations",
@@ -546,6 +566,10 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "msme-udyam-registration",
+    guides: [
+      { name: "GST registration: documents and fees", href: "/services/gst-registration" },
+      { name: "Monthly bookkeeping in Tally", href: "/services/monthly-bookkeeping" },
+    ],
     name: "MSME (Udyam) Registration",
     h1: "MSME (Udyam) Registration",
     module: "Licenses & Registrations",
@@ -690,6 +714,10 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "import-export-code",
+    guides: [
+      { name: "DGFT digital signature for IEC and ICEGATE", href: "/tools/dsc-class-guide" },
+      { name: "GST registration: documents and fees", href: "/services/gst-registration" },
+    ],
     name: "Import Export Code (IEC)",
     h1: "Import Export Code (IEC) Registration",
     module: "Licenses & Registrations",
@@ -757,6 +785,10 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "fssai-license",
+    guides: [
+      { name: "GST registration: documents and fees", href: "/services/gst-registration" },
+      { name: "MSME (Udyam) registration", href: "/services/msme-udyam-registration" },
+    ],
     name: "FSSAI License",
     h1: "FSSAI Registration and License",
     module: "Licenses & Registrations",
@@ -892,6 +924,10 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "late-gst-return-filing",
+    guides: [
+      { name: "GST late fee and interest calculator", href: "/tools/gst-late-fee-calculator" },
+      { name: "Monthly GST return filing: plans and prices", href: "/services/gst-return-filing" },
+    ],
     name: "Late GST Return Filing",
     h1: "Late GST Return Filing",
     module: "GST Compliance",
