@@ -4,7 +4,7 @@ import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { REVIEWS, GOOGLE_REVIEWS } from "@/data/reviews";
-import { CLIENT_LOGOS } from "@/data/clients";
+import { BRAND_CLIENTS } from "@/data/clients";
 import { ldScript, webPage, breadcrumb } from "@/lib/schema";
 import { WHATSAPP_URL, BOOKING_URL, MAPS_URL } from "@/data/content";
 
@@ -59,8 +59,8 @@ export default function ReviewsPage() {
         </div>
 
         <h2 style={h2}>Businesses we work with</h2>
-        <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 12 }}>
-          {CLIENT_LOGOS.map((c) => (
+        <ul className="cl-grid">
+          {BRAND_CLIENTS.map((c) => (
             <li key={c.name} style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: "16px 12px", display: "flex", flexDirection: "column", alignItems: "center", gap: 10, textAlign: "center" }}>
               <Image src={c.logo} alt="" width={120} height={120} sizes="120px" style={{ width: 72, height: 72, objectFit: "contain" }} />
               <span style={{ fontFamily: "var(--font-body)", fontWeight: 500, fontSize: 13, lineHeight: 1.35, color: "var(--navy-900)" }}>{c.name}</span>

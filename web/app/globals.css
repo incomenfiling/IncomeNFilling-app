@@ -302,3 +302,9 @@ html{scroll-padding-top:100px}
    CLS. Reserving the tallest step stops it. Phones are a fixed 340 already. */
 .step-panel{min-height:340px}
 @media(min-width:640px){.step-panel{min-height:456px}}
+
+/* Client logo wall. Column counts divide the number of logos evenly (6 / 3 / 2),
+   so the last row is never left half full at any width. */
+.cl-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:1000px;margin:0 auto;padding:0;list-style:none}
+@media(min-width:640px){.cl-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1000px){.cl-grid{grid-template-columns:repeat(6,1fr)}}
