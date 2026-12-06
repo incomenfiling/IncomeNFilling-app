@@ -4,6 +4,7 @@ import { ServiceIcon } from "@/components/shared/icons";
 import { useState } from "react";
 import Link from "next/link";
 import { HOME_CATEGORIES, HUB_CATEGORIES, SERVICE_COUNT } from "@/data/categories";
+import { serviceLink } from "@/data/serviceLinks";
 import { ACCENTS, TINTS } from "@/data/theme";
 
 const PRICE_PAGE = { GST: "/pricing/gst", ITR: "/pricing/income-tax", INC: "/pricing/incorporation", ROC: "/pricing/roc", ACC: "/pricing/accounting" };
@@ -37,6 +38,15 @@ export function ServiceFinder() {
     cat.services.some((sv) => sv.toLowerCase().includes(needle)) ||
     hubNames(cat.icon).some((sv) => sv.toLowerCase().includes(needle)) ||
     (ALIASES[cat.icon] || []).some((a) => a.includes(needle) || needle.includes(a));
+  // Matching a category was not enough: typing "DSC" surfaced the New company
+  // panel, which is where DSC happens to sit, not an answer to the question.
+  // When the text names an actual service, show that service directly - its own
+  // page and its own price - above the category tiles.
+  const directHits = needle.length < 2 ? [] : [...new Set(HUB_CATEGORIES.flatMap((c) => c.services))]
+    .filter((sv) => sv.toLowerCase().includes(needle))
+    .slice(0, 3)
+    .map(serviceLink);
+
   const filtered = HOME_CATEGORIES.filter(hit).slice(0, 4);
   const c = filtered[active];
   const realIndex = c ? HOME_CATEGORIES.indexOf(c) : 0;
@@ -66,6 +76,16 @@ export function ServiceFinder() {
           style={{ border: "none", background: "none", outline: "none", fontFamily: "var(--font-body)", fontSize: 14, width: "100%", minHeight: 44, color: "var(--navy-900)" }}
         />
       </div>
+      {directHits.length > 0 && (
+        <div style={{ display: "grid", gap: 6 }}>
+          {directHits.map((d) => (
+            <Link key={d.name} href={d.to} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, minHeight: 44, padding: "8px 12px", borderRadius: "var(--radius-md)", border: "1px solid var(--ink-100)", background: "var(--paper)", textDecoration: "none" }}>
+              <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-900)", fontWeight: 600 }}>{d.name}</span>
+              <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-800)", whiteSpace: "nowrap" }}>{d.price ? d.price.from + " \u2192" : "\u2192"}</span>
+            </Link>
+          ))}
+        </div>
+      )}
       {filtered.length > 0 ? (
         <>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(2,minmax(0,1fr))", gap: 8 }}>
@@ -111,7 +131,7 @@ export function ServiceFinder() {
           </div>
         </>
       ) : (
-        <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", textAlign: "center", padding: "18px 0" }}>No matches — try a different term.</div>
+        directHits.length === 0 && <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", textAlign: "center", padding: "18px 0" }}>No matches — try a different term.</div>
       )}
       <Link href="/services" style={{ display: "block", textDecoration: "none", textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)", minHeight: 44, lineHeight: "44px" }}>
         or see all {SERVICE_COUNT} services →
