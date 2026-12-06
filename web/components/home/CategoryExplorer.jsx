@@ -5,7 +5,9 @@ import { useState } from "react";
 import { ACCENTS, TINTS } from "@/data/theme";
 import Link from "next/link";
 
-const PRICE_PAGE = { GST: "/pricing/gst", ITR: "/pricing/income-tax", INC: "/pricing/incorporation", ROC: "/pricing/roc", ACC: "/pricing/accounting" };
+// DOC (digital signature) points at the guide, not /pricing/dsc: the guide ranks
+// 7.8 and carries the prices, the pricing page ranks 37.6.
+const PRICE_PAGE = { GST: "/pricing/gst", ITR: "/pricing/income-tax", INC: "/pricing/incorporation", ROC: "/pricing/roc", ACC: "/pricing/accounting", DOC: "/tools/dsc-class-guide" };
 // Categories with no published price list still need somewhere to go: the button
 // used to call onSelect(undefined) for them, which navigated nowhere.
 const HUB_PAGE = { LIC: "/services/licenses-registrations", ADV: "/services/advisory-notices" };

@@ -7,7 +7,9 @@ import { HOME_CATEGORIES, HUB_CATEGORIES, SERVICE_COUNT } from "@/data/categorie
 import { serviceLink } from "@/data/serviceLinks";
 import { ACCENTS, TINTS } from "@/data/theme";
 
-const PRICE_PAGE = { GST: "/pricing/gst", ITR: "/pricing/income-tax", INC: "/pricing/incorporation", ROC: "/pricing/roc", ACC: "/pricing/accounting" };
+// DOC (digital signature) points at the guide, not /pricing/dsc: the guide ranks
+// 7.8 and carries the prices, the pricing page ranks 37.6.
+const PRICE_PAGE = { GST: "/pricing/gst", ITR: "/pricing/income-tax", INC: "/pricing/incorporation", ROC: "/pricing/roc", ACC: "/pricing/accounting", DOC: "/tools/dsc-class-guide" };
 
 export function ServiceFinder() {
   const [q, setQ] = useState("");

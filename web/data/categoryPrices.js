@@ -7,6 +7,7 @@ const HEADLINE = {
   INC: ["Private Limited registration", "Private Limited Company Registration", true],
   ROC: ["LLP annual compliance", "LLP ROC Annual Compliance"],
   ACC: ["Monthly accounts", "Accounting and Cash-Flow Desk"],
+  DOC: ["Digital signature", "Digital Signature Certificate (DSC)"],
 };
 
 export function categoryFrom(icon) {
