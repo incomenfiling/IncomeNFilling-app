@@ -8,7 +8,10 @@ const securityHeaders = [
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
   // The enforced policy above has no script-src, so it does not limit script
   // sources. This report-only policy names every script host the site really
-  // uses; read the violation reports before promoting it to the enforced one.
+  // uses. Violations now reach /api/csp-report, so before promoting this to the
+  // enforced policy, run `npx wrangler tail` (or read the Worker logs) for a few
+  // days and add any legitimate host that shows up. Promote only when the log is
+  // quiet: enforcing it with a host missing would silently break that script.
   {
     key: "Content-Security-Policy-Report-Only",
     value: [
@@ -30,8 +33,15 @@ const securityHeaders = [
       "object-src 'none'",
       "base-uri 'self'",
       "frame-ancestors 'self'",
+      // Without these the policy reported to nobody and could never be promoted
+      // safely. report-uri is the older mechanism, still honoured by most
+      // browsers; report-to is the current one and pairs with the
+      // Reporting-Endpoints header below.
+      "report-uri /api/csp-report",
+      "report-to csp",
     ].join("; "),
   },
+  { key: "Reporting-Endpoints", value: 'csp="/api/csp-report"' },
 ];
 
 const nextConfig = {

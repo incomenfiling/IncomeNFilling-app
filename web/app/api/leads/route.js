@@ -91,8 +91,12 @@ export async function POST(request) {
     }
   }
 
-  // One retry: a lead must not be lost to a single webhook hiccup.
-  for (let attempt = 0; attempt < 2; attempt++) {
+  // A lead must not be lost to a webhook hiccup. Two back-to-back attempts were
+  // effectively one: a webhook that is briefly down is still down a millisecond
+  // later. Three attempts with a short, growing wait ride out the usual blips.
+  const RETRY_WAIT_MS = [0, 400, 1200];
+  for (let attempt = 0; attempt < RETRY_WAIT_MS.length; attempt++) {
+    if (RETRY_WAIT_MS[attempt]) await new Promise((r) => setTimeout(r, RETRY_WAIT_MS[attempt]));
     try {
       await sendLeadToCRM({ name, phone, email, property, notes, source });
       // Server-side Meta Conversions API lead (only when the visitor allowed analytics and the secret is set). Never blocks the lead.
@@ -106,7 +110,7 @@ export async function POST(request) {
       }
       return NextResponse.json({ ok: true });
     } catch (err) {
-      if (attempt === 1) console.error("Lead submission failed:", err?.message || "unknown");
+      if (attempt === RETRY_WAIT_MS.length - 1) console.error("Lead submission failed after retries:", err?.message || "unknown");
     }
   }
   return NextResponse.json({ error: "We could not save your request. Please WhatsApp us on +91 78905 94600." }, { status: 502 });
