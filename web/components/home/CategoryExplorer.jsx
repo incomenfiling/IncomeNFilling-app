@@ -67,6 +67,9 @@ export function CategoryExplorer({ categories, onSelect }) {
               <span style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: 14, color: "var(--navy-900)" }}>{c.docs}</span>
             </div>
           </div>
+          <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", lineHeight: "var(--leading-base)" }}>
+            What we handle in this area.{categoryFrom(c.icon) ? " What each plan covers, and what it does not, is on its price page." : ""}
+          </div>
           <div className="cx-list" style={{ display: "grid", gap: 8 }}>
             {c.services.map((sv, si) => (
               <div key={sv} style={{ display: "flex", alignItems: "center", gap: 10, padding: "10px 12px", borderRadius: "var(--radius-md)", background: "var(--white)", border: "1px solid var(--ink-100)", animation: `fade-in-up .35s var(--ease-standard) ${si * 0.06}s both` }}>

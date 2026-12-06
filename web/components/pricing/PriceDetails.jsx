@@ -100,6 +100,12 @@ function Body({ d }) {
             ))}
           </div>
         )}
+        {!d.includeGroups && !d.include && d.includeNote && (
+          <div style={box}>
+            <h3 style={H}>What is included</h3>
+            <p style={T}>{d.includeNote}</p>
+          </div>
+        )}
         {(d.include || d.exclude) && (
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 12 }}>
             {d.include && <List title="What is included" items={d.include} mark="✓" color="var(--brand-whatsapp)" />}
@@ -107,7 +113,6 @@ function Body({ d }) {
           </div>
         )}
         {d.includeGroups && d.exclude && <List title="What is not included" items={d.exclude} mark="✗" color="var(--ink-500)" />}
-        {!d.include && !d.includeGroups && d.exclude && <List title="What is not included" items={d.exclude} mark="✗" color="var(--ink-500)" />}
         {d.extras && d.extras.map((e) => (
           <div key={e.h} style={box}>
             <h3 style={H}>{e.h}</h3>
