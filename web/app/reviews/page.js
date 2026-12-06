@@ -5,7 +5,7 @@ import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { REVIEWS, GOOGLE_REVIEWS } from "@/data/reviews";
 import { CLIENT_LOGOS } from "@/data/clients";
-import { ldScript, webPage } from "@/lib/schema";
+import { ldScript, webPage, breadcrumb } from "@/lib/schema";
 import { WHATSAPP_URL, BOOKING_URL, MAPS_URL } from "@/data/content";
 
 const description = `What clients say about Income N Filing, shown exactly as they wrote it on Google. ${GOOGLE_REVIEWS.rating} stars from ${GOOGLE_REVIEWS.count} reviews.`;
@@ -27,7 +27,7 @@ const btn = { display: "inline-flex", alignItems: "center", minHeight: 44, fontF
 export default function ReviewsPage() {
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/reviews", "Client Reviews", description)])} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/reviews", "Client Reviews", description), breadcrumb([["Reviews", "/reviews"]])])} />
       <WhatsAppButton />
       <NavBar />
       <main className="ct-hero" style={{ background: "var(--navy-950)", color: "var(--white)" }}>

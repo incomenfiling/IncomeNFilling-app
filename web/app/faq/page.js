@@ -5,7 +5,7 @@ import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { Accordion } from "@/components/ui/Accordion";
 import { FAQ } from "@/data/faq";
 import { SERVICE_PAGES } from "@/data/servicePages";
-import { ldScript, webPage } from "@/lib/schema";
+import { ldScript, webPage, breadcrumb } from "@/lib/schema";
 import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
 
 const description = "Answers to the questions we are asked most: who checks your file, what it costs, what happens if we make a mistake, and what we need from you.";
@@ -29,7 +29,7 @@ export default function FaqPage() {
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/faq", "Frequently Asked Questions", description)])} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/faq", "Frequently Asked Questions", description), breadcrumb([["FAQ", "/faq"]])])} />
       <WhatsAppButton />
       <NavBar />
       <main className="ct-hero" style={{ background: "var(--navy-950)", color: "var(--white)" }}>

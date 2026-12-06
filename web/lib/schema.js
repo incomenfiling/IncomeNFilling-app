@@ -10,6 +10,14 @@ export const webPage = (path, name, description, type = "WebPage") => ({
   inLanguage: "en-IN", isPartOf: { "@id": `${SITE_URL}/#website` }, about: { "@id": ORG_ID },
 });
 
+// Breadcrumb trail. Pass the crumbs after Home, e.g. breadcrumb([["FAQ", "/faq"]]).
+export const breadcrumb = (crumbs) => ({
+  "@type": "BreadcrumbList",
+  itemListElement: [["Home", "/"], ...crumbs].map(([name, path], i) => ({
+    "@type": "ListItem", position: i + 1, name, item: `${SITE_URL}${path}`,
+  })),
+});
+
 export const itemList = (name, items) => ({
   "@type": "ItemList", name, numberOfItems: items.length,
   itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, name: it.name, url: it.url.startsWith("http") ? it.url : `${SITE_URL}${it.url}` })),
