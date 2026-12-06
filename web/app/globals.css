@@ -308,3 +308,18 @@ html{scroll-padding-top:100px}
 .cl-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:1000px;margin:0 auto;padding:0;list-style:none}
 @media(min-width:640px){.cl-grid{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1000px){.cl-grid{grid-template-columns:repeat(6,1fr)}}
+
+/* Reviews wall (/reviews). Reviews run from four words to four paragraphs, so a
+   grid stretches every card to the tallest one and short reviews end up mostly
+   empty. Columns let each card take only the height it needs and the next card
+   starts right under it. */
+.rv-wall{column-count:1;column-gap:16px}
+@media(min-width:620px){.rv-wall{column-count:2}}
+@media(min-width:980px){.rv-wall{column-count:3}}
+.rv-wall > figure{break-inside:avoid;-webkit-column-break-inside:avoid;page-break-inside:avoid;margin:0 0 16px;display:block}
+
+/* Home carousel: cards size to their own text instead of all matching the
+   longest, and a very long review is capped so one card cannot tower over the
+   rest. The full text is on /reviews. */
+.rv-card{align-self:flex-start}
+.rv-clamp{display:-webkit-box;-webkit-line-clamp:9;-webkit-box-orient:vertical;overflow:hidden}
