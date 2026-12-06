@@ -6,10 +6,10 @@ export const SERVICE_PAGES = [
   {
     slug: "gst-registration",
     name: "GST Registration",
-    h1: "GST Registration in Kolkata",
+    h1: "GST Registration",
     module: "GST Compliance",
     listed: "GST Registration",
-    metaTitle: "GST Registration in Kolkata | Income N Filing",
+    metaTitle: "GST Registration | Income N Filing",
     metaDescription:
       "GST registration in Kolkata for traders, service providers, e-commerce sellers and companies. We prepare the application and track it to your GSTIN.",
     intro:
@@ -84,10 +84,10 @@ export const SERVICE_PAGES = [
   {
     slug: "gst-return-filing",
     name: "GST Return Filing (GSTR-1 & GSTR-3B)",
-    h1: "GST Return Filing in Kolkata",
+    h1: "GST Return Filing",
     module: "GST Compliance",
     listed: "GST Return Filing (GSTR-1 and 3B)",
-    metaTitle: "GST Return Filing in Kolkata | Income N Filing",
+    metaTitle: "GST Return Filing | Income N Filing",
     metaDescription:
       "GST return filing in Kolkata: GSTR-1, GSTR-3B, QRMP, composition and annual returns. One person prepares, another checks, and we file on time.",
     intro:
@@ -175,10 +175,10 @@ export const SERVICE_PAGES = [
   {
     slug: "gst-notice-reply",
     name: "GST Notice Reply",
-    h1: "GST Notice Reply in Kolkata",
+    h1: "GST Notice Reply",
     module: "GST Compliance",
     listed: "GST Notice Reply",
-    metaTitle: "GST Notice Reply in Kolkata | Income N Filing",
+    metaTitle: "GST Notice Reply | Income N Filing",
     metaDescription:
       "GST notice reply in Kolkata for scrutiny, show cause, registration and non-filing notices. We read the notice and prepare the reply on the portal.",
     intro:
@@ -218,10 +218,10 @@ export const SERVICE_PAGES = [
       { name: "Which DSC class do you need? Prices, validity and delivery", href: "/tools/dsc-class-guide" },
     ],
     name: "Private Limited Company Registration",
-    h1: "Private Limited Company Registration in Kolkata",
+    h1: "Private Limited Company Registration",
     module: "Incorporation & Registrations",
     listed: "Private Limited Company",
-    metaTitle: "Pvt Ltd Company Registration in Kolkata | Income N Filing",
+    metaTitle: "Pvt Ltd Company Registration | Income N Filing",
     metaDescription:
       "Pvt Ltd company registration in Kolkata: name approval, SPICe+, DIN, PAN and TAN. One person prepares, another checks, and we file with the Registrar.",
     intro:
@@ -310,10 +310,10 @@ export const SERVICE_PAGES = [
       { name: "Which DSC class do you need? Prices, validity and delivery", href: "/tools/dsc-class-guide" },
     ],
     name: "LLP Registration",
-    h1: "LLP Registration in Kolkata",
+    h1: "LLP Registration",
     module: "Incorporation & Registrations",
     listed: "LLP Registration",
-    metaTitle: "LLP Registration in Kolkata | Income N Filing",
+    metaTitle: "LLP Registration | Income N Filing",
     metaDescription:
       "LLP registration in Kolkata: name reservation, FiLLiP, DPIN, LLP agreement, PAN and TAN. One person prepares and another checks before we file.",
     intro:
@@ -355,10 +355,10 @@ export const SERVICE_PAGES = [
       { name: "TDS return due dates and late fees", href: "/tools/due-date-calendar" },
     ],
     name: "TDS Return Filing",
-    h1: "TDS Return Filing in Kolkata",
+    h1: "TDS Return Filing",
     module: "Income Tax",
     listed: "TDS Return Filing",
-    metaTitle: "TDS Return Filing in Kolkata | Income N Filing",
+    metaTitle: "TDS Return Filing | Income N Filing",
     metaDescription:
       "TDS return filing in Kolkata for salary, non-salary and non-resident payments: quarterly statements, deposit tracking and certificates.",
     intro:
@@ -399,10 +399,10 @@ export const SERVICE_PAGES = [
       { name: "TDS rate chart: every section, rate and threshold", href: "/tools/tds-rate-chart" },
     ],
     name: "Income Tax Notice Handling",
-    h1: "Income Tax Notice Reply in Kolkata",
+    h1: "Income Tax Notice Reply",
     module: "Advisory & Notices",
     listed: "Income Tax Notice Handling",
-    metaTitle: "Income Tax Notice Reply in Kolkata | Income N Filing",
+    metaTitle: "Income Tax Notice Reply | Income N Filing",
     metaDescription:
       "Received an income tax notice? We help you read it, collect your documents and prepare a reply on the e-filing portal. Based at New Ballygunge Palace, Kolkata.",
     intro:
@@ -439,10 +439,10 @@ export const SERVICE_PAGES = [
   {
     slug: "monthly-bookkeeping",
     name: "Monthly Bookkeeping",
-    h1: "Monthly Bookkeeping in Kolkata",
+    h1: "Monthly Bookkeeping",
     module: "Accounting & Bookkeeping",
     listed: "Monthly Bookkeeping",
-    metaTitle: "Monthly Bookkeeping in Kolkata | Income N Filing",
+    metaTitle: "Monthly Bookkeeping | Income N Filing",
     metaDescription:
       "Monthly bookkeeping in Kolkata: entries, bank reconciliation, GST matching and monthly reports in Tally or Excel. One person prepares, another checks.",
     intro:
@@ -479,10 +479,10 @@ export const SERVICE_PAGES = [
   {
     slug: "professional-tax",
     name: "Professional Tax West Bengal",
-    h1: "Professional Tax Registration and Return in Kolkata",
+    h1: "Professional Tax Registration and Return in West Bengal",
     module: "Licenses & Registrations",
     listed: "Professional Tax",
-    metaTitle: "Professional Tax in Kolkata: PTRC and PTEC | Income N Filing",
+    metaTitle: "Professional Tax in West Bengal: PTRC and PTEC | Income N Filing",
     metaDescription:
       "West Bengal professional tax in Kolkata: PTRC and PTEC registration, monthly payment by the 21st and annual Form III, with the slabs from October 2026.",
     intro:
@@ -545,10 +545,10 @@ export const SERVICE_PAGES = [
   {
     slug: "msme-udyam-registration",
     name: "MSME (Udyam) Registration",
-    h1: "MSME (Udyam) Registration in Kolkata",
+    h1: "MSME (Udyam) Registration",
     module: "Licenses & Registrations",
     listed: "MSME / Udyam",
-    metaTitle: "MSME (Udyam) Registration in Kolkata | Income N Filing",
+    metaTitle: "MSME (Udyam) Registration | Income N Filing",
     metaDescription:
       "Udyam registration in Kolkata: category check, NIC activity code, Udyam number and certificate, plus updates and reprints. The government fee is zero.",
     intro:
@@ -621,10 +621,10 @@ export const SERVICE_PAGES = [
       { name: "ROC and compliance due dates", href: "/tools/due-date-calendar" },
     ],
     name: "Annual ROC Filing",
-    h1: "Annual ROC Filing in Kolkata for Companies and LLPs",
+    h1: "Annual ROC Filing for Companies and LLPs",
     module: "Corporate Compliance",
     listed: "Annual Return (MGT-7)",
-    metaTitle: "Annual ROC Filing in Kolkata: AOC-4, MGT-7 | Income N Filing",
+    metaTitle: "Annual ROC Filing: AOC-4, MGT-7 | Income N Filing",
     metaDescription:
       "Annual ROC filing in Kolkata for private limited companies and LLPs: AOC-4, MGT-7 or MGT-7A, LLP Form 11 and Form 8, and DIR-3 KYC.",
     intro:
@@ -689,10 +689,10 @@ export const SERVICE_PAGES = [
   {
     slug: "import-export-code",
     name: "Import Export Code (IEC)",
-    h1: "Import Export Code (IEC) Registration in Kolkata",
+    h1: "Import Export Code (IEC) Registration",
     module: "Licenses & Registrations",
     listed: "Import Export Code (IEC)",
-    metaTitle: "Import Export Code (IEC) in Kolkata | Income N Filing",
+    metaTitle: "Import Export Code (IEC) | Income N Filing",
     metaDescription:
       "IEC registration in Kolkata: the DGFT application, the government fee, and the yearly April to June update that keeps your code active.",
     intro:
@@ -756,10 +756,10 @@ export const SERVICE_PAGES = [
   {
     slug: "fssai-license",
     name: "FSSAI License",
-    h1: "FSSAI Registration and License in Kolkata",
+    h1: "FSSAI Registration and License",
     module: "Licenses & Registrations",
     listed: "FSSAI License",
-    metaTitle: "FSSAI Registration and License in Kolkata | Income N Filing",
+    metaTitle: "FSSAI Registration and License | Income N Filing",
     metaDescription:
       "FSSAI registration, state licence or central licence in Kolkata. We pick the right category and prepare your application on FoSCoS, then follow it up.",
     intro:
@@ -821,10 +821,10 @@ export const SERVICE_PAGES = [
   {
     slug: "belated-revised-itr-filing",
     name: "Belated and Revised ITR Filing",
-    h1: "Belated and Revised ITR Filing in Kolkata",
+    h1: "Belated and Revised ITR Filing",
     module: "Income Tax",
     listed: "Belated & Revised ITR",
-    metaTitle: "Belated and Revised ITR Filing in Kolkata | Income N Filing",
+    metaTitle: "Belated and Revised ITR Filing | Income N Filing",
     metaDescription:
       "File a belated or revised return in Kolkata for AY 2026-27 before 31 December 2026. We calculate the late fee and interest before you commit.",
     intro:
@@ -887,10 +887,10 @@ export const SERVICE_PAGES = [
   {
     slug: "late-gst-return-filing",
     name: "Late GST Return Filing",
-    h1: "Late GST Return Filing in Kolkata",
+    h1: "Late GST Return Filing",
     module: "GST Compliance",
     listed: "Late GST Return Filing",
-    metaTitle: "Late GST Return Filing in Kolkata | Income N Filing",
+    metaTitle: "Late GST Return Filing | Income N Filing",
     metaDescription:
       "Behind on GST returns in Kolkata? We tell you the late fee and interest first, then file GSTR-1 and GSTR-3B in order. Fee fixed in writing.",
     intro:
@@ -956,10 +956,10 @@ export const SERVICE_PAGES = [
       { name: "TDS rate chart", href: "/tools/tds-rate-chart" },
     ],
     name: "TCS Return Filing",
-    h1: "TCS Return Filing in Kolkata",
+    h1: "TCS Return Filing",
     module: "Income Tax",
     listed: "TCS Return",
-    metaTitle: "TCS Return Filing in Kolkata | Income N Filing",
+    metaTitle: "TCS Return Filing | Income N Filing",
     metaDescription:
       "TCS return filing in Kolkata under the Income-tax Act 2025: Form 143 quarterly statements, section 394 rates, certificates and late fee help.",
     intro:
@@ -1018,10 +1018,10 @@ export const SERVICE_PAGES = [
       { name: "Due dates for every return", href: "/tools/due-date-calendar" },
     ],
     name: "Capital Gains Advisory",
-    h1: "Capital Gains Advisory in Kolkata",
+    h1: "Capital Gains Advisory",
     module: "Income Tax",
     listed: "Capital Gains Computation",
-    metaTitle: "Capital Gains Advisory in Kolkata | Income N Filing",
+    metaTitle: "Capital Gains Advisory | Income N Filing",
     metaDescription:
       "Capital gains computation and advice in Kolkata: holding periods, 12.5% long-term rate, the 1.25 lakh equity threshold, and the reinvestment exemptions.",
     intro:
@@ -1084,10 +1084,10 @@ export const SERVICE_PAGES = [
       { name: "Due dates for every return", href: "/tools/due-date-calendar" },
     ],
     name: "NRI Income Tax Filing",
-    h1: "NRI Income Tax Filing in Kolkata",
+    h1: "NRI Income Tax Filing",
     module: "Advisory & Notices",
     listed: "NRI Advisory",
-    metaTitle: "NRI Income Tax Filing in Kolkata | Income N Filing",
+    metaTitle: "NRI Income Tax Filing | Income N Filing",
     metaDescription:
       "Income tax filing for NRIs: residential status, what India taxes, lower deduction certificates, DTAA relief and the forms for sending money abroad.",
     intro:
