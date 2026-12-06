@@ -23,6 +23,11 @@ const PRICE_FOR = {
 const PRICE_FOR_SLUG = {
   "gst-return-filing": "GST Return Filing (GSTR-1 and 3B)",
   "annual-roc-filing": "Private Limited ROC Annual Compliance",
+  // A belated or revised return is priced exactly like a normal one - the same
+  // ITR-1 to ITR-5 plans (owner, 6 Dec 2026). ITR-1 is the cheapest, so this
+  // shows "From Rs 799 + GST"; PRICE_DETAILS has no ITR entry, so the link lands
+  // on /pricing/income-tax where all five forms are, not on one of them.
+  "belated-revised-itr-filing": "ITR-1 Salaried",
 };
 
 import { priceSlug as slug } from "@/lib/slug";
