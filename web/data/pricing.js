@@ -55,7 +55,7 @@ export const PRICING = {
       "* Udyam / MSME registration: no professional fee when you take Complete. Udyam has no government fee.",
       "** Month-1 return: 50% off the monthly fee of whichever GST Return Filing (GSTR-1 and 3B) plan you choose. Plan A ₹1,200 becomes ₹600, Plan B ₹5,000 becomes ₹2,500, and Plan C ₹9,999 becomes ₹4,999.50 (each + 18% GST).",
     ],
-    why: "Complete costs ₹1,500 more for individuals and ₹2,000 more for firms and companies. It adds Rule 10A bank updation, re-filing backup, free Udyam registration and 50% off your Month-1 return (corporate also adds the Authorised Signatory Format). If you add bank updation to Essential at ₹499, Complete costs only ₹1,001 more for individuals or ₹1,501 more for corporates. Amounts before GST.",
+    why: "Complete costs ₹1,500 more for individuals and ₹2,000 more for firms and companies. It adds Rule 10A bank updation, re-filing backup, Udyam registration included and 50% off your Month-1 return (corporate also adds the Authorised Signatory Format). If you add bank updation to Essential at ₹499, Complete costs only ₹1,001 more for individuals or ₹1,501 more for corporates. Amounts before GST.",
     addon: { name: "Rule 10A bank updation", desc: "Bank details submitted after registration is granted, which prevents GSTIN cancellation.", fee: "₹499 + 18% GST", total: "₹589" },
     need: [
       "PAN and Aadhaar of the proprietor, partners or directors, with a recent photo.",
@@ -114,7 +114,7 @@ export const PRICE_LIST = [
   { group: "DSC", name: "Digital Signature Certificate (DSC)", per: "final price: certificate, Hype USB token, key ring (new DSC) and our fee", final: true, rows: [
     ["Assisted service (recommended): we handle the steps with you, from", "₹1,890", "Final price"],
     ["Basic service: you complete the steps yourself, from", "₹1,590", "Final price"] ],
-    note: "Prices by certificate type and validity are in the details below. Already hold a Hype token? Deduct ₹390 from any Assisted price." },
+    note: "Full prices by certificate type and validity (1, 2 and 3 years) are on the DSC details page linked above. Already hold a Hype token? Deduct ₹390 from any Assisted price." },
   { group: "Accounting", name: "Accounting and Cash-Flow Desk", href: "/services/monthly-bookkeeping", per: "per month in Tally, plus a one-time setup fee", rows: [
     ["A · Starter (up to 120 entries, 1 bank account)", "₹7,999", "₹9,439"], ["B · Business (up to 300 entries, 3 bank accounts)", "₹13,999", "₹16,519"],
     ["C · Growth (up to 600 entries, 5 bank accounts, recommended)", "₹24,999", "₹29,499"], ["D · Large (up to 1,000 entries, 8 bank accounts)", "₹37,999", "₹44,839"] ],

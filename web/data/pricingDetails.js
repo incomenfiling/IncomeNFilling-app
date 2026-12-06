@@ -579,7 +579,7 @@ export const PRICE_DETAILS = {
 
   "Digital Signature Certificate (DSC)": {
     solve: solve(
-      ["Token not detected?", "Fixed, free."],
+      ["Token not detected?", "Fixed, no charge."],
       ["Video KYC stuck?", "We guide you."],
       ["Need it fast?", "About 30 minutes once documents are verified, in working hours."],
       ["PDF signing trouble?", "We show you."],
@@ -591,9 +591,9 @@ export const PRICE_DETAILS = {
       ["Installation", "With our help", "Self-installation"],
       ["Delivery", "Kolkata same day*", "Courier from Kolkata, actual cost"],
       ["Ready in", "About 30 minutes*", "24 to 48 hours"],
-      ["DSC support, full certificate life", "Free", "Free"],
+      ["DSC support, full certificate life", "Included", "Included"],
       ["Support response", "Same day", "1 to 2 days"],
-      ["PDF signing help", "Free", "Free"],
+      ["PDF signing help", "Included", "Included"],
       ["Late-night DSC service", "Extra", "Not available"],
     ] }] }],
     notes: ["* Same day if your documents are verified by 3 PM and our delivery partner is available. About 30 minutes counts once documents are verified and the certifying authority responds, within working hours."],
