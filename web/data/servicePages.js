@@ -6,7 +6,6 @@ export const SERVICE_PAGES = [
   {
     slug: "gst-registration",
     guides: [
-      { name: "GST Rule 14A: 3-day simplified registration", href: "/blog/gst-rule-14a-simplified-registration-explained" },
       { name: "Monthly GST return filing: plans and prices", href: "/services/gst-return-filing" },
     ],
     name: "GST Registration",
@@ -497,9 +496,6 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "professional-tax",
-    guides: [
-      { name: "West Bengal P-Tax: new slabs from October 2026", href: "/blog/west-bengal-professional-tax-new-slabs-october-2026" },
-    ],
     name: "Professional Tax West Bengal",
     h1: "Professional Tax Registration and Return in West Bengal",
     module: "Licenses & Registrations",
@@ -856,7 +852,6 @@ export const SERVICE_PAGES = [
     slug: "belated-revised-itr-filing",
     guides: [
       { name: "Income tax return filing: plans and prices", href: "/services/itr-filing" },
-      { name: "Missed the ITR deadline? What a belated return costs", href: "/blog/missed-itr-deadline-belated-return-31-december-2026" },
     ],
     name: "Belated and Revised ITR Filing",
     h1: "Belated and Revised ITR Filing",
