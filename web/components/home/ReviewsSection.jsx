@@ -34,7 +34,7 @@ export function ReviewsSection() {
           ))}
         </div>
         <div style={{ textAlign: "center", marginTop: 20 }}>
-          <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--link)" }}>Read all {GOOGLE_REVIEWS.count} reviews on Google</a>
+          <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--link)", display: "inline-flex", alignItems: "center", minHeight: 24 }}>Read all {GOOGLE_REVIEWS.count} reviews on Google</a>
           <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)", marginTop: 8 }}>
             Want your review removed from this page? Write to <a href={`mailto:${EMAIL}`} style={{ color: "inherit" }}>{EMAIL}</a>.
           </div>

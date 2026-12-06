@@ -83,7 +83,7 @@ export function ServiceFinder() {
             {categoryFrom(c.icon) && <div style={{ fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-900)" }}>{categoryFrom(c.icon)}</div>}
             <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
               <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: accentText, fontWeight: "var(--weight-semibold)" }}>{c.count} services</span>
-              <Link href={PRICE_PAGE[c.icon] || "/services"} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: accentText, textDecoration: "underline" }}>
+              <Link href={PRICE_PAGE[c.icon] || "/services"} style={{ fontFamily: "var(--font-body)", fontSize: 13, fontWeight: "var(--weight-semibold)", color: accentText, textDecoration: "underline", display: "inline-flex", alignItems: "center", minHeight: 24 }}>
                 View prices →
               </Link>
             </div>
