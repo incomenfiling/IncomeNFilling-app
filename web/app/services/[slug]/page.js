@@ -72,7 +72,9 @@ function build(slug) {
     parent: { name: parent.title, href: `/services/${parent.slug}` },
     pricing: PRICING[slug] || null,
     priceFrom: PRICING[slug] ? null : priceForSlug(slug),
-    checklist: ["gst-registration", "private-limited-company-registration", "llp-registration"].includes(slug),
+    // The name of the PDF in public/downloads, or null. The link is a real download,
+    // so this must stay in step with the files there and with data/checklists.js.
+    checklist: { "gst-registration": "gst-registration-documents", "private-limited-company-registration": "company-llp-registration-documents", "llp-registration": "company-llp-registration-documents" }[slug] || null,
     typicalTime: TIME_SLUGS.has(slug) && /day/i.test(parent.turnaround || "") ? parent.turnaround : null,
     // Blog posts for this service, plus any tool or price page named on the
     // service entry itself. Those hand-picked links are how /tools/tds-rate-chart

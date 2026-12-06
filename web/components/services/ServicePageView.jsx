@@ -123,7 +123,7 @@ export function ServicePageView({ data }) {
               </>
             )}
 
-            {data.checklist && <p style={{ ...P, marginTop: 24 }}><Link prefetch={false} href="/tools/document-checklists" style={{ color: "var(--navy-800)", fontWeight: 600 }}>Download the one-page document checklist (PDF) →</Link></p>}
+            {data.checklist && <p style={{ ...P, marginTop: 24 }}><a href={`/downloads/${data.checklist}.pdf`} download style={{ color: "var(--navy-800)", fontWeight: 600 }}>Download the one-page document checklist (PDF) →</a></p>}
             {data.kind === "service" && <CallbackForm service={data.name} source="service_callback" title="Want a call back about this?" />}
             <ReviewStrip />
 
