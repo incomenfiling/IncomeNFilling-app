@@ -473,7 +473,7 @@ export const SERVICE_PAGES = [
       { q: "Do you also file my GST and TDS returns?", a: "Yes, if you choose. Clean books make those filings easier, and we can handle them through our GST and TDS services." },
       { q: "Do you do bookkeeping for companies and LLPs?", a: "Yes. We also help with the annual filings with the Registrar, which need your year-end books." },
       { q: "What do I need to send you each month?", a: "Sales and purchase invoices, bank statements, expense bills and payment proofs. We tell you exactly what is missing." },
-      { q: "Is my data safe?", a: "We store files in Google Drive and on our own server, and access is limited to authorised people. See our privacy page for details." },
+      { q: "Is my data safe?", a: "We store files in Google Drive, and access is limited to the people working on your file. See our privacy page for details." },
       { q: "Can I get reports for my bank or investors?", a: "Yes. We can prepare the monthly reports in a format that a bank, an investor or your partners can read." },
       { q: "What if you make a mistake in my books?", a: "We tell you, fix it, and cover any penalty or late fee that arises from our error, provided you gave accurate records on time. Terms apply." },
     ],
