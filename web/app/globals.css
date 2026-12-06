@@ -295,3 +295,10 @@ html{scroll-padding-top:100px}
    1440. Measured values, per band. */
 @media(min-width:1400px){.map-slot{min-height:740px}}
 @media(min-width:1024px) and (max-width:1399px){.map-slot{min-height:810px}}
+
+/* "How It Works" rotates every 3.8s and each step is a different height: measured 395,
+   409 and 456px from 640px up. The panel resized on every rotation, so the FAQ and the
+   whole footer moved for as long as the page stayed open, and the shift kept adding to
+   CLS. Reserving the tallest step stops it. Phones are a fixed 340 already. */
+.step-panel{min-height:340px}
+@media(min-width:640px){.step-panel{min-height:456px}}

@@ -89,7 +89,7 @@ export function Stepper() {
           </button>
         ))}
       </div>
-      <div style={{ position: "relative", borderRadius: "var(--radius-xl)", overflow: "hidden", background: "var(--white)", border: "1px solid var(--ink-100)", boxShadow: "var(--shadow-md)", padding: "32px 34px", display: "flex", flexDirection: "column", justifyContent: "center", minHeight: 340 }}>
+      <div className="step-panel" style={{ position: "relative", borderRadius: "var(--radius-xl)", overflow: "hidden", background: "var(--white)", border: "1px solid var(--ink-100)", boxShadow: "var(--shadow-md)", padding: "32px 34px", display: "flex", flexDirection: "column", justifyContent: "center" }}>
         <div style={{ position: "absolute", top: 0, right: 0, width: 200, height: 200, background: "var(--gold-500)", opacity: 0.1, borderRadius: "0 0 0 100%" }} />
         <div key={active} style={{ position: "relative", animation: "fade-in-up .4s var(--ease-standard)" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 14, marginBottom: 16 }}>
