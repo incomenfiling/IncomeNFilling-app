@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { ServiceIcon } from "@/components/shared/icons";
 import { GROUP_ACCENT, GROUP_TINT } from "@/data/categories";
-import { MODULE_SLUGS } from "@/data/serviceSlugs";
+import { categoryHref } from "@/data/serviceSlugs";
 import { serviceLink } from "@/data/serviceLinks";
 
 
@@ -13,7 +13,7 @@ import { serviceLink } from "@/data/serviceLinks";
 export function ServiceCard({ c, i, selCount, onPick }) {
   const ac = GROUP_ACCENT[c.group] || "var(--gold-500)";
   const tint = GROUP_TINT[c.group] || "var(--gold-050)";
-  const all = `/services/${MODULE_SLUGS[c.title]}`;
+  const all = categoryHref(c);
   const rows = c.services.map(serviceLink);
   const priced = rows.filter((s) => s.price);
   // The directory answers "what do you do", not "what does it cost": a category-level

@@ -8,3 +8,9 @@ export const MODULE_SLUGS = {
   "Licenses & Registrations": "licenses-registrations",
   "Advisory & Notices": "advisory-notices",
 };
+
+// A category may point at a page that already exists instead of minting a module
+// page of its own. Digital Signature does: /tools/dsc-class-guide ranks 7.8 and a
+// new thin module page would compete with it for the same queries. Categories with
+// hubHref are therefore kept out of the sitemap and out of generateStaticParams.
+export const categoryHref = (c) => c.hubHref || `/services/${MODULE_SLUGS[c.title]}`;

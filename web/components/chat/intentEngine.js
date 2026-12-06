@@ -6,7 +6,7 @@ import { ITR_FAQ } from "@/data/itrPage";
 import { SERVICE_PAGES } from "@/data/servicePages";
 import { PRICE_LIST } from "@/data/pricing";
 import { HUB_CATEGORIES } from "@/data/categories";
-import { MODULE_SLUGS } from "@/data/serviceSlugs";
+import { categoryHref } from "@/data/serviceSlugs";
 import { serviceLink } from "@/data/serviceLinks";
 import { ADDRESS_LINE } from "@/data/content";
 import { POSTS } from "@/data/posts";
@@ -112,7 +112,7 @@ function docsReply(text) {
   const c = HUB_CATEGORIES.find((x) => x.title === hit[0]);
   return {
     text: `For ${c.title.toLowerCase()} we usually need:\n${c.docs.map((d) => `• ${d}`).join("\n")}\n\nTypical time: ${c.turnaround}. The exact list depends on your case.`,
-    link: { label: `${c.title}: services and prices`, href: `/services/${MODULE_SLUGS[c.title]}` },
+    link: { label: `${c.title}: services and prices`, href: categoryHref(c) },
     chips: [`${c.title.split(" ")[0]} price`, "Talk to an advisor"],
   };
 }

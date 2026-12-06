@@ -24,7 +24,7 @@ const ogFor = (slug) => (OG_SLUGS.has(slug) ? `/og/${slug}.png` : "/og/default.p
 
 export const dynamicParams = false;
 
-const MODULES = HUB_CATEGORIES.map((m) => ({ ...m, slug: MODULE_SLUGS[m.title] }));
+const MODULES = HUB_CATEGORIES.filter((m) => MODULE_SLUGS[m.title]).map((m) => ({ ...m, slug: MODULE_SLUGS[m.title] }));
 // Build-time guard: the small index used by browser code must match the service pages.
 for (const sp of SERVICE_PAGES) if (SERVICE_PAGE_SLUGS[sp.listed] !== sp.slug) throw new Error(`data/servicePageIndex.js is out of date for "${sp.listed}"`);
 

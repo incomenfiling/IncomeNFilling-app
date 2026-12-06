@@ -4,7 +4,7 @@ import Image from "next/image";
 import { SocialIcon } from "@/components/shared/SocialIcon";
 import { SOCIALS } from "@/components/shared/icons";
 import { HUB_CATEGORIES } from "@/data/categories";
-import { MODULE_SLUGS } from "@/data/serviceSlugs";
+import { categoryHref } from "@/data/serviceSlugs";
 import { POPULAR_SERVICES } from "@/data/menu";
 import { PHONE_DISPLAY, EMAIL, OFFICES, SOCIAL_LINKS } from "@/data/content";
 
@@ -25,7 +25,7 @@ const QUICK_LINKS = [
 export function Footer() {
   const columns = [
     { title: "Quick Links", items: QUICK_LINKS },
-    { title: "Service categories", items: HUB_CATEGORIES.map((c) => [c.title, `/services/${MODULE_SLUGS[c.title]}`]) },
+    { title: "Service categories", items: HUB_CATEGORIES.map((c) => [c.title, categoryHref(c)]) },
     { title: "Popular services", items: POPULAR_SERVICES },
   ];
 
