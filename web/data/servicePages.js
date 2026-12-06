@@ -619,10 +619,9 @@ export const SERVICE_PAGES = [
   {
     slug: "annual-roc-filing",
     guides: [
-      { name: "Digital Signature Certificate: prices and what is included", href: "/pricing/dsc" },
+      { name: "Which digital signature (DSC) do I need? Prices and validity", href: "/tools/dsc-class-guide" },
       { name: "ROC and compliance due dates", href: "/tools/due-date-calendar" },
-          { name: "Which digital signature (DSC) do I need?", href: "/tools/dsc-class-guide" },
-],
+    ],
     name: "Annual ROC Filing",
     h1: "Annual ROC Filing in Kolkata for Companies and LLPs",
     module: "Corporate Compliance",
