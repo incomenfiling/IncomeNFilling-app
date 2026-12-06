@@ -40,7 +40,7 @@ export default async function Page({ params, searchParams }) {
             {p.recommended && <span style={{ background: "var(--navy-900)", color: "var(--gold-400)", fontSize: 13, fontWeight: 700, padding: "2px 9px", borderRadius: 999 }}>Recommended</span>}
             <div style={{ ...T, fontSize: 13, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-800)", marginTop: 8 }}>Your plan</div>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 34, color: "var(--navy-900)", margin: "6px 0 2px" }}>{p.fee}</div>
-            <p style={T}>{p.final ? "Final price" : p.quoted ? "Quoted in writing after we see your details" : `+ 18% GST · total ${inr(p.total)}`}</p>
+            <p style={T}>{p.s.fromPrice ? "Starting price. Your price depends on the certificate type and how many years you choose." : p.final ? "Final price" : p.quoted ? "Quoted in writing after we see your details" : `+ 18% GST · total ${inr(p.total)}`}</p>
             {s.note && <p style={{ ...T, fontSize: 14, marginTop: 10 }}>{s.note}</p>}
             {s.rows.length > 1 && (
               <div style={{ marginTop: 16 }}>

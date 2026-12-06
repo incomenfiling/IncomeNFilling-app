@@ -111,7 +111,13 @@ export const PRICE_LIST = [
     ["A · Small (up to 50 challan entries)", "₹1,499", "₹1,769"], ["B · Regular (51 to 200 entries)", "₹2,999", "₹3,539"], ["C · High volume (201 to 500 entries)", "₹5,999", "₹7,079"] ] },
   { name: "GST Composition Scheme", per: "per year (four CMP-08 filings and one GSTR-4)", rows: [
     ["Composition Summary (you give a ready Excel)", "₹6,000", "₹7,080 (or ₹1,770 per quarter)"], ["Composition Bank-Led (you give bank statements)", "₹10,000", "₹11,800 (or ₹2,950 per quarter)"] ] },
-  { group: "DSC", name: "Digital Signature Certificate (DSC)", per: "final price: certificate, Hype USB token, key ring (new DSC) and our fee", final: true, rows: [
+  // fromPrice: this one row stands in for 15 real prices (3 certificate types x 3
+  // validities x 2 service levels, plus foreign individuals), so Rs 1,590 and
+  // Rs 1,890 are starting prices, not the amount anyone owes. Online checkout must
+  // not charge them: a 3-year DGFT certificate is Rs 4,670 and the buyer would be
+  // Rs 2,780 short with nothing to catch it. Ask for a quote until a type-and-
+  // validity picker exists. The price pages still show both figures as "from".
+  { group: "DSC", name: "Digital Signature Certificate (DSC)", fromPrice: true, per: "final price: certificate, Hype USB token, key ring (new DSC) and our fee", final: true, rows: [
     ["Assisted service (recommended): we handle the steps with you, from", "₹1,890", "Final price"],
     ["Basic service: you complete the steps yourself, from", "₹1,590", "Final price"] ],
     note: "Full prices by certificate type and validity (1, 2 and 3 years) are on the DSC details page linked above. Already hold a Hype token? Deduct ₹390 from any Assisted price." },
