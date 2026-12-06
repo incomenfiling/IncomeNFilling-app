@@ -215,8 +215,7 @@ export const SERVICE_PAGES = [
   {
     slug: "private-limited-company-registration",
     guides: [
-      { name: "Digital Signature Certificate: prices and what is included", href: "/pricing/dsc" },
-      { name: "Which DSC class do you need?", href: "/tools/dsc-class-guide" },
+      { name: "Which DSC class do you need? Prices, validity and delivery", href: "/tools/dsc-class-guide" },
     ],
     name: "Private Limited Company Registration",
     h1: "Private Limited Company Registration in Kolkata",
@@ -308,8 +307,7 @@ export const SERVICE_PAGES = [
   {
     slug: "llp-registration",
     guides: [
-      { name: "Digital Signature Certificate: prices and what is included", href: "/pricing/dsc" },
-      { name: "Which DSC class do you need?", href: "/tools/dsc-class-guide" },
+      { name: "Which DSC class do you need? Prices, validity and delivery", href: "/tools/dsc-class-guide" },
     ],
     name: "LLP Registration",
     h1: "LLP Registration in Kolkata",
