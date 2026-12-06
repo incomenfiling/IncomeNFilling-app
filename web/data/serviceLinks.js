@@ -49,10 +49,18 @@ function priceInfo(priceName) {
   };
 }
 
+// A few services have no /services/ page but DO have a better page elsewhere - a
+// tool or guide that outranks the price page and now carries the price too. The
+// directory, the module pages and Ira should all send people there, not to the
+// price page. DSC: /tools/dsc-class-guide ranks 7.8, /pricing/dsc ranks 37.6.
+const BEST_PAGE = {
+  "Digital Signature Certificate (DSC)": "/tools/dsc-class-guide",
+};
+
 // { name, href?: own page, price?: { from, href }, quoteHref }
 export function serviceLink(name) {
   const pageSlug = SERVICE_PAGE_SLUGS[name];
-  const href = pageSlug ? `/services/${pageSlug}` : /^ITR-/.test(name) ? "/services/itr-filing" : undefined;
+  const href = pageSlug ? `/services/${pageSlug}` : BEST_PAGE[name] || (/^ITR-/.test(name) ? "/services/itr-filing" : undefined);
   const price = priceInfo(PRICE_FOR[name] || name);
   return { name, href, price, quoteHref: `/contact?service=${encodeURIComponent(name)}`, to: href || (price && price.href) || `/contact?service=${encodeURIComponent(name)}` };
 }
