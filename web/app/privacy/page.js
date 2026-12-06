@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function Page() {
   return (
-    <LegalShell title='Privacy Policy'>
+    <LegalShell title='Privacy Policy' path="/privacy">
       <P>This Privacy Policy explains how Income N Filing (&quot;we&quot;, &quot;us&quot;) handles personal data when you use our website, fill in a form, call or message us, or use our services. We handle personal data in line with the Digital Personal Data Protection Act, 2023 and other Indian law that applies to us.</P>
       <H>What we collect</H>
       <P>Details you give us: name, phone number, email address, the service you ask about, your message, and the documents you share so we can do the work (for example PAN, Aadhaar, bank, GST and income details). From your browser: the page you submitted a form on, the page or advertisement that brought you, device and browser type, and anonymous usage statistics.</P>

@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function Page() {
   return (
-    <LegalShell title='Terms & Conditions'>
+    <LegalShell title='Terms & Conditions' path="/terms">
       <P>These Terms &amp; Conditions apply to your use of the Income N Filing website and to the services we provide. By using the website, submitting your details or engaging us, you agree to them.</P>
       <H>Communication consent</H>
             <ConsentBox />

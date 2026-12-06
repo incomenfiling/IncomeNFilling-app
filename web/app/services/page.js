@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { ldScript, webPage, breadcrumb } from "@/lib/schema";
 import { useRouter } from "next/navigation";
 import { useBP } from "@/lib/useBP";
 import { NavBar } from "@/components/layout/NavBar";
@@ -50,6 +51,7 @@ export default function ServicesPage() {
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh", paddingBottom: bp.ltDesktop && totalSel > 0 && picker === null ? 86 : 0 }}>
       <WhatsAppButton bottom={bp.ltDesktop && totalSel > 0 && picker === null ? 92 : undefined} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/services", "Tax, GST and compliance services", "Every service Income N Filing offers, grouped by category, with documents and timelines on each service page."), breadcrumb([["Services", "/services"]])])} />
       <NavBar active="services" />
       <section className="svc-hub-hero" style={{ background: "linear-gradient(150deg,var(--navy-950) 40%,var(--navy-800))", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px)", backgroundSize: "26px 26px", opacity: 0.6 }} />

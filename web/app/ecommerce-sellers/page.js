@@ -23,7 +23,7 @@ const faqs = [
 export default function Page() {
   const ld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
   return (
-    <InfoPage
+    <InfoPage path="/ecommerce-sellers"
       eyebrow="For online sellers"
       h1="GST and tax filing for online sellers in Kolkata"
       lead="Registration, monthly returns, marketplace reconciliation and income tax for sellers on Amazon, Flipkart, Meesho and your own website. Made by one, checked by another."
@@ -35,7 +35,7 @@ export default function Page() {
       }
     >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
-      <ProblemsSolve items={[
+      <ProblemsSolve as="h2" items={[
         { q: "Payout does not match sales?", a: "We reconcile the settlement reports with your books." },
         { q: "TCS and TDS not showing?", a: "We match both against your GST and tax records." },
         { q: "Returns and cancellations?", a: "Credit notes are prepared from the marketplace reports." },

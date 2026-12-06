@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function Page() {
   return (
-    <LegalShell title='Disclaimer'>
+    <LegalShell title='Disclaimer' path="/disclaimer">
       <P>Income N Filing is a private firm. We are not a government department and we are not part of the GST Network, the Income Tax Department, the Ministry of Corporate Affairs or any other authority. Names of portals, forms and departments are used only to describe the work we do for clients.</P>
       <H>General information only</H>
       <P>Content on this website, including blog posts, price pages and due dates, is general information. Tax and compliance rules, rates and dates change. Please confirm your own case with us before you act on anything you read here.</P>

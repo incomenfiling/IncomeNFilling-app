@@ -32,7 +32,7 @@ export function CityLanding({ path, name, description, eyebrow, h1, lead, proble
       }
     >
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript(graph)} />
-      <ProblemsSolve items={problems} />
+      <ProblemsSolve items={problems} as="h2" />
       <Sec h={tilesTitle}><Tiles items={tiles} /></Sec>
       <Sec h="How it works">
         <ol style={{ ...T, paddingLeft: 22, display: "grid", gap: 6 }}>{steps.map((s) => <li key={s}>{s}</li>)}</ol>

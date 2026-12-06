@@ -62,7 +62,7 @@ export default async function Page({ params }) {
 
       <section style={{ background: "var(--navy-900)", padding: "clamp(28px,5vw,56px) 20px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
-          <Link prefetch={false} href={`/pricing/${group}`} style={{ ...T, color: "var(--navy-300)", textDecoration: "none" }}>← All {g.tab} prices</Link>
+          <Link prefetch={false} href={`/pricing/${group}`} style={{ ...T, color: "var(--navy-300)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: 24 }}>← All {g.tab} prices</Link>
           <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(24px,4.4vw,38px)", color: "var(--white)", margin: "10px 0 8px" }}>{s.name}</h1>
           <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680 }}>{s.per}</p>
           <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680, marginTop: 4 }}>{s.final ? "Final price." : "Our fee + 18% GST, fixed in writing before we start."}</p>
@@ -99,8 +99,8 @@ export default async function Page({ params }) {
 
         <PriceDetails name={s.name} variant="full" />
 
-        {s.href && <p style={{ ...T }}><Link prefetch={false} href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700 }}>Read the full {s.name} guide →</Link></p>}
-        <p style={{ ...T }}><Link prefetch={false} href={`/pricing/${group}`} style={{ color: "var(--navy-800)", fontWeight: 700 }}>← Back to all {g.tab} prices</Link></p>
+        {s.href && <p style={{ ...T }}><Link prefetch={false} href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700, display: "inline-flex", alignItems: "center", minHeight: 24 }}>Read the full {s.name} guide →</Link></p>}
+        <p style={{ ...T }}><Link prefetch={false} href={`/pricing/${group}`} style={{ color: "var(--navy-800)", fontWeight: 700, display: "inline-flex", alignItems: "center", minHeight: 24 }}>← Back to all {g.tab} prices</Link></p>
       </main>
       <Footer />
     </div>

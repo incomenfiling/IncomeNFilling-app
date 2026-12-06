@@ -3,7 +3,7 @@ import Link from "next/link";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
 import { POSTS } from "@/data/posts";
-import { ldScript, webPage, itemList } from "@/lib/schema";
+import { ldScript, webPage, itemList, breadcrumb } from "@/lib/schema";
 import { formatDate } from "@/lib/formatDate";
 
 export const metadata = {
@@ -17,7 +17,7 @@ export default function BlogIndex() {
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <NavBar />
-      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/blog", "Tax & Compliance Blog", metadata.description, "CollectionPage"), itemList("Blog posts", POSTS.map((p) => ({ name: p.title, url: `/blog/${p.slug}` })))])} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/blog", "Tax & Compliance Blog", metadata.description, "CollectionPage"), itemList("Blog posts", POSTS.map((p) => ({ name: p.title, url: `/blog/${p.slug}` }))), breadcrumb([["Blog", "/blog"]])])} />
       <section style={{ padding: "48px 20px 80px", maxWidth: 820, margin: "0 auto" }}>
         <h1 style={{ fontFamily: "var(--font-display)", fontSize: "var(--text-3xl)", color: "var(--navy-900)", margin: "0 0 12px" }}>Tax & Compliance Blog</h1>
         <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)", margin: "0 0 32px" }}>Plain-language guides on income tax, GST and company compliance, by Anish Jhunjhunwala and the Income N Filing team in Kolkata.</p>

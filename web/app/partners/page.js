@@ -21,7 +21,7 @@ const faqs = [
 export default function Page() {
   const ld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqs.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) };
   return (
-    <InfoPage
+    <InfoPage path="/partners"
       eyebrow="Partner program"
       h1="Back-office for your practice. You own the client."
       lead="Digital signatures and accounting, GST and TDS work done in the background for accountants, tax professionals and consulting firms."

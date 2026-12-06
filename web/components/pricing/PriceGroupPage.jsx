@@ -109,7 +109,7 @@ export function PriceGroupPage({ groupKey }) {
                   </Link>
                 </p>
               )}
-              {s.href && <p style={{ ...T, marginTop: 12 }}><Link prefetch={false} href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700 }}>Open the full {s.name} page →</Link></p>}
+              {s.href && <p style={{ ...T, marginTop: 12 }}><Link prefetch={false} href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700, display: "inline-flex", alignItems: "center", minHeight: 24 }}>Open the full {s.name} page →</Link></p>}
             </div>
           </section>
         ))}

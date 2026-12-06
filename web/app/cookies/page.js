@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function Page() {
   return (
-    <LegalShell title='Cookie Policy'>
+    <LegalShell title='Cookie Policy' path="/cookies">
       <P>Cookies are small files a website stores in your browser. We use few of them.</P>
       <H>What we use</H>
       <P>Essential storage that keeps forms and your chosen services working during a visit. Analytics and advertising tools (Google Analytics, Microsoft Clarity and the Meta pixel) that count visits and show which pages are useful and how visitors move around the site, which can include anonymous session recordings. We do not use these tools to name you.</P>

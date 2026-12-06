@@ -110,7 +110,7 @@ export default function ITRFilingPage() {
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {ITR_FAQ.map((f) => (
                 <details key={f.q} open style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: "16px 20px" }}>
-                  <summary style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", color: "var(--navy-900)", cursor: "pointer" }}>{f.q}</summary>
+                  <summary style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", color: "var(--navy-900)", cursor: "pointer", display: "flex", alignItems: "center", minHeight: 24 }}>{f.q}</summary>
                   <p style={{ ...P, marginTop: 10 }}>{f.a}</p>
                 </details>
               ))}

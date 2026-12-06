@@ -1,3 +1,4 @@
+import { ldScript, webPage, breadcrumb } from "@/lib/schema";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
@@ -21,8 +22,13 @@ export function ConsentBox() {
   );
 }
 
-export function LegalShell({ title, children }) {
+// `path` turns on the page's own schema. Without it these pages carried only the
+// site-wide Organization block, so Google saw no page entity and no breadcrumb
+// trail for /privacy, /terms and the rest.
+export function LegalShell({ title, path, children }) {
   return (
+    <>
+      {path && <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage(path, title, `${title} for Income N Filing.`), breadcrumb([[title, path]])])} />}
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <WhatsAppButton />
       <NavBar active="" />
@@ -36,5 +42,6 @@ export function LegalShell({ title, children }) {
       <section style={{ padding: "clamp(32px,6vw,48px) 20px 96px", maxWidth: 820, margin: "0 auto" }}>{children}</section>
       <Footer />
     </div>
+    </>
   );
 }

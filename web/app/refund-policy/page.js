@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function Page() {
   return (
-    <LegalShell title='Refund and Cancellation Policy'>
+    <LegalShell title='Refund and Cancellation Policy' path="/refund-policy">
       <P>This policy explains cancellation and refunds for services bought from Income N Filing. If your written quotation or plan says something different (for example monthly plans paid in advance), that applies.</P>
       <H>Before we start work</H>
       <P>If you cancel in writing before we begin work on your file, we refund the fee you paid, less any government or third-party charge already paid on your behalf.</P>

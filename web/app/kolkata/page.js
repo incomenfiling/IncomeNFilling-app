@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ldScript, webPage, breadcrumb } from "@/lib/schema";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
@@ -11,7 +12,7 @@ const city = CITIES.kolkata;
 
 export const metadata = {
   title: { absolute: "Tax and Compliance Services in Kolkata | Income N Filing" },
-  description: "Income tax, GST, company and compliance services from our head office at New Ballygunge Palace, Kolkata. Every file is made by one person and checked by another.",
+  description: "Income tax, GST, company and compliance services from our Kolkata head office. Every file is made by one person and checked by another before filing.",
   alternates: { canonical: city.path },
   openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: city.path, title: "Tax and Compliance Services in Kolkata", description: "Tax and compliance in Kolkata since 2017." },
 };
@@ -27,6 +28,7 @@ export default function KolkataPage() {
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <WhatsAppButton />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/kolkata", "Tax and compliance services in Kolkata", "Income tax, GST, ROC and accounting services for businesses and individuals in Kolkata."), breadcrumb([["Kolkata", "/kolkata"]])])} />
       <NavBar />
       <section style={{ background: "linear-gradient(150deg,var(--navy-950) 0%,var(--navy-900) 55%,var(--navy-800) 100%)", padding: "clamp(48px,8vw,80px) 20px" }}>
         <div style={{ maxWidth: 820, margin: "0 auto" }}>

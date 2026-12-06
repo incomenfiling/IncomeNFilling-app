@@ -15,7 +15,7 @@ export const metadata = {
 export default async function Page() {
   const openings = await getOpenings();
   return (
-    <InfoPage
+    <InfoPage path="/careers"
       eyebrow="Careers"
       h1="Work with Income N Filing"
       lead="We are a tax and compliance firm in Kolkata with teams in Bengaluru and other cities. Every file is made by one person and checked by another."

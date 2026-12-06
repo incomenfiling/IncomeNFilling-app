@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ldScript, webPage, breadcrumb } from "@/lib/schema";
 import Link from "next/link";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
@@ -7,7 +8,7 @@ import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
 
 export const metadata = {
   title: "About Us: Tax and Compliance in Kolkata",
-  description: "Income N Filing is a tax and compliance firm at New Ballygunge Palace, Kolkata, founded in 2017. Every file is made by one person and checked by another before filing.",
+  description: "Income N Filing is a tax and compliance firm in Kolkata, founded in 2017. Every file is made by one person and checked by another before it is filed.",
   alternates: { canonical: "/about" },
   openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: "/about", title: "About Income N Filing", description: "Tax and compliance in Kolkata since 2017. Every file is made by one person and checked by another." },
 };
@@ -20,6 +21,7 @@ export default function AboutPage() {
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <WhatsAppButton />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/about", "About Income N Filing", "Who we are, who works on your file and how we keep your documents safe. Income N Filing, Kolkata, since 2017."), breadcrumb([["About", "/about"]])])} />
       <NavBar active="about" />
       <section style={{ background: "linear-gradient(150deg,var(--navy-950) 0%,var(--navy-900) 55%,var(--navy-800) 100%)", padding: "clamp(48px,8vw,80px) 20px" }}>
         <div style={{ maxWidth: 820, margin: "0 auto" }}>

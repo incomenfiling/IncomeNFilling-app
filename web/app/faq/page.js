@@ -39,6 +39,7 @@ export default function FaqPage() {
         </div>
       </main>
       <section style={{ padding: "56px 20px 88px", maxWidth: 760, margin: "0 auto" }}>
+        <h2 style={{ ...h2, marginTop: 0 }}>Common questions</h2>
         <Accordion defaultOpenIndex={0} items={FAQ} />
 
         <h2 style={h2}>Questions about one service</h2>
@@ -46,7 +47,7 @@ export default function FaqPage() {
         <ul style={{ ...p, paddingLeft: 20, display: "grid", gap: 6 }}>
           {SERVICE_PAGES.map((s) => (
             <li key={s.slug}>
-              <Link href={`/services/${s.slug}`} style={{ color: "var(--navy-800)", fontWeight: 600 }}>{s.name}</Link>
+              <Link href={`/services/${s.slug}`} style={{ color: "var(--navy-800)", fontWeight: 600, display: "inline-flex", alignItems: "center", minHeight: 24 }}>{s.name}</Link>
             </li>
           ))}
         </ul>
