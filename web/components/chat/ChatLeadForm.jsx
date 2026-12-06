@@ -32,8 +32,8 @@ export function ChatLeadForm({ topic }) {
   return (
     <form onSubmit={submit} style={box}>
       <div style={{ fontSize: 14, fontWeight: 600, color: "var(--navy-900)" }}>Want a call back? Leave your details 📞</div>
-      <input name="name" required placeholder="Your name" autoComplete="name" style={input} />
-      <input name="phone" required type="tel" inputMode="tel" placeholder="Phone number" autoComplete="tel" style={input} />
+      <input name="name" required id="cl-name" aria-label="Your name" placeholder="Your name" autoComplete="name" style={input} />
+      <input name="phone" required type="tel" inputMode="tel" id="cl-phone" aria-label="Phone number" placeholder="Phone number" autoComplete="tel" style={input} />
       <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: -9999, opacity: 0 }} />
       <button type="submit" disabled={state === "busy"} style={{ marginTop: 10, padding: "10px 18px", borderRadius: 999, border: "none", background: "var(--gold-500)", color: "var(--navy-950)", fontWeight: 600, fontSize: 14, cursor: "pointer" }}>{state === "busy" ? "Sending…" : "Request a call back"}</button>
       {state === "err" && <div role="alert" style={{ marginTop: 8, fontSize: 13, color: "var(--status-negative)" }}>{err} Or try WhatsApp instead.</div>}

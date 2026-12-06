@@ -2,7 +2,7 @@
   /* Colors */
   --navy-950: #0A1826; --navy-900: #0F2338; --navy-800: #153048; --navy-700: #1D4162; --navy-600: #2A5478; --navy-500: #3E6E93; --navy-400: #5b6b82; --navy-300: #9CBED8; --navy-200: #b9c6da; --navy-100: #E3EDF5; --navy-050: #F4F8FB;
   --gold-600: #8F6410; --gold-700: #8A5A00; --gold-550: #DA9A1E; --gold-500: #EFA82E; --gold-400: #F5BF5C; --gold-300: #F8D48C; --gold-200: #f6e2b8; --gold-100: #FCEBC7; --gold-050: #FDF4E0;
-  --ink-900: #0F2030; --ink-700: #33475A; --ink-500: #5B6E80; --ink-400: #627386; --ink-300: #5B6E80; --ink-100: #E4E9EE;
+  --ink-900: #0F2030; --ink-700: #33475A; --ink-500: #5B6E80 /* ink-300 is deliberately the same: a lighter grey measured 3.55:1 on white, under the 4.5 needed for body text */; --ink-400: #627386; --ink-300: #5B6E80; --ink-100: #E4E9EE;
   --paper: #FAFBFC; --paper-alt: #EEF3F8; --white: #FFFFFF;
   --status-positive: #157A47; --status-positive-300: #4FD897; --brand-whatsapp: #0B6E5A; --status-warning: var(--gold-600); --status-critical: #C62B33; --status-neutral: var(--ink-500); --status-negative: #C62B33;
   --whatsapp-green: #25D366;
@@ -142,7 +142,7 @@ html{scroll-padding-top:100px}
 .svc-hub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;align-items:start}
 .map-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;align-items:stretch}
 .map-canvas{height:540px}
-.map-slot{min-height:560px}
+.map-slot{min-height:740px}
 @media(max-width:1023px){.itr-grid{grid-template-columns:1fr}.itr-aside{position:relative}.map-grid{grid-template-columns:1fr}.map-canvas{height:340px}.map-slot{min-height:1145px}}
 .svc-hub-hero{padding:66px 32px 120px}
 .svc-hub-h1{font-size:var(--text-5xl)}
@@ -235,3 +235,63 @@ html{scroll-padding-top:100px}
   .ab-pic-m{display:block}
   .ab-pic-d{display:none}
 }
+
+/* The rest of the home page's layout branches, moved off useBP for the same reason as
+   About: the hook starts at a 1440px guess, so the server always sent the desktop shape
+   and a phone re-laid it out after hydration. CSS decides at paint instead. */
+.step-grid{grid-template-columns:minmax(0,340px) minmax(0,1fr)}
+.why-grid{grid-template-columns:repeat(6,1fr)}
+.why-cell{grid-column:span 2;display:flex}
+.itr-promo{padding:40px 32px 90px}
+.itr-grid2{grid-template-columns:1fr 1fr}
+.itr-copy{padding:52px 20px 52px 56px}
+.itr-aside2{padding:44px 56px 44px 20px}
+.itr-h2{font-size:var(--text-4xl)}
+.cx-grid{grid-template-columns:320px 1fr;min-height:400px}
+.cx-rail{flex-direction:column;gap:4px;overflow-x:visible;overflow-y:auto;border-right:1px solid var(--ink-100)}
+.cx-rail button{flex-shrink:1;white-space:normal}
+.cx-count{display:inline}
+.cx-body{padding:40px 44px}
+.cx-list{grid-template-columns:1fr 1fr}
+@media(max-width:1023px){
+  .step-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .why-cell{grid-column:auto;display:block}
+  .itr-grid2{grid-template-columns:1fr}
+  .cx-grid{grid-template-columns:1fr;min-height:0}
+  .cx-rail{flex-direction:row;gap:8px;overflow-x:auto;overflow-y:visible;border-right:none;border-bottom:1px solid var(--ink-100)}
+  .cx-rail button{flex-shrink:0;white-space:nowrap}
+  .cx-count{display:none}
+  .cx-list{grid-template-columns:1fr 1fr}
+}
+@media(max-width:639px){
+  .why-grid{grid-template-columns:1fr}
+  .itr-promo{padding:20px 20px 64px}
+  .itr-copy{padding:40px 24px}
+  .itr-aside2{padding:0 24px 40px}
+  .itr-h2{font-size:var(--text-3xl)}
+  .cx-body{padding:26px 22px}
+  .cx-list{grid-template-columns:1fr}
+}
+
+/* The floating WhatsApp button and the phone action bar both rendered from useBP, so the
+   server sent the desktop button and no bar: on a phone the button painted, disappeared
+   and the bar popped in. Both are always in the HTML now; CSS shows one. */
+.wa-fab{display:flex}
+.mab{display:none}
+@media(max-width:1023px){.wa-fab{bottom:16px;right:16px;width:48px;height:48px}}
+@media(max-width:639px){.wa-fab{display:none}.mab{display:flex}}
+
+/* The lazy office map reserves space so the sections below it do not jump when the
+   IntersectionObserver fires. 1145px was never measured against the real thing: at 360px
+   the three office cards wrap further and the block is 1289px, so 144px of the page
+   jumped and the home page scored CLS 0.1002 there. Measured 1289 at 360, 1149 at 390,
+   1145 at 768. */
+@media(max-width:379px){.map-slot{min-height:1295px}}
+@media(min-width:380px) and (max-width:639px){.map-slot{min-height:1155px}}
+
+/* Desktop reservation was 560px against a real 735px at 1440, 754 at 1280 and 806 at
+   1024, so the whole page below the map jumped when it loaded: measured CLS 0.1215 at
+   1440. Measured values, per band. */
+@media(min-width:1400px){.map-slot{min-height:740px}}
+@media(min-width:1024px) and (max-width:1399px){.map-slot{min-height:810px}}

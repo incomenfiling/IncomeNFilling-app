@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useRef, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useBP } from "@/lib/useBP";
 import { ServiceIcon } from "@/components/shared/icons";
@@ -7,10 +7,15 @@ import { HUB_CATEGORIES, GROUP_ACCENT, GROUP_TINT, groupText } from "@/data/cate
 import { saveSelection, clearSelection } from "@/lib/selectionStorage";
 
 export function ServicePicker({ startCat, selected, setSelected, onClose }) {
+  const panelRef = useRef(null);
   const router = useRouter();
   const [active, setActive] = useState(startCat);
   const [mounted, setMounted] = useState(false);
   const bp = useBP();
+
+  useEffect(() => {
+    if (panelRef.current) panelRef.current.focus();
+  }, []);
 
   useEffect(() => {
     document.body.style.overflow = "hidden";
@@ -95,7 +100,7 @@ export function ServicePicker({ startCat, selected, setSelected, onClose }) {
           </div>
         </div>
         <div style={{ display: "flex", flexDirection: "column", overflow: "hidden" }}>
-          <div style={{ position: "relative", padding: "22px 26px", borderBottom: "1px solid var(--ink-100)", display: "flex", alignItems: "flex-start", gap: 14 }}>
+          <div ref={panelRef} role="dialog" aria-modal="true" aria-label={cat ? cat.title : "Choose a service"} tabIndex={-1} style={{ position: "relative", padding: "22px 26px", borderBottom: "1px solid var(--ink-100)", display: "flex", alignItems: "flex-start", gap: 14 }}>
             <span style={{ flexShrink: 0, width: 48, height: 48, borderRadius: "var(--radius-md)", background: `linear-gradient(135deg,${ac},var(--navy-950))`, color: "var(--white)", display: "flex", alignItems: "center", justifyContent: "center" }}>
               <ServiceIcon code={cat.icon} size={24} />
             </span>

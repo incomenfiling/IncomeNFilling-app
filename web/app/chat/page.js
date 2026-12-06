@@ -7,13 +7,14 @@ import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { WhatsAppIcon } from "@/components/shared/icons";
 import { Bubble } from "@/components/chat/Bubble";
-import { botReply, nowTime } from "@/components/chat/intentEngine";
 import { WHATSAPP_URL } from "@/data/content";
+
+const clockTime = () => new Date().toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit", hour12: true });
 
 export default function LiveChatPage() {
   const bp = useBP();
   const [msgs, setMsgs] = useState([
-    { who: "bot", text: "Hi, I’m Ira. I answer questions on GST, income tax, company registration, notices, documents and our prices, from our published guides. Pick a topic or type your question.", tiles: true, t: nowTime() },
+    { who: "bot", text: "Hi, I’m Ira. I answer questions on GST, income tax, company registration, notices, documents and our prices, from our published guides. Pick a topic or type your question.", tiles: true, t: clockTime() },
   ]);
   const [typing, setTyping] = useState(false);
   const [val, setVal] = useState("");
@@ -26,16 +27,20 @@ export default function LiveChatPage() {
   }, [msgs, typing]);
   useEffect(() => () => timers.current.forEach(clearTimeout), []);
 
-  const send = (raw) => {
+  // The answer engine statically imports servicePages, posts, pricing and categories:
+  // about 165 KB of site data that only matters once somebody actually types. Loading it
+  // on send keeps it out of the bundle that paints the page.
+  const send = async (raw) => {
     const text = (raw ?? val).trim();
     if (!text) return;
     setVal("");
-    setMsgs((m) => [...m, { who: "user", text, t: nowTime() }]);
     setTyping(true);
+    const { botReply } = await import("@/components/chat/intentEngine");
+    setMsgs((m) => [...m, { who: "user", text, t: clockTime() }]);
     const reply = botReply(text);
     const tm = setTimeout(() => {
       setTyping(false);
-      setMsgs((m) => [...m, { who: "bot", ...reply, t: nowTime() }]);
+      setMsgs((m) => [...m, { who: "bot", ...reply, t: clockTime() }]);
     }, 900 + Math.min(text.length * 16, 800));
     timers.current.push(tm);
   };
@@ -119,6 +124,7 @@ export default function LiveChatPage() {
                   }}
                   onFocus={() => setInputFocus(true)}
                   onBlur={() => setInputFocus(false)}
+                  aria-label="Your question"
                   placeholder="Type your question to Ira…"
                   style={{ flex: 1, minWidth: 0, border: "none", outline: "none", background: "none", fontFamily: "var(--font-body)", fontSize: 14.5, color: "var(--navy-900)" }}
                 />

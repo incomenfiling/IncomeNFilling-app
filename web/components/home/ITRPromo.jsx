@@ -1,6 +1,5 @@
 "use client";
 import { useRouter } from "next/navigation";
-import { useBP } from "@/lib/useBP";
 import { HeroCTAButton } from "@/components/ui/HeroCTAButton";
 import Link from "next/link";
 import { serviceLink } from "@/data/serviceLinks";
@@ -9,13 +8,12 @@ const ITR_PLANS = ["ITR-1 (Salaried)", "ITR-2 (Capital Gains)", "ITR-3 (Business
 
 export function ITRPromo() {
   const router = useRouter();
-  const bp = useBP();
   return (
-    <section className="hide-m" style={{ padding: bp.mobile ? "20px 20px 64px" : "40px 32px 90px" }}>
-      <div style={{ maxWidth: "var(--container-max)", margin: "0 auto", position: "relative", borderRadius: "var(--radius-xl)", overflow: "hidden", minHeight: 340, display: "grid", gridTemplateColumns: bp.ltDesktop ? "1fr" : "1fr 1fr", background: "linear-gradient(115deg,var(--navy-050) 46%,var(--navy-100))" }}>
+    <section className="hide-m itr-promo">
+      <div className="itr-grid2" style={{ maxWidth: "var(--container-max)", margin: "0 auto", position: "relative", borderRadius: "var(--radius-xl)", overflow: "hidden", minHeight: 340, display: "grid",  background: "linear-gradient(115deg,var(--navy-050) 46%,var(--navy-100))" }}>
         <div style={{ position: "absolute", right: "22%", top: "50%", transform: "translateY(-50%)", width: 520, height: 520, borderRadius: "50%", border: "60px solid rgba(43,108,214,.06)", pointerEvents: "none" }} />
-        <div style={{ position: "relative", zIndex: 2, padding: bp.mobile ? "40px 24px" : "52px 20px 52px 56px", display: "flex", flexDirection: "column", justifyContent: "center", gap: 18 }}>
-          <h2 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: bp.mobile ? "var(--text-3xl)" : "var(--text-4xl)", color: "var(--navy-900)", margin: 0, lineHeight: 1.12, letterSpacing: "var(--tracking-tight)" }}>
+        <div className="itr-copy" style={{ position: "relative", zIndex: 2, display: "flex", flexDirection: "column", justifyContent: "center", gap: 18 }}>
+          <h2 className="itr-h2" style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)",  color: "var(--navy-900)", margin: 0, lineHeight: 1.12, letterSpacing: "var(--tracking-tight)" }}>
             Your ITR, filed
             <br />
             <span style={{ color: "var(--navy-600)" }}>once and checked twice</span>
@@ -43,7 +41,7 @@ export function ITRPromo() {
             </div>
           </div>
         </div>
-        <div style={{ position: "relative", zIndex: 2, padding: bp.mobile ? "0 24px 40px" : "44px 56px 44px 20px", display: "flex", alignItems: "center" }}>
+        <div className="itr-aside2" style={{ position: "relative", zIndex: 2, display: "flex", alignItems: "center" }}>
           <div style={{ width: "100%", background: "var(--white)", borderRadius: "var(--radius-lg)", boxShadow: "var(--shadow-md)", padding: "22px 24px" }}>
             <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--gold-600)", fontWeight: 600, marginBottom: 6 }}>ITR filing fees</div>
             {ITR_PLANS.map((s) => (
