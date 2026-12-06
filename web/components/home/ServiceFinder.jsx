@@ -3,7 +3,7 @@ import { categoryFrom } from "@/data/categoryPrices";
 import { ServiceIcon } from "@/components/shared/icons";
 import { useState } from "react";
 import Link from "next/link";
-import { HOME_CATEGORIES, SERVICE_COUNT } from "@/data/categories";
+import { HOME_CATEGORIES, HUB_CATEGORIES, SERVICE_COUNT } from "@/data/categories";
 import { ACCENTS, TINTS } from "@/data/theme";
 
 const PRICE_PAGE = { GST: "/pricing/gst", ITR: "/pricing/income-tax", INC: "/pricing/incorporation", ROC: "/pricing/roc", ACC: "/pricing/accounting" };
@@ -16,7 +16,28 @@ export function ServiceFinder() {
     setPrevQ(q);
     setActive(0);
   }
-  const filtered = HOME_CATEGORIES.filter((cat) => cat.title.toLowerCase().includes(q.toLowerCase())).slice(0, 4);
+  // This used to match cat.title only, so a visitor typing a SERVICE name got
+  // "No matches" even when we sell it: "digital signature" and "DSC" both failed
+  // because no category is titled that. Match the title, the short label, and any
+  // service inside the category. ALIASES covers what people type but we do not
+  // print - "dsc" for the certificate, "itr" for income tax.
+  const ALIASES = { GST: ["gst"], ITR: ["itr", "income tax return", "tds"], INC: ["dsc", "digital signature", "company", "llp", "pvt ltd"], ROC: ["roc", "annual filing", "dir-3", "kyc"], ACC: ["accounting", "bookkeeping", "payroll", "tally"], LIC: ["licence", "license", "fssai", "udyam", "msme", "iec"], ADV: ["notice", "advisory", "appeal", "scrutiny"] };
+  const needle = q.trim().toLowerCase();
+  // The home panels name only 42 of the 77 services, but the badge promises 77,
+  // so search the full hub list too and map the match back by icon code (both
+  // lists use the same seven: GST ITR INC ROC ACC LIC ADV).
+  const hubNames = (icon) => {
+    const h = HUB_CATEGORIES.find((x) => x.icon === icon);
+    return h ? h.services : [];
+  };
+  const hit = (cat) =>
+    !needle ||
+    cat.title.toLowerCase().includes(needle) ||
+    (cat.short || "").toLowerCase().includes(needle) ||
+    cat.services.some((sv) => sv.toLowerCase().includes(needle)) ||
+    hubNames(cat.icon).some((sv) => sv.toLowerCase().includes(needle)) ||
+    (ALIASES[cat.icon] || []).some((a) => a.includes(needle) || needle.includes(a));
+  const filtered = HOME_CATEGORIES.filter(hit).slice(0, 4);
   const c = filtered[active];
   const realIndex = c ? HOME_CATEGORIES.indexOf(c) : 0;
   const accent = ACCENTS[realIndex % 4], tint = TINTS[realIndex % 4];
@@ -38,10 +59,10 @@ export function ServiceFinder() {
       <div style={{ display: "flex", alignItems: "center", gap: 8, background: "var(--paper-alt)", borderRadius: "var(--radius-pill)", padding: "0 14px", minHeight: 44 }} className="finder-search">
         <span aria-hidden="true" style={{ fontSize: 14, color: "var(--ink-300)" }}>⌕</span>
         <input
-          aria-label="Search a service category"
+          aria-label="Search a service or category"
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder="Search a service category…"
+          placeholder="Search a service, e.g. DSC or GST…"
           style={{ border: "none", background: "none", outline: "none", fontFamily: "var(--font-body)", fontSize: 14, width: "100%", minHeight: 44, color: "var(--navy-900)" }}
         />
       </div>

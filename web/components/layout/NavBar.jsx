@@ -49,7 +49,17 @@ export function NavBar({ active }) {
         fontFamily: "var(--font-body)", transition: "background .28s ease,box-shadow .28s ease,backdrop-filter .28s ease",
       }}
     >
-      <Link href="/" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", gap: 10, textDecoration: "none" }}>
+      <Link
+        href="/"
+        onClick={() => {
+          // Tapping the logo while already on the home page is a no-op for the
+          // router, so nothing moves and it reads as a dead control - people tap
+          // it again and again. Always take them to the top.
+          setMenuOpen(false);
+          if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" });
+        }}
+        style={{ display: "flex", alignItems: "center", gap: 10, textDecoration: "none" }}
+      >
         <Image className="nav-logo" src="/logo-mark.webp" alt="Income N Filing" width={60} height={60} priority style={{ flexShrink: 0 }} />
         <div>
           <div className="nav-brand" style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", color: "var(--navy-900)", lineHeight: 1.2, whiteSpace: "nowrap" }}>
