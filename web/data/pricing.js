@@ -124,7 +124,7 @@ export const PRICE_LIST = [
     note: "Government charges (stamp duty, MCA and name fees) are paid at actuals, with receipt. Total with our fee and digital signatures: ₹15,420, before government charges." },
   { group: "ROC", name: "Private Limited ROC Annual Compliance", per: "per year, ROC filings only", rows: [
     ["Annual plan: AOC-4, MGT-7A, ADT-1, DIR-3 KYC and meeting paperwork", "₹11,999", "₹14,159"] ],
-    note: "Covers board meeting and AGM paperwork, AOC-4, MGT-7A, auditor appointment (ADT-1), DIR-3 KYC for 2 directors, director disclosures and statutory registers. The first year also covers the first board meeting, first auditor, share certificates and INC-20A. Statutory audit is not included: an independent professional does it and sets their own fee. Same fee every year. Event filings (director change, share allotment and more) are priced separately. Government fees at actuals." },
+    note: "Statutory audit is not included: an independent professional does it and sets their own fee. Same fee every year. Event filings (director change, share allotment and more) are priced separately. Government fees at actuals." },
   { group: "Incorporation", name: "LLP Registration", href: "/services/llp-registration", per: "one incorporation, our fee before digital signatures and government charges", rows: [
     ["Our professional fee (2 designated partners)", "₹7,999", "₹9,439"], ["Digital signature certificates for 2 designated partners (certificate only, no token; optional, 2 years)", "₹3,200", "Final price"] ],
     note: "Government charges are paid at actuals, with receipt. Total with our fee and digital signatures: ₹12,639, before government charges." },
