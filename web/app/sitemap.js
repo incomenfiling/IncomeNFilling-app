@@ -37,7 +37,7 @@ export default async function sitemap() {
     { url: `${SITE}/reviews`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/pricing`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/pricing/gst`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${SITE}/pricing/dsc`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE}/pricing/dsc`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/pricing/accounting`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/pricing/income-tax`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/pricing/incorporation`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
@@ -50,13 +50,19 @@ export default async function sitemap() {
     { url: `${SITE}/contact`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/about`, lastModified: new Date("2026-11-18"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/privacy`, lastModified: new Date("2026-11-20"), changeFrequency: "yearly", priority: 0.2 },
+    // These lastModified dates are typed by hand, so they rot silently. Bump one
+    // ONLY when the page's content changes for a reader - a new price, new copy, a
+    // new section. Do NOT bump for a schema, heading or tap-target sweep: telling
+    // Google that sixteen pages changed on one day buries the one that really did.
+    // On 6 Dec 2026 fifteen of these were behind git; only the DSC guide and
+    // /ecommerce-sellers had real content changes, and only those two were moved.
     { url: `${SITE}/tools`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/tools/gst-late-fee-calculator`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/tools/tds-rate-chart`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.6 },
-    { url: `${SITE}/tools/dsc-class-guide`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE}/tools/dsc-class-guide`, lastModified: new Date("2026-12-06"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/tools/due-date-calendar`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/tools/document-checklists`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.6 },
-    { url: `${SITE}/ecommerce-sellers`, lastModified: new Date("2026-12-03"), changeFrequency: "monthly", priority: 0.7 },
+    { url: `${SITE}/ecommerce-sellers`, lastModified: new Date("2026-12-06"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/partners`, lastModified: new Date("2026-11-20"), changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/careers`, lastModified: new Date("2026-11-20"), changeFrequency: "monthly", priority: 0.4 },
     { url: `${SITE}/terms`, lastModified: new Date("2026-11-20"), changeFrequency: "yearly", priority: 0.2 },
