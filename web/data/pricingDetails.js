@@ -612,7 +612,7 @@ export const PRICE_DETAILS = {
       ] }, p: ["Foreign individual certificates are available in the Assisted service only."] },
       { h: "Optional services", table: { head: ["Service", "Price"], rows: [
         ["Late-night DSC issuance (9 PM to 8 AM), Kolkata only", "₹1,000 extra"],
-        ["DSC technical support: driver, token, signing a PDF, portal problems", "Free for the full life of the certificate"],
+        ["DSC technical support: driver, token, signing a PDF, portal problems", "Included for the full life of the certificate"],
         ["Late-night technical support until 2 AM (MCA, GST, Income Tax, EPFO), per incident", "₹1,000"],
       ] }, p: ["Technical support is by phone or screen share. Response is within 1 to 2 working days in Basic and the same working day in Assisted. Late-night services depend on our team's availability: confirm with us before your deadline, because we start only after we confirm. Problems unrelated to the DSC, such as your computer or internet, are ₹500 per issue."] },
       { h: "Delivery", p: ["Kolkata: porter or courier, the same day if documents are verified by 3 PM and our delivery partner is available, otherwise the next working day. Other cities: courier from Kolkata. Or collect from our Kolkata office. Courier and porter charges are at actual cost. DSC work is done at our Kolkata office."] },
