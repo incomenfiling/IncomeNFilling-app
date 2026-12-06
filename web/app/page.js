@@ -12,6 +12,7 @@ import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { ClientLogoGrid } from "@/components/home/ClientLogoGrid";
 import { ReviewsSection } from "@/components/home/ReviewsSection";
 import { ITRPromo } from "@/components/home/ITRPromo";
+import { DeadlineStrip } from "@/components/home/DeadlineStrip";
 import { ContactCTA } from "@/components/home/ContactCTA";
 import { Eyebrow, SectionHead } from "@/components/ui/Eyebrow";
 import { Button } from "@/components/ui/Button";
@@ -32,6 +33,7 @@ export default function HomePage() {
       <NavBar active="home" />
 
       <Hero />
+      <DeadlineStrip />
       <div className="show-m" style={{ padding: "0 20px 28px", background: "var(--white)" }}><CallbackForm source="home_callback" /></div>
       <ReviewsSection />
       <About />
