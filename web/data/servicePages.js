@@ -351,6 +351,7 @@ export const SERVICE_PAGES = [
   {
     slug: "tds-return-filing",
     guides: [
+      { name: "ITR filing: plans and prices", href: "/services/itr-filing" },
       { name: "TDS rate chart: every section, rate and threshold", href: "/tools/tds-rate-chart" },
       { name: "TDS return due dates and late fees", href: "/tools/due-date-calendar" },
     ],
@@ -396,6 +397,7 @@ export const SERVICE_PAGES = [
   {
     slug: "income-tax-notice-handling",
     guides: [
+      { name: "ITR filing: plans and prices", href: "/services/itr-filing" },
       { name: "TDS rate chart: every section, rate and threshold", href: "/tools/tds-rate-chart" },
     ],
     name: "Income Tax Notice Handling",
@@ -820,6 +822,10 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "belated-revised-itr-filing",
+    guides: [
+      { name: "Income tax return filing: plans and prices", href: "/services/itr-filing" },
+      { name: "Missed the ITR deadline? What a belated return costs", href: "/blog/missed-itr-deadline-belated-return-31-december-2026" },
+    ],
     name: "Belated and Revised ITR Filing",
     h1: "Belated and Revised ITR Filing",
     module: "Income Tax",
@@ -952,6 +958,7 @@ export const SERVICE_PAGES = [
   {
     slug: "tcs-return-filing",
     guides: [
+      { name: "ITR filing: plans and prices", href: "/services/itr-filing" },
       { name: "Due dates for every return", href: "/tools/due-date-calendar" },
       { name: "TDS rate chart", href: "/tools/tds-rate-chart" },
     ],
@@ -1015,6 +1022,7 @@ export const SERVICE_PAGES = [
   {
     slug: "capital-gains-advisory",
     guides: [
+      { name: "ITR-2 and the other ITR plans", href: "/services/itr-filing" },
       { name: "Due dates for every return", href: "/tools/due-date-calendar" },
     ],
     name: "Capital Gains Advisory",
@@ -1081,6 +1089,7 @@ export const SERVICE_PAGES = [
   {
     slug: "nri-income-tax-filing",
     guides: [
+      { name: "ITR plans and prices", href: "/services/itr-filing" },
       { name: "Due dates for every return", href: "/tools/due-date-calendar" },
     ],
     name: "NRI Income Tax Filing",

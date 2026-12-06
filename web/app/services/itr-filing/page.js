@@ -104,6 +104,8 @@ export default function ITRFilingPage() {
             <p style={{ ...P, marginTop: 12 }}>The fee is fixed and quoted in writing before we start. Government charges, such as a late fee, are separate.</p>
             <h2 style={H2}>Common mistakes to avoid</h2>
             <List items={MISTAKES} />
+            <h2 style={H2}>If your case is not a plain return</h2>
+            <p style={P}>Missed the due date? A <Link href="/services/belated-revised-itr-filing" style={{ color: "var(--navy-800)", fontWeight: 600 }}>belated or revised return</Link> is priced the same as a normal one. Sold shares, property or crypto? See <Link href="/services/capital-gains-advisory" style={{ color: "var(--navy-800)", fontWeight: 600 }}>capital gains</Link>. Living abroad? See <Link href="/services/nri-income-tax-filing" style={{ color: "var(--navy-800)", fontWeight: 600 }}>NRI income tax filing</Link>. Already received something from the department? See <Link href="/services/income-tax-notice-handling" style={{ color: "var(--navy-800)", fontWeight: 600 }}>income tax notice reply</Link>. Deducting tax on payments you make? That is <Link href="/services/tds-return-filing" style={{ color: "var(--navy-800)", fontWeight: 600 }}>TDS return filing</Link>.</p>
             <h2 style={H2}>In Kolkata</h2>
             <p style={P}>We are based at New Ballygunge Palace, Kolkata and file returns for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00. Missed the due date? Read our guide to the <Link href="/blog/missed-itr-deadline-belated-return-31-december-2026" style={{ color: "var(--navy-800)", fontWeight: 600 }}>belated return</Link>.</p>
             <h2 style={H2}>Questions and answers</h2>
