@@ -97,7 +97,7 @@ export function Footer() {
             © {new Date().getFullYear()} Income N Filing. All rights reserved. GSTIN 19ASWPJ9651J1ZQ.
           </div>
           <div style={{ display: "flex", gap: "8px 22px", flexWrap: "wrap" }}>
-            {[["Privacy Policy", "privacy"], ["Terms & Conditions", "terms"], ["Tools", "tools"], ["Online sellers", "ecommerce-sellers"], ["Partners", "partners"], ["Careers", "careers"], ["Refund Policy", "refund-policy"], ["Disclaimer", "disclaimer"], ["Cookies", "cookies"]].map(([label, hash]) => (
+            {[["Privacy Policy", "privacy"], ["Terms & Conditions", "terms"], ["Tools", "tools"], ["Online sellers", "ecommerce-sellers"], ["Partners", "partners"], ["Careers", "careers"], ["Refund Policy", "refund-policy"], ["Cancellation Policy", "refund-policy"], ["Disclaimer", "disclaimer"], ["Cookies", "cookies"]].map(([label, hash]) => (
               <Link prefetch={false} key={label} href={`/${hash}`} style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none", minWidth: 44, minHeight: 36, display: "inline-flex", alignItems: "center", justifyContent: "center" }}>
                 {label}
               </Link>
