@@ -154,7 +154,7 @@ export function ServicePageView({ data }) {
           <aside className="svc-aside" style={{ background: "var(--navy-900)", borderRadius: "var(--radius-xl)", padding: 20, color: "var(--white)" }}>
               <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", marginBottom: 12 }}>Talk to an advisor</div>
               <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-                <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 14, textAlign: "center", padding: "10px 16px", borderRadius: 999, textDecoration: "none" }}>Book a call</a>
+                <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 14, textAlign: "center", padding: "10px 16px", borderRadius: 999, textDecoration: "none" }}>Book a 20-min call</a>
                 <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ border: "1px solid var(--navy-300)", color: "var(--white)", fontWeight: 600, fontSize: 14, textAlign: "center", padding: "10px 16px", borderRadius: 999, textDecoration: "none" }}>WhatsApp us</a>
               </div>
           </aside>

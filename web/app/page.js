@@ -34,9 +34,9 @@ export default function HomePage() {
 
       <Hero />
       <DeadlineStrip />
-      <div className="show-m" style={{ padding: "0 20px 28px", background: "var(--white)" }}><CallbackForm source="home_callback" /></div>
       <ReviewsSection />
       <About />
+      <div className="show-m" style={{ padding: "0 20px 28px", background: "var(--white)" }}><CallbackForm source="home_callback" /></div>
 
       <section className="home-sec" style={{ padding: "90px 32px", maxWidth: "var(--container-max)", margin: "0 auto" }}>
         <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between", marginBottom: 32, flexWrap: "wrap", gap: 12 }}>
