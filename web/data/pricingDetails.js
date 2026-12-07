@@ -792,6 +792,116 @@ export const PRICE_DETAILS = {
   },
 
 
+  "Complex Case Filing": {
+    solve: solve(
+      ["Three accountants have looked at it and nobody will file it?", "That is the case this plan is for. We read every statement first, tell you in writing what the return will contain and what it will cost, and only then start."],
+      ["Several of our plans each cover part of your year?", "Then none of them is the right fee. Brokers, crypto, foreign assets and business income in one year is one job, not four, and it is priced as one after we have seen it."],
+      ["Forms 67, 10E and 10-IEA all in the same year?", "We work out which ones actually apply, in what order, and what each one needs to be filed before. Filing them in the wrong order is the usual reason relief is refused."],
+      ["Worried the computation will not match what you were told?", "You get a custom computation sheet showing every source, every set-off and how the final figure was reached, before anything is filed."],
+    ),
+    include: [
+      "A reading of all your statements before any fee is confirmed, and the fee in writing before work starts.",
+      "Every income source in one return: salary, capital gains, business or professional income, foreign income and other sources.",
+      "A custom computation sheet showing each source, the set-off and carry-forward working, and the final figure.",
+      "The forms the year actually needs, worked out and filed in the right order.",
+      "AIS, TIS and 26AS cross-check, filing, e-verification and the working papers sent back to you.",
+    ],
+    exclude: [
+      "Tax audit under section 44AB and the audit report.",
+      "Replies to notices, appeals and assessments, which are quoted separately.",
+      "Valuation reports and accountant certification, where the law needs them from a separate professional.",
+      "Writing your books of account from scratch.",
+      "Tax, interest and late fees. You pay these to the government.",
+    ],
+    need: [
+      "PAN, Aadhaar, the mobile number linked to Aadhaar, and your income tax portal login.",
+      "Last year's return and computation, which is usually the fastest way to see the shape of the case.",
+      "Every broker, crypto, foreign and bank statement for the year.",
+      "Form 16 and salary slips, and books or bank statements for any business income.",
+      "Anything you have already been told by another adviser, so we can tell you where we agree and where we do not.",
+    ],
+    terms: [
+      ...COMMON_TERMS,
+      "The published figure is a starting price. The final fee is confirmed in writing after a consultation, before any work begins.",
+      "If the case turns out to fit one of our standard packages, we tell you and charge that package instead. We do not keep the higher fee because you asked here first.",
+      "No outcome is promised. We tell you what the law says and where a view is being taken rather than a rule applied.",
+    ],
+  },
+
+  "Income Tax Notice Reply": {
+    solve: solve(
+      ["A notice arrived and you do not know how serious it is?", "Send it to us before you do anything. Most notices are routine and need one clear reply. Some are not. The first thing we tell you is which kind you have."],
+      ["Tempted to just agree with the department to make it stop?", "Agreeing to a demand you do not actually owe is the most expensive mistake people make with a notice. We check the demand against your filed return, AIS and 26AS first."],
+      ["Deadline on the notice is close?", "Tell us the date on the notice when you send it. The reply window is what decides the order we work in, not when you happened to call."],
+      ["Not sure if replying will make it worse?", "A notice that is answered on the record with the right documents usually closes. One that is ignored becomes a demand, and then recovery."],
+    ),
+    include: [
+      "Reading the notice and telling you plainly which section it is under and what it is actually asking.",
+      "Checking it against your filed return, AIS, TIS and 26AS before any reply is drafted.",
+      "Drafting the reply with the documents it needs, and filing it on the portal.",
+      "One round of submission, and the acknowledgement sent back to you.",
+      "A plain answer on whether the notice needs a revised return instead of a reply.",
+    ],
+    exclude: [
+      "A second round of submission after the department responds, which is quoted before we start it.",
+      "A revised or updated return, if the notice turns out to need one.",
+      "More than one assessment year. Each year is its own fee.",
+      "Scrutiny assessments and appeals, which are separate services.",
+      "Tax, interest and penalties. You pay these to the government.",
+    ],
+    need: [
+      "The notice itself, as the PDF from the portal or a clear photograph of every page.",
+      "Your income tax portal login, and PAN and Aadhaar.",
+      "The return and computation for the year the notice covers.",
+      "Any document the notice specifically asks for.",
+      "Anything you have already filed or said in response, so we do not contradict it.",
+    ],
+    terms: [
+      ...COMMON_TERMS,
+      "The published figure is a starting price. The final fee is confirmed after a consultation, once we see the notice, the section it is under and the years it covers.",
+      "The fee covers one reply and one round of submission for one assessment year.",
+      "Where the notice arises on a return we did not prepare, the higher of this fee and the matching return fee applies.",
+      "No outcome is promised. We prepare the reply properly and file it on time; the department decides.",
+    ],
+  },
+
+  "Income Tax Scrutiny Assessment": {
+    solve: solve(
+      ["A scrutiny notice feels like an accusation?", "It usually is not. Cases are picked on risk parameters and at random, and the type of return or the form you used does not cause it. What matters is the record you can produce."],
+      ["Months of questions and no idea where it ends?", "A scrutiny runs over several rounds. We keep one file: what was asked, what was given, what is still open. You get that file, so nobody has to remember."],
+      ["We filed your return, so does that help?", "Yes, and the fee reflects it. The computation, the proofs and the reconciliation already exist in our working papers, so the case starts from a record instead of from scratch."],
+      ["Returns were filed elsewhere and nobody will take the case?", "We take those. The first weeks are spent reading someone else's record, which is why that fee is higher, and we tell you the figure before we start."],
+    ),
+    include: [
+      "Reading the notice and the full record for the year, and telling you where the exposure actually is.",
+      "Document review and the preparation of each submission.",
+      "Replies filed on the portal across the rounds the case needs.",
+      "One file kept through the case: what was asked, what was submitted, what remains open.",
+      "A plain assessment of the likely range of outcomes, and where a position is weak.",
+    ],
+    exclude: [
+      "Appeals after the assessment order, which are a separate service.",
+      "Tax audit, valuation reports and accountant certification where the law needs them from a separate professional.",
+      "More than one assessment year. Each year is its own case and its own fee.",
+      "Representation that needs a physical appearance outside Kolkata, which is quoted separately.",
+      "Tax, interest and penalties. You pay these to the government.",
+    ],
+    need: [
+      "The scrutiny notice and every notice already received for that year.",
+      "The return, computation and all schedules for the year.",
+      "Bank statements, books, invoices and agreements for the year.",
+      "Anything already submitted in the case, and by whom.",
+      "Your income tax portal login.",
+    ],
+    terms: [
+      ...COMMON_TERMS,
+      "The published figures are starting prices. The final fee is confirmed after a consultation, once we see the scope of the case.",
+      "The lower figure applies where we filed that year's return. Where it was filed elsewhere, the higher figure applies, because the year has to be reconstructed before it can be defended.",
+      "A case runs over months and several rounds of submission. The fee is settled case by case, in writing, before we start.",
+      "No outcome is promised, and no view is given on how the department will decide.",
+    ],
+  },
+
   "GST Annual Return (GSTR-9 and GSTR-9C)": {
     solve: solve(
       ["Twelve months of returns that never tied up with the books?", "That is the whole job. We reconcile your GSTR-1 and GSTR-3B against your books table by table, and show you each difference and where it came from before anything is filed."],
