@@ -86,7 +86,8 @@ export const PRICE_LIST = [
     ["Monthly NIL return, month to month", "₹500 / month", "₹590"], ["Quarterly (QRMP) NIL return, annual", "₹2,000 / year", "₹2,360"],
     ["Quarterly (QRMP) NIL return, quarter by quarter", "₹600 / quarter", "₹708"] ] },
   { name: "GST Reconciliation only", per: "per month, without filing", rows: [
-    ["Reconciliation-only", "₹3,500", "₹4,130"], ["Extra documents", "₹800", "₹944"] ] },
+    ["Reconciliation-only", "₹4,300", "₹5,074"], ["Extra documents", "₹800", "₹944"] ],
+    note: "Your own filer files the returns; we check the data. If you would rather we did both, Plan B of GST Return Filing (GSTR-1 and 3B) is ₹5,000 a month and carries these same checks plus the filing — less than buying reconciliation and filing separately." },
   { name: "E-commerce GST Filing", per: "per month, for marketplace sellers", rows: [
     ["Marketplace Standard (3 platforms, 500 orders)", "₹799", "₹943"], ["Marketplace Pro (8 platforms, 1,000 orders)", "₹999", "₹1,179"],
     ["Marketplace + B2C Sales (3 platforms, 1,000 orders)", "₹1,199", "₹1,415"], ["Marketplace Pro + B2C Sales (8 platforms, 2,000 orders)", "₹1,399", "₹1,651"],

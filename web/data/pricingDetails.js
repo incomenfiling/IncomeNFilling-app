@@ -80,7 +80,7 @@ export const PRICE_DETAILS = {
       ["Chasing vendors?", "Plan C emails up to 15."],
     ),
     matrices: [MONTHLY_MATRIX],
-    notes: ["Plan A files your Excel as it is, with no checks. Plan C GST is rounded to the nearest rupee."],
+    notes: ["Plan A files your Excel as it is, with no checks. Plan C GST is rounded to the nearest rupee.", "Plan B is Plan A's filing plus the checks we also sell on their own as GST Reconciliation only (₹4,300 a month). Taken together in Plan B they cost ₹5,000, which is less than the two bought separately."],
     extras: [
       { h: "More than 300 documents?", table: { head: ["Own documents / month", "Plan A", "Plan B", "Plan C"], rows: [
         ["Up to 300", "₹1,200", "₹5,000", "₹9,999"],
