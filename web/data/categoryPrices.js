@@ -4,7 +4,7 @@ import { PRICE_LIST } from "@/data/pricing";
 const HEADLINE = {
   GST: ["GST registration", "GST Registration"],
   ITR: ["ITR filing", "ITR-1 Salaried"],
-  INC: ["Private Limited registration", "Private Limited Company Registration", true],
+  // INC omitted on purpose: company registration is quoted, not published (owner, 7 Dec 2026).
   ROC: ["LLP annual compliance", "LLP ROC Annual Compliance"],
   ACC: ["Monthly accounts", "Accounting and Cash-Flow Desk"],
   DOC: ["Digital signature", "Digital Signature Certificate (DSC)"],

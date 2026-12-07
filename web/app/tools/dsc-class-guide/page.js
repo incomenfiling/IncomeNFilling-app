@@ -10,7 +10,7 @@ export const metadata = {
 };
 
 const faqs = [
-  ["How much does a DSC cost?", "A one-year Class 3 signature certificate is \u20b91,590 final on our Basic service and \u20b91,890 final on the Assisted service, including the Hype USB token and key ring. A signature and encryption combo is \u20b92,590 and \u20b92,900. There is no government fee on a digital signature."],
+  ["How much does a DSC cost?", "A one-year Class 3 signature certificate is \u20b91,590 final on our Basic service and \u20b91,890 final on the Assisted service, including the Hyp USB token and key ring. A signature and encryption combo is \u20b92,590 and \u20b92,900. There is no government fee on a digital signature."],
   ["How long does a DSC take?", "About 30 minutes on the Assisted service once your documents are verified and the certifying authority responds, within working hours. 24 to 48 hours on the Basic service."],
   ["Is Class 2 DSC still available?", "No. Class 2 certificates were discontinued from 1 January 2021. Class 3 is the class issued today and it is accepted on the MCA, GST, income tax, DGFT and e-tender portals."],
   ["Do I need signing or signing plus encryption?", "Signing is enough for MCA, GST and income tax filings. E-tenders usually need signing plus encryption, called a combo."],
@@ -32,7 +32,7 @@ export default function Page() {
         ]} />
       </Sec>
       <Sec h="What a DSC costs">
-        <p style={T}>These are final prices. A new DSC includes the Pentasign Class 3 certificate, a Hype USB token and a key ring. There is no government fee on a digital signature.</p>
+        <p style={T}>These are final prices. A new DSC includes the Pantasign Class 3 certificate, a Hyp USB token and a key ring. There is no government fee on a digital signature.</p>
         <div tabIndex={0} role="region" aria-label="Table, scroll sideways" style={tableWrap}>
           <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 520 }}>
             <thead><tr><th style={th}>Certificate type (1 year)</th><th style={th}>Basic: you complete the steps</th><th style={th}>Assisted: we do them with you</th></tr></thead>
@@ -46,7 +46,7 @@ export default function Page() {
         <ul style={{ ...T, paddingLeft: 20, display: "grid", gap: 6, marginTop: 10 }}>
           <li><strong>Ready in</strong> about 30 minutes on the Assisted service, once your documents are verified and the certifying authority responds in working hours. 24 to 48 hours on Basic.</li>
           <li><strong>Delivery</strong> is same day in Kolkata on the Assisted service, if documents are verified by 3 PM and our delivery partner is available. Outside Kolkata it goes by courier at actual cost.</li>
-          <li>Already hold a Hype token, for example on a renewal? Deduct &#8377;390 from any Assisted price.</li>
+          <li>Already hold a Hyp token, for example on a renewal? Deduct &#8377;390 from any Assisted price.</li>
         </ul>
         <p style={{ ...T, marginTop: 10 }}>Two and three year validity, foreign-individual certificates and optional services are on the <Link href="/pricing/dsc" style={{ color: "var(--navy-800)", fontWeight: 700 }}>full DSC price list</Link>.</p>
       </Sec>

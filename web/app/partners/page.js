@@ -41,7 +41,7 @@ export default function Page() {
       </Sec>
       <Sec h="What we do for you">
         <Tiles items={[
-          ["Digital signature certificates", "Class 3 certificates with a Hype USB token for your clients. Kolkata delivery by porter or courier, other cities by courier. Technical support during office hours."],
+          ["Digital signature certificates", "Class 3 certificates with a Hyp USB token for your clients. Kolkata delivery by porter or courier, other cities by courier. Technical support during office hours."],
           ["Accounting and cash-flow desk", "Books in Tally from your clients' soft copies, bank reconciliation, GST and TDS working and filing, debtor and creditor ageing, monthly P&L and Balance Sheet. Plans by number of entries per month, per client."],
           ["Add-ons, quoted in writing", "Payroll, invoices and e-way bills, GSTR-9, refunds, notices and backlog work. Nothing is charged without your yes."],
         ]} />
