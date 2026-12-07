@@ -99,6 +99,7 @@ export function PriceGroupPage({ groupKey }) {
                 })}
               </div>
               {s.note && <p style={{ ...T, fontSize: 14, marginTop: 12 }}>{s.note}</p>}
+              <PriceDetails name={s.name} variant="rates" />
               <PriceDetails name={s.name} variant="solve" />
               {PRICE_DETAILS[s.name] && (
                 <p style={{ ...T, marginTop: 12 }}>
