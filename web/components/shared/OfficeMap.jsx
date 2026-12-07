@@ -245,8 +245,8 @@ export function OfficeMap({ contactChannels } = {}) {
         ) : (
           <div style={{ display: "grid", gridTemplateColumns: "repeat(3,1fr)", borderTop: "1px solid var(--ink-100)" }}>
             {[["2017", "Established"], ["New Ballygunge Palace", "Head office"], ["Pan-India", "Clients"]].map((s, si) => (
-              <div key={s[1]} style={{ textAlign: "center", padding: "14px 0", borderLeft: si ? "1px solid var(--ink-100)" : "none" }}>
-                <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>{s[0]}</div>
+              <div key={s[1]} style={{ textAlign: "center", padding: "14px 10px", borderLeft: si ? "1px solid var(--ink-100)" : "none", display: "flex", flexDirection: "column", justifyContent: "space-between", gap: 4 }}>
+                <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: s[0].length > 14 ? "var(--text-lg)" : "var(--text-xl)", lineHeight: 1.2, textWrap: "balance", color: "var(--navy-900)" }}>{s[0]}</div>
                 <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--ink-500)" }}>{s[1]}</div>
               </div>
             ))}
