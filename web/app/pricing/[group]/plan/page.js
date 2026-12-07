@@ -29,7 +29,7 @@ export default async function Page({ params, searchParams }) {
       <NavBar active="pricing" />
       <section style={{ background: "var(--navy-900)", padding: "clamp(28px,5vw,48px) 20px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
-          <Link href={`/pricing/${group}#${s.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`} style={{ ...T, color: "var(--navy-300)", textDecoration: "none", fontSize: 14 }}>← All {s.name} plans</Link>
+          <Link href={`/pricing/${group}#${s.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`} style={{ ...T, color: "var(--navy-300)", textDecoration: "none", fontSize: 14, display: "inline-flex", alignItems: "center", minHeight: 32, padding: "4px 0" }}>← All {s.name} plans</Link>
           <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(24px,4vw,36px)", color: "var(--white)", margin: "10px 0 6px" }}>{s.name}: {p.label}</h1>
           <p style={{ ...T, color: "var(--navy-300)" }}>{s.per}{p.r[3] ? ` · ${p.r[3]}` : ""}</p>
         </div>

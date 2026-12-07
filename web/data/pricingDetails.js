@@ -1237,6 +1237,141 @@ export const PRICE_DETAILS = {
       "Udyam registration does not need renewal. Details should be updated when they change.",
     ],
   },
+  "Professional Tax Registration (PTRC / PTEC)": {
+    solve: solve(
+      ["PTRC or PTEC, and do you need both?", "PTRC is for an employer who deducts the tax from staff salaries. PTEC is for the company, firm or professional paying in its own name. A company with employees needs both. We tell you which applies before you pay us anything."],
+      ["Started the business months ago and never registered?", "Late application carries a penalty. We apply now and tell you plainly what the exposure for the gap is, rather than filing quietly and letting you find out later."],
+      ["No idea which slab your staff fall in?", "The note that comes with your certificate maps your actual salary figures to the slabs in force, so the first month's deduction is right."],
+      ["Worried the application will sit with the department?", "We track it on the portal and follow up until the certificate is issued. One person prepares it, another checks it before submission."],
+    ),
+    include: [
+      "The portal application for PTRC, PTEC or both, whichever your case needs.",
+      "Document review before submission, so the application is not rejected for a paper problem.",
+      "Follow-up on the portal until the certificate is issued.",
+      "A written note on which slab applies to your staff, and what your first deposit will be.",
+      "Any type of person: company, firm, LLP, proprietor, professional or employer, at one fee.",
+    ],
+    exclude: [
+      "Government tax, interest and penalties, including any penalty for a late application. You pay these at actuals.",
+      "The monthly deposits and the annual return after registration, which are the PTRC yearly plan.",
+      "Professional tax of other states. This price is for West Bengal.",
+      "Payroll, PF and ESIC registration.",
+      "Replies to department notices, which are quoted separately.",
+    ],
+    need: [
+      "PAN, address proof, and the business registration paper: certificate of incorporation, partnership deed or shop licence.",
+      "For PTRC, a list of employees with names and monthly gross salary.",
+      "Your mobile number and email for the portal OTP.",
+      "The date the business started, which decides whether a late-application penalty applies.",
+    ],
+    terms: [
+      "Our fee is for professional work. Government tax, interest and penalties go to the government at actuals.",
+      "Registration is paid in advance.",
+      "We tell you before applying whether your case needs PTRC, PTEC or both, and whether the gap since you started carries a penalty.",
+    ],
+  },
+
+  "PTRC Yearly Plan: Monthly Payment and Form III": {
+    solve: solve(
+      ["The 21st comes round every month and someone forgets?", "That is what this plan removes. We hold the calendar, prepare the challan and remind you before the date. Late payment carries interest of 1% of the tax for every month of delay."],
+      ["Slabs changed from 1 October 2026 and your deduction never moved?", "West Bengal changed them by Notification No. 1607-F.T. dated 16 September 2026. We map every employee to the slab in force for that salary month, so you are not under-deducting or over-deducting."],
+      ["Staff count keeps changing?", "The deduction chart is rebuilt each month from the salary figures you send, so joiners and leavers are handled. If your count crosses your plan, we move you up from the next month and tell you first."],
+      ["Form III never filed and you do not know if it matters?", "It is the annual return and it can only be filed once the year's tax is paid. We clear any backlog first, then file it."],
+    ),
+    include: [
+      "A deduction chart for every employee, every month, built from the salary figures you send.",
+      "The challan prepared and the tax deposited on the portal by the 21st, with the GRN, for all twelve months.",
+      "A reminder before each monthly date.",
+      "The annual Form III return filed after the year's tax is paid.",
+      "A move to the next plan band, told to you in advance, if your employee count grows past your band.",
+    ],
+    exclude: [
+      "The government tax itself, deducted from salaries. We deposit it only after you send us the money.",
+      "Interest and penalties, including interest caused by late salary details from you.",
+      "PTEC, which is the entity's own yearly payment and a separate line.",
+      "Payroll preparation, PF and ESIC returns.",
+      "Clearing months from earlier years, which is the backlog service.",
+    ],
+    need: [
+      "Your PTRC certificate and portal login.",
+      "A list of employees with monthly gross salary, and the salary figure for each month by the 15th.",
+      "Money for the tax, sent before the deposit date.",
+      "Any months already paid this year, so nothing is paid twice.",
+    ],
+    terms: [
+      "Our fee is for professional work. Tax, interest and penalties go to the government at actuals.",
+      "The plan is paid in advance for the period and is not refunded once the period starts.",
+      "You send salary details by the 15th of each month. If they come later, we cannot promise the deposit by the 21st and the interest is yours.",
+      "The band is set by your employee count. If it crosses the band, we move you to the next one from the following month and tell you first.",
+      "Only some months of the year are also possible, month by month, at the rate in the note on the price page.",
+    ],
+  },
+
+  "PTEC Yearly Payment": {
+    solve: solve(
+      ["Not sure whether PTEC even applies to you?", "It applies to the company, firm, LLP, trader or professional in its own name, separately from anything deducted from staff salaries. We check your case and say plainly whether you owe it."],
+      ["Do not know your amount?", "The company figure is 2,500 rupees a year. For a firm, LLP, trader or professional it depends on turnover or income, up to 2,500 a year. We work out your exact figure before you send any money."],
+      ["31 July passed?", "Late payment carries interest of 1% of the tax for every month of delay. We tell you the interest figure with the tax, so the challan is right the first time."],
+      ["Need the challan for your own records or an audit?", "You get the challan and the GRN, which is the proof the payment reached the state, not just a screenshot of a form."],
+    ),
+    include: [
+      "The yearly PTEC payment made on the state portal.",
+      "The challan and the GRN sent to you for your records.",
+      "Your exact amount worked out and confirmed before any payment.",
+      "The due date tracked, which is 31 July.",
+    ],
+    exclude: [
+      "The government tax itself. We pay it only after you send us the money.",
+      "Interest and penalties for a late payment. You pay these at actuals.",
+      "PTRC, the monthly deduction from staff salaries, which is a separate plan.",
+      "Earlier years left unpaid, which is the backlog service.",
+      "Professional tax of other states.",
+    ],
+    need: [
+      "Your PTEC enrolment number and portal login.",
+      "The entity type, and turnover or income if you are a firm, trader or professional.",
+      "Money for the tax, before the due date.",
+    ],
+    terms: [
+      "Our fee is for professional work. Tax and interest go to the government at actuals.",
+      "Paid in advance, and not refunded once the payment is made.",
+      "Send the money in good time. A payment made after 31 July carries interest, and that interest is yours.",
+    ],
+  },
+
+  "Professional Tax Other Services": {
+    solve: solve(
+      ["Years of unpaid months and nobody will touch it?", "We take those. Old months are cleared year by year, oldest first, because the annual Form III for a year cannot be filed until that year's tax is paid."],
+      ["Business closed but the registration is still live?", "An open registration keeps generating returns and penalties. Cancellation stops the clock, and it is a fixed fee for PTRC or PTEC."],
+      ["A notice arrived from the department?", "Send it before replying to anything. The fee depends on what the notice asks and which years it covers, so it is quoted in writing after we read it, not before."],
+      ["Do not know how much the backlog will cost in tax?", "We work out the tax, the interest at 1% a month and any penalty, and show you the total before you commit to clearing it."],
+    ),
+    include: [
+      "Old months or an old Form III cleared, priced per year cleared.",
+      "Cancellation of a PTRC or PTEC registration that is no longer needed.",
+      "The tax, interest and penalty for a backlog worked out and shown to you before anything is paid.",
+      "The order of work set so each year's return can actually be filed.",
+    ],
+    exclude: [
+      "Government tax, interest and penalties on the backlog. You pay these at actuals.",
+      "Replies to department notices and appeals, which are quoted in writing after we read the notice.",
+      "Professional tax of other states.",
+      "The current year's monthly deposits, which are the PTRC yearly plan.",
+    ],
+    need: [
+      "Your PTRC or PTEC certificate and portal login.",
+      "Which years and months are unpaid, as far as you know.",
+      "Salary records for the years being cleared.",
+      "Any notice already received, with every page.",
+      "For a cancellation, the date the business or the employment stopped.",
+    ],
+    terms: [
+      "Our fee is for professional work. Tax, interest and penalties go to the government at actuals.",
+      "Backlog work is priced per year cleared. We tell you the number of years and the total fee before we start.",
+      "A notice reply is quoted in writing after we read the notice. No outcome is promised.",
+    ],
+  },
+
   "Professional Tax in Kolkata": {
     solve: solve(
       ["Not sure: PTRC or PTEC?", "PTRC is for an employer who deducts tax from staff salary. PTEC is for the company, firm or professional paying in its own name. We tell you which you need."],

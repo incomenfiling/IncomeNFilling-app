@@ -62,7 +62,7 @@ export default async function Page({ params }) {
 
       <section style={{ background: "var(--navy-900)", padding: "clamp(28px,5vw,56px) 20px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
-          <Link prefetch={false} href={`/pricing/${group}`} style={{ ...T, color: "var(--navy-300)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: 24 }}>← All {g.tab} prices</Link>
+          <Link prefetch={false} href={`/pricing/${group}`} style={{ ...T, color: "var(--navy-300)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: 32, padding: "4px 0" }}>← All {g.tab} prices</Link>
           <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(24px,4.4vw,38px)", color: "var(--white)", margin: "10px 0 8px" }}>{s.name}</h1>
           <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680 }}>{s.per}</p>
           <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680, marginTop: 4 }}>{s.final ? "Final price." : "Our fee + 18% GST, fixed in writing before we start."}</p>
