@@ -47,11 +47,20 @@ export async function POST(request) {
     }
   }
 
-  // Too-fast / no-timing submissions come from scripts posting straight to the API: pretend success.
+  // Timing check. Our own forms always send `elapsed` (lib/postLead.js), so a post with
+  // no timing at all did not come from a page of ours: pretend success and drop it.
   const elapsed = Number(body?.elapsed);
-  if (!Number.isFinite(elapsed) || elapsed < 3000) {
+  if (!Number.isFinite(elapsed)) {
     return NextResponse.json({ ok: true });
   }
+  // Under 0.8s nobody has read the form, let alone typed in it.
+  if (elapsed < 800) {
+    return NextResponse.json({ ok: true });
+  }
+  // Between 0.8s and 3s a real person using browser autofill can submit. The old floor
+  // was 3s and threw those away behind a success message, so the enquiry vanished and
+  // the customer thought it had been sent. Deliver them now, flagged for the caller.
+  const fastSubmit = elapsed < 3000;
 
   // Link spam: real enquiries rarely contain more than one link.
   if ((String(body?.notes ?? "").match(/https?:\/\//gi) || []).length > 2) {
@@ -70,7 +79,7 @@ export async function POST(request) {
   // version used to be glued on here and buried the customer's own words.
   // Same id on the retry, so a duplicate row can be spotted and removed in the Sheet.
   const leadId = Math.random().toString(36).slice(2, 8);
-  const meta = `[${clip(body?.pageUrl, 60) || "/"}${utm ? " | " + utm : ""} | ${consentNote === "consent ticked" ? "consent" : "notice shown"} | id ${leadId}]`;
+  const meta = `[${clip(body?.pageUrl, 60) || "/"}${utm ? " | " + utm : ""} | ${consentNote === "consent ticked" ? "consent" : "notice shown"}${fastSubmit ? ` | CHECK: submitted in ${Math.round(elapsed)}ms` : ""} | id ${leadId}]`;
   const notes = (notes0 ? notes0 + " " : "") + meta;
   const source = clip(body?.source, 40) || "website";
 
