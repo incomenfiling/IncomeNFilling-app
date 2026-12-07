@@ -16,6 +16,7 @@ const ITR_FROM = serviceLink("ITR-1 (Salaried)").price?.from;
 const H2 = { fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: "40px 0 16px" };
 const P = { fontFamily: "var(--font-body)", color: "var(--ink-500)", fontSize: "var(--text-base)", lineHeight: "var(--leading-base)", margin: 0 };
 const LI = { ...P, marginBottom: 8 };
+const PILL = { minHeight: 44, display: "inline-flex", alignItems: "center", justifyContent: "center", padding: "0 20px", borderRadius: 999, fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 15, textDecoration: "none" };
 const List = ({ items }) => (
   <ul style={{ margin: 0, paddingLeft: 22 }}>{items.map((t) => <li key={t} style={LI}>{t}</li>)}</ul>
 );
@@ -85,6 +86,15 @@ export default function ITRFilingPage() {
             <p style={{ ...P, maxWidth: 640 }}>
               We prepare and file income tax returns for salaried people, professionals, traders and businesses. Every return is prepared by one person and checked by another, before and after filing.
             </p>
+            <div className="itr-topcta">
+              <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", color: "var(--navy-900)" }}>
+                {ITR_FROM ? `${ITR_FROM} for a salaried return` : "Packages by income and ITR form"}
+              </div>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: 10, marginTop: 12 }}>
+                <Link href="/pricing/income-tax" style={{ ...PILL, background: "var(--navy-900)", color: "var(--white)" }}>See ITR prices</Link>
+                <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ ...PILL, background: "var(--gold-500)", color: "var(--navy-900)" }}>Book a 20-min call</a>
+              </div>
+            </div>
             <h2 style={H2}>Who needs this</h2>
             <List items={WHO} />
             <p style={{ ...P, marginTop: 12 }}>Whether you must file depends on your income and other conditions. If you are unsure, send us your documents and we will tell you.</p>

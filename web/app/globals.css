@@ -6,6 +6,9 @@
   --paper: #FAFBFC; --paper-alt: #EEF3F8; --white: #FFFFFF;
   --status-positive: #157A47; --status-positive-300: #4FD897; --brand-whatsapp: #0B6E5A; --status-warning: var(--gold-600); --status-critical: #C62B33; --status-neutral: var(--ink-500); --status-negative: #C62B33;
   --whatsapp-green: #25D366;
+  /* #25D366 is 1.98:1 on white: fine as a background behind white text,
+     unreadable as text. Use --whatsapp-ink (7.67:1) for green link text. */
+  --whatsapp-ink: #075E54;
   --surface-page: var(--paper); --surface-page-alt: var(--paper-alt); --surface-card: var(--white); --surface-inverse: var(--navy-900); --surface-inverse-raised: var(--navy-800);
   --text-heading: var(--navy-900); --text-body: var(--ink-700); --text-muted: var(--ink-500); --text-on-inverse: var(--white); --text-on-inverse-muted: var(--navy-300); --text-accent: var(--gold-600);
   --border-subtle: var(--ink-100); --border-inverse: rgba(255,255,255,.14);
@@ -113,7 +116,19 @@ input:focus-visible, textarea:focus-visible { outline: 2px solid var(--navy-700)
 .on-dark a:focus-visible, .on-dark button:focus-visible { outline-color: var(--gold-400); }
 
 .finder-search:focus-within { outline: 3px solid var(--navy-700); outline-offset: 2px; }
-@media (prefers-reduced-motion: reduce) { .fab-pulse { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) {
+  .fab-pulse { animation: none !important; }
+  /* Animations are declared inline in JSX, so only !important can override them.
+     Duration+iteration (not animation:none) so entrance keyframes with fill-mode
+     both still land on their final frame instead of staying at opacity 0. */
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
+    transition-duration: .001ms !important;
+  }
+  html { scroll-behavior: auto !important; }
+}
 
 .cc-bar{bottom:16px}
 @media(max-width:1023px){.cc-bar{bottom:76px}}
@@ -139,11 +154,12 @@ html{scroll-padding-top:100px}
    layout decided in CSS, not by useBP()'s 1440px starting guess. */
 .itr-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start}
 .itr-aside{position:sticky;top:100px}
+.itr-topcta{display:none}
 .svc-hub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;align-items:start}
 .map-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;align-items:stretch}
 .map-canvas{height:540px}
 .map-slot{min-height:740px}
-@media(max-width:1023px){.itr-grid{grid-template-columns:1fr}.itr-aside{position:relative}.map-grid{grid-template-columns:1fr}.map-canvas{height:340px}.map-slot{min-height:1145px}}
+@media(max-width:1023px){.itr-grid{grid-template-columns:1fr}.itr-aside{position:relative}.itr-topcta{display:block;background:var(--white);border:1px solid var(--ink-100);border-radius:var(--radius-lg);padding:20px;margin-top:24px}.map-grid{grid-template-columns:1fr}.map-canvas{height:340px}.map-slot{min-height:1145px}}
 .svc-hub-hero{padding:66px 32px 120px}
 .svc-hub-h1{font-size:var(--text-5xl)}
 .svc-sort{display:flex;align-items:center;gap:8px;flex-shrink:0}

@@ -163,7 +163,7 @@ export function ContactCTA() {
                     <HeroCTAButton variant="primary">{busy ? "Sending…" : "Send Message"}</HeroCTAButton>
                     <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)" }}>
                       or{" "}
-                      <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ color: "var(--whatsapp-green)", fontWeight: "var(--weight-semibold)" }}>
+                      <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ color: "var(--whatsapp-ink)", fontWeight: "var(--weight-semibold)" }}>
                         chat on WhatsApp
                       </a>
                       {" "}or{" "}
@@ -175,7 +175,7 @@ export function ContactCTA() {
                   {err && (
                     <div role="alert" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative)" }}>
                       {err} Or{" "}
-                      <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ color: "var(--whatsapp-green)", fontWeight: "var(--weight-semibold)" }}>message us on WhatsApp</a>.
+                      <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ color: "var(--whatsapp-ink)", fontWeight: "var(--weight-semibold)" }}>message us on WhatsApp</a>.
                     </div>
                   )}
                 <ConsentNote />
