@@ -425,7 +425,7 @@ export const SERVICE_PAGES = [
     listed: "Income Tax Notice Handling",
     metaTitle: "Income Tax Notice Reply | Income N Filing",
     metaDescription:
-      "Received an income tax notice? We help you read it, collect your documents and prepare a reply on the e-filing portal. Based at New Ballygunge Palace, Kolkata.",
+      "Received an income tax notice? We read it, tell you which section it is under, collect your documents and file the reply on the portal. Kolkata, all India.",
     intro:
       "An income tax notice is not always a sign of trouble. Many are routine intimations or requests for information. We help you understand what the notice says, what the department is asking for, and prepare a clear reply with the right documents before the date on the notice.",
     whoNeeds: [
