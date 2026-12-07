@@ -6,7 +6,7 @@ import { SOCIALS } from "@/components/shared/icons";
 import { HUB_CATEGORIES } from "@/data/categories";
 import { categoryHref } from "@/data/serviceSlugs";
 import { POPULAR_SERVICES } from "@/data/menu";
-import { PHONE_DISPLAY, EMAIL, OFFICES, SOCIAL_LINKS } from "@/data/content";
+import { PHONE_DISPLAY, PHONE_HREF, EMAIL, OFFICES, SOCIAL_LINKS } from "@/data/content";
 
 const QUICK_LINKS = [
   ["Home", "/"],
@@ -82,8 +82,8 @@ export function Footer() {
               Due dates and rule changes, explained in plain words.
             </p>
             <Link prefetch={false} href="/blog" style={{ display: "inline-block", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, color: "var(--navy-950)", background: "var(--gold-500)", borderRadius: "var(--radius-md)", padding: "0 18px", minHeight: 44, display: "inline-flex", alignItems: "center", textDecoration: "none" }}>Read our latest guides →</Link>
-            <div style={{ marginTop: 18, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)" }}>☎ {PHONE_DISPLAY}</div>
-            <div style={{ marginTop: 6, fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)" }}>✉ {EMAIL}</div>
+            <a href={PHONE_HREF} style={{ display: "inline-block", marginTop: 18, padding: "4px 0", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none" }}>☎ {PHONE_DISPLAY}</a>
+            <a href={`mailto:${EMAIL}`} style={{ display: "inline-block", marginTop: 2, padding: "4px 0", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none" }}>✉ {EMAIL}</a>
             {OFFICES.map((o) => (
               <address key={o.city} style={{ marginTop: 8, fontStyle: "normal", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", lineHeight: 1.5, maxWidth: 260 }}>
                 ⌖ <strong style={{ color: "var(--white)", fontWeight: 600 }}>{o.city}{o.head ? " (head office)" : ""}</strong><br />{o.addr}, {o.city}, {o.region}
