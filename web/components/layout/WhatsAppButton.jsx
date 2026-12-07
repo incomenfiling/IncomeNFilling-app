@@ -14,7 +14,11 @@ export function WhatsAppButton({ bottom }) {
       style={{
         position: "fixed", bottom: bottom ?? 26, right: 26,
         width: 56, height: 56, borderRadius: "50%",
-        background: "var(--whatsapp-green)", display: "flex", alignItems: "center", justifyContent: "center",
+        // NO inline `display` here. globals.css hides .wa-fab below 639px and shows the
+        // mobile action bar instead, but an inline display beats a stylesheet rule, so
+        // the bubble stayed on phones and sat on top of the reviews link, the Quick
+        // Answers pill and the open menu's Book-a-call button. Reported 7 Dec 2026.
+        background: "var(--whatsapp-green)", alignItems: "center", justifyContent: "center",
         boxShadow: "var(--shadow-lg)", zIndex: 80, textDecoration: "none",
       }}
     >

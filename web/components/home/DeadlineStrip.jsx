@@ -22,12 +22,17 @@ export function DeadlineStrip() {
         href="/services/belated-revised-itr-filing"
         style={{ maxWidth: "var(--container-max)", margin: "0 auto", minHeight: 48, display: "flex", alignItems: "center", justifyContent: "center", gap: 10, flexWrap: "wrap", textAlign: "center", textDecoration: "none", fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.45, color: "var(--white)", padding: "10px 0" }}
       >
+        {/* One short sentence, price included. The first version put the message in one
+            span and the price in another: on a 375px phone that wrapped to about four
+            lines of navy above the fold, and once the sticky header covered the top of
+            it only the gold price line showed, reading as a meaningless price bar.
+            Reported from a phone, 7 Dec 2026. */}
         <span>
-          Missed the income tax deadline? A belated return can still be filed until{" "}
+          Missed the ITR deadline? Belated return by{" "}
           <strong style={{ color: "var(--gold-400)" }}>31 December</strong>
-          {DAYS <= 31 ? ` — ${DAYS} ${DAYS === 1 ? "day" : "days"} left` : ""}.
+          {DAYS <= 31 ? `, ${DAYS} ${DAYS === 1 ? "day" : "days"} left` : ""} &mdash;{" "}
+          <strong style={{ color: "var(--gold-400)", whiteSpace: "nowrap" }}>from &#8377;799 + GST &rarr;</strong>
         </span>
-        <span style={{ color: "var(--gold-400)", fontWeight: 700, whiteSpace: "nowrap" }}>From &#8377;799 + GST &rarr;</span>
       </Link>
     </div>
   );

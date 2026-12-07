@@ -6,7 +6,10 @@ import { ConsentNote } from "@/components/ui/ConsentNote";
 
 // Two-field call-back form (name, phone) for service pages and the phone home page. Posts to /api/leads.
 const lbl = { fontFamily: "var(--font-body)", fontSize: 13, fontWeight: 600, color: "var(--ink-700)" };
-const input = { flex: "1 1 150px", minWidth: 0, boxSizing: "border-box", fontFamily: "var(--font-body)", fontSize: 15, padding: "12px 14px", minHeight: 46, borderRadius: "var(--radius-md)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-900)" };
+// width 100%, NOT flex. The label and the field sit in a COLUMN flex wrapper, so a
+// row-style `flex: 1 1 150px` here was read on the vertical axis: every field grew to
+// about 150px tall. Reported from a phone, 7 Dec 2026.
+const input = { width: "100%", minWidth: 0, boxSizing: "border-box", fontFamily: "var(--font-body)", fontSize: 15, padding: "12px 14px", minHeight: 46, borderRadius: "var(--radius-md)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-900)" };
 
 export function CallbackForm({ service, source = "callback", title = "Want a call back?" }) {
   // This form renders more than once on a page, so the label ids must be unique.
