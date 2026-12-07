@@ -170,17 +170,18 @@ html{scroll-padding-top:100px}
 /* Header layout. These were JS branches on useBP(), so the server sent the
    desktop header (60px logo, three columns) and every phone re-laid it out after
    hydration - a shift at the very top of all 80 pages. CSS decides it now. */
-.site-nav{display:grid;grid-template-columns:auto 1fr auto;gap:24px;padding:16px 32px}
+.site-nav{display:grid;grid-template-columns:auto 1fr auto auto;gap:24px;padding:16px 32px}
 .nav-logo{width:60px;height:60px}
 .nav-brand{font-size:19px}
 .nav-desktop{display:flex}
 .nav-desktop-cta{display:inline-block}
+.nav-desktop-tel{display:inline-flex}
 .nav-burger{display:none}
 @media(max-width:1023px){
   .site-nav{grid-template-columns:1fr auto;gap:12px;padding:12px 18px}
   .nav-logo{width:48px;height:48px}
   .nav-brand{font-size:17px}
-  .nav-desktop,.nav-desktop-cta{display:none}
+  .nav-desktop,.nav-desktop-cta,.nav-desktop-tel{display:none}
   .nav-burger{display:flex}
 }
 

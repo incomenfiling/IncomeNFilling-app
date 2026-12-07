@@ -105,8 +105,8 @@ export const PRICE_LIST = [
   { name: "GST Revocation", per: "one case", rows: [
     ["A · Revocation", "₹3,999", "₹4,719"], ["B · Bigger case", "Quoted separately", "We tell you before we start"] ] },
   { name: "GST Refund", per: "per refund application", rows: [
-    ["A · Cash ledger", "₹2,999", "₹3,539"], ["B · Export or inverted duty (plus 2% + GST success fee)", "₹4,999", "₹5,899"],
-    ["C · Notice reply (plus 2% + GST success fee)", "₹7,999", "₹9,439"] ], note: "The success fee applies only when the refund reaches your bank. No result is promised." },
+    ["A · Cash ledger", "₹2,999", "₹3,539"], ["B · Export or inverted duty (plus a success fee of 2% of the refund, + GST)", "₹4,999", "₹5,899"],
+    ["C · Notice reply (plus a success fee of 2% of the refund, + GST)", "₹7,999", "₹9,439"] ], note: "The success fee is 2% of the refund amount actually received, plus GST, and is charged only when the refund reaches your bank. No result is promised." },
   { name: "GST Job Work ITC-04", per: "per ITC-04 filed", rows: [
     ["A · Small (up to 50 challan entries)", "₹1,499", "₹1,769"], ["B · Regular (51 to 200 entries)", "₹2,999", "₹3,539"], ["C · High volume (201 to 500 entries)", "₹5,999", "₹7,079"] ] },
   { name: "GST Composition Scheme", per: "per year (four CMP-08 filings and one GSTR-4)", rows: [

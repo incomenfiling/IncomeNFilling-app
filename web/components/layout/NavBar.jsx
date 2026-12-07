@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { useBP } from "@/lib/useBP";
-import { BOOKING_URL } from "@/data/content";
+import { BOOKING_URL, PHONE_HREF, PHONE_DISPLAY } from "@/data/content";
 import { track } from "@/lib/track";
 import { SERVICE_MENU } from "@/data/menu";
 
@@ -97,6 +97,9 @@ export function NavBar({ active }) {
             );
           })}
         </div>
+        <a className="nav-desktop-tel" href={PHONE_HREF} style={{ alignItems: "center", gap: 7, fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 14, color: "var(--navy-900)", textDecoration: "none", whiteSpace: "nowrap", justifySelf: "end", minHeight: 44 }}>
+          <span aria-hidden="true">☎</span>{PHONE_DISPLAY}
+        </a>
         <a
           className="nav-desktop-cta"
           href={BOOKING_URL}
