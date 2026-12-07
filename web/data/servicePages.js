@@ -918,6 +918,74 @@ export const SERVICE_PAGES = [
     ],
   },
   {
+    slug: "gst-nil-return-filing",
+    guides: [
+      { name: "GST NIL return plans and prices", href: "/pricing/gst" },
+      { name: "Behind on returns? Late GST return filing", href: "/services/late-gst-return-filing" },
+      { name: "Due dates for every return", href: "/tools/due-date-calendar" },
+    ],
+    name: "GST NIL Return Filing",
+    h1: "GST NIL Return Filing",
+    module: "GST",
+    listed: "GST NIL Return Filing",
+    metaTitle: "GST NIL Return Filing in Kolkata | Income N Filing",
+    metaDescription:
+      "No sales this month? You still have to file. We file your nil GSTR-1 and GSTR-3B every period, on time, for a fixed fee agreed in writing.",
+    intro:
+      "A GST registration obliges you to file returns whether or not you did any business. A month with no sales, no purchases and no tax to pay still needs a return, and it is called a nil return. We file yours every period so the late fee never starts running. One person prepares it and another checks it before filing. The fee is fixed in writing.",
+    whoNeeds: [
+      "Businesses registered under GST that have not started trading yet",
+      "Seasonal businesses with months of no sales",
+      "A registration taken for a tender, a licence or a marketplace, and not yet used",
+      "Businesses that have stopped trading but have not cancelled the registration",
+      "Anyone who keeps forgetting the monthly filing and is paying late fees for nothing",
+    ],
+    sections: [
+      { h: "When a return counts as nil", text: "A return is nil for a period when you made no outward supply, have no tax to pay, and claim no input tax credit for that period. If you had even one sale, or any tax under reverse charge, the return is not nil and it has to be filed in the normal way." },
+      { h: "What it costs to miss one", items: [
+        "Late fee on a nil return: ₹20 a day, made up of ₹10 central tax and ₹10 state tax.",
+        "The late fee on a nil return is capped at ₹500 for that return.",
+        "There is no interest, because there is no tax outstanding.",
+        "GSTR-1 and GSTR-3B are counted separately, so a missed period can attract the fee twice.",
+      ], note: "Rates and caps come from government notifications. We confirm what applies to you before anything is paid." },
+      { h: "You can also file it yourself, by SMS", text: "The GST portal lets you file a nil GSTR-3B or a nil GSTR-1 by text message, without logging in. You send NIL, then 3B or R1, then your GSTIN, then the period as MMYYYY, to 14409 from the mobile number registered on the portal, and confirm with the code it sends back. We would rather tell you this than not: if your registration is genuinely dormant and you are organised about dates, it costs you nothing. People come to us when they would rather not think about it every month, or when a period has already been missed.", note: "Source: the GST portal's own help pages for filing nil GSTR-3B and nil GSTR-1 by SMS." },
+      { h: "What we do", items: [
+        "Check each period before filing, so a period that is not actually nil is never filed as nil.",
+        "File nil GSTR-1 and nil GSTR-3B for every period in your plan.",
+        "Track your due dates, monthly or under QRMP, and file before them.",
+        "Send you the filed acknowledgement for each period.",
+        "Tell you when a nil return is no longer the right answer, because you have started trading.",
+      ] },
+      { h: "How it works", ordered: true, items: [
+        "You send your GSTIN and tell us the return is nil for the period.",
+        "We check the portal for anything already reported against your GSTIN for that period.",
+        "One person prepares the return and another checks it.",
+        "We file and send you the acknowledgement.",
+        "We remind you before the next period is due.",
+      ] },
+      { h: "Mistakes we see most", items: [
+        "Filing nil when a sale was made, which then needs an amendment in a later period.",
+        "Filing nil GSTR-3B and forgetting nil GSTR-1, so the late fee runs on the one that was missed.",
+        "Assuming a dormant registration needs nothing until it is used again.",
+        "Letting periods pile up until the registration is suspended for non-filing.",
+        "Keeping a registration no longer needed, when cancelling it would end the filing obligation.",
+      ] },
+      { h: "If you would rather close the registration", text: "If the business has stopped and you do not expect to trade again, filing nil returns forever is not the answer. Cancelling the registration ends the obligation, and there is a final return to file with it. Tell us and we will price that instead." },
+      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and file for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+    ],
+    faqs: [
+      { q: "Do I have to file a GST return if I had no sales at all?", a: "Yes. The obligation follows the registration, not the trading. A period with no sales, no tax and no credit is filed as a nil return." },
+      { q: "What is the late fee on a nil return?", a: "₹20 a day, made up of ₹10 central tax and ₹10 state tax, capped at ₹500 for that return. There is no interest, because no tax is outstanding." },
+      { q: "Can I file a nil return myself?", a: "Yes. The portal allows a nil GSTR-3B or nil GSTR-1 by SMS to 14409 from your registered mobile number. We have set out the format above. People use us when they would rather not track it every month." },
+      { q: "Do I need to file both GSTR-1 and GSTR-3B as nil?", a: "Yes, unless you are on QRMP. They are separate returns and the late fee applies to each one separately." },
+      { q: "What if I am on the QRMP scheme?", a: "Under QRMP the return frequency is quarterly, so there are fewer filings in a year. Our QRMP nil plan is priced separately from the monthly one." },
+      { q: "I have not filed for several months. Can you still help?", a: "Yes, but that is late filing rather than ongoing nil filing. We work out the fee on each pending period first, then file them in order." },
+      { q: "Will filing nil returns stop my registration being cancelled?", a: "Filing on time removes non-filing as a reason. We cannot speak for any other reason the department may have." },
+      { q: "Is the price per return or per period?", a: "Per period, and the period covers both returns where both are due. The plans and what each one includes are on the price page." },
+      { q: "Do you promise a particular outcome?", a: "No. We prepare and file carefully, one person preparing and another checking, and we tell you what we see. We do not promise an outcome from the department." },
+    ],
+  },
+  {
     slug: "late-gst-return-filing",
     guides: [
       { name: "GST late fee and interest calculator", href: "/tools/gst-late-fee-calculator" },
@@ -1121,6 +1189,7 @@ export const SERVICE_PAGES = [
     slug: "nri-income-tax-filing",
     guides: [
       { name: "ITR plans and prices", href: "/services/itr-filing" },
+      { name: "Selling property or shares in India", href: "/services/capital-gains-advisory" },
       { name: "Due dates for every return", href: "/tools/due-date-calendar" },
     ],
     name: "NRI Income Tax Filing",

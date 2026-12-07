@@ -16,6 +16,7 @@ export const SERVICE_PAGE_SLUGS = {
   "FSSAI License": "fssai-license",
   "Belated & Revised ITR": "belated-revised-itr-filing",
   "Late GST Return Filing": "late-gst-return-filing",
+  "GST NIL Return Filing": "gst-nil-return-filing",
   "TCS Return": "tcs-return-filing",
   "Capital Gains Computation": "capital-gains-advisory",
   "NRI Advisory": "nri-income-tax-filing",

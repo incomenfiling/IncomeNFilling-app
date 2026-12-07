@@ -32,6 +32,7 @@ const PRICE_FOR_SLUG = {
   // is where people land from Google, so it must show the "from" figure rather
   // than sending them to the price page to find out there is one.
   "income-tax-notice-handling": "Income Tax Notice Reply",
+  "gst-nil-return-filing": "GST NIL Return Filing",
 };
 
 import { priceSlug as slug } from "@/lib/slug";
