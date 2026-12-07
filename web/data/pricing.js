@@ -123,9 +123,11 @@ export const PRICE_LIST = [
     ["Basic service: you complete the steps yourself, from", "₹1,590", "Final price"] ],
     note: "Full prices by certificate type and validity (1, 2 and 3 years) are on the DSC details page linked above. Already hold a Hyp token? Deduct ₹390 from any Assisted price." },
   { group: "Accounting", name: "Accounting and Cash-Flow Desk", href: "/services/monthly-bookkeeping", per: "per month in Tally, plus a one-time setup fee", rows: [
-    ["A · Starter (up to 120 entries, 1 bank account)", "₹7,999", "₹9,439"], ["B · Business (up to 300 entries, 3 bank accounts)", "₹13,999", "₹16,519"],
-    ["C · Growth (up to 600 entries, 5 bank accounts, recommended)", "₹24,999", "₹29,499"], ["D · Large (up to 1,000 entries, 8 bank accounts)", "₹37,999", "₹44,839"] ],
-    note: "One-time setup fee (before GST): A ₹5,000, B ₹10,000, C ₹18,000, D ₹25,000. Above 1,000 entries: custom plan after a short call." },
+    ["Up to 200 entries · you send Excel", "₹10,600", "₹12,508"], ["Up to 200 entries · you send photos or PDFs", "₹15,100", "₹17,818"], ["Up to 200 entries · you send physical bills", "₹20,500", "₹24,190"],
+    ["Up to 400 entries · you send Excel", "₹12,400", "₹14,632"], ["Up to 400 entries · you send photos or PDFs", "₹20,500", "₹24,190"], ["Up to 400 entries · you send physical bills", "₹30,400", "₹35,872"],
+    ["Up to 700 entries · you send Excel", "₹16,000", "₹18,880"], ["Up to 700 entries · you send photos or PDFs", "₹30,400", "₹35,872"], ["Up to 700 entries · you send physical bills", "₹43,000", "₹50,740"],
+    ["Up to 1,200 entries · you send Excel", "₹20,500", "₹24,190"], ["Up to 1,200 entries · you send photos or PDFs", "₹43,000", "₹50,740"], ["Up to 1,200 entries · physical bills", "Quoted", "Quoted"] ],
+    note: "One entry is one bill, one bank line, one payment, one receipt or one adjustment. The items inside a bill are not counted, so a ten-line invoice is one entry. Every band includes two bank, CC or OD accounts and one GSTIN. Entries above your band: ₹16 each when you send Excel, ₹34 for photos or PDFs, ₹52 for physical bills, plus GST. One-time setup fee ₹5,200 before GST (₹6,136 with GST), plus ₹2,500 for each additional GSTIN and ₹2,500 for each month of old books brought forward. Your column is confirmed after your first month from your own files. Above 1,200 entries on physical bills we quote after a short call, because at that size a person works on your books full time." },
   { group: "ROC", name: "Private Limited ROC Annual Compliance", per: "per year, ROC filings only", rows: [
     ["Annual plan: AOC-4, MGT-7A, ADT-1, DIR-3 KYC and meeting paperwork", "₹11,999", "₹14,159"] ],
     note: "Statutory audit is not included: an independent professional does it and sets their own fee. Same fee every year. Event filings (director change, share allotment and more) are priced separately. Government fees at actuals." },
