@@ -6,6 +6,7 @@ export const SERVICE_PAGES = [
   {
     slug: "gst-registration",
     guides: [
+      { name: "GST registration prices", href: "/pricing/gst/gst-registration" },
       { name: "Monthly GST return filing: plans and prices", href: "/services/gst-return-filing" },
     ],
     name: "GST Registration",
@@ -87,6 +88,7 @@ export const SERVICE_PAGES = [
   {
     slug: "gst-return-filing",
     guides: [
+      { name: "Monthly GST filing prices", href: "/pricing/gst/gst-return-filing-gstr-1-and-3b" },
       { name: "Missed a GST return? Late filing and the fee", href: "/services/late-gst-return-filing" },
       { name: "GST late fee and interest calculator", href: "/tools/gst-late-fee-calculator" },
       { name: "Selling on Amazon, Flipkart or Meesho", href: "/ecommerce-sellers" },
@@ -183,6 +185,7 @@ export const SERVICE_PAGES = [
   {
     slug: "gst-notice-reply",
     guides: [
+      { name: "GST service prices", href: "/pricing/gst" },
       { name: "Monthly GST return filing: plans and prices", href: "/services/gst-return-filing" },
       { name: "GST late fee and interest calculator", href: "/tools/gst-late-fee-calculator" },
     ],
@@ -227,6 +230,7 @@ export const SERVICE_PAGES = [
   {
     slug: "private-limited-company-registration",
     guides: [
+      { name: "All our published prices", href: "/pricing" },
       { name: "Which DSC class do you need? Prices, validity and delivery", href: "/tools/dsc-class-guide" },
     ],
     name: "Private Limited Company Registration",
@@ -319,6 +323,7 @@ export const SERVICE_PAGES = [
   {
     slug: "llp-registration",
     guides: [
+      { name: "LLP annual compliance prices", href: "/pricing/roc/llp-roc-annual-compliance" },
       { name: "Which DSC class do you need? Prices, validity and delivery", href: "/tools/dsc-class-guide" },
     ],
     name: "LLP Registration",
@@ -363,6 +368,7 @@ export const SERVICE_PAGES = [
   {
     slug: "tds-return-filing",
     guides: [
+      { name: "All our published prices", href: "/pricing" },
       { name: "ITR filing: plans and prices", href: "/services/itr-filing" },
       { name: "TDS rate chart: every section, rate and threshold", href: "/tools/tds-rate-chart" },
       { name: "TDS return due dates and late fees", href: "/tools/due-date-calendar" },
@@ -409,6 +415,7 @@ export const SERVICE_PAGES = [
   {
     slug: "income-tax-notice-handling",
     guides: [
+      { name: "Notice and scrutiny prices", href: "/pricing/income-tax/income-tax-notice-reply" },
       { name: "ITR filing: plans and prices", href: "/services/itr-filing" },
       { name: "TDS rate chart: every section, rate and threshold", href: "/tools/tds-rate-chart" },
     ],
@@ -453,6 +460,7 @@ export const SERVICE_PAGES = [
   {
     slug: "monthly-bookkeeping",
     guides: [
+      { name: "Accounting prices by entry volume", href: "/pricing/accounting/accounting-and-cash-flow-desk" },
       { name: "GST returns, included in the accounting plans", href: "/services/gst-return-filing" },
       { name: "TDS return filing (26Q), included in the plans", href: "/services/tds-return-filing" },
     ],
@@ -496,6 +504,11 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "professional-tax",
+    guides: [
+      { name: "Professional tax prices", href: "/pricing/professional-tax" },
+      { name: "Monthly bookkeeping and payroll", href: "/services/monthly-bookkeeping" },
+      { name: "Due dates for every return", href: "/tools/due-date-calendar" },
+    ],
     name: "Professional Tax West Bengal",
     h1: "Professional Tax Registration and Return in West Bengal",
     module: "Licences & Registrations",
@@ -563,6 +576,7 @@ export const SERVICE_PAGES = [
   {
     slug: "msme-udyam-registration",
     guides: [
+      { name: "Udyam registration prices", href: "/pricing/udyam/udyam-msme-registration" },
       { name: "GST registration: documents and fees", href: "/services/gst-registration" },
       { name: "Monthly bookkeeping in Tally", href: "/services/monthly-bookkeeping" },
     ],
@@ -639,6 +653,7 @@ export const SERVICE_PAGES = [
   {
     slug: "annual-roc-filing",
     guides: [
+      { name: "ROC annual compliance prices", href: "/pricing/roc/private-limited-roc-annual-compliance" },
       { name: "Which digital signature (DSC) do I need? Prices and validity", href: "/tools/dsc-class-guide" },
       { name: "ROC and compliance due dates", href: "/tools/due-date-calendar" },
     ],
@@ -711,6 +726,7 @@ export const SERVICE_PAGES = [
   {
     slug: "import-export-code",
     guides: [
+      { name: "All our published prices", href: "/pricing" },
       { name: "DGFT digital signature for IEC and ICEGATE", href: "/tools/dsc-class-guide" },
       { name: "GST registration: documents and fees", href: "/services/gst-registration" },
     ],
@@ -782,6 +798,7 @@ export const SERVICE_PAGES = [
   {
     slug: "fssai-license",
     guides: [
+      { name: "All our published prices", href: "/pricing" },
       { name: "GST registration: documents and fees", href: "/services/gst-registration" },
       { name: "MSME (Udyam) registration", href: "/services/msme-udyam-registration" },
     ],
@@ -851,6 +868,7 @@ export const SERVICE_PAGES = [
   {
     slug: "belated-revised-itr-filing",
     guides: [
+      { name: "ITR plans and prices", href: "/pricing/income-tax" },
       { name: "Income tax return filing: plans and prices", href: "/services/itr-filing" },
     ],
     name: "Belated and Revised ITR Filing",
@@ -988,6 +1006,7 @@ export const SERVICE_PAGES = [
   {
     slug: "late-gst-return-filing",
     guides: [
+      { name: "GST service prices", href: "/pricing/gst" },
       { name: "GST late fee and interest calculator", href: "/tools/gst-late-fee-calculator" },
       { name: "Monthly GST return filing: plans and prices", href: "/services/gst-return-filing" },
     ],
@@ -1057,6 +1076,7 @@ export const SERVICE_PAGES = [
   {
     slug: "tcs-return-filing",
     guides: [
+      { name: "All our published prices", href: "/pricing" },
       { name: "ITR filing: plans and prices", href: "/services/itr-filing" },
       { name: "Due dates for every return", href: "/tools/due-date-calendar" },
       { name: "TDS rate chart", href: "/tools/tds-rate-chart" },
@@ -1121,6 +1141,7 @@ export const SERVICE_PAGES = [
   {
     slug: "capital-gains-advisory",
     guides: [
+      { name: "Capital gains ITR prices", href: "/pricing/income-tax/itr-2-capital-gains-and-investors" },
       { name: "ITR-2 and the other ITR plans", href: "/services/itr-filing" },
       { name: "Due dates for every return", href: "/tools/due-date-calendar" },
     ],
