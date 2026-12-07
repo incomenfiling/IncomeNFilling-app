@@ -14,10 +14,15 @@ const btn = { background: "var(--gold-500)", color: "var(--navy-900)", border: "
 const T = { fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.6, color: "var(--ink-500)", margin: 0 };
 const inr = (n) => "₹" + n.toLocaleString("en-IN");
 
-export function PlanCheckout({ group, service, plan, total, quoted }) {
+export function PlanCheckout({ group, service, plan, total, quoted, online = false }) {
   const [state, setState] = useState("idle");
   const [err, setErr] = useState("");
-  const payable = !quoted && total > 0;
+  // A plan can be paid for only when it has a real total AND Razorpay is actually
+  // configured. Showing "Pay online" without the keys is the trap every competitor site
+  // falls into: a Buy Now that leads to a page asking the customer to type the amount in
+  // themselves. Until the keys exist this page takes the enquiry and says so plainly.
+  const payable = !quoted && total > 0 && online;
+  const priced = !quoted && total > 0;
 
   async function submit(e) {
     e.preventDefault();
@@ -54,7 +59,7 @@ export function PlanCheckout({ group, service, plan, total, quoted }) {
     return (
       <div role="status" aria-live="polite" style={{ ...box, display: "grid", gap: 12 }}>
         <strong style={{ fontFamily: "var(--font-display)", fontSize: 18, color: "var(--navy-900)" }}>Pay {inr(total)} securely</strong>
-        <p style={T}>We have your details. On the Razorpay page, enter <strong>{inr(total)}</strong> and write &quot;{service} - {plan}&quot; in the note.</p>
+        <p style={T}>We have your details and the team has been told. Payment could not be set up automatically just now, so please pay on the Razorpay page below: enter <strong>{inr(total)}</strong> and write &quot;{service} - {plan}&quot; in the note.</p>
         <a href={PAY_URL} target="_blank" rel="noopener noreferrer" style={btn}>Open Razorpay and pay {inr(total)}</a>
         <p style={T}>After paying, send the payment screenshot on <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp</a> so we can start.</p>
       </div>
@@ -71,7 +76,7 @@ export function PlanCheckout({ group, service, plan, total, quoted }) {
   return (
     <form onSubmit={submit} style={{ ...box, display: "grid", gap: 14 }}>
       <input type="text" name="company_url_2" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
-      <h2 style={{ margin: 0, fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 20, color: "var(--navy-900)" }}>{payable ? "Start this plan" : "Get your written quote"}</h2>
+      <h2 style={{ margin: 0, fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 20, color: "var(--navy-900)" }}>{priced ? "Start this plan" : "Get your written quote"}</h2>
       <div><label htmlFor="pc-name" style={lab}>Name *</label><input id="pc-name" name="name" required maxLength={120} autoComplete="name" style={input} /></div>
       <div><label htmlFor="pc-phone" style={lab}>Phone *</label><input id="pc-phone" name="phone" type="tel" inputMode="tel" required maxLength={20} autoComplete="tel" style={input} /></div>
       <div><label htmlFor="pc-email" style={lab}>Email *</label><input id="pc-email" name="email" type="email" required maxLength={120} autoComplete="email" style={input} /></div>
@@ -84,7 +89,10 @@ export function PlanCheckout({ group, service, plan, total, quoted }) {
           <p style={{ ...T, fontSize: 13 }}>Secure payment by Razorpay (UPI, cards, net banking). Total includes 18% GST. Government fees, if any, are separate.</p>
         </>
       ) : (
-        <button type="submit" name="mode" value="talk" disabled={state === "sending"} style={btn}>{state === "sending" ? "Sending..." : "Request my quote"}</button>
+        <>
+          <button type="submit" name="mode" value="talk" disabled={state === "sending"} style={btn}>{state === "sending" ? "Sending..." : priced ? `Confirm this plan at ${inr(total)}` : "Request my quote"}</button>
+          {priced && <p style={{ ...T, fontSize: 13 }}>Total includes 18% GST. Government fees, if any, are separate. Card and UPI payment on this page is being switched on; until then we send a payment link when we call.</p>}
+        </>
       )}
       <ConsentNote style={{ margin: 0 }} />
     </form>

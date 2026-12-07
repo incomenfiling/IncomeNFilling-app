@@ -55,7 +55,11 @@ export default async function Page({ params, searchParams }) {
               </div>
             )}
           </div>
-          <PlanCheckout group={group} service={s.name} plan={p.label} total={p.total} quoted={p.quoted} />
+          {/* online is read on the SERVER, so the page never offers "Pay online" while the
+              Razorpay secrets are missing. The moment RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET
+              are set as Worker secrets the pay button returns on its own - no code change,
+              no deploy needed beyond the next build. */}
+          <PlanCheckout group={group} service={s.name} plan={p.label} total={p.total} quoted={p.quoted} online={Boolean(process.env.RAZORPAY_KEY_ID && process.env.RAZORPAY_KEY_SECRET)} />
         </div>
         <section style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", padding: 20, minWidth: 0 }}>
           <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: 0 }}>What this plan includes, what it does not, and terms</h2>
