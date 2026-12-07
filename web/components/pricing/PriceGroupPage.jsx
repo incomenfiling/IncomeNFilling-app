@@ -15,7 +15,7 @@ import { PriceFocus } from "@/components/pricing/PriceFocus";
 export const PRICE_GROUPS = {
   gst: { tab: "GST", group: "GST", h1: "GST service prices in Kolkata", lead: "Fee + 18% GST. Totals shown include GST. Fixed in writing before we start. Government charges, if any, are separate.",
     title: "GST Service Prices in Kolkata | Income N Filing", description: "Prices for GST registration, monthly filing, NIL returns, LUT, refund, amendment, cancellation and more from Income N Filing, Kolkata. Fixed in writing." },
-  "income-tax": { tab: "Income Tax", group: "Income Tax", h1: "Income tax return filing prices", lead: "Fee + 18% GST, with the total shown. Pick your ITR package by income and form. Notice and scrutiny are starting prices, confirmed after a consultation.", detailsName: "Income Tax Return Filing",
+  "income-tax": { tab: "Income Tax", group: "Income Tax", entryTop: true, h1: "Income tax return filing prices", lead: "Fee + 18% GST, with the total shown. Pick your ITR package by income and form. Notice and scrutiny are starting prices, confirmed after a consultation.", detailsName: "Income Tax Return Filing",
     title: "Income Tax Return Filing Prices in Kolkata | Income N Filing", description: "ITR-1 to ITR-5 filing packages for salaried people, investors, traders, professionals and firms, with fee and GST shown. Income N Filing, Kolkata." },
   dsc: { tab: "DSC", group: "DSC", h1: "Digital Signature Certificate (DSC) prices", lead: "Final price: certificate, Hyp USB token, key ring (new DSC) and our fee. Courier and porter at actual cost.",
     title: "DSC Price in Kolkata, Class 3 Certificate | Income N Filing", description: "Class 3 digital signature certificate prices with a Hyp USB token, by certificate type and validity. Assisted and Basic service, Income N Filing, Kolkata." },
@@ -71,12 +71,18 @@ export function PriceGroupPage({ groupKey }) {
             </div>
           </div>
         )}
+        {g.entryTop && g.detailsName && (
+          <div style={{ marginBottom: 24 }}>
+            <PriceDetails name={g.detailsName} variant="rates" />
+          </div>
+        )}
         {items.map((s) => (
           <section key={s.name} id={slug(s.name)} className="price-svc" style={{ marginBottom: 28, scrollMarginTop: 120, contentVisibility: "auto", containIntrinsicSize: "0 900px", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", overflow: "hidden" }}>
             <div style={{ background: "var(--navy-900)", padding: "16px 20px", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
               <div>
                 <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--white)", margin: 0 }}>{s.name}</h2>
-                <p style={{ ...T, fontSize: 14, color: "var(--navy-300)", marginTop: 2 }}>{s.per}</p>
+                {s.sub && <p style={{ ...T, fontSize: 14, color: "var(--white)", marginTop: 3 }}>{s.sub}</p>}
+                <p style={{ ...T, fontSize: 13, color: "var(--navy-300)", marginTop: 2 }}>{s.per}</p>
               </div>
               <Link prefetch={false} href={`/contact?group=${groupKey}&service=${encodeURIComponent(s.name)}`} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 14, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 18px", borderRadius: 999, textDecoration: "none" }}>Get this quote</Link>
             </div>

@@ -134,23 +134,27 @@ export const PRICE_LIST = [
   { group: "ROC", name: "LLP ROC Annual Compliance", per: "per year, ROC filings only", rows: [
     ["Annual plan: Form 11, Form 8 and DIR-3 KYC", "₹5,999", "₹7,079"] ],
     note: "Same fee every year. Event filings are priced separately. Government fees at actuals." },
-  { group: "Income Tax", name: "ITR-1 Salaried", per: "one return", rows: [
-    ["Starter Salary", "₹799", "₹943", "AIS, TIS and 26AS cross-check, Form 16 check, filing and e-verification. For one Form 16, pension, 1 house property, bank interest (income up to ₹50 lakh)"],
+  { group: "Income Tax", name: "ITR-1 Salaried", sub: "Salary or pension. One house property. Income up to ₹50 lakh.", per: "one return", rows: [
+    ["Starter Salary", "₹799", "₹943", "AIS, TIS and 26AS cross-check, filing and e-verification. For salary from one employer or several, pension, one house property and bank interest, income up to ₹50 lakh"],
     ["Tax Optimization Pack (recommended)", "₹1,199", "₹1,415", "Starter, plus Old vs New Regime analysis and deductions review. For many deductions or high tax"],
     ["Bank Summary Pack", "₹1,499", "₹1,769", "Tax Optimization, plus review of up to 3 bank accounts. For several bank accounts or high-value items"] ] },
-  { group: "Income Tax", name: "ITR-2 Capital Gains and Investors", per: "one return", rows: [
-    ["Standard Capital Gains", "₹1,499", "₹1,769", "Capital gains schedule, dividend matching, 1 broker report. For more than 1 house property, mutual funds, delivery trades (under 25)"],
-    ["Active Investor and Crypto (VDA)", "₹2,499", "₹2,949", "Up to 2 brokers (150 trades), crypto tax at 30%, Schedule FA. For active investors, ESOP holders, crypto, unlisted directors"],
-    ["Heavy Portfolio", "₹3,499", "₹4,129", "3 or more broker reports, set-off and carry-forward check. For high net worth, many asset types"] ] },
-  { group: "Income Tax", name: "ITR-3 Business and Traders", per: "one return", rows: [
+  { group: "Income Tax", name: "ITR-2 Capital Gains and Investors", sub: "Shares, mutual funds, crypto, ESOP, foreign assets, or more than one house property.", per: "one return", rows: [
+    ["Salary and More Than One House Property", "₹1,150", "₹1,357", "Two or more house properties, let out or self-occupied, with loan interest and set-off worked out. For salary or pension with more than one property and no share sales"],
+    ["Standard Capital Gains", "₹1,499", "₹1,769", "Capital gains schedule, dividend matching, 1 broker report. For mutual funds and delivery trades (under 25), with or without house property"],
+    ["Active Investor and Crypto (VDA)", "₹2,499", "₹2,949", "Up to 2 brokers (150 trades), crypto tax at 30%, set-off within the year. For active investors, crypto holders and unlisted company directors"],
+    ["Heavy Portfolio", "₹3,499", "₹4,129", "3 or more broker reports, set-off and carry-forward check. For high net worth, many asset types"],
+    ["Foreign Assets, ESOP or RSU", "₹4,300", "₹5,074", "Schedule FA, ESOP and RSU reporting with the perquisite check, Form 67 and DTAA relief. For foreign shares, RSU or ESOP, a foreign bank account or foreign salary"],
+    ["NRI with Indian Income", "₹3,400", "₹4,012", "Residential status check, Indian income only, TDS matching and DTAA relief. For NRIs with salary, rent, interest or capital gains in India"] ],
+    note: "Schedule FA, ESOP, RSU and Form 67 are not part of the Active Investor plan. If you hold foreign shares, RSU or ESOP, a foreign bank account or foreign salary, the Foreign Assets plan is the one that covers you, and we tell you so before you pay." },
+  { group: "Income Tax", name: "ITR-3 Business and Traders", sub: "Your own business or profession. F&O and intraday traders.", per: "one return", rows: [
     ["Business: Ready Books", "₹2,499", "₹2,949", "Filing from finalised P&L and balance sheet, depreciation schedule. For professionals and proprietors with finalised books"],
     ["Derivative Trader (F&O, intraday)", "₹3,499", "₹4,129", "Turnover calculation, speculative mapping, loss register. For F&O and intraday traders"],
-    ["Full Book Rebuild and Filing Pack", "₹4,999", "₹5,899", "Rebuild from bank statement (300 lines), P&L, balance sheet, ITR-3. For no books, only bank statements"] ] },
-  { group: "Income Tax", name: "ITR-4 Presumptive Income", per: "one return", rows: [
+    ["Full Book Rebuild and Filing Pack", "₹4,999", "₹5,899", "We build your books from up to 300 bank entries, prepare a full P&L and balance sheet, and then file ITR-3. For no books, only bank statements"] ] },
+  { group: "Income Tax", name: "ITR-4 Presumptive Income", sub: "Small business or professional declaring profit at a flat rate under 44AD or 44ADA.", per: "one return", rows: [
     ["Standard Sugam", "₹999", "₹1,179", "Presumptive income declaration, 4 financial indicators. For Section 44AD business or 44ADA professionals"],
-    ["Sugam + Bank Rebuild", "₹1,999", "₹2,359", "12-month bank turnover check (300 lines), personal and business split. For unsure of digital vs cash turnover"] ],
-    note: "ITR-4 is for turnover up to ₹2 crore, or ₹3 crore if cash receipts are 5% or less. Declaring a lower profit may need ITR-3 and a tax audit." },
-  { group: "Income Tax", name: "ITR-5 Firms and LLPs", per: "one return", rows: [
+    ["Sugam + Bank Rebuild", "₹1,999", "₹2,359", "We read 12 months of bank entries, up to 300, and separate personal from business to fix your turnover figure. No P&L and no balance sheet are prepared"] ],
+    note: "ITR-4 is for turnover up to ₹2 crore, or ₹3 crore if cash receipts are 5% or less. Declaring a lower profit may need ITR-3 and a tax audit. If you need a P&L and a balance sheet prepared, that is the ITR-3 Full Book Rebuild and Filing Pack, not this plan." },
+  { group: "Income Tax", name: "ITR-5 Firms and LLPs", sub: "Partnership firms and LLPs.", per: "one return", rows: [
     ["Standard Firm Filing", "₹4,999", "₹5,899", "Filing from ready statements, partner salary check (Section 40(b)). For partnership firms and LLPs with ready books"],
     ["Full Firm Rebuild and Filing Pack", "₹7,499", "₹8,849", "Balance sheet rebuild, partner capital reconciliation. For firms and LLPs with no accounts"] ],
     note: "Add-on: financial statements made from your raw bank statements, for tax filing, a bank loan or a visa: ₹2,500 + GST = ₹2,950." },
@@ -158,14 +162,18 @@ export const PRICE_LIST = [
   // (TaxBuddy's model), because the real fee depends on which section the notice is
   // under, how many years it covers and what the department has already been told.
   // fromPrice: true keeps them out of online checkout - see app/api/pay/route.js.
-  { group: "Income Tax", name: "Income Tax Notice Reply", href: "/services/income-tax-notice-handling", fromPrice: true, per: "one notice, one assessment year", rows: [
-    ["Notice reply, from", "\u20b91,249", "\u20b91,474"] ],
+  { group: "Income Tax", name: "Income Tax Notice Reply", sub: "A letter or intimation from the department on a return already filed.", href: "/services/income-tax-notice-handling", fromPrice: true, per: "one notice, one assessment year", rows: [
+    ["Notice reply, from", "₹1,249", "₹1,474"] ],
     fromNote: "Starting price. The final fee is confirmed after a consultation, once we see the notice, the section it is under and the years it covers.",
-    note: "Covers reading the notice, checking it against your filed return, AIS and 26AS, drafting the reply and filing it on the portal. A notice that turns out to need a revised return, or that covers more than one year, is quoted separately before we start. Government fees, if any, are extra." },
-  { group: "Income Tax", name: "Income Tax Scrutiny Assessment", href: "/services/income-tax-notice-handling", fromPrice: true, per: "one case, one assessment year", rows: [
-    ["Scrutiny assessment, from", "\u20b912,499", "\u20b914,749"] ],
+    note: "Covers reading the notice, checking it against your filed return, AIS and 26AS, drafting the reply and filing it on the portal, for one round of submission. A notice that turns out to need a revised return, that covers more than one year, or that needs a second round after the department replies, is quoted separately before we start. Government fees, if any, are extra." },
+  // Owner decision 7 Dec 2026: scrutiny is split by whether we filed that year's return.
+  // A case built on our own file starts from our computation, proofs and reconciliation,
+  // so it is genuinely less work than reading someone else's record from scratch.
+  { group: "Income Tax", name: "Income Tax Scrutiny Assessment", sub: "A full examination of one year's return, over several rounds.", href: "/services/income-tax-notice-handling", fromPrice: true, per: "one case, one assessment year", rows: [
+    ["Scrutiny where we filed that year's return, from", "₹12,499", "₹14,749"],
+    ["Scrutiny where the return was filed elsewhere, from", "₹16,000", "₹18,880"] ],
     fromNote: "Starting price. The final fee is confirmed after a consultation, once we see the scope of the case.",
-    note: "A scrutiny case runs over months and several rounds of submissions, so the fee is settled case by case after we read the notice and the record. No outcome is promised." },
+    note: "A case built on a return we prepared starts from our own computation, proofs and reconciliation, so it is less work than a case we have to read from the beginning. A scrutiny case runs over months and several rounds of submissions, so the fee is settled case by case after we read the notice and the record. No outcome is promised." },
   { group: "Professional Tax", name: "Professional Tax Registration (PTRC / PTEC)", href: "/services/professional-tax", per: "one time, West Bengal", rows: [
     ["Registration, any type of person (PTRC or PTEC)", "₹1,499", "₹1,769", "Company, firm, LLP, proprietor, professional or employer"] ],
     note: "Government charges, if any, are at actuals." },
