@@ -1345,6 +1345,188 @@ export const SERVICE_PAGES = [
     ],
   },
   {
+    slug: "gst-appeal",
+    guides: [
+      { name: "GST service prices", href: "/pricing/gst" },
+      { name: "GST notice reply", href: "/services/gst-notice-reply" },
+      { name: "GST revocation of cancellation", href: "/pricing/gst/gst-revocation" },
+    ],
+    name: "GST Appeal Filing",
+    h1: "GST Appeal Filing",
+    module: "Notices & Advisory",
+    listed: "Appeal Filing",
+    metaTitle: "GST Appeal Filing (APL-01 and GSTAT) | Income N Filing",
+    metaDescription:
+      "Appeal a GST order: APL-01 in three months, the 10% pre-deposit on disputed tax, and what the tribunal backlog really means for your case.",
+    intro:
+      "A GST order you disagree with has a short clock on it and a cash cost to challenge. Three months to file, one month of condonation and no more, and ten per cent of the disputed tax paid before anyone reads your case. We tell you what the appeal will cost in cash before you commit, what the realistic timeline is, and where your case is weak. One person prepares, another checks.",
+    whoNeeds: [
+      "Anyone who has an order under section 73 or 74 they believe is wrong",
+      "Businesses hit with an input tax credit mismatch demand",
+      "Anyone facing a penalty-only order with no tax demanded",
+      "People whose first appeal was rejected and are considering the tribunal",
+      "Anyone who missed the three-month window and wants to know if anything is left",
+    ],
+    sections: [
+      { h: "The clock is three months, and the extension is one", text: "The first appeal goes to the Appellate Authority in Form GST APL-01 under section 107 of the CGST Act. The limit is three months from the date the order is communicated to you. The Appellate Authority can condone a delay of one further month and nothing beyond it. That is the whole discretion available.", items: [
+        "Acknowledgement comes in APL-02, and a hard copy with a certified copy of the order follows within seven days of filing",
+        "No fee is prescribed in the rules for APL-01",
+        "Send us the order the week it arrives, not the week before the deadline",
+      ], note: "The one-month condonation is the only relief in the section. There is no provision to revive an appeal beyond four months, which is why the date on the order matters more than anything else you tell us." },
+      { h: "What the appeal costs in cash before it is heard", text: "You cannot file without paying. Section 107(6) requires the full amount you admit you owe, plus ten per cent of the remaining tax in dispute.", items: [
+        "The ten per cent is on the disputed TAX only. Disputed interest and disputed penalty are not part of that calculation",
+        "The ten per cent is capped at twenty crore rupees under the CGST Act, with a matching cap in each state Act",
+        "Where the order demands a penalty and no tax at all, the pre-deposit is ten per cent of the penalty",
+      ], note: "The cap came down from twenty-five crore to twenty crore from 1 November 2024, by Notification 17/2024-Central Tax. The penalty-only rule came in from 1 October 2025, by Notification 16/2025-Central Tax." },
+      { h: "One point that is genuinely unsettled, and we will not pretend otherwise", text: "Whether the ten per cent penalty pre-deposit applies to orders made BEFORE 1 October 2025 is not settled law. The Delhi High Court, the Calcutta High Court and the tribunal at Hyderabad have held it works only going forward. A special leave petition is pending in the Supreme Court. If your case turns on this point we will tell you it is open, what the current rulings say, and what the risk is if the Supreme Court goes the other way. We will not tell you it is decided." },
+      { h: "The second appeal, and what the tribunal queue actually looks like", text: "A second appeal goes to the GST Appellate Tribunal in Form GST APL-05 under section 112, within three months of the appellate order, with a further three months of condonation available. The fee is one thousand rupees per one lakh rupees of tax or credit involved, capped at twenty-five thousand. A further ten per cent of the remaining disputed tax is payable, on top of what you already paid at the first stage.", items: [
+        "The tribunal has been operational since 24 September 2025, with the Principal Bench in New Delhi and thirty-one state benches across forty-five locations",
+        "As at August 2026 reporting: 75,155 appeals filed, 5,819 registered, 83 disposed",
+        "Portal filing relaxations, including soft copies and no defect memo for a scanned certified order, run to 31 December 2026",
+      ], note: "We quote those disposal numbers because they are the honest answer to how long this takes. Anyone who tells you a tribunal appeal will be heard quickly is guessing." },
+      { h: "Two doors that are already shut, whatever you have read", text: "Both of these are still advertised online and both are closed.", items: [
+        "The window for backlog appeals to the tribunal closed on 31 July 2026, under S.O. 3502(E) dated 30 June 2026",
+        "The section 128A waiver of interest and penalty closed in 2025: payment was due by 31 March 2025 and the SPL-01 or SPL-02 application three months after",
+        "There is no GST appeal amnesty open as we write this. Several sites advertise a scheme for 2026 and none of them cites a notification",
+      ], note: "If you find a scheme we have not mentioned, send us the notification number. We will read it and tell you honestly whether it helps you." },
+      { h: "How we work on it", text: "", ordered: true, items: [
+        "You send the order and every notice that came before it, with the dates",
+        "We check the limitation date first, because it decides whether there is anything to do at all",
+        "We compute the pre-deposit and tell you the cash figure before you commit",
+        "We tell you where the case is strong and where it is weak, in writing",
+        "We draft the grounds, file APL-01 and track it to the hearing",
+      ] },
+    ],
+    faqs: [
+      { q: "How long do I have to appeal a GST order?", a: "Three months from the date the order is communicated to you. The Appellate Authority can condone one further month and no more. After four months there is no appeal route left under section 107." },
+      { q: "How much do I have to pay before filing?", a: "Everything you admit you owe, plus ten per cent of the remaining tax in dispute, capped at twenty crore rupees under the CGST Act. The ten per cent is on disputed tax only, not on disputed interest or penalty." },
+      { q: "My order is a penalty with no tax. What is the pre-deposit?", a: "Ten per cent of the penalty, for orders from 1 October 2025 onward under Notification 16/2025-Central Tax. For earlier orders the position is genuinely unsettled: three courts have held the rule works only going forward and a petition is pending in the Supreme Court. We will tell you the risk rather than a clean answer." },
+      { q: "Is the GST tribunal actually working?", a: "Yes, since 24 September 2025, with a Principal Bench in Delhi and thirty-one state benches. But as at August 2026 reporting, of 75,155 appeals filed only 5,819 were registered and 83 disposed. Plan on a long wait." },
+      { q: "What does a tribunal appeal cost?", a: "A fee of one thousand rupees per one lakh of tax or credit involved, capped at twenty-five thousand, plus a further ten per cent of the remaining disputed tax on top of the first-stage pre-deposit." },
+      { q: "I heard there is a GST amnesty for 2026. Is there?", a: "Not that we can find a notification for. The section 128A waiver closed in 2025 and the tribunal backlog window closed on 31 July 2026. Several websites advertise a 2026 scheme without citing any notification. If you have the notification number, send it and we will read it." },
+      { q: "Can you promise the appeal will succeed?", a: "No. We tell you where the case is strong, where it is weak and what the pre-deposit will cost you whichever way it goes. Nobody can promise an outcome and we will not." },
+    ],
+  },
+  {
+    slug: "trade-licence-kolkata",
+    guides: [
+      { name: "All our published prices", href: "/pricing" },
+      { name: "Shops and Establishments registration", href: "/services/shops-establishments-registration" },
+      { name: "MSME and Udyam registration", href: "/services/msme-udyam-registration" },
+    ],
+    name: "Trade Licence (Certificate of Enlistment)",
+    h1: "Trade Licence in Kolkata: the Certificate of Enlistment",
+    module: "Licences & Registrations",
+    listed: "Trade License",
+    metaTitle: "Kolkata Trade Licence (Certificate of Enlistment) | Income N Filing",
+    metaDescription:
+      "The Kolkata trade licence is the Certificate of Enlistment under section 199 of the KMC Act. Two documents, fee by trade category, renewed on expiry.",
+    intro:
+      "What everyone calls the Kolkata trade licence is formally the Certificate of Enlistment, issued by the Kolkata Municipal Corporation under section 199 of the KMC Act, 1980. It is not the Shops and Establishments registration, and it is not applied for on the state e-District portal that the rest of West Bengal uses. Those two confusions cost people weeks. We apply, renew and close these, and we tell you which of the two registrations you actually need.",
+    whoNeeds: [
+      "Anyone carrying on a profession, trade or calling in Kolkata listed in Schedule IV of the KMC Act",
+      "A new shop, office, counter or workshop opening inside KMC limits",
+      "Businesses whose certificate has lapsed and who now owe arrears",
+      "People told by a bank, a landlord or a marketplace to produce a trade licence",
+      "Businesses outside KMC limits who need the equivalent from their own municipality or panchayat",
+    ],
+    sections: [
+      { h: "It has a different name from the one you searched for", text: "The document is the Certificate of Enlistment for profession, trade and calling, under section 199 of the Kolkata Municipal Corporation Act, 1980. The state's own orders call it the trade licence in brackets, because that is what everybody says. Nothing is wrong with calling it a trade licence; just be ready for the certificate itself to say something else.", note: "Section 199 was substituted by West Bengal Act XXII of 2022, gazetted on 31 May 2023. Many websites still quote the old wording on validity and fees. If a page tells you the section says something we do not, check its date." },
+      { h: "Only two documents, and you do not need to own the place", text: "KMC cut the list to two. This is the part people over-prepare for.", items: [
+        "Identity proof: voter card, Aadhaar, passport or driving licence. A ration card is not accepted",
+        "Proof that you occupy the address: a property tax receipt, lease, rent agreement or rent receipt, the owner's no-objection where you pay no rent, or a utility bill",
+        "A self-declaration that you comply with the other laws that apply to your trade",
+      ], note: "Ownership or a registered lease is NOT required. Fire, pollution, clinical and sector clearances do not have to be filed with this application, but you must actually hold them before you trade." },
+      { h: "The fee, and the one number that is official", text: "There is no single trade licence fee. The annual rate is fixed trade by trade by the Corporation at its Budget Meeting under section 131(3) and published as a Licence Department rate chart running to more than two hundred categories. KMC revised those rates in 2025-26, largely upward, after about fifteen years without a revision.", items: [
+        "The only officially published figure is a ceiling: two thousand five hundred rupees a year for KMC, set by the state urban development department in Order 372 of 27 May 2025",
+        "That is a maximum the Corporation may charge for the year, not the price of your licence",
+        "Annual municipal charges and any arrears are collected along with it",
+      ], note: "We will not publish a fee range for your trade, because the rate chart is category-specific and we would be guessing. We look up your category and tell you the figure before we apply." },
+      { h: "Renewal, and the thing that catches people", text: "The certificate must be renewed on or before its validity expires, on a financial-year footing. The state's real-time system sends an SMS and email about thirty days before expiry.", items: [
+        "A lapsed certificate can still be renewed, on payment of arrears plus the late fine shown on the KMC demand notice",
+        "We do not publish a late-fine rate, because the figures circulating online contradict each other and none is official",
+        "KMC applies through its own portal at kmcgov.in, not through the state e-District system",
+      ], note: "If a consultant quotes you a precise penalty percentage for a lapsed Kolkata certificate, ask which notification it comes from. We could not find one." },
+      { h: "Outside KMC limits, it is a different law and a different cap", text: "The certificate is municipal, so the body that issues it changes with your address. All of these are from the same state order of 27 May 2025.", items: [
+        "Municipalities, notified areas and industrial township authorities: section 118 of the West Bengal Municipal Act, 1993, with an annual fee ceiling of one thousand five hundred rupees",
+        "Municipal corporations other than Kolkata and Howrah: section 141 of the West Bengal Municipal Corporation Act, 2006, ceiling two thousand five hundred",
+        "Howrah Municipal Corporation: section 102 of its own 1980 Act, ceiling two thousand five hundred",
+        "Rural and panchayat areas: registration of trades of special nature by the Executive Officer of the Panchayat Samiti, in Form 6 or Form 6A",
+        "Everywhere except Kolkata, the application is made in real time on the state e-District portal",
+      ] },
+      { h: "How we work on it", text: "", ordered: true, items: [
+        "You tell us the address and what the business actually does, which decides the category",
+        "We confirm which body issues it and look up your fee before anything is paid",
+        "We prepare the application with the two documents and the declaration",
+        "We apply, pay and send you the certificate",
+        "For a lapsed case, we pull the demand, tell you the arrears and the fine, and then renew",
+      ] },
+    ],
+    faqs: [
+      { q: "Is a trade licence the same as the Certificate of Enlistment?", a: "In Kolkata, yes. The formal name under section 199 of the KMC Act, 1980 is Certificate of Enlistment for profession, trade and calling. Everyone, including the state's own orders, calls it the trade licence." },
+      { q: "Do I need to own the shop to get one?", a: "No. Ownership or a registered lease is not required. A property tax receipt, rent agreement, rent receipt, the owner's no-objection or a utility bill is accepted as proof that you occupy the address." },
+      { q: "How much does a Kolkata trade licence cost?", a: "It depends on your trade category, which the Corporation fixes at its Budget Meeting. The only official number published is a ceiling of two thousand five hundred rupees a year for KMC. We look up your category and tell you the figure before applying, rather than quote a range." },
+      { q: "Is this the same as Shops and Establishments registration?", a: "No, and this is the commonest mistake. The Certificate of Enlistment is municipal permission to carry on your trade at that address, with a fee by trade category. Shops and Establishments is a labour-law registration of the establishment and its employment conditions, with a fee by number of employees. Many businesses need both." },
+      { q: "My certificate lapsed two years ago. What now?", a: "It can still be renewed on payment of arrears plus the late fine on the KMC demand notice. We pull the demand first and tell you the total before you commit. We do not quote a penalty percentage, because the figures online conflict and none is official." },
+      { q: "My business is in Howrah, not Kolkata. Does this page apply?", a: "The law is different. Howrah issues under section 102 of the Howrah Municipal Corporation Act, 1980, with a ceiling of two thousand five hundred a year, and the application goes through the state e-District portal rather than the KMC one. We handle those too." },
+      { q: "I run my business from home with no shopfront. Do I need one?", a: "The liability attaches to carrying on a listed trade in Kolkata rather than to having a shopfront, and proof of occupancy of the address used is required. We could not find a KMC notification dealing specifically with home-based or online-only businesses, so we will look at your facts and tell you what we actually know rather than guess." },
+    ],
+  },
+  {
+    slug: "shops-establishments-registration",
+    guides: [
+      { name: "All our published prices", href: "/pricing" },
+      { name: "Kolkata trade licence (Certificate of Enlistment)", href: "/services/trade-licence-kolkata" },
+      { name: "Professional tax prices", href: "/pricing/professional-tax" },
+    ],
+    name: "Shops and Establishments Registration",
+    h1: "Shops and Establishments Registration in West Bengal",
+    module: "Licences & Registrations",
+    listed: "Shop & Establishment",
+    metaTitle: "WB Shops and Establishments Registration | Income N Filing",
+    metaDescription:
+      "Register under the West Bengal Shops and Establishments Act within 30 days of opening. Fee by employee count, renewed every three years, Labour Department.",
+    intro:
+      "If you have opened a shop or a commercial establishment in West Bengal and employ anyone, you register under the West Bengal Shops and Establishments Act, 1963 with the Labour Department, within thirty days of starting business. It is not the municipal trade licence, and having one does not cover the other. We register, renew and amend these, and we tell you plainly which of the two you need.",
+    whoNeeds: [
+      "Employers of newly opened shops and commercial establishments in West Bengal",
+      "Businesses that have been running for months and never registered",
+      "Anyone whose registration certificate is near its three-year renewal",
+      "Businesses that have changed address, name, ownership or employee count",
+      "Anyone told they need a trade licence when they may actually need this",
+    ],
+    sections: [
+      { h: "Thirty days, and the clock starts when the business does", text: "The employer of a newly opened shop or commercial establishment must register within thirty days of commencement of business. The registration is administered by the Labour Department through the Labour Commissionerate, not by your municipality.", note: "If you are already past thirty days, say so when you contact us. It changes what we file and what the department may ask, and it is better dealt with openly at the start." },
+      { h: "The fee goes by headcount, not by trade", text: "This is the clearest difference from the municipal certificate, where the fee follows the trade category. Here it follows how many people you employ.", items: [
+        "Shops: twenty-five rupees with no employees, thirty with one to five, forty with six to twenty, one hundred above twenty",
+        "Commercial establishments: twenty-five rupees with no employees, thirty with one to five, fifty with six to twenty, two hundred and fifty above twenty",
+        "These are government fees. Our fee for the work is separate and quoted before we start",
+      ] },
+      { h: "Renewal is every three years", text: "The registration certificate is renewed on a three-year cycle, which is why it tends to be forgotten. A municipal certificate renews on its own validity period and a professional tax return comes round annually, so this one falls out of people's calendars. We track it with your other dates." },
+      { h: "This registration versus the trade licence", text: "Both exist, both may apply, and neither replaces the other. The difference is what each one is actually for.", items: [
+        "Certificate of Enlistment: municipal permission to carry on your trade at that address. Fee by trade category. Renewed per its own validity period. Issued by KMC or your municipality",
+        "Shops and Establishments: labour-law registration of the establishment and the conditions of employment in it, which is where hours, leave and closing provisions come from. Fee by employee count. Renewed every three years. Issued by the Labour Department",
+      ], note: "A single combined online application that issues one certificate for both the KMC Certificate of Enlistment and this registration was notified by the Labour Department on 1 December 2020 (No. IR/3C-04/2015). We will tell you whether it fits your case or whether the two are better done separately." },
+      { h: "What this registration brings with it", text: "Registering is the start of the obligations under the Act rather than the end of them. The Act governs working hours, weekly closing, leave and the records an establishment keeps for its staff. We will tell you what applies to a business of your size, so the certificate on your wall matches what you actually do." },
+      { h: "How we work on it", text: "", ordered: true, items: [
+        "You tell us the address, the nature of the business and the number of people employed",
+        "We confirm whether you need this, the municipal certificate, or both",
+        "We prepare and file the application with the Labour Department",
+        "We send you the registration certificate and put the three-year renewal in your calendar",
+        "For a late case, we tell you where you stand before filing anything",
+      ] },
+    ],
+    faqs: [
+      { q: "When do I have to register?", a: "Within thirty days of commencing business, if you are the employer of a newly opened shop or commercial establishment in West Bengal." },
+      { q: "What does it cost?", a: "The government fee goes by how many people you employ: for shops, twenty-five rupees with none, thirty with one to five, forty with six to twenty and one hundred above twenty. For commercial establishments it is twenty-five, thirty, fifty and two hundred and fifty on the same bands. Our fee for the work is separate." },
+      { q: "How often is it renewed?", a: "Every three years. That long gap is why it gets forgotten, so we keep it with your other compliance dates." },
+      { q: "I already have a trade licence. Do I still need this?", a: "Probably yes. They are different registrations under different laws, administered by different authorities, and one does not cover the other. The municipal certificate is permission to trade at that address; this one registers the establishment and its employment conditions." },
+      { q: "Can both be done in one application?", a: "Sometimes. A combined online application issuing one certificate for the KMC Certificate of Enlistment and this registration was notified on 1 December 2020. Whether it suits your case depends on your address and trade, and we will tell you which route is cleaner." },
+      { q: "I have been open for a year and never registered. What happens?", a: "Tell us when you contact us rather than after we file. Being late changes what we file and what the department may ask. We would rather deal with it at the start than discover it halfway through." },
+      { q: "Do I need this if I employ nobody at all?", a: "The Act is about the employer of a shop or commercial establishment, and the fee schedule itself has a band for no employees, so a nil-employee case is contemplated. Send us your facts and we will tell you what applies to you rather than give a blanket answer." },
+    ],
+  },
+  {
     slug: "nri-income-tax-filing",
     guides: [
       { name: "ITR plans and prices", href: "/pricing/income-tax" },

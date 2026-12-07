@@ -22,4 +22,7 @@ export const SERVICE_PAGE_SLUGS = {
   "NRI Advisory": "nri-income-tax-filing",
   "Foreign Income & RSU": "foreign-income-rsu-filing",
   "FAST-DS Disclosure": "fast-ds-foreign-asset-disclosure",
+  "Appeal Filing": "gst-appeal",
+  "Trade License": "trade-licence-kolkata",
+  "Shop & Establishment": "shops-establishments-registration",
 };
