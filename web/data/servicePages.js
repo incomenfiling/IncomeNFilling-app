@@ -10,7 +10,7 @@ export const SERVICE_PAGES = [
     ],
     name: "GST Registration",
     h1: "GST Registration",
-    module: "GST Compliance",
+    module: "GST",
     listed: "GST Registration",
     metaTitle: "GST Registration | Income N Filing",
     metaDescription:
@@ -93,7 +93,7 @@ export const SERVICE_PAGES = [
     ],
     name: "GST Return Filing (GSTR-1 & GSTR-3B)",
     h1: "GST Return Filing",
-    module: "GST Compliance",
+    module: "GST",
     listed: "GST Return Filing (GSTR-1 and 3B)",
     metaTitle: "GST Return Filing | Income N Filing",
     metaDescription:
@@ -188,7 +188,7 @@ export const SERVICE_PAGES = [
     ],
     name: "GST Notice Reply",
     h1: "GST Notice Reply",
-    module: "GST Compliance",
+    module: "GST",
     listed: "GST Notice Reply",
     metaTitle: "GST Notice Reply | Income N Filing",
     metaDescription:
@@ -231,7 +231,7 @@ export const SERVICE_PAGES = [
     ],
     name: "Private Limited Company Registration",
     h1: "Private Limited Company Registration",
-    module: "Incorporation & Registrations",
+    module: "Company Registration",
     listed: "Private Limited Company",
     metaTitle: "Pvt Ltd Company Registration | Income N Filing",
     metaDescription:
@@ -323,7 +323,7 @@ export const SERVICE_PAGES = [
     ],
     name: "LLP Registration",
     h1: "LLP Registration",
-    module: "Incorporation & Registrations",
+    module: "Company Registration",
     listed: "LLP Registration",
     metaTitle: "LLP Registration | Income N Filing",
     metaDescription:
@@ -414,7 +414,7 @@ export const SERVICE_PAGES = [
     ],
     name: "Income Tax Notice Handling",
     h1: "Income Tax Notice Reply",
-    module: "Advisory & Notices",
+    module: "Notices & Advisory",
     listed: "Income Tax Notice Handling",
     metaTitle: "Income Tax Notice Reply | Income N Filing",
     metaDescription:
@@ -458,7 +458,7 @@ export const SERVICE_PAGES = [
     ],
     name: "Monthly Bookkeeping",
     h1: "Monthly Bookkeeping",
-    module: "Accounting & Bookkeeping",
+    module: "Accounting",
     listed: "Monthly Bookkeeping",
     metaTitle: "Monthly Bookkeeping | Income N Filing",
     metaDescription:
@@ -498,7 +498,7 @@ export const SERVICE_PAGES = [
     slug: "professional-tax",
     name: "Professional Tax West Bengal",
     h1: "Professional Tax Registration and Return in West Bengal",
-    module: "Licenses & Registrations",
+    module: "Licences & Registrations",
     listed: "Professional Tax",
     metaTitle: "Professional Tax in West Bengal: PTRC and PTEC | Income N Filing",
     metaDescription:
@@ -568,7 +568,7 @@ export const SERVICE_PAGES = [
     ],
     name: "MSME (Udyam) Registration",
     h1: "MSME (Udyam) Registration",
-    module: "Licenses & Registrations",
+    module: "Licences & Registrations",
     listed: "MSME / Udyam",
     metaTitle: "MSME (Udyam) Registration | Income N Filing",
     metaDescription:
@@ -644,7 +644,7 @@ export const SERVICE_PAGES = [
     ],
     name: "Annual ROC Filing",
     h1: "Annual ROC Filing for Companies and LLPs",
-    module: "Corporate Compliance",
+    module: "Company Annual Filings",
     listed: "Annual Return (MGT-7)",
     metaTitle: "Annual ROC Filing: AOC-4, MGT-7 | Income N Filing",
     metaDescription:
@@ -716,7 +716,7 @@ export const SERVICE_PAGES = [
     ],
     name: "Import Export Code (IEC)",
     h1: "Import Export Code (IEC) Registration",
-    module: "Licenses & Registrations",
+    module: "Licences & Registrations",
     listed: "Import Export Code (IEC)",
     metaTitle: "Import Export Code (IEC) | Income N Filing",
     metaDescription:
@@ -787,7 +787,7 @@ export const SERVICE_PAGES = [
     ],
     name: "FSSAI License",
     h1: "FSSAI Registration and License",
-    module: "Licenses & Registrations",
+    module: "Licences & Registrations",
     listed: "FSSAI License",
     metaTitle: "FSSAI Registration and License | Income N Filing",
     metaDescription:
@@ -925,7 +925,7 @@ export const SERVICE_PAGES = [
     ],
     name: "Late GST Return Filing",
     h1: "Late GST Return Filing",
-    module: "GST Compliance",
+    module: "GST",
     listed: "Late GST Return Filing",
     metaTitle: "Late GST Return Filing | Income N Filing",
     metaDescription:
@@ -1125,7 +1125,7 @@ export const SERVICE_PAGES = [
     ],
     name: "NRI Income Tax Filing",
     h1: "NRI Income Tax Filing",
-    module: "Advisory & Notices",
+    module: "Notices & Advisory",
     listed: "NRI Advisory",
     metaTitle: "NRI Income Tax Filing | Income N Filing",
     metaDescription:

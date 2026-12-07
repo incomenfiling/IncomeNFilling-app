@@ -97,13 +97,13 @@ function priceReply(text) {
 
 // ---- Documents ----
 const CAT_KW = [
-  ["GST Compliance", ["gst"]],
+  ["GST", ["gst"]],
   ["Income Tax", ["itr", "income", "tds", "tax"]],
-  ["Incorporation & Registrations", ["company", "private", "llp", "opc", "incorporation", "partnership", "firm"]],
-  ["Corporate Compliance", ["roc", "annual", "director", "mgt", "aoc"]],
-  ["Accounting & Bookkeeping", ["accounting", "bookkeeping", "books", "payroll", "tally"]],
-  ["Licenses & Registrations", ["msme", "fssai", "iec", "trade", "licence", "license", "pf", "esi", "shop"]],
-  ["Advisory & Notices", ["notice", "scrutiny", "appeal"]],
+  ["Company Registration", ["company", "private", "llp", "opc", "incorporation", "partnership", "firm"]],
+  ["Company Annual Filings", ["roc", "annual", "director", "mgt", "aoc"]],
+  ["Accounting", ["accounting", "bookkeeping", "books", "payroll", "tally"]],
+  ["Licences & Registrations", ["msme", "fssai", "iec", "trade", "licence", "license", "pf", "esi", "shop"]],
+  ["Notices & Advisory", ["notice", "scrutiny", "appeal"]],
 ];
 function docsReply(text) {
   const qs = new Set(tokens(text));

@@ -13,7 +13,7 @@ import { WHATSAPP_URL, PHONE_HREF, BOOKING_URL } from "@/data/content";
 import { track } from "@/lib/track";
 import { ConsentNote } from "@/components/ui/ConsentNote";
 
-const CAT = ["GST", "Income Tax", "Incorporation", "Corporate Compliance", "Accounting", "Licenses", "Tax Notice"];
+const CAT = ["GST", "Income Tax", "Company Registration", "Company Annual Filings", "Digital Signature (DSC)", "Accounting", "Licences & Registrations", "Notices & Advisory"];
 
 const CHANNELS = [
   { key: "call", label: "Call us", footLabel: "Call", href: PHONE_HREF, accent: "var(--gold-500)", icon: <CallIcon size={19} color="#fff" /> },
@@ -38,7 +38,7 @@ export default function ContactPage() {
       const q = new URLSearchParams(window.location.search);
       const svc = (q.get("service") || "").slice(0, 80);
       const plan = (q.get("plan") || "").slice(0, 80);
-      const g = { gst: "GST", "income-tax": "Income Tax", incorporation: "Incorporation", roc: "Corporate Compliance", accounting: "Accounting", dsc: "Licenses" }[q.get("group")];
+      const g = { gst: "GST", "income-tax": "Income Tax", incorporation: "Company Registration", roc: "Company Annual Filings", accounting: "Accounting", dsc: "Digital Signature (DSC)", "professional-tax": "Licences & Registrations", udyam: "Licences & Registrations" }[q.get("group")];
       if (g) setCat(g);
       if (svc) setF((o) => ({ ...o, msg: o.msg || `I want a quote for ${svc}${plan ? " (" + plan + ")" : ""}.` }));
     });
