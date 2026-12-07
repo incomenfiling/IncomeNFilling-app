@@ -697,54 +697,6 @@ export const PRICE_DETAILS = {
     ],
   },
 
-  "Private Limited Company Registration": {
-    solve: solve(
-      ["Not sure what you will pay?", "Our fee, digital signatures and government charges are on separate lines, in writing before you pay."],
-      ["Worried your name will be rejected?", "We check name options first. If MCA rejects one, we apply again with up to 2 new names at no extra professional fee."],
-      ["What comes after the certificate?", "A dated checklist: first board meeting, share certificates, first auditor, bank account and the commencement filing within 180 days."],
-      ["Papers scattered across emails?", "All your company documents in one organised folder, with a note on each."],
-    ),
-    includeNote: "Our fee covers the work below. The numbers for PAN, TAN, EPFO and ESIC are issued by the departments.",
-    include: [
-      "Director Identification Number (DIN) for 2 directors.",
-      "Class 3 Digital Signature Certificates (certificate only, no USB token) for the 2 directors and the witness, if you take them from us. This is why the figure here differs from our DSC page: that price is for a standalone DSC and includes the Hype USB token and key ring, which an incorporation signer who already holds a token does not need.",
-      "Name check before you pay, and name approval with MCA.",
-      "MOA and AOA, drafted for your business objects.",
-      "SPICe+ and all linked forms prepared by our team and certified by a practising professional.",
-      "Certificate of Incorporation, company PAN and TAN.",
-      "EPFO and ESIC registration, and Professional Tax registration where it applies.",
-      "Support to open the company current account: first board resolution and the list of documents the bank asks for.",
-      "Complimentary: Udyam (MSME) registration, worth ₹999, once your PAN is issued.",
-      "Complimentary: incorporation master file and a post-incorporation checklist with due dates.",
-      "One WhatsApp contact and a status message at every stage.",
-    ],
-    extras: [
-      { h: "Our charges", table: { head: ["Item", "Amount"], rows: [
-        ["Our fee: name check and approval, MOA and AOA, SPICe+ and linked forms, certification, PAN and TAN, EPFO and ESIC, bank support", "₹9,000"],
-        ["GST @ 18% on our fee", "₹1,620"],
-        ["Our fee including GST", "₹10,620"],
-        ["Digital signatures, Class 3 certificate only (no USB token), 2 years: each Indian resident director ₹1,600 (2 directors)", "₹3,200"],
-        ["Digital signature for the witness to the MOA and AOA, certificate only (1 person)", "₹1,600"],
-        ["Total before government charges (our fee with GST + digital signatures)", "₹15,420"],
-      ] }, p: ["Optional: you may buy the Class 3 DSC yourself from any certifying authority, in each signer's own name, and send it to us. Then the digital signature charge does not apply, and the total is ₹10,620 plus government charges.", "Government charges, paid at actuals with receipt: stamp duty on MOA and AOA, MCA fees and name approval fee. Indicative for West Bengal, authorised capital up to ₹15 lakh: ₹500 to ₹1,700. We confirm the exact amount before you pay."] },
-      { h: "How long it takes", p: ["About 7 to 15 working days from the day we receive complete documents and OTPs. MCA processing time is outside our control."] },
-      { h: "Quoted separately, if you want it", items: ["Commencement of business filing (INC-20A), first auditor appointment (ADT-1), share certificates, GST registration, annual ROC filings, accounting and income tax.", "Statutory audit, done by an independent professional who sets their own fee."] },
-    ],
-    need: [
-      "For each director: PAN, Aadhaar, passport size photo, email and mobile number.",
-      "Address proof of each director: bank statement or utility bill, not older than 2 months.",
-      "Registered office: rent agreement or ownership paper, owner NOC, and a latest utility bill.",
-      "2 to 5 name options, what your company will do, authorised capital and how the shares will be held.",
-      "Witness: PAN and identity proof.",
-    ],
-    terms: [
-      "Our fee is for professional work. Government charges are paid at actuals and you get every receipt.",
-      "Our fee, the DSC charges and the estimated government charges are paid in full, in advance, before we start.",
-      "Once a DSC is generated or a name is applied, those charges cannot be refunded.",
-      "A DSC from outside must be Class 3, valid, in the signer's own name, with details matching PAN and Aadhaar. We cannot be responsible for delays caused by it.",
-      "Prices assume authorised capital up to ₹15 lakh, Indian resident directors and a registered office in West Bengal. For anything different (more directors, capital above ₹15 lakh, NRI or foreign directors, another state) we quote before we start.",
-    ],
-  },
 
   "Private Limited ROC Annual Compliance": {
     solve: solve(
@@ -796,57 +748,6 @@ export const PRICE_DETAILS = {
     ],
   },
 
-  "LLP Registration": {
-    solve: solve(
-      ["Not sure what you will pay?", "Our fee, digital signatures and government charges are on separate lines, in writing before you pay."],
-      ["Worried your name will be rejected?", "We check name options first. If MCA rejects one, we apply again with up to 2 new names at no extra professional fee."],
-      ["What comes after the certificate?", "A dated checklist: LLP agreement filing within 30 days, bank account, and the yearly Form 11 and Form 8 dates."],
-      ["Papers scattered across emails?", "All your LLP documents in one organised folder, with a note on each."],
-    ),
-    includeNote: "Our fee covers the work below. LLP PAN and TAN are issued by the departments.",
-    include: [
-      "Designated Partner Identification Number (DIN) for 2 designated partners.",
-      "Class 3 Digital Signature Certificates (certificate only, no USB token) for the 2 designated partners, if you take them from us.",
-      "Name check before you pay, and name approval with MCA.",
-      "LLP agreement drafted for your business, signed and filed with MCA (Form 3) within 30 days.",
-      "FiLLiP and all linked forms prepared by our team and certified by a practising professional.",
-      "Certificate of Incorporation, LLP PAN and TAN.",
-      "Complimentary: Udyam (MSME) registration, worth ₹999, once your PAN is issued.",
-      "Complimentary: incorporation master file and a post-incorporation checklist with due dates.",
-      "Bank account support, and one WhatsApp contact with a status message at every stage.",
-    ],
-    extras: [
-      { h: "Our charges", table: { head: ["Item", "Amount"], rows: [
-        ["Our fee: name check and approval, LLP agreement drafted and filed (Form 3), FiLLiP, certification, LLP PAN and TAN, bank support", "₹7,999"],
-        ["GST @ 18% on our fee", "₹1,440"],
-        ["Our fee including GST", "₹9,439"],
-        ["Digital signatures, Class 3 with USB token, 2 years: ₹1,600 for each designated partner (2 partners). No witness is needed for an LLP", "₹3,200"],
-        ["Total before government charges (our fee with GST + digital signatures)", "₹12,639"],
-      ] }, p: ["Optional: you may buy the Class 3 DSC yourself from any certifying authority, in each partner's own name, and send it to us. Then the digital signature charge does not apply, and the total is ₹9,439 plus government charges.", "Government charges, paid at actuals with receipt: name reservation ₹200, FiLLiP fee, Form 3 fee and stamp duty on the LLP agreement. Indicative for West Bengal, contribution up to ₹1 lakh: ₹900 to ₹1,100. The FiLLiP fee rises with contribution: ₹2,000 (₹1 to 5 lakh), ₹4,000 (₹5 to 10 lakh), ₹5,000 (above ₹10 lakh). We confirm the exact amount before you pay."] },
-      { h: "Quoted separately, if you want it", items: [
-        "Yearly ROC filings (Form 11, Form 8) and DIR-3 KYC: see LLP ROC Annual Compliance, ₹5,999 + GST a year.",
-        "LLP income tax return (ITR-5): from ₹4,999 + GST when your accounts are ready. GST registration, accounting and TDS: see their prices.",
-        "LLP audit, done by an independent professional with their own fee. It is needed if turnover is above ₹40 lakh or contribution above ₹25 lakh.",
-        "Each additional designated partner: DSC ₹1,600, and no extra fee for the DIN. NRI or foreign partner, including apostille and notarisation: from ₹9,999 + GST.",
-        "A custom LLP agreement with special profit-sharing or exit clauses: ₹1,500 + GST. Applying again after the 2 free new names: ₹500 + GST each time.",
-      ] },
-    ],
-    need: [
-      "For each partner: PAN, Aadhaar, passport size photo, email and mobile number.",
-      "Address proof of each designated partner: bank statement or utility bill, not older than 2 months.",
-      "Registered office: rent agreement or ownership paper, owner NOC, and a latest utility bill.",
-      "2 to 5 name options, what the LLP will do, how much each partner puts in, and how profit will be shared.",
-    ],
-    terms: [
-      "Our fee is for professional work. Government charges are paid at actuals and you get every receipt.",
-      "Our fee, the DSC charges and the estimated government charges are paid in full, in advance, before we start.",
-      "Once a DSC is generated or a name is applied, those charges cannot be refunded.",
-      "A DSC from outside must be Class 3, valid, in the partner's own name, with details matching PAN and Aadhaar. We cannot be responsible for delays caused by it.",
-      "Prices assume 2 Indian resident designated partners and a registered office in West Bengal. For anything different we quote before we start.",
-      "If MCA returns a form more than 2 times because documents are unclear, old or incomplete, a re-processing fee of ₹1,499 + GST applies.",
-      "It takes about 7 to 15 working days from the day we receive complete documents and OTPs. MCA processing time is outside our control.",
-    ],
-  },
 
   "LLP ROC Annual Compliance": {
     solve: solve(
@@ -889,52 +790,6 @@ export const PRICE_DETAILS = {
     ],
   },
 
-  "Partnership Firm Services": {
-    solve: solve(
-      ["Not sure what you will pay?", "Our fee, the stamp and notary cost and the government fee are on separate lines, in writing before you pay."],
-      ["Worried partners will argue later?", "We draft a clear deed: profit share, capital, salary, interest, how a partner can leave, and what happens on closing."],
-      ["Partner joining or leaving?", "A short checklist for the bank, PAN, GST and Udyam, so nothing stays in the old partners' names."],
-      ["Closing a firm but tax and GST stay open?", "Dissolution includes the deed, the notice to the Registrar and the public notice. GST cancellation and the final ITR-5 are listed with their price."],
-    ),
-    include: [
-      "Registration: partnership deed drafted for up to 3 partners, firm PAN, application to the West Bengal Registrar of Firms and follow-up until the certificate, bank account support, and a checklist for GST and Udyam. Udyam registration is complimentary.",
-      "Adding a partner: supplementary deed of admission, intimation to the Registrar of Firms, and a checklist to update the bank, PAN and GST.",
-      "Partner leaving: deed of retirement or removal with the settlement of capital and dues written down, intimation to the Registrar of Firms, the same update checklist, and public notice wording.",
-      "Dissolution: dissolution deed, notice to the Registrar of Firms, public notice wording, and a closing checklist for the bank, GST and income tax.",
-      "For every service: the final signed documents, filing receipts and one WhatsApp contact with a status message at every stage.",
-    ],
-    extras: [
-      { h: "If you want these as well", table: { head: ["Item", "Our fee + 18% GST"], rows: [
-        ["GST cancellation (REG-16) and final GST return (GSTR-10), on dissolution", "₹2,999"],
-        ["Final income tax return (ITR-5) for the firm, with ready accounts", "₹4,999"],
-        ["Deed for more than 3 partners, each extra partner", "₹500"],
-        ["Special clauses in the deed (for example, a partner's exit formula, or a non-compete)", "₹1,500"],
-      ] }, p: ["Government and other charges are extra, at actuals, with receipt: stamp paper for the deed, notary or registration of the deed, and the Registrar of Firms fee (₹300 for registration in West Bengal). We confirm the exact amount before you pay."] },
-    ],
-    exclude: [
-      "Trade licence. The West Bengal Registrar of Firms needs it. We guide you, but the licence is applied for separately.",
-      "Writing your books and finalising accounts (see Accounting and Cash-Flow Desk).",
-      "Tax audit and other audit work, if your turnover needs it.",
-      "Court dissolution or any dispute between partners. We do not appear in court.",
-      "Valuation of goodwill or assets of the firm.",
-      "Government charges, late fees and penalties. You pay these at actuals.",
-    ],
-    need: [
-      "For each partner: PAN, Aadhaar, passport size photo and specimen signature, email and mobile number.",
-      "Firm name options, business activity, capital of each partner and the profit-sharing ratio.",
-      "Principal place of business: rent agreement or ownership paper, owner NOC and a latest utility bill. West Bengal also asks for the trade licence of that place.",
-      "For adding, leaving or closing: the existing deed, the Registrar of Firms certificate and the latest ITR-5 and balance sheet, if any.",
-      "For leaving or closing: the accounts, or a settlement figure agreed by all partners.",
-    ],
-    terms: [
-      "Our fee is for professional work. Stamp, notary and government charges are paid at actuals, and you get every receipt.",
-      "Our fee and the estimated charges are paid in full, in advance, before we start. It is not refunded once the deed is drafted or the application is made.",
-      "Every deed must be signed by all partners, on stamp paper of the right value, and notarised or registered. We tell you the exact steps.",
-      "Registration with the Registrar of Firms is not compulsory, but an unregistered firm cannot file a suit against a third party to enforce a contract. We tell you this before you decide.",
-      "The Registrar of Firms in West Bengal has up to 30 days to issue the certificate. That time is outside our control.",
-      "A partnership firm has no limited liability. Every partner is personally liable for the firm. An LLP or a private limited company gives limited liability: ask us about those.",
-    ],
-  },
 
   "Income Tax Return Filing": {
     solve: solve(

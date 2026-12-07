@@ -17,7 +17,6 @@ const CARDS = [
   { slug: "gst", key: "GST", from: "From ₹499", note: "+ 18% GST", text: "Registration, monthly filing, NIL returns, LUT, refund, amendment, cancellation and more." },
   { slug: "income-tax", key: "Income Tax", from: "From ₹799", note: "+ 18% GST", text: "ITR-1 to ITR-5 packages for salaried people, investors, traders, professionals and firms." },
   { slug: "dsc", key: "DSC", label: "Digital Signature (DSC)", from: "From ₹1,590", note: "final price", text: "Class 3 certificate with a Hype USB token. Assisted and Basic service." },
-  { slug: "incorporation", key: "Incorporation", label: "Company Registration", from: "From ₹2,500", note: "+ 18% GST", text: "Private limited company, LLP and partnership firm: registration and changes." },
   { slug: "roc", key: "ROC", label: "Company Annual Filings", from: "From ₹5,999", note: "a year + 18% GST", text: "Yearly ROC compliance for private limited companies and LLPs." },
   { slug: "professional-tax", key: "Professional Tax", from: "From ₹499", note: "+ 18% GST", text: "West Bengal PTRC and PTEC registration, monthly payment and annual Form III." },
   { slug: "udyam", key: "Udyam (MSME)", label: "Udyam (MSME)", from: "From ₹399", note: "+ 18% GST", text: "New Udyam registration, update, reprint and cancellation. Government fee is ₹0." },

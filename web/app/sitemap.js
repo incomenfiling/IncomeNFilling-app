@@ -40,7 +40,6 @@ export default async function sitemap() {
     { url: `${SITE}/pricing/dsc`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/pricing/accounting`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/pricing/income-tax`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${SITE}/pricing/incorporation`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/pricing/professional-tax`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/pricing/udyam`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/pricing/roc`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },

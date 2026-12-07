@@ -59,7 +59,16 @@ const nextConfig = {
   async redirects() {
     return [
       { source: "/legal", destination: "/privacy", permanent: true },
-      { source: "/pricing/company", destination: "/pricing/incorporation", permanent: true },
+      // Company registration pricing was removed on 7 Dec 2026 (owner decision: the fee
+      // varies too much to publish, and the DSC lines inside the bundles contradicted
+      // the DSC page). These four URLs were live and indexed, so they move to the pages
+      // that still answer the question instead of returning 404. /pricing/company was
+      // already redirecting here, so it is re-pointed in the same step.
+      { source: "/pricing/company", destination: "/services/incorporation-registrations", permanent: true },
+      { source: "/pricing/incorporation", destination: "/services/incorporation-registrations", permanent: true },
+      { source: "/pricing/incorporation/private-limited-company-registration", destination: "/services/private-limited-company-registration", permanent: true },
+      { source: "/pricing/incorporation/llp-registration", destination: "/services/llp-registration", permanent: true },
+      { source: "/pricing/incorporation/partnership-firm-services", destination: "/services/incorporation-registrations", permanent: true },
       { source: "/blog/west-bengal-professional-tax-october-2026", destination: "/blog/west-bengal-professional-tax-new-slabs-october-2026", permanent: true },
       // The slug rule used to leave a trailing hyphen on names ending in a
       // bracket. These two URLs were in the sitemap for a day, so keep them

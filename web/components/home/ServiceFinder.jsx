@@ -9,7 +9,10 @@ import { ACCENTS, TINTS } from "@/data/theme";
 
 // DOC (digital signature) points at the guide, not /pricing/dsc: the guide ranks
 // 7.8 and carries the prices, the pricing page ranks 37.6.
-const PRICE_PAGE = { GST: "/pricing/gst", ITR: "/pricing/income-tax", INC: "/pricing/incorporation", ROC: "/pricing/roc", ACC: "/pricing/accounting", DOC: "/tools/dsc-class-guide" };
+const PRICE_PAGE = { GST: "/pricing/gst", ITR: "/pricing/income-tax", ROC: "/pricing/roc", ACC: "/pricing/accounting", DOC: "/tools/dsc-class-guide",
+  // Company registration is quoted, not published (owner, 7 Dec 2026), so this one
+  // points at the services page rather than a price page that no longer exists.
+  INC: "/services/incorporation-registrations" };
 
 export function ServiceFinder() {
   const [q, setQ] = useState("");

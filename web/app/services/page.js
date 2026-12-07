@@ -44,7 +44,7 @@ export default function ServicesPage() {
   const total = HUB_CATEGORIES.reduce((n, c) => n + c.count, 0);
   const shown = filtered.reduce((n, c) => n + c.count, 0);
   const chips = ["All", ...GROUPS];
-  const suggestions = ["GST", "Income Tax", "Incorporation", "Accounting"];
+  const suggestions = ["GST", "Income Tax", "Company Registration", "Accounting"];
   const catSelCount = (c) => c.services.filter((s) => selected[s]).length;
   const totalSel = Object.keys(selected).length;
 
