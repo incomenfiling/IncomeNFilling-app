@@ -6,7 +6,7 @@ import { NavBar } from "@/components/layout/NavBar";
 import { ldScript, webPage } from "@/lib/schema";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
-import { OfficeMap } from "@/components/shared/OfficeMapLazy";
+import { OfficeMap } from "@/components/shared/OfficeMap";
 import { GoogleMapEmbed } from "@/components/shared/GoogleMapEmbed";
 import { CallIcon, WhatsAppIcon, EmailIcon, CheckCircleIcon } from "@/components/shared/icons";
 import { WHATSAPP_URL, PHONE_HREF, BOOKING_URL } from "@/data/content";

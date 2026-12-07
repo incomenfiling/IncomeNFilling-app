@@ -156,10 +156,11 @@ html{scroll-padding-top:100px}
 .itr-aside{position:sticky;top:100px}
 .itr-topcta{display:none}
 .svc-hub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;align-items:start}
-.map-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;align-items:stretch}
-.map-canvas{height:540px}
-.map-slot{min-height:740px}
-@media(max-width:1023px){.itr-grid{grid-template-columns:1fr}.itr-aside{position:relative}.itr-topcta{display:block;background:var(--white);border:1px solid var(--ink-100);border-radius:var(--radius-lg);padding:20px;margin-top:24px}.map-grid{grid-template-columns:1fr}.map-canvas{height:340px}.map-slot{min-height:1145px}}
+.map-grid{display:block}
+.off-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:16px 18px}
+@media(max-width:1023px){.itr-grid{grid-template-columns:1fr}.itr-aside{position:relative}.itr-topcta{display:block;background:var(--white);border:1px solid var(--ink-100);border-radius:var(--radius-lg);padding:20px;margin-top:24px}.off-cards{grid-template-columns:repeat(2,1fr)}}
+/* After the 1023 block on purpose: same specificity, so the later rule wins. */
+@media(max-width:639px){.off-cards{grid-template-columns:1fr}}
 .svc-hub-hero{padding:66px 32px 120px}
 .svc-hub-h1{font-size:var(--text-5xl)}
 .svc-sort{display:flex;align-items:center;gap:8px;flex-shrink:0}
@@ -211,7 +212,6 @@ html{scroll-padding-top:100px}
 /* The office map sits above the office list, so on a phone "Show on map" moves
    a pin the reader cannot see and looks broken. Phones get Call and Directions
    instead; desktop keeps the button, where map and list are visible together. */
-@media (max-width: 639px) { .map-showbtn { display: none !important; } }
 
 /* Services hub filter. It used to be sticky at top:78 with a bp.mobile branch, which
    matched neither nav height (92px desktop, 72px below 1024) and, once it wrapped on a
@@ -303,14 +303,10 @@ html{scroll-padding-top:100px}
    the three office cards wrap further and the block is 1289px, so 144px of the page
    jumped and the home page scored CLS 0.1002 there. Measured 1289 at 360, 1149 at 390,
    1145 at 768. */
-@media(max-width:379px){.map-slot{min-height:1295px}}
-@media(min-width:380px) and (max-width:639px){.map-slot{min-height:1155px}}
 
 /* Desktop reservation was 560px against a real 735px at 1440, 754 at 1280 and 806 at
    1024, so the whole page below the map jumped when it loaded: measured CLS 0.1215 at
    1440. Measured values, per band. */
-@media(min-width:1400px){.map-slot{min-height:740px}}
-@media(min-width:1024px) and (max-width:1399px){.map-slot{min-height:810px}}
 
 /* "How It Works" rotates every 3.8s and each step is a different height: measured 395,
    409 and 456px from 640px up. The panel resized on every rotation, so the FAQ and the
