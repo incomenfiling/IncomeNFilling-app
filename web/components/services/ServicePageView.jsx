@@ -58,6 +58,9 @@ export function ServicePageView({ data }) {
               <Link prefetch={false} href={data.priceFrom.href} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap", margin: "20px 0 0", padding: "14px 18px", borderRadius: "var(--radius-lg)", border: "1px solid var(--gold-200)", background: "var(--gold-050)", textDecoration: "none" }}>
                 <span style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: "var(--text-lg)", color: "var(--navy-900)" }}>{data.priceFrom.from}</span>
                 <span style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", fontWeight: 600, color: "var(--navy-800)" }}>See plans and what is included →</span>
+                {data.priceFrom.note && (
+                  <span style={{ width: "100%", fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", lineHeight: "var(--leading-sm)", color: "var(--ink-500)" }}>{data.priceFrom.note}</span>
+                )}
               </Link>
             )}
 

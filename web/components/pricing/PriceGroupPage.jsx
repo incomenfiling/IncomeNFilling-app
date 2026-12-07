@@ -15,7 +15,7 @@ import { PriceFocus } from "@/components/pricing/PriceFocus";
 export const PRICE_GROUPS = {
   gst: { tab: "GST", group: "GST", h1: "GST service prices in Kolkata", lead: "Fee + 18% GST. Totals shown include GST. Fixed in writing before we start. Government charges, if any, are separate.",
     title: "GST Service Prices in Kolkata | Income N Filing", description: "Prices for GST registration, monthly filing, NIL returns, LUT, refund, amendment, cancellation and more from Income N Filing, Kolkata. Fixed in writing." },
-  "income-tax": { tab: "Income Tax", group: "Income Tax", h1: "Income tax return filing prices", lead: "Fee + 18% GST, with the total shown. Pick your package by income and ITR form.", detailsName: "Income Tax Return Filing",
+  "income-tax": { tab: "Income Tax", group: "Income Tax", h1: "Income tax return filing prices", lead: "Fee + 18% GST, with the total shown. Pick your ITR package by income and form. Notice and scrutiny are starting prices, confirmed after a consultation.", detailsName: "Income Tax Return Filing",
     title: "Income Tax Return Filing Prices in Kolkata | Income N Filing", description: "ITR-1 to ITR-5 filing packages for salaried people, investors, traders, professionals and firms, with fee and GST shown. Income N Filing, Kolkata." },
   dsc: { tab: "DSC", group: "DSC", h1: "Digital Signature Certificate (DSC) prices", lead: "Final price: certificate, Hype USB token, key ring (new DSC) and our fee. Courier and porter at actual cost.",
     title: "DSC Price in Kolkata, Class 3 Certificate | Income N Filing", description: "Class 3 digital signature certificate prices with a Hype USB token, by certificate type and validity. Assisted and Basic service, Income N Filing, Kolkata." },

@@ -16,6 +16,11 @@ export async function POST(request) {
   }
   const g = PRICE_GROUPS[b?.group];
   const p = g && findPlan(g.group, clip(b.service, 120), clip(b.plan, 160));
+  // Do NOT add a separate fromPrice check here: lib/plans.js:15 already folds
+  // s.fromPrice into `quoted` and sets total to null, so a starting price (DSC by
+  // certificate type, notice and scrutiny by scope) can never be charged. A second
+  // check on p.fromPrice would be dead code - findPlan returns {s, r, ...}, with no
+  // fromPrice at the top level - and would read as protection that is not here.
   if (!p || !p.r || p.quoted || !p.total) return NextResponse.json({ error: "This plan is quoted in writing" }, { status: 400 });
 
   const id = process.env.RAZORPAY_KEY_ID;

@@ -28,6 +28,10 @@ const PRICE_FOR_SLUG = {
   // shows "From Rs 799 + GST"; PRICE_DETAILS has no ITR entry, so the link lands
   // on /pricing/income-tax where all five forms are, not on one of them.
   "belated-revised-itr-filing": "ITR-1 Salaried",
+  // Notice and scrutiny are starting prices (owner, 7 Dec 2026). The service page
+  // is where people land from Google, so it must show the "from" figure rather
+  // than sending them to the price page to find out there is one.
+  "income-tax-notice-handling": "Income Tax Notice Reply",
 };
 
 import { priceSlug as slug } from "@/lib/slug";
@@ -44,6 +48,11 @@ function priceInfo(priceName) {
   const min = p.group === "Incorporation" ? nums[0] : Math.min(...nums);
   return {
     name: p.name,
+    // fromNote carries the "final fee confirmed after a consultation" line for
+    // services priced from a starting figure. It must travel WITH the price to
+    // the service page, which is where people land from Google: a bare
+    // "From Rs 1,249" there reads as the price of any notice reply.
+    note: p.fromNote || null,
     from: `From ₹${min.toLocaleString("en-IN")}${p.final ? "" : " + GST"}`,
     // Prefer the static one-service page where it exists. The group URL with a hash
     // paints the whole group, jumps to the anchor, hides every other card from a

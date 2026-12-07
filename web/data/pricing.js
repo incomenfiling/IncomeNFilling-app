@@ -151,6 +151,18 @@ export const PRICE_LIST = [
     ["Standard Firm Filing", "₹4,999", "₹5,899", "Filing from ready statements, partner salary check (Section 40(b)). For partnership firms and LLPs with ready books"],
     ["Full Firm Rebuild and Filing Pack", "₹7,499", "₹8,849", "Balance sheet rebuild, partner capital reconciliation. For firms and LLPs with no accounts"] ],
     note: "Add-on: financial statements made from your raw bank statements, for tax filing, a bank loan or a visa: ₹2,500 + GST = ₹2,950." },
+  // Owner decision 7 Dec 2026: notice and scrutiny are published as STARTING prices
+  // (TaxBuddy's model), because the real fee depends on which section the notice is
+  // under, how many years it covers and what the department has already been told.
+  // fromPrice: true keeps them out of online checkout - see app/api/pay/route.js.
+  { group: "Income Tax", name: "Income Tax Notice Reply", href: "/services/income-tax-notice-handling", fromPrice: true, per: "one notice, one assessment year", rows: [
+    ["Notice reply, from", "\u20b91,249", "\u20b91,474"] ],
+    fromNote: "Starting price. The final fee is confirmed after a consultation, once we see the notice, the section it is under and the years it covers.",
+    note: "Covers reading the notice, checking it against your filed return, AIS and 26AS, drafting the reply and filing it on the portal. A notice that turns out to need a revised return, or that covers more than one year, is quoted separately before we start. Government fees, if any, are extra." },
+  { group: "Income Tax", name: "Income Tax Scrutiny Assessment", href: "/services/income-tax-notice-handling", fromPrice: true, per: "one case, one assessment year", rows: [
+    ["Scrutiny assessment, from", "\u20b912,499", "\u20b914,749"] ],
+    fromNote: "Starting price. The final fee is confirmed after a consultation, once we see the scope of the case.",
+    note: "A scrutiny case runs over months and several rounds of submissions, so the fee is settled case by case after we read the notice and the record. No outcome is promised." },
   { group: "Professional Tax", name: "Professional Tax Registration (PTRC / PTEC)", href: "/services/professional-tax", per: "one time, West Bengal", rows: [
     ["Registration, any type of person (PTRC or PTEC)", "₹1,499", "₹1,769", "Company, firm, LLP, proprietor, professional or employer"] ],
     note: "Government charges, if any, are at actuals." },
