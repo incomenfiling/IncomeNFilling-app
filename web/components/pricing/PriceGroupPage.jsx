@@ -121,7 +121,7 @@ export function PriceGroupPage({ groupKey }) {
         {g.detailsName && (
           <section style={{ marginBottom: 28, background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", padding: 20 }}>
             <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: 0 }}>Package guide for {g.detailsName}, what we need and terms</h2>
-            <PriceDetails name={g.detailsName} />
+            <PriceDetails name={g.detailsName} skipTables={!!g.entryTop} />
           </section>
         )}
         <div style={{ background: "var(--gold-050)", border: "1px solid var(--gold-200)", borderRadius: "var(--radius-lg)", padding: 18 }}>

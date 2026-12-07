@@ -80,7 +80,25 @@ export const PRICE_LIST = [
     ["Essential (individual / proprietor)", "₹999", "₹1,179"], ["Launchpad Complete (individual / proprietor) (recommended)", "₹2,499", "₹2,949"],
     ["Corporate Essential (partnership, LLP, Pvt Ltd)", "₹1,499", "₹1,769"], ["Corporate Launchpad Complete (recommended)", "₹3,499", "₹4,129"] ] },
   { name: "GST Return Filing (GSTR-1 and 3B)", per: "per month, up to 300 documents", rows: [
-    ["A · Ready Excel", "₹1,200", "₹1,416"], ["B · Reconciliation (recommended)", "₹5,000", "₹5,900"], ["C · Tally and Control", "₹9,999", "₹11,799"] ] },
+    ["A · Ready Excel", "₹1,200", "₹1,416", "₹14,400 a year. GSTR-1 and GSTR-3B filed from a ready Excel you send. Up to 300 documents a month. Purchase reconciliation is not included"],
+    ["B · Reconciliation (recommended)", "₹5,000", "₹5,900", "₹60,000 a year. Everything in A, plus every purchase invoice matched against GSTR-2B and the suppliers who have not filed followed up. Up to 300 documents a month"],
+    ["C · Tally and Control", "₹9,999", "₹11,799", "₹1,19,988 a year. Everything in B, plus your books kept in Tally with monthly control reports. Up to 300 documents a month"] ],
+    note: "One document is one sales or purchase invoice, credit note or debit note. Reconciliation in plan B is a different job from filing, not a surcharge on it: we match every purchase invoice against your GSTR-2B and follow up the suppliers who have not filed, so the input credit you claim is credit you can keep. Documents above 300 in a month are quoted before we start." },
+  // Owner decision 7 Dec 2026: priced by turnover, because the work scales with it, and
+  // split by whether we filed the twelve monthly returns - a year we filed is already
+  // reconciled in our working papers. He asked for the filed-elsewhere column to be clearly
+  // higher: pulling a full year off the portal and rebuilding the purchase register is most
+  // of the work. Thresholds verified 7 Dec 2026 against Notification 15/2025-Central Tax
+  // (GSTR-9 exempt up to Rs 2 crore from FY 2024-25 onwards) and Rule 80 CGST Rules (9C above Rs 5 crore).
+  { name: "GST Annual Return (GSTR-9 and GSTR-9C)", per: "per financial year, by turnover", rows: [
+    ["Up to ₹2 crore · you file monthly with us", "₹2,500", "₹2,950", "GSTR-9 is not compulsory at this turnover. We file it where it helps close the year cleanly"],
+    ["Up to ₹2 crore · returns filed elsewhere", "₹5,200", "₹6,136", "We pull your twelve months off the portal and reconcile them before filing"],
+    ["₹2 crore to ₹5 crore · you file monthly with us", "₹3,400", "₹4,012", "GSTR-9 only. GSTR-9C does not apply below ₹5 crore"],
+    ["₹2 crore to ₹5 crore · returns filed elsewhere", "₹7,000", "₹8,260", "GSTR-9 only, rebuilt and reconciled from the portal and your books"],
+    ["₹5 crore to ₹20 crore · you file monthly with us", "₹7,000", "₹8,260", "GSTR-9 and the GSTR-9C reconciliation statement"],
+    ["₹5 crore to ₹20 crore · returns filed elsewhere", "₹16,000", "₹18,880", "GSTR-9 and GSTR-9C, with the full year reconciled from scratch"],
+    ["Above ₹20 crore", "Quoted", "Quoted", "Settled after we see the turnover, the number of GSTINs and the state of the books"] ],
+    note: "GSTR-9 is not compulsory where your aggregate turnover for the year is ₹2 crore or less, from FY 2024-25 onwards (Notification 15/2025-Central Tax). You may still file it, and we do where it helps close the year cleanly. GSTR-9C, the self-certified reconciliation statement, is due where aggregate turnover crosses ₹5 crore, under Rule 80 of the CGST Rules. Both are due by 31 December following the financial year. The lower fee applies where we filed your GSTR-1 and GSTR-3B for all twelve months of that year, because the reconciliation already sits in our own working papers. Where the monthly returns were filed elsewhere we pull the full year off the portal, rebuild the purchase register and reconcile it before anything is filed, and that is most of the work. One GSTIN per fee. Each additional GSTIN is quoted before we start." },
   { name: "GST NIL Return Filing", per: "pay in advance for the lowest rate", rows: [
     ["Monthly NIL return, annual", "₹3,600 / year", "₹4,248 (₹300 / month)"], ["Monthly NIL return, quarterly", "₹1,200 / quarter", "₹1,416"],
     ["Monthly NIL return, month to month", "₹500 / month", "₹590"], ["Quarterly (QRMP) NIL return, annual", "₹2,000 / year", "₹2,360"],
@@ -162,6 +180,13 @@ export const PRICE_LIST = [
   // (TaxBuddy's model), because the real fee depends on which section the notice is
   // under, how many years it covers and what the department has already been told.
   // fromPrice: true keeps them out of online checkout - see app/api/pay/route.js.
+  // Owner decision 7 Dec 2026: published as a STARTING price rather than a fixed tier.
+  // Its scope cannot be separated cleanly from Heavy Portfolio and the Foreign Assets plan
+  // in advance, so the consultation draws the boundary instead of the price card.
+  { group: "Income Tax", name: "Complex Case Filing", sub: "Several income types in one year, high volume, or a return nobody has managed to file cleanly.", fromPrice: true, per: "one return, one assessment year", rows: [
+    ["Complex case, all sources together, from", "₹7,000", "₹8,260"] ],
+    fromNote: "Starting price. The final fee is confirmed after a consultation, once we see the statements and the sources involved.",
+    note: "For a return where several of our packages would each apply in part: three or more brokers with crypto, foreign assets and business income in the same year, a custom computation sheet, or Forms 67, 10E and 10-IEA together. We read your statements first and tell you the fee in writing before we start." },
   { group: "Income Tax", name: "Income Tax Notice Reply", sub: "A letter or intimation from the department on a return already filed.", href: "/services/income-tax-notice-handling", fromPrice: true, per: "one notice, one assessment year", rows: [
     ["Notice reply, from", "₹1,249", "₹1,474"] ],
     fromNote: "Starting price. The final fee is confirmed after a consultation, once we see the notice, the section it is under and the years it covers.",

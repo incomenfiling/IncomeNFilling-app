@@ -62,9 +62,12 @@ function List({ title, items, mark, color }) {
   );
 }
 
-export function PriceDetails({ name, open = false, variant = "collapsed" }) {
-  const d = PRICE_DETAILS[name];
-  if (!d) return null;
+export function PriceDetails({ name, open = false, variant = "collapsed", skipTables = false }) {
+  const base = PRICE_DETAILS[name];
+  if (!base) return null;
+  // skipTables: the group page renders these tables above the grid (entryTop), so the
+  // collapsed block at the foot of the page leaves them out instead of repeating them.
+  const d = skipTables ? { ...base, extras: (base.extras || []).filter((e) => !e.table) } : base;
   if (variant === "solve") return d.solve ? <ProblemsSolve items={d.solve} /> : null;
   if (variant === "rates") {
     const tables = (d.extras || []).filter((e) => e.table);

@@ -614,7 +614,7 @@ export const PRICE_DETAILS = {
         ["Late-night DSC issuance (9 PM to 8 AM), Kolkata only", "₹1,000 extra"],
         ["DSC technical support: driver, token, signing a PDF, portal problems", "Included for the full life of the certificate"],
         ["Late-night technical support until 2 AM (MCA, GST, Income Tax, EPFO), per incident", "₹1,000"],
-      ] }, p: ["Technical support is by phone or screen share. Response is within 1 to 2 working days in Basic and the same working day in Assisted. Late-night services depend on our team's availability: confirm with us before your deadline, because we start only after we confirm. Problems unrelated to the DSC, such as your computer or internet, are ₹500 per issue."] },
+      ] }, p: ["Technical support is by phone or screen share on working days, within our hours. Assisted support is attended before Basic. Late-night services depend on our team's availability: confirm with us before your deadline, because we start only after we confirm. Problems unrelated to the DSC, such as your computer or internet, are ₹500 per issue."] },
       { h: "Delivery", p: ["Kolkata: porter or courier, the same day if documents are verified by 3 PM and our delivery partner is available, otherwise the next working day. Other cities: courier from Kolkata. Or collect from our Kolkata office. Courier and porter charges are at actual cost. DSC work is done at our Kolkata office."] },
       { h: "Documents to keep ready: Proprietorship", items: [
         "With GST registration: applicant photo, PAN card and Aadhaar card; GST registration certificate.",
@@ -791,6 +791,45 @@ export const PRICE_DETAILS = {
     ],
   },
 
+
+  "GST Annual Return (GSTR-9 and GSTR-9C)": {
+    solve: solve(
+      ["Twelve months of returns that never tied up with the books?", "That is the whole job. We reconcile your GSTR-1 and GSTR-3B against your books table by table, and show you each difference and where it came from before anything is filed."],
+      ["Not sure the annual return even applies to you?", "It is not compulsory where your aggregate turnover for the year is 2 crore or less, from FY 2024-25 onwards. We check your turnover first and tell you plainly whether you need to file."],
+      ["Input credit claimed that the supplier never reported?", "We match your purchase register against GSTR-2B for the full year and list the credit at risk, so you know the exposure before the department finds it."],
+      ["Monthly returns filed by someone else and now nobody will touch the year?", "We take those years. We pull the twelve months off the portal, rebuild the purchase register and reconcile it. The fee is higher than for a year we filed, and we tell you the figure before we start."],
+    ),
+    include: [
+      "Table-by-table reconciliation of GSTR-1 and GSTR-3B against your books for the full year.",
+      "GSTR-2B matching for the year, with a list of the input credit at risk.",
+      "Outward supply, tax rate and HSN summary working.",
+      "GSTR-9 prepared and filed, with the differences explained to you first.",
+      "GSTR-9C, the self-certified reconciliation statement, where turnover crosses 5 crore.",
+      "The filed return and the working papers sent back to you.",
+    ],
+    exclude: [
+      "Monthly GSTR-1 and GSTR-3B filing, which is the Monthly GST Return Filing plan.",
+      "Writing or correcting your books of account.",
+      "Any additional GSTIN beyond the one covered by the fee.",
+      "Replies to notices arising from the annual return, which are quoted separately.",
+      "Statutory audit and the signing of financial statements.",
+      "Tax, interest and late fees. You pay these to the government.",
+    ],
+    need: [
+      "GST portal login, and the GSTIN the return is for.",
+      "Sales and purchase registers for the full financial year.",
+      "Trial balance, profit and loss account and balance sheet for the year.",
+      "Your own turnover figure, and the figure as per the books, if they differ.",
+      "Details of any credit notes, debit notes and amendments made during the year.",
+    ],
+    terms: [
+      ...COMMON_TERMS,
+      "The lower fee in each band applies where we filed your GSTR-1 and GSTR-3B for all twelve months of that financial year.",
+      "The band is set by your aggregate turnover for the year the return is for, not by the current year.",
+      "One GSTIN per fee. Each additional GSTIN is quoted before we start.",
+      "The annual return is due by 31 December following the financial year. Give us the registers and the trial balance in good time. Late fees and interest caused by late data are yours to pay.",
+    ],
+  },
 
   "Income Tax Return Filing": {
     solve: solve(
