@@ -71,5 +71,11 @@ export function serviceLink(name) {
 }
 
 export function priceForSlug(s) {
-  return priceInfo(PRICE_FOR_SLUG[s] || PRICE_FOR[LISTED_BY_SLUG[s]]);
+  // PRICE_FOR only holds the names that DIFFER from their PRICE_LIST row. Where the
+  // directory name and the price row are spelled the same - "GST Registration" is the
+  // obvious one - there is no PRICE_FOR entry, and this used to return null, so the
+  // page showed no price and no link to its price page at all. Fall back to the listed
+  // name itself. A name with no matching row still returns null, so nothing is invented.
+  const listed = LISTED_BY_SLUG[s];
+  return priceInfo(PRICE_FOR_SLUG[s] || PRICE_FOR[listed] || listed);
 }
