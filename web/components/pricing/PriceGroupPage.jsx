@@ -84,7 +84,7 @@ export function PriceGroupPage({ groupKey }) {
                 {s.sub && <p style={{ ...T, fontSize: 14, color: "var(--white)", marginTop: 3 }}>{s.sub}</p>}
                 <p style={{ ...T, fontSize: 13, color: "var(--navy-300)", marginTop: 2 }}>{s.per}</p>
               </div>
-              <Link prefetch={false} href={`/contact?group=${groupKey}&service=${encodeURIComponent(s.name)}`} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 14, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 18px", borderRadius: 999, textDecoration: "none" }}>Get this quote</Link>
+              <Link prefetch={false} href={`/contact?group=${groupKey}&service=${encodeURIComponent(s.name)}#contact-form`} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 14, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 18px", borderRadius: 999, textDecoration: "none" }}>Get this quote</Link>
             </div>
             <div style={{ padding: 20 }}>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))", gap: 12 }}>

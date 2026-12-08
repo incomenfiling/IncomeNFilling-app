@@ -80,7 +80,7 @@ export function serviceLink(name) {
   const pageSlug = SERVICE_PAGE_SLUGS[name];
   const href = pageSlug ? `/services/${pageSlug}` : BEST_PAGE[name] || (/^ITR-/.test(name) ? "/services/itr-filing" : undefined);
   const price = priceInfo(PRICE_FOR[name] || name);
-  return { name, href, price, quoteHref: `/contact?service=${encodeURIComponent(name)}`, to: href || (price && price.href) || `/contact?service=${encodeURIComponent(name)}` };
+  return { name, href, price, quoteHref: `/contact?service=${encodeURIComponent(name)}#contact-form`, to: href || (price && price.href) || `/contact?service=${encodeURIComponent(name)}` };
 }
 
 export function priceForSlug(s) {

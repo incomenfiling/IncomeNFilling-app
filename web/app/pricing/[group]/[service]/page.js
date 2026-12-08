@@ -9,7 +9,7 @@ import { PRICE_LIST } from "@/data/pricing";
 import { PRICE_DETAILS } from "@/data/pricingDetails";
 import { ldScript, webPage } from "@/lib/schema";
 import { planLabel, planHref } from "@/lib/plans";
-import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
+import { WHATSAPP_URL, BOOKING_URL, whatsappFor } from "@/data/content";
 
 // One page per priced service: the plans, then everything that is included, not
 // included, what we need and the terms. The group page links here instead of
@@ -67,9 +67,9 @@ export default async function Page({ params }) {
           <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680 }}>{s.per}</p>
           <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680, marginTop: 4 }}>{s.final ? "Final price." : "Our fee + 18% GST, fixed in writing before we start."}</p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 18 }}>
-            <Link prefetch={false} href={`/contact?group=${group}&service=${encodeURIComponent(s.name)}`} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 22px", borderRadius: 999, textDecoration: "none" }}>Get this quote</Link>
+            <Link prefetch={false} href={`/contact?group=${group}&service=${encodeURIComponent(s.name)}#contact-form`} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 22px", borderRadius: 999, textDecoration: "none" }}>Get this quote</Link>
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ border: "1px solid var(--navy-300)", color: "var(--white)", fontWeight: 600, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 22px", borderRadius: 999, textDecoration: "none" }}>Book a 20-min call</a>
-            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ border: "1px solid var(--navy-300)", color: "var(--white)", fontWeight: 600, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 22px", borderRadius: 999, textDecoration: "none" }}>Talk on WhatsApp</a>
+            <a href={whatsappFor(s.name)} target="_blank" rel="noopener noreferrer" style={{ border: "1px solid var(--navy-300)", color: "var(--white)", fontWeight: 600, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 22px", borderRadius: 999, textDecoration: "none" }}>Talk on WhatsApp</a>
           </div>
         </div>
       </section>

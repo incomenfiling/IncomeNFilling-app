@@ -14,6 +14,11 @@ const HUB_PAGE = { INC: "/services/incorporation-registrations", LIC: "/services
 
 export function CategoryExplorer({ categories, onSelect }) {
   const [active, setActive] = useState(0);
+  // The staggered cascade is a nice first impression but it was replaying on EVERY tab
+  // switch: each row carried `both` fill-mode with a si*0.06s delay, so rows stayed
+  // invisible until their turn and the last one landed 0.65s after the click. That is
+  // what made switching feel slow. After the first interaction the rows appear at once.
+  const [touched, setTouched] = useState(false);
   const c = categories[active];
   const accent = ACCENTS[active % 4], tint = TINTS[active % 4];
 
@@ -30,7 +35,7 @@ export function CategoryExplorer({ categories, onSelect }) {
             <button
               key={cat.title}
               aria-pressed={isActive}
-              onClick={() => setActive(i)}
+              onClick={() => { setActive(i); setTouched(true); }}
               style={{
                 display: "flex", alignItems: "center", gap: 12, padding: "13px 14px", borderRadius: "var(--radius-md)", border: "none",
                 background: isActive ? "var(--white)" : "transparent", boxShadow: isActive ? "var(--shadow-sm)" : "none",
@@ -48,7 +53,7 @@ export function CategoryExplorer({ categories, onSelect }) {
       </div>
       <div className="cx-body" style={{ display: "flex", flexDirection: "column", gap: 16, position: "relative" }}>
         <div style={{ position: "absolute", top: 0, right: 0, width: 160, height: 160, background: tint, opacity: 0.55, borderRadius: "0 0 0 100%" }} />
-        <div key={active} style={{ position: "relative", display: "flex", flexDirection: "column", gap: 16, animation: "fade-in-up .35s var(--ease-standard)" }}>
+        <div key={active} style={{ position: "relative", display: "flex", flexDirection: "column", gap: 16, animation: touched ? "fade-in-up .16s var(--ease-standard)" : "fade-in-up .35s var(--ease-standard)" }}>
           <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
             <div style={{ width: 54, height: 54, borderRadius: "var(--radius-lg)", background: tint, color: accent, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: "var(--font-body)", fontSize: 14, fontWeight: "var(--weight-semibold)" }}>
               <ServiceIcon code={c.icon} size={22} />
@@ -74,7 +79,7 @@ export function CategoryExplorer({ categories, onSelect }) {
           </div>
           <div className="cx-list" style={{ display: "grid", gap: 8 }}>
             {c.services.map((sv, si) => (
-              <div key={sv} style={{ display: "flex", alignItems: "center", gap: 10, padding: "10px 12px", borderRadius: "var(--radius-md)", background: "var(--white)", border: "1px solid var(--ink-100)", animation: `fade-in-up .35s var(--ease-standard) ${si * 0.06}s both` }}>
+              <div key={sv} style={{ display: "flex", alignItems: "center", gap: 10, padding: "10px 12px", borderRadius: "var(--radius-md)", background: "var(--white)", border: "1px solid var(--ink-100)", animation: touched ? "none" : `fade-in-up .35s var(--ease-standard) ${si * 0.06}s both` }}>
                 <span style={{ width: 20, height: 20, flexShrink: 0, borderRadius: "50%", background: tint, color: accent, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 13, fontWeight: 700 }}>✓</span>
                 <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-700)" }}>{sv}</span>
               </div>
