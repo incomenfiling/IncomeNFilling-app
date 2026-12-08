@@ -1,5 +1,5 @@
 "use client";
-import { Fragment, useEffect, useState } from "react";
+import { Fragment, useEffect, useRef, useState } from "react";
 import { postLead } from "@/lib/postLead";
 import { useBP } from "@/lib/useBP";
 import { NavBar } from "@/components/layout/NavBar";
@@ -33,16 +33,41 @@ export default function ContactPage() {
   const [rcs, setRcs] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
+  // The visitor typed in the box themselves, so we never overwrite it.
+  const typedMsg = useRef(false);
+  // The last message WE auto-filled, so arriving again with a different service replaces it.
+  const lastAuto = useRef("");
   useEffect(() => {
-    const id = requestAnimationFrame(() => {
+    // This used to run once on mount with `msg: o.msg || ...`, which meant the first
+    // service name stuck for the life of the page. Next's client router can restore this
+    // page from its cache with the old state, so someone who asked for a GST quote and
+    // then asked for a Company Annual Filings quote still saw the GST service name.
+    // Now the URL is re-read on every arrival and the stale autofill is replaced.
+    const apply = () => {
       const q = new URLSearchParams(window.location.search);
       const svc = (q.get("service") || "").slice(0, 80);
       const plan = (q.get("plan") || "").slice(0, 80);
       const g = { gst: "GST", "income-tax": "Income Tax", incorporation: "Company Registration", roc: "Company Annual Filings", accounting: "Accounting", dsc: "Digital Signature (DSC)", "professional-tax": "Licences & Registrations", udyam: "Licences & Registrations" }[q.get("group")];
       if (g) setCat(g);
-      if (svc) setF((o) => ({ ...o, msg: o.msg || `I want a quote for ${svc}${plan ? " (" + plan + ")" : ""}.` }));
-    });
-    return () => cancelAnimationFrame(id);
+      // No service in the URL means the visitor came from a whole group, which holds many
+      // services, so the box is left empty for them to say what they actually want.
+      const next = svc ? `I want a quote for ${svc}${plan ? " (" + plan + ")" : ""}.` : "";
+      setF((o) => {
+        if (typedMsg.current && o.msg && o.msg !== lastAuto.current) return o;
+        lastAuto.current = next;
+        return { ...o, msg: next };
+      });
+    };
+    const id = requestAnimationFrame(apply);
+    // pageshow covers a back/forward restore, where the effect would not run again.
+    const onShow = () => apply();
+    window.addEventListener("pageshow", onShow);
+    window.addEventListener("popstate", onShow);
+    return () => {
+      cancelAnimationFrame(id);
+      window.removeEventListener("pageshow", onShow);
+      window.removeEventListener("popstate", onShow);
+    };
   }, []);
   const set = (k, v) => setF((o) => ({ ...o, [k]: v }));
   const iStyle = { width: "100%", boxSizing: "border-box", fontFamily: "var(--font-body)", fontSize: 14.5, padding: "13px 16px", minHeight: 44, borderRadius: "var(--radius-md)", border: "1.5px solid var(--ink-100)", background: "var(--navy-050)", color: "var(--navy-900)", outline: "none", transition: "border-color .15s,box-shadow .15s" };
@@ -171,6 +196,8 @@ export default function ContactPage() {
                     onClick={() => {
                       setSent(false);
                       setF({ name: "", email: "", phone: "", msg: "" });
+                      typedMsg.current = false;
+                      lastAuto.current = "";
                       setCat("");
                       setRcs(false);
                     }}
@@ -219,7 +246,7 @@ export default function ContactPage() {
                 </div>
                 <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
                   <Label htmlFor="c-msg">Briefly describe your requirement</Label>
-                  <textarea id="c-msg" value={f.msg} onChange={(e) => set("msg", e.target.value)} onFocus={foc} onBlur={blur} rows={3} placeholder="e.g. need GST registration for a new LLP" style={{ ...iStyle, resize: "vertical", minHeight: 88 }} />
+                  <textarea id="c-msg" value={f.msg} onChange={(e) => { typedMsg.current = true; set("msg", e.target.value); }} onFocus={foc} onBlur={blur} rows={3} placeholder="e.g. need GST registration for a new LLP" style={{ ...iStyle, resize: "vertical", minHeight: 88 }} />
                 </div>
                 <label style={{ display: "flex", alignItems: "flex-start", gap: 10, cursor: "pointer", fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.5, color: "var(--navy-800)" }}>
                   <input type="checkbox" required checked={rcs} onChange={(e) => setRcs(e.target.checked)} style={{ marginTop: 2, width: 17, height: 17, flexShrink: 0, accentColor: "var(--gold-600)", cursor: "pointer" }} />
