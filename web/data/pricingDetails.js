@@ -706,7 +706,7 @@ export const PRICE_DETAILS = {
       ["Fear of surprise bills?", "One fee a year for the regular filings. Event filings have a price list."],
       ["Minutes and registers pending?", "We draft the notices, minutes and registers, and keep them updated."],
     ),
-    includeNote: "One yearly fee covers: board meetings and AGM paperwork, AOC-4 and MGT-7A, auditor appointment (ADT-1), DIR-3 KYC for 2 directors, director disclosures and statutory registers. In the first year also: first board meeting, first auditor, share certificates and INC-20A.",
+    includeNote: "One yearly fee covers: board meetings and AGM paperwork, AOC-4 and MGT-7A, auditor appointment (ADT-1), DIR-3 KYC for 2 directors when it falls due, director disclosures and statutory registers. In the first year also: first board meeting, first auditor, share certificates and INC-20A.",
     extras: [
       { h: "Event filings: when something changes", table: { head: ["Event", "Our fee + 18% GST"], rows: [
         ["Board resolution, each", "₹750"], ["DIR-3 KYC for an extra director, each", "₹1,499"], ["Share transfer", "₹2,499"],
@@ -720,7 +720,7 @@ export const PRICE_DETAILS = {
         ["Annual General Meeting: notice, minutes and attendance register", "First AGM within 9 months of the financial year end; later AGMs within 6 months", "Fine on the company and directors"],
         ["AOC-4 (financial statements) and MGT-7A (annual return)", "AOC-4 within 30 days of the AGM; MGT-7A within 60 days", "₹100 per day extra fee on each form"],
         ["Auditor appointment form ADT-1 at each AGM", "Within 15 days of the AGM", "Fine on the company"],
-        ["DIR-3 KYC for 2 directors", "By 30 September each year", "₹5,000 per director"],
+        ["DIR-3 KYC for 2 directors", "Once every 3 years, by 30 June of the due year", "₹5,000 per director, and the DIN is deactivated"],
         ["Director interest disclosure (MBP-1) and statutory registers", "Each financial year", "Fine on the company and directors"],
         ["First year: first board meeting", "Within 30 days of incorporation", "Fine on the company and directors"],
         ["First year: first auditor appointment", "Board within 30 days; ADT-1 within 15 days after", "Fine on the company"],

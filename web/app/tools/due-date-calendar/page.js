@@ -27,7 +27,7 @@ const GROUPS = [
     ["31 July", "Income tax return, individuals and others not needing a separate report", "ITR"],
     ["31 December", "Belated or revised income tax return, with a late fee", "ITR"],
     ["30 May", "LLP annual return", "Form 11"],
-    ["30 September", "Director KYC for directors with a DIN", "DIR-3 KYC"],
+    ["30 June", "Director KYC, once every three financial years, not yearly", "DIR-3 KYC Web"],
     ["30 October", "LLP statement of accounts", "Form 8"],
     ["30 days after the AGM", "Company financial statements", "AOC-4"],
     ["60 days after the AGM", "Company annual return", "MGT-7"],

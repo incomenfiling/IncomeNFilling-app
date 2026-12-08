@@ -147,10 +147,10 @@ export const PRICE_LIST = [
     ["Manufacturer or multi-branch, up to 1,200 entries · you send Excel", "₹20,500", "₹24,190"], ["Manufacturer or multi-branch, up to 1,200 entries · you send photos or PDFs", "₹43,000", "₹50,740"], ["Manufacturer or multi-branch, up to 1,200 entries · physical bills", "Quoted", "Quoted"] ],
     note: "One entry is one bill, one bank line, one payment, one receipt or one adjustment. The items inside a bill are not counted, so a ten-line invoice is one entry. Every band includes two bank, CC or OD accounts and one GSTIN. Entries above your band: ₹16 each when you send Excel, ₹34 for photos or PDFs, ₹52 for physical bills, plus GST. One-time setup fee ₹5,200 before GST (₹6,136 with GST), plus ₹2,500 for each additional GSTIN and ₹2,500 for each month of old books brought forward. Your column is confirmed after your first month from your own files. Above 1,200 entries on physical bills we quote after a short call, because at that size a person works on your books full time." },
   { group: "ROC", name: "Private Limited ROC Annual Compliance", per: "per year, ROC filings only", rows: [
-    ["Annual plan: AOC-4, MGT-7A, ADT-1, DIR-3 KYC and meeting paperwork", "₹11,999", "₹14,159"] ],
+    ["Annual plan: AOC-4, MGT-7A, ADT-1, meeting paperwork, and DIR-3 KYC when it falls due", "₹11,999", "₹14,159"] ],
     note: "Statutory audit is not included: an independent professional does it and sets their own fee. Same fee every year. Event filings (director change, share allotment and more) are priced separately. Government fees at actuals." },
   { group: "ROC", name: "LLP ROC Annual Compliance", per: "per year, ROC filings only", rows: [
-    ["Annual plan: Form 11, Form 8 and DIR-3 KYC", "₹5,999", "₹7,079"] ],
+    ["Annual plan: Form 11, Form 8, and DIR-3 KYC when it falls due", "₹5,999", "₹7,079"] ],
     note: "Same fee every year. Event filings are priced separately. Government fees at actuals." },
   { group: "Income Tax", name: "ITR-1 Salaried", sub: "Salary or pension. One house property. Income up to ₹50 lakh.", per: "one return", rows: [
     ["Starter Salary", "₹799", "₹943", "AIS, TIS and 26AS cross-check, filing and e-verification. For salary from one employer or several, pension, one house property and bank interest, income up to ₹50 lakh"],
