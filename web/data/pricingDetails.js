@@ -173,6 +173,42 @@ export const PRICE_DETAILS = {
     terms: [...COMMON_TERMS.slice(0, 1), "This is tax reconciliation, not bookkeeping.", "Complete data must reach us by the 5th of every month."],
   },
 
+  "Input Tax Credit Sweep": {
+    solve: solve(
+      ["Credit sitting unclaimed?", "We go through every month's GSTR-2B against your purchase register."],
+      ["Reversed credit never taken back?", "We find 180-day reversals where the supplier was paid later."],
+      ["Cut-off on 30 November?", "We run the sweep before it. After it the credit is gone."],
+      ["More than one GSTIN?", "Each is swept separately and reported together."],
+    ),
+    includeNote: "One pass over a full financial year's input tax credit, before the Section 16(4) cut-off.",
+    includeGroups: [
+      { h: "Full-year matching", items: [
+        "Every month's GSTR-2B against your purchase register",
+        "Invoice-wise list of credit in GSTR-2B that was never claimed",
+        "Credit claimed in GSTR-3B with no matching entry in GSTR-2B",
+        "Import IGST and reverse charge credit checked for the year" ] },
+      { h: "Reversals to take back", items: [
+        "Rule 37: supplier paid after a 180-day reversal, so the credit can be re-claimed",
+        "Credit reversed against a credit note that was later cancelled",
+        "Common and exempt credit under Rules 42 and 43 recomputed for the full year" ] },
+      { h: "Eligibility, so nothing wrong is claimed", items: [
+        "Blocked credit under Section 17(5) separated out",
+        "Section 16(4) time limit tested invoice by invoice" ] },
+      { h: "Reporting", items: [
+        "One schedule of credit still claimable, naming the return it should go into",
+        "A separate list of credit already time-barred, so you can see what was lost and why" ] },
+    ],
+    exclude: [
+      "Filing the return in which the credit is finally claimed (that is in GST Return Filing (GSTR-1 and 3B)).",
+      "Recovery of credit already barred by the Section 16(4) cut-off, which cannot be claimed at any fee.",
+      "Vendor follow-up to get missing invoices uploaded by the supplier.",
+      "Bookkeeping or Tally entry of the corrections.",
+      "A financial year whose cut-off has already passed.",
+    ],
+    need: ["Purchase register for the full financial year, with GSTR-3B and GSTR-2B for every month of it."],
+    terms: [...COMMON_TERMS.slice(0, 1), "Run this before 30 November. Credit missed after the cut-off cannot be claimed later.", "If the annual return for that year is already filed, the cut-off for that year is the filing date, which is earlier than 30 November."],
+  },
+
   "E-commerce GST Filing": {
     solve: solve(
       ["Selling on many platforms?", "One GST return covers all your marketplaces together."],

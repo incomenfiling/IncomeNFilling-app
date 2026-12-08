@@ -1759,6 +1759,7 @@ export const SERVICE_PAGES = [
     slug: "input-tax-credit-claim",
     guides: [
       { name: "GST reconciliation prices", href: "/pricing/gst/gst-reconciliation-only" },
+      { name: "Input tax credit sweep", href: "/pricing/gst/input-tax-credit-sweep" },
       { name: "GST return filing", href: "/services/gst-return-filing" },
       { name: "GST notice reply", href: "/services/gst-notice-reply" },
     ],

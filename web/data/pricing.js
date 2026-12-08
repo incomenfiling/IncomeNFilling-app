@@ -106,6 +106,9 @@ export const PRICE_LIST = [
   { name: "GST Reconciliation only", per: "per month, without filing", rows: [
     ["Reconciliation-only", "₹4,300", "₹5,074"], ["Extra documents", "₹800", "₹944"] ],
     note: "Your own filer files the returns; we check the data. If you would rather we did both, Plan B of GST Return Filing (GSTR-1 and 3B) is ₹5,000 a month and carries these same checks plus the filing — less than buying reconciliation and filing separately." },
+  { name: "Input Tax Credit Sweep", per: "once a financial year, before the 30 November cut-off", rows: [
+    ["One GSTIN, one financial year", "\u20b97,000", "\u20b98,260"], ["Each additional GSTIN", "\u20b92,500", "\u20b92,950"] ],
+    note: "Section 16(4) closes credit for a financial year on 30 November of the next year, or the day the annual return for that year is filed, whichever is earlier. This is one pass over the whole year's credit before that date. Credit missed after the cut-off cannot be claimed at any fee, which is why this is a dated job and not an open-ended one. Month-by-month matching through the year is in GST Reconciliation only, or in Plan B of GST Return Filing (GSTR-1 and 3B)." },
   { name: "E-commerce GST Filing", per: "per month, for marketplace sellers", rows: [
     ["Marketplace Standard (3 platforms, 500 orders)", "₹799", "₹943"], ["Marketplace Pro (8 platforms, 1,000 orders)", "₹999", "₹1,179"],
     ["Marketplace + B2C Sales (3 platforms, 1,000 orders)", "₹1,199", "₹1,415"], ["Marketplace Pro + B2C Sales (8 platforms, 2,000 orders)", "₹1,399", "₹1,651"],
