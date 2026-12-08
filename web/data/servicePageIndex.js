@@ -34,4 +34,7 @@ export const SERVICE_PAGE_SLUGS = {
   "Advance Authorisation": "advance-authorisation",
   "EPCG Scheme": "epcg-scheme",
   "Input Tax Credit Claim": "input-tax-credit-claim",
+  "Advance Tax": "advance-tax",
+  "Tax Assessment Support": "tax-assessment-support",
+  "Form 145 / 146 (was 15CA / 15CB)": "form-145-146-foreign-remittance",
 };
