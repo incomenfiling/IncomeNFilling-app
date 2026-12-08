@@ -50,5 +50,5 @@ export const SERVICE_PAGE_SLUGS = {
   "Year-end Review Support": "year-end-review-support",
   "Inventory Accounting": "inventory-accounting",
   "Virtual CFO": "virtual-cfo",
-  "Form 145 / 146 (was 15CA / 15CB)": "form-145-146-foreign-remittance",
+  "Form 15CA / 15CB (now 145 / 146)": "form-145-146-foreign-remittance",
 };

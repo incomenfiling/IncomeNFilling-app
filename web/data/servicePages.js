@@ -462,7 +462,7 @@ export const SERVICE_PAGES = [
     guides: [
       { name: "Accounting prices by entry volume", href: "/pricing/accounting/accounting-and-cash-flow-desk" },
       { name: "GST returns, included in the accounting plans", href: "/services/gst-return-filing" },
-      { name: "TDS return filing (Form 140, was 26Q), included in the plans", href: "/services/tds-return-filing" },
+      { name: "TDS return filing (26Q, now Form 140), included in the plans", href: "/services/tds-return-filing" },
     ],
     name: "Monthly Bookkeeping",
     h1: "Monthly Bookkeeping",
@@ -1899,10 +1899,10 @@ export const SERVICE_PAGES = [
       { name: "NRI income tax filing", href: "/services/nri-income-tax-filing" },
       { name: "Income tax prices", href: "/pricing/income-tax" },
     ],
-    name: "Form 145 / 146 (was 15CA / 15CB)",
+    name: "Form 15CA / 15CB (now 145 / 146)",
     h1: "Form 145 and Form 146: paying money abroad",
     module: "Income Tax",
-    listed: "Form 145 / 146 (was 15CA / 15CB)",
+    listed: "Form 15CA / 15CB (now 145 / 146)",
     metaTitle: "Form 145 and 146, replacing 15CA and 15CB | Income N Filing",
     metaDescription:
       "Remitting money abroad needs Form 145, and above Rs 5 lakh in a year an accountant's Form 146. We work out which part applies and file it before you remit.",
@@ -2342,22 +2342,22 @@ export const SERVICE_PAGES = [
       "Businesses whose headcount has crossed the PF or ESI limit",
       "Anyone computing salaries in a spreadsheet each month",
       "Businesses where salary TDS and the PF return are done by different people",
-      "Employers whose staff ask for payslips and Form 130",
+      "Employers whose staff ask for payslips and Form 16, now Form 130",
     ],
     sections: [
       { h: "What payroll covers", text: "An add-on with a fee quoted in writing before it starts.", items: [
         "Monthly salary working from your attendance and leave data",
         "Payslips for your staff",
         "Provident fund and ESIC computation and returns",
-        "Salary TDS working, the quarterly return in Form 138 and Form 130 for each employee",
+        "Salary TDS working, the quarterly return in 24Q, now Form 138, and Form 16, now Form 130, for each employee",
         "Professional tax deduction where the state applies it",
       ], note: "PF and ESI registration, and monthly challans on their own, are also add-ons and priced separately from the processing itself." },
       { h: "Why the salary TDS part matters more than it looks", text: "Salary TDS is the one deduction where the whole year's tax has to be estimated in advance and spread across twelve months, including each employee's regime choice and declared investments. Get it wrong early and either the employee is short in March or you have over-deducted all year.", items: [
         "We collect regime choice and declarations at the start of the year rather than in January",
         "We recompute as actual investment proof comes in",
-        "Form 130 at the end comes from the same working, so it agrees with what was deducted",
+        "Form 16, now Form 130, at the end comes from the same working, so it agrees with what was deducted",
       ] },
-      { h: "What changed on 1 April 2026", text: "The forms were renumbered by the Income-tax Act, 2025. The salary TDS return is Form 138, which used to be 24Q, and the salary certificate is Form 130, which used to be Form 16. Many payroll providers and a lot of published material still use the old numbers. We use the current ones and note the old name beside them, so your staff recognise what they are being given." },
+      { h: "What changed on 1 April 2026", text: "The forms were renumbered by the Income-tax Act, 2025. The salary TDS return you knew as 24Q is now Form 138, and the salary certificate you knew as Form 16 is now Form 130. Many payroll providers and a lot of published material still use the old numbers. We use the current ones and note the old name beside them, so your staff recognise what they are being given." },
       { h: "How we work on it", text: "", ordered: true, items: [
         "You send attendance, leave and any changes by an agreed date each month",
         "We compute salaries, deductions and the statutory amounts",
@@ -2369,7 +2369,7 @@ export const SERVICE_PAGES = [
     faqs: [
       { q: "Is payroll included in the accounting fee?", a: "No. Payroll, including salary, payslips and PF and ESIC returns, is an add-on. So are PF and ESI registration and monthly challans. The fee is quoted in writing before any work starts." },
       { q: "Do you handle PF and ESI returns?", a: "Yes, as part of payroll processing. Registration and standalone monthly challans are separate add-ons." },
-      { q: "What is Form 130 and what happened to Form 16?", a: "Form 16 became Form 130 from 1 April 2026 under the Income-tax Act, 2025, and the salary TDS return 24Q became Form 138. We use the current numbers and note the old names so your staff recognise them." },
+      { q: "What happened to Form 16 and 24Q?", a: "Form 16 became Form 130 from 1 April 2026 under the Income-tax Act, 2025, and the salary TDS return 24Q became Form 138. We write the name you know first with the new number beside it, so your staff recognise what they are being given." },
       { q: "An employee wants to change tax regime mid-year. Can they?", a: "The treatment depends on the employee's situation and when the change is made, and it affects every remaining month's deduction. Tell us as soon as they raise it rather than in March, which is when it becomes a problem." },
       { q: "We are about to cross the PF headcount. What should we do now?", a: "Tell us before you cross rather than after. Registration has its own timeline and the obligation starts from the crossing, not from the registration date." },
       { q: "Will you deal with the PF or ESI department for us?", a: "We prepare and file the returns and answer written queries on filings we made. Appearing before any authority is outside what the accounting engagement covers, and we will say so plainly if it arises." },
