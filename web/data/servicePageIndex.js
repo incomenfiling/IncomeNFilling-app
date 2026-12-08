@@ -36,5 +36,19 @@ export const SERVICE_PAGE_SLUGS = {
   "Input Tax Credit Claim": "input-tax-credit-claim",
   "Advance Tax": "advance-tax",
   "Tax Assessment Support": "tax-assessment-support",
+  // "Assessment Representation" is the same engagement as Tax Assessment Support. Writing a
+  // second page would be duplicate thin content competing with its own twin, so the label
+  // points at the page that already covers it.
+  "Assessment Representation": "tax-assessment-support",
+  "Tax Planning": "tax-planning",
+  "Compliance Advisory": "compliance-advisory",
+  "Bank Reconciliation": "bank-reconciliation",
+  "Accounts Payable / Receivable": "accounts-payable-receivable",
+  "Financial Statement Prep": "financial-statement-preparation",
+  "MIS Reports": "mis-reports",
+  "Payroll Processing": "payroll-processing",
+  "Year-end Review Support": "year-end-review-support",
+  "Inventory Accounting": "inventory-accounting",
+  "Virtual CFO": "virtual-cfo",
   "Form 145 / 146 (was 15CA / 15CB)": "form-145-146-foreign-remittance",
 };
