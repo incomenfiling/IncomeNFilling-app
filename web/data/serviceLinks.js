@@ -18,6 +18,9 @@ const PRICE_FOR = {
   "Monthly Bookkeeping": "Accounting and Cash-Flow Desk",
   "MSME / Udyam": "Udyam (MSME) Registration",
   "Professional Tax": "Professional Tax Registration (PTRC / PTEC)",
+  // The hub says "GSTR-9 Annual Return"; the price row is "GST Annual Return (GSTR-9 and
+  // GSTR-9C)". Without this line a published price was unreachable from the directory.
+  "GSTR-9 Annual Return": "GST Annual Return (GSTR-9 and GSTR-9C)",
 };
 // Service page slug -> PRICE_LIST name, for pages whose directory name differs.
 const PRICE_FOR_SLUG = {

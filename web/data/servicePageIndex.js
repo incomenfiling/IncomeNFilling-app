@@ -26,4 +26,9 @@ export const SERVICE_PAGE_SLUGS = {
   "Trade License": "trade-licence-kolkata",
   "Shop & Establishment": "shops-establishments-registration",
   "GeM Seller Registration": "gem-seller-registration",
+  // "GST Scrutiny" is a Notices & Advisory hub label that dead-ended at the contact form
+  // while /services/gst-notice-reply already covered scrutiny, ASMT-10 and DRC notices.
+  // An extra key is safe: the build guard only checks that each page's own `listed` maps
+  // back to its own slug, so two labels may point at one page.
+  "GST Scrutiny": "gst-notice-reply",
 };

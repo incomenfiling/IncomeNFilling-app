@@ -49,6 +49,20 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en-IN" className={`${display.variable} ${body.variable}`}>
+      <head>
+        {/* WhatsApp and Calendly are the two conversion exits, and both were opening slowly:
+            every tap paid a fresh DNS lookup plus TCP and TLS handshake to an origin the
+            browser had never seen, which on a phone is commonly several hundred ms of nothing
+            happening after the tap. Preconnect does that handshake while the page is idle.
+            Preconnect is limited to the two origins actually tapped; the rest are dns-prefetch,
+            because each preconnect holds a real socket open. */}
+        <link rel="preconnect" href="https://wa.me" />
+        <link rel="preconnect" href="https://calendly.com" />
+        <link rel="dns-prefetch" href="https://wa.me" />
+        <link rel="dns-prefetch" href="https://calendly.com" />
+        <link rel="dns-prefetch" href="https://assets.calendly.com" />
+        <link rel="dns-prefetch" href="https://web.whatsapp.com" />
+      </head>
       <body>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(siteGraph()) }} />
         <main>{children}</main>
