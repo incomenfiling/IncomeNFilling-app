@@ -2,7 +2,7 @@ import Link from "next/link";
 import { InfoPage, Sec, Tiles, T } from "@/components/layout/InfoPage";
 import { ProblemsSolve } from "@/components/ui/ProblemsSolve";
 import { SimpleLeadForm } from "@/components/forms/SimpleLeadForm";
-import { WHATSAPP_URL, BOOKING_URL, PAY_URL } from "@/data/content";
+import { BOOKING_URL, PAY_URL, whatsappFor } from "@/data/content";
 import { ldScript, webPage } from "@/lib/schema";
 import { SITE_URL } from "@/lib/site";
 
@@ -27,7 +27,7 @@ export function CityLanding({ path, name, description, eyebrow, h1, lead, proble
         <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 20 }}>
           <a href="#lead-form" style={{ ...cta, background: "var(--gold-500)", color: "var(--navy-900)" }}>Get a quote in writing</a>
           <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ ...cta, border: "1px solid var(--navy-300)", color: "var(--white)", fontWeight: 600 }}>Book a 20-min call</a>
-          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ ...cta, border: "1px solid var(--navy-300)", color: "var(--white)", fontWeight: 600 }}>WhatsApp us</a>
+          <a href={whatsappFor(name)} target="_blank" rel="noopener noreferrer" style={{ ...cta, border: "1px solid var(--navy-300)", color: "var(--white)", fontWeight: 600 }}>WhatsApp us</a>
         </div>
       }
     >
@@ -63,7 +63,7 @@ export function CityLanding({ path, name, description, eyebrow, h1, lead, proble
           ]}
         />
       </div>
-      <p style={{ ...T, fontSize: 14, marginTop: 14 }}>Prefer to talk? Call or <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp +91 78905 94600</a>. Mon–Sat, 10:00–19:00 IST. Office: New Ballygunge Palace, Kolkata.</p>
+      <p style={{ ...T, fontSize: 14, marginTop: 14 }}>Prefer to talk? Call or <a href={whatsappFor(name)} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp +91 78905 94600</a>. Mon–Sat, 10:00–19:00 IST. Office: New Ballygunge Palace, Kolkata.</p>
     </InfoPage>
   );
 }

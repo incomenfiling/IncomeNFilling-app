@@ -3,7 +3,7 @@ import { useState } from "react";
 import { postLead } from "@/lib/postLead";
 import { track } from "@/lib/track";
 import { ConsentNote } from "@/components/ui/ConsentNote";
-import { WHATSAPP_URL } from "@/data/content";
+import { whatsappFor } from "@/data/content";
 
 // One compact lead form for Partners, Careers and future pages.
 // fields: [{ name, label, type: "text"|"tel"|"email"|"select"|"textarea"|"url", options?, required? }]
@@ -41,7 +41,7 @@ export function SimpleLeadForm({ title, source, fields, propertyField, propertyV
     return (
       <div role="status" aria-live="polite" style={{ background: "var(--gold-050)", border: "1px solid var(--gold-200)", borderRadius: "var(--radius-lg)", padding: 22, fontFamily: "var(--font-body)", color: "var(--navy-900)" }}>
         <strong>Thank you.</strong> {doneText || "We have your details and will get back to you during working hours (Monday to Saturday, 10:00 to 19:00 IST)."}
-        <div style={{ marginTop: 10 }}><a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>Continue on WhatsApp</a></div>
+        <div style={{ marginTop: 10 }}><a href={whatsappFor(propertyValue)} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>Continue on WhatsApp</a></div>
       </div>
     );
   }

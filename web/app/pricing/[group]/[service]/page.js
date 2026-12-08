@@ -9,7 +9,7 @@ import { PRICE_LIST } from "@/data/pricing";
 import { PRICE_DETAILS } from "@/data/pricingDetails";
 import { ldScript, webPage } from "@/lib/schema";
 import { planLabel, planHref } from "@/lib/plans";
-import { WHATSAPP_URL, BOOKING_URL, whatsappFor } from "@/data/content";
+import { BOOKING_URL, whatsappFor } from "@/data/content";
 
 // One page per priced service: the plans, then everything that is included, not
 // included, what we need and the terms. The group page links here instead of

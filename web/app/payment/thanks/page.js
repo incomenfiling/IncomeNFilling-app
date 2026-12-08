@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WHATSAPP_URL } from "@/data/content";
+import { whatsappWith } from "@/data/content";
 
 export const metadata = { title: { absolute: "Payment status | Income N Filing" }, robots: { index: false, follow: false }, alternates: { canonical: "/payment/thanks" } };
 
@@ -33,7 +33,7 @@ export default async function Page({ searchParams }) {
           ) : (
             <p style={T}>If money left your account, please do not pay again. Send us the details on WhatsApp and we will check it with Razorpay.</p>
           )}
-          <p style={{ ...T, margin: 0 }}><a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp us</a> · <Link href="/pricing" style={{ color: "var(--navy-800)", fontWeight: 700 }}>Back to prices</Link></p>
+          <p style={{ ...T, margin: 0 }}><a href={whatsappWith("Hi, I have just made a payment and want to confirm the next step.")} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp us</a> · <Link href="/pricing" style={{ color: "var(--navy-800)", fontWeight: 700 }}>Back to prices</Link></p>
         </div>
       </main>
       <Footer />

@@ -3,7 +3,7 @@ import { useState } from "react";
 import { postLead } from "@/lib/postLead";
 import { track } from "@/lib/track";
 import { ConsentNote } from "@/components/ui/ConsentNote";
-import { PAY_URL, WHATSAPP_URL } from "@/data/content";
+import { PAY_URL, whatsappWith, whatsappFor } from "@/data/content";
 
 // Step 1: name, mobile, email -> lead row in the Sheet (so the team is told at once).
 // Step 2: Razorpay. /api/pay makes a payment link for the exact plan amount; if Razorpay keys are not set yet,
@@ -61,7 +61,7 @@ export function PlanCheckout({ group, service, plan, total, quoted, online = fal
         <strong style={{ fontFamily: "var(--font-display)", fontSize: 18, color: "var(--navy-900)" }}>Pay {inr(total)} securely</strong>
         <p style={T}>We have your details and the team has been told. Payment could not be set up automatically just now, so please pay on the Razorpay page below: enter <strong>{inr(total)}</strong> and write &quot;{service} - {plan}&quot; in the note.</p>
         <a href={PAY_URL} target="_blank" rel="noopener noreferrer" style={btn}>Open Razorpay and pay {inr(total)}</a>
-        <p style={T}>After paying, send the payment screenshot on <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp</a> so we can start.</p>
+        <p style={T}>After paying, send the payment screenshot on <a href={whatsappWith(`Hi, I have paid for ${service}${plan ? " (" + plan + ")" : ""}. Sending the screenshot.`)} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp</a> so we can start.</p>
       </div>
     );
   }
@@ -69,7 +69,7 @@ export function PlanCheckout({ group, service, plan, total, quoted, online = fal
     return (
       <div role="status" aria-live="polite" style={{ ...box, background: "var(--gold-050)", fontFamily: "var(--font-body)", color: "var(--navy-900)" }}>
         <strong>Thank you.</strong> We will call you during working hours (Monday to Saturday, 10:00 to 19:00 IST) to confirm the scope{quoted ? " and send the written quote" : ""}.
-        <div style={{ marginTop: 10 }}><a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>Continue on WhatsApp</a></div>
+        <div style={{ marginTop: 10 }}><a href={whatsappFor(`${service}${plan ? " (" + plan + ")" : ""}`)} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>Continue on WhatsApp</a></div>
       </div>
     );
   }

@@ -49,10 +49,12 @@ export const PHONE_DISPLAY = "+91 78905 94600";
 export const PAY_URL = "https://rzp.io/rzp/7K45UHY";
 export const BOOKING_URL = "https://calendly.com/incomenfiling_/20min";
 
-// A WhatsApp link that opens with the service already named. Without this the chat opens
-// blank, so the visitor has to explain what they were looking at and the team has to ask.
-export const whatsappFor = (what) =>
-  what ? `${WHATSAPP_URL}?text=${encodeURIComponent(`Hi, I would like a quote for ${what}.`)}` : WHATSAPP_URL;
+// WhatsApp links that open with the subject already written, because a blank chat makes the
+// visitor explain themselves and makes the team ask what they were looking at.
+// Rule: prefill wherever the page knows its subject (a service, group, plan, tool or city).
+// Leave the bare URL for the global floating button and the sticky bar, which have none.
+export const whatsappWith = (text) => (text ? `${WHATSAPP_URL}?text=${encodeURIComponent(text)}` : WHATSAPP_URL);
+export const whatsappFor = (what) => whatsappWith(what ? `Hi, I would like a quote for ${what}.` : "");
 export const PHONE_HREF = "tel:+917890594600";
 export const EMAIL = "support@incomenfiling.com";
 export const ADDRESS_LINE = "38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment, Kolkata, West Bengal 700039";

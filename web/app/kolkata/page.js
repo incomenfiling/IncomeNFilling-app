@@ -3,7 +3,7 @@ import { ldScript, webPage, breadcrumb } from "@/lib/schema";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
-import { WHATSAPP_URL, BOOKING_URL, PHONE_DISPLAY, ADDRESS_LINE, MAPS_URL } from "@/data/content";
+import { BOOKING_URL, PHONE_DISPLAY, ADDRESS_LINE, MAPS_URL, whatsappFor } from "@/data/content";
 import { SERVICE_PAGES } from "@/data/servicePages";
 import { CITIES } from "@/data/cities";
 import { GoogleMapEmbed } from "@/components/shared/GoogleMapEmbed";
@@ -55,7 +55,7 @@ export default function KolkataPage() {
         <p style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
           <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" style={{ ...btn, background: "var(--navy-900)", color: "var(--white)" }}>Get directions</a>
           <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ ...btn, background: "var(--gold-500)", color: "var(--navy-900)" }}>Book a 20-min call</a>
-          <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ ...btn, border: "2px solid var(--navy-900)", color: "var(--navy-900)" }}>Chat on WhatsApp</a>
+          <a href={whatsappFor("tax and compliance work in Kolkata")} target="_blank" rel="noopener noreferrer" style={{ ...btn, border: "2px solid var(--navy-900)", color: "var(--navy-900)" }}>Chat on WhatsApp</a>
         </p>
 
         <h2 style={h2}>Questions about our Kolkata office</h2>
