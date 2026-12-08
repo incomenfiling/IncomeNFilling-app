@@ -757,10 +757,17 @@ export const SERVICE_PAGES = [
         "The yearly update in April to June has no DGFT fee.",
         "Our fee is for professional work, and it is quoted in writing before we start.",
       ], note: "Government fees can change by notification, so we confirm the amount before we file." },
-      { h: "The yearly update: do not miss it", items: [
-        "Every IEC holder must confirm or update the details on the DGFT portal between 1 April and 30 June, even if nothing has changed.",
+      { h: "The yearly update: do not miss it", text: "This is the obligation that catches most IEC holders, and the one that quietly stops a business from trading.", items: [
+        "Every IEC holder must confirm or update the details on the DGFT portal between 1 April and 30 June, even if nothing has changed. Confirming no change is itself the filing.",
         "If the update is missed, the IEC is deactivated and import and export transactions are blocked until it is updated.",
+        "A deactivated IEC is not lost. It is reactivated on a successful update, so if yours is already blocked, it can be put right.",
+        "The government charges nothing for the April to June update. Any amount quoted for it is somebody's service fee, not a DGFT fee.",
         "We set a reminder and file the update for our clients.",
+      ], note: "Because the government fee is nil, an agent asking for a large payment for the annual update is charging you for the work alone. Ask what the breakdown is." },
+      { h: "Two other IEC obligations people miss", text: "The April to June update is not the only one, and these two have shorter clocks.", items: [
+        "A change in your constitution, address, bank details or other primary details must be updated online within 30 days of the change, and that amendment does carry a government fee.",
+        "Your importer-exporter profile has to be kept current as changes happen, and in any case reviewed at least once a year.",
+        "An IEC can also be flagged for scrutiny on risk parameters. If the flagged query is not answered, the IEC is deactivated, and this happens outside the April to June window.",
       ] },
       { h: "How it works", ordered: true, items: [
         "You send your PAN, address and bank details.",
@@ -784,6 +791,8 @@ export const SERVICE_PAGES = [
       { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and apply for IEC for clients across India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
+      { q: "What does the IEC annual update cost?", a: "The government charges nothing for the April to June annual update. Our fee for doing it is separate and quoted before we start. If someone has quoted you a large figure for the update itself, that is a service charge rather than a DGFT fee." },
+      { q: "My IEC is deactivated. Is it gone?", a: "No. An IEC deactivated for a missed annual update is reactivated once the update is filed successfully. Send us the IEC and we will tell you what is pending on it before you commit." },
       { q: "Do I need an IEC to export?", a: "For exporting or importing goods, yes. For services only, it is generally not required, but a bank or marketplace may ask for it. We tell you what applies to you." },
       { q: "What is the DGFT fee for a new IEC?", a: "₹500, paid once, online. Our fee is separate." },
       { q: "Does the IEC expire?", a: "No. It does not expire, but it must be updated every year between 1 April and 30 June." },
