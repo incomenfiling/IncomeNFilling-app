@@ -1625,7 +1625,7 @@ export const SERVICE_PAGES = [
     listed: "Advance Authorisation",
     metaTitle: "Advance Authorisation Scheme (ANF 4A, EODC) | Income N Filing",
     metaDescription:
-      "Duty-free import of inputs against an export obligation: 12 months to import, 18 months to export, and EODC within six months of that. We run the whole cycle.",
+      "Duty-free import of inputs against an export obligation: 12 months to import, 18 months to export, EODC six months after. We run the whole cycle.",
     intro:
       "Advance Authorisation lets you import the inputs that physically go into an export product without paying duty, in exchange for a binding export obligation. The scheme is not hard to apply for. It is hard to close, because the import window, the export window and the discharge certificate each run on their own clock and a missed one turns saved duty into duty plus interest. We apply, track the obligation and file the closure.",
     whoNeeds: [
