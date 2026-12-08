@@ -462,7 +462,7 @@ export const SERVICE_PAGES = [
     guides: [
       { name: "Accounting prices by entry volume", href: "/pricing/accounting/accounting-and-cash-flow-desk" },
       { name: "GST returns, included in the accounting plans", href: "/services/gst-return-filing" },
-      { name: "TDS return filing (26Q), included in the plans", href: "/services/tds-return-filing" },
+      { name: "TDS return filing (Form 140, was 26Q), included in the plans", href: "/services/tds-return-filing" },
     ],
     name: "Monthly Bookkeeping",
     h1: "Monthly Bookkeeping",
