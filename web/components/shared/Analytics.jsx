@@ -22,8 +22,26 @@ export default function Analytics() {
       const href = a.getAttribute("href") || "";
       if (href.startsWith("tel:")) track("call_click", { link_url: href, page_path: location.pathname });
       else if (href.includes("calendly.com/")) track("booking_click", { link_url: href, page_path: location.pathname });
-      else if (href.includes("wa.me/") || href.includes("api.whatsapp.com"))
+      else if (href.includes("wa.me/") || href.includes("api.whatsapp.com")) {
         track("whatsapp_click", { link_url: href, page_path: location.pathname });
+        // On a desktop, wa.me does not go to WhatsApp. It redirects to an interstitial that
+        // asks the visitor to click a second time, and only then does WhatsApp Web start
+        // loading. Sending a non-touch device straight to the send URL removes that hop and
+        // the second click. Touch devices keep wa.me, which deep-links into the installed app
+        // and is the fastest path there. Rewriting here is safe: this handler runs
+        // synchronously before the browser reads href, and it never calls preventDefault, so
+        // navigation is not delayed. WhatsApp Web's own load time is WhatsApp's, not ours.
+        try {
+          if (!window.matchMedia("(pointer: coarse)").matches && href.includes("wa.me/")) {
+            const u = new URL(a.href);
+            const num = u.pathname.replace(/\D/g, "");
+            const text = u.searchParams.get("text");
+            if (num) a.href = `https://web.whatsapp.com/send?phone=${num}${text ? `&text=${encodeURIComponent(text)}` : ""}`;
+          }
+        } catch {
+          // Leave the original wa.me link alone if anything here fails; it still works.
+        }
+      }
     };
     document.addEventListener("click", onClick);
     return () => document.removeEventListener("click", onClick);
