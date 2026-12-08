@@ -7,6 +7,7 @@ export const MODULE_SLUGS = {
   "Accounting": "accounting-bookkeeping",
   "Licences & Registrations": "licenses-registrations",
   "Notices & Advisory": "advisory-notices",
+  "Foreign Trade & DGFT": "foreign-trade-dgft",
 };
 
 // A category may point at a page that already exists instead of minting a module

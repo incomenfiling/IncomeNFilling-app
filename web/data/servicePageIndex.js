@@ -31,4 +31,6 @@ export const SERVICE_PAGE_SLUGS = {
   // An extra key is safe: the build guard only checks that each page's own `listed` maps
   // back to its own slug, so two labels may point at one page.
   "GST Scrutiny": "gst-notice-reply",
+  "Advance Authorisation": "advance-authorisation",
+  "EPCG Scheme": "epcg-scheme",
 };

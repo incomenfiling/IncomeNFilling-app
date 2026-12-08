@@ -15,6 +15,10 @@ const T = { fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.6, color
 const inr = (n) => "₹" + n.toLocaleString("en-IN");
 
 export function PlanCheckout({ group, service, plan, total, quoted, online = false }) {
+  // Asking an ITR buyer for a GSTIN confused people: a salaried filer has none, and the
+  // return is filed against PAN. ITR-3 and ITR-5 filers may hold a GSTIN, but PAN is the
+  // identifier that always applies, so income tax asks for PAN and GST asks for GSTIN.
+  const idLabel = group === "income-tax" ? "PAN" : group === "gst" ? "GSTIN" : "GSTIN or PAN";
   const [state, setState] = useState("idle");
   const [err, setErr] = useState("");
   // A plan can be paid for only when it has a real total AND Razorpay is actually
@@ -33,7 +37,7 @@ export function PlanCheckout({ group, service, plan, total, quoted, online = fal
     setState("sending");
     setErr("");
     try {
-      const res = await postLead({ name: get("name"), phone: get("phone"), email: get("email"), property: `${service} - ${plan}`, notes: `Plan page | ${mode === "pay" ? "Chose to pay online" : "Asked to talk first"} | Amount ${payable ? inr(total) + " incl. GST" : "quoted"} | GSTIN/PAN: ${get("gstin") || "-"}`, source: "plan", website: get("company_url_2") });
+      const res = await postLead({ name: get("name"), phone: get("phone"), email: get("email"), property: `${service} - ${plan}`, notes: `Plan page | ${mode === "pay" ? "Chose to pay online" : "Asked to talk first"} | Amount ${payable ? inr(total) + " incl. GST" : "quoted"} | ${idLabel}: ${get("gstin") || "-"}`, source: "plan", website: get("company_url_2") });
       if (!res.ok) {
         const j = await res.json().catch(() => ({}));
         throw new Error(j.error || "Could not send");
@@ -80,7 +84,7 @@ export function PlanCheckout({ group, service, plan, total, quoted, online = fal
       <div><label htmlFor="pc-name" style={lab}>Name *</label><input id="pc-name" name="name" required maxLength={120} autoComplete="name" style={input} /></div>
       <div><label htmlFor="pc-phone" style={lab}>Phone *</label><input id="pc-phone" name="phone" type="tel" inputMode="tel" required maxLength={20} autoComplete="tel" style={input} /></div>
       <div><label htmlFor="pc-email" style={lab}>Email *</label><input id="pc-email" name="email" type="email" required maxLength={120} autoComplete="email" style={input} /></div>
-      <div><label htmlFor="pc-gstin" style={lab}>GSTIN or PAN (optional)</label><input id="pc-gstin" name="gstin" maxLength={20} style={input} /></div>
+      <div><label htmlFor="pc-gstin" style={lab}>{idLabel} (optional)</label><input id="pc-gstin" name="gstin" maxLength={20} style={input} /></div>
       {err && <div role="alert" style={{ color: "var(--status-negative)", fontFamily: "var(--font-body)", fontSize: 14 }}>{err}</div>}
       {payable ? (
         <>
