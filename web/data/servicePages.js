@@ -1756,6 +1756,77 @@ export const SERVICE_PAGES = [
     ],
   },
   {
+    slug: "input-tax-credit-claim",
+    guides: [
+      { name: "GST reconciliation prices", href: "/pricing/gst/gst-reconciliation-only" },
+      { name: "GST return filing", href: "/services/gst-return-filing" },
+      { name: "GST notice reply", href: "/services/gst-notice-reply" },
+    ],
+    name: "Input Tax Credit Claim",
+    h1: "Input Tax Credit: claiming it, and keeping it",
+    module: "GST",
+    listed: "Input Tax Credit Claim",
+    metaTitle: "Input Tax Credit Claim and Reversal | Income N Filing",
+    metaDescription:
+      "ITC only for what appears in GSTR-2B, claimed by 30 November, reversed at 180 days. We match your books to 2B and tell you what you cannot keep.",
+    intro:
+      "Input tax credit is the largest number on most GST returns and the one most often taken back. Credit now depends on what your supplier has reported, not on the invoice in your file, and there are three separate ways to lose it after you have claimed it. We match your books against GSTR-2B every month, flag what is at risk and reverse what has to be reversed before a notice does it for you.",
+    whoNeeds: [
+      "Businesses whose GSTR-2B never matches their purchase register",
+      "Anyone with suppliers who file late or not at all",
+      "Businesses carrying old credit they are not sure they can keep",
+      "Anyone who has received a notice about a credit mismatch",
+      "Buyers who have not paid a supplier for several months",
+    ],
+    sections: [
+      { h: "The rule that changed, and most pages still get wrong", text: "Credit is capped at what appears in your GSTR-2B. If your supplier has not reported the invoice, you cannot claim it, however genuine the purchase and however correct the invoice in your file.", items: [
+        "Rule 36(4) has worked this way since 1 January 2022",
+        "The old provisional allowance, where you could claim a percentage over and above 2B, is gone. Anything you read about claiming 5 or 10 per cent extra is out of date",
+        "The condition also sits in the Act itself: the supplier must have furnished the invoice and it must have been communicated to you",
+      ], note: "This is the single most common reason a credit claim fails later. The invoice being real is not the test. The supplier having filed is the test." },
+      { h: "The deadline, and why it matters right now", text: "Credit for a financial year can be taken up to 30 November following the end of that year, or the date you file the annual return, whichever is earlier.", items: [
+        "For FY 2025-26 that date was 30 November 2026, which has now passed",
+        "There is a separate relief for invoices of FY 2017-18 to 2020-21, which could be claimed in returns filed up to 30 November 2021",
+        "Where a cancelled registration is revoked, credit can be claimed within the usual limit or within 30 days of the revocation order, whichever is later",
+      ], note: "If you are sitting on unclaimed credit for FY 2025-26, tell us the period and the amount. We will tell you honestly whether anything can still be done rather than letting you assume it can." },
+      { h: "Three ways to lose credit you have already claimed", text: "", ordered: true, items: [
+        "You do not pay the supplier within 180 days of the invoice date. The credit has to be repaid with interest, in the return for the period right after the 180 days run out. Pay the supplier later and you can take it back",
+        "Your supplier does not file its GSTR-3B for the period by 30 September following the financial year. You then have to reverse that credit in a return filed by 30 November, with interest if you do not. Once the supplier files, you can reclaim it",
+        "The credit turns out to be blocked under section 17(5), which no amount of documentation fixes",
+      ], note: "The time limit for claiming fresh credit does not apply to taking back credit you had reversed earlier, which is why a reversal is recoverable and a missed deadline usually is not." },
+      { h: "What section 17(5) blocks whatever your invoice says", text: "Some credit is simply not available. The common ones in practice:", items: [
+        "Motor vehicles seating up to thirteen people, with narrow exceptions, and their insurance, servicing and repair",
+        "Food and beverages, outdoor catering, beauty treatment, health services, club and health memberships, and employee travel benefits, except where the law makes the benefit obligatory or you supply the same category onward",
+        "Works contract services and goods or services used to construct immovable property on your own account, other than plant and machinery",
+        "Goods lost, stolen, destroyed, written off, or given away as gifts or free samples",
+        "Goods or services used for personal consumption",
+      ], note: "Construction and staff welfare are where most wrongly claimed credit sits. If you are not sure which side of the line a cost falls on, ask before claiming rather than after a notice." },
+      { h: "The Invoice Management System, and the trap in doing nothing", text: "The portal now gives you a dashboard where each supplier record can be accepted, rejected or kept pending before GSTR-2B is generated. Accepting puts it into your 2B and your 3B. Rejecting keeps it out. Keeping it pending holds it back for later.", items: [
+        "Taking no action at all is not neutral: the record is treated as accepted when GSTR-2B is generated",
+        "You can change your action until the matching GSTR-3B is filed, and not after",
+        "It has been on the portal since October 2024 and quarterly filers are covered too",
+      ], note: "We do not tell clients the system is compulsory, because no official notification we could find says so. We do tell them that ignoring it has a consequence, because being deemed to accept a record you never looked at is how wrong credit enters a return." },
+      { h: "Reporting it in the right place", text: "A reversal in the wrong row of GSTR-3B causes its own notice later. Credit barred by the time limit or by a place-of-supply mismatch is reported separately from credit reversed absolutely, and both are separate from reversals you can reclaim. We keep that split correct, because the department reads the rows rather than the total." },
+      { h: "How we work on it", text: "", ordered: true, items: [
+        "We match your purchase register against GSTR-2B for the period and list every difference",
+        "We separate differences into supplier has not filed, you have not recorded, blocked credit, and genuine timing",
+        "We tell you which suppliers to chase and by when, because their filing is your credit",
+        "We compute what must be reversed and in which row it is reported",
+        "We track the 180-day and supplier-default dates each month so a reversal never arrives as a surprise",
+      ] },
+    ],
+    faqs: [
+      { q: "My supplier has not filed. Can I still claim the credit?", a: "No. Since 1 January 2022 credit is limited to what appears in your GSTR-2B, and that depends on your supplier having reported the invoice. The invoice being genuine is not the test. We can tell you which suppliers are costing you credit and how much." },
+      { q: "Can I claim a percentage above what is in GSTR-2B?", a: "No. The old provisional allowance was removed and material that still mentions claiming five or ten per cent extra is out of date. The cap is what 2B shows." },
+      { q: "What is the last date to claim credit for a year?", a: "30 November following the end of the financial year, or the date you file the annual return, whichever is earlier. For FY 2025-26 that date was 30 November 2026 and it has passed. Send us the details and we will tell you plainly whether anything remains open." },
+      { q: "What happens if I have not paid my supplier?", a: "If payment is not made within 180 days of the invoice date, the credit must be repaid with interest, in the return for the period immediately after those 180 days. When you do pay, you can take the credit back, and the normal time limit does not block that reclaim." },
+      { q: "My supplier filed GSTR-1 but never filed GSTR-3B. Does that matter?", a: "Yes. If the supplier has not filed its GSTR-3B for the period by 30 September following the financial year, you have to reverse that credit in a return filed by 30 November, with interest if you do not. It comes back once the supplier files." },
+      { q: "Do I have to use the Invoice Management System?", a: "We will not tell you it is compulsory, because no official notification we could find says so. What matters practically is that taking no action is not neutral: a record you never looked at is treated as accepted when your GSTR-2B is generated." },
+      { q: "Is credit on office construction available?", a: "Generally no. Goods and services used to construct immovable property on your own account, and works contract services for it, are blocked other than for plant and machinery. This and staff welfare are where most wrongly claimed credit sits." },
+      { q: "Can you promise the department will accept my credit?", a: "No. We can show you exactly what is supported by GSTR-2B and what is not, and reverse what cannot be kept before it becomes a notice. What we cannot do is make unsupported credit safe." },
+    ],
+  },
+  {
     slug: "nri-income-tax-filing",
     guides: [
       { name: "ITR plans and prices", href: "/pricing/income-tax" },

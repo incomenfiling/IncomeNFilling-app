@@ -33,4 +33,5 @@ export const SERVICE_PAGE_SLUGS = {
   "GST Scrutiny": "gst-notice-reply",
   "Advance Authorisation": "advance-authorisation",
   "EPCG Scheme": "epcg-scheme",
+  "Input Tax Credit Claim": "input-tax-credit-claim",
 };
