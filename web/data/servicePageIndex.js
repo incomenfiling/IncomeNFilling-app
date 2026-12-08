@@ -25,4 +25,5 @@ export const SERVICE_PAGE_SLUGS = {
   "Appeal Filing": "gst-appeal",
   "Trade License": "trade-licence-kolkata",
   "Shop & Establishment": "shops-establishments-registration",
+  "GeM Seller Registration": "gem-seller-registration",
 };

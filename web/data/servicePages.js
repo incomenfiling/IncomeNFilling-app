@@ -1527,6 +1527,83 @@ export const SERVICE_PAGES = [
     ],
   },
   {
+    slug: "gem-seller-registration",
+    guides: [
+      { name: "All our published prices", href: "/pricing" },
+      { name: "Digital Signature Certificate", href: "/tools/dsc-class-guide" },
+      { name: "MSME and Udyam registration", href: "/services/msme-udyam-registration" },
+    ],
+    name: "GeM Seller Registration",
+    h1: "GeM Seller Registration",
+    module: "Licences & Registrations",
+    listed: "GeM Seller Registration",
+    metaTitle: "GeM Seller Registration and Charges | Income N Filing",
+    metaDescription:
+      "Register as a seller on Government e-Marketplace: no registration fee, caution money removed, and no GeM charge until your sales cross Rs 20 lakh.",
+    intro:
+      "Government e-Marketplace is where central and state government bodies buy, and getting listed costs less than most people are told. GeM charges no registration fee, caution money was removed in 2025, and a new seller pays nothing at all until GeM sales cross twenty lakh rupees in a financial year. We register sellers, get the vendor assessment done and tell you which of the charges will actually reach you. One person prepares, another checks.",
+    whoNeeds: [
+      "Manufacturers and resellers who want to sell to government departments and PSUs",
+      "Service providers bidding for government contracts",
+      "MSMEs and startups looking for buyers outside the private market",
+      "Existing GeM sellers who deposited caution money before it was abolished",
+      "Sellers who have been quoted a large registration fee by an agent",
+    ],
+    sections: [
+      { h: "What GeM actually charges a seller", text: "Most of the fee talk around GeM is wrong, usually years out of date. There are two GeM charges on a seller and both have a floor below which nothing is payable.", items: [
+        "Registration: GeM charges no fee for it",
+        "Caution money: removed. GeM announced it at its ninth Foundation Day on 8 August 2025, and the current General Terms and Conditions exempt every seller regardless of turnover",
+        "Transaction charge: nil on orders up to ten lakh rupees, 0.30 per cent of order value from ten lakh up to ten crore, and capped at three lakh rupees above that. GST applies on the charge",
+        "Annual Milestone Charge: ten thousand rupees plus GST, in a financial year where your GeM sales cross twenty lakh",
+      ], note: "On GeM's own figures, 97 per cent of orders on the platform attract no transaction charge at all. If an agent quotes you a large registration fee, that is the agent's fee, not GeM's." },
+      { h: "Nothing is payable until you cross twenty lakh", text: "This is the part worth understanding before you decide. Both GeM charges are tied to Seller Merchandise Value, which is the running total of order values placed on you and accepted by you within one financial year. Until that total crosses twenty lakh rupees, neither the milestone charge nor the transaction charge reaches you.", items: [
+        "SMV is order value accepted on GeM, not your turnover and not your invoiced value",
+        "It resets on 1 April every year",
+        "So your first twenty lakh of GeM business in a year carries no GeM charge",
+      ] },
+      { h: "The charge almost every other page gets wrong", text: "The Annual Milestone Charge is widely described online as a one-time payment. It is not. The policy sets the twenty lakh threshold for each financial year, so the charge falls again in every year your GeM sales cross it, and not at all in a year they do not. Its own name says annual. Plan for it as a yearly cost in a good year rather than a joining fee.", note: "GeM has revised its Revenue Policy more than once since this figure was set, and the current version was not readable from here. We confirm the live slab at onboarding rather than let you budget off a number we could not open." },
+      { h: "If you deposited caution money before 2025, it may still be sitting there", text: "Removing caution money did not refund it. Sellers who paid the old deposit have to withdraw it themselves from the GeM dashboard, under the caution money account, after recalculating the threshold and with a bank account verified on PFMS. Plenty of sellers have money parked there and do not know it.", items: [
+        "Worth checking if you registered before August 2025",
+        "The old slabs ran to twenty-five thousand rupees for larger sellers",
+        "We check this for any existing seller we take on",
+      ], note: "GeM's own seller FAQ has been reported as still showing the abolished caution money slabs. That is a stale page rather than a live rule, and it is the usual reason sellers are told they still owe a deposit." },
+      { h: "Registering: Aadhaar or PAN, and what GST decides", text: "GeM verifies the authorised person's identity, and Aadhaar is not the only route.", items: [
+        "Identity: Aadhaar authentication or PAN-based verification of the authorised person. GeM's terms provide the PAN alternative expressly, which most checklists online leave out",
+        "GeM does not impose GST registration of its own. It defers to the GST Act, so whether you need a GSTIN is decided by GST law and your turnover",
+        "A seller without a GSTIN can register, but the order value you are allowed to accept is restricted, which in practice walls you out of most bids",
+      ], note: "We do not publish the current order cap for a seller without GSTIN, because the only official document we could open giving a figure dates from 2019 and a newer version exists that we could not read. We confirm it before you rely on it." },
+      { h: "Vendor assessment, and who does it", text: "Vendor assessment is carried out by RITES Ltd and paid for by the seller. It is effectively required for OEM status and for several product categories, so for most product sellers it is not optional. An assessment is valid for three years, after which it is done again and paid for again, which makes it a recurring cost rather than a one-off.", items: [
+        "Relaxations exist, including for BIS-licensed manufacturers and for very large turnover",
+        "GeM reported in August 2026 that vendor assessment fees had been reduced by up to 92 per cent",
+        "We tell you the current figure from the assessment portal before you commit, rather than quote one here",
+      ], note: "The old fee was over eleven thousand rupees plus GST and is still printed on many consultancy pages. Treat any such figure with suspicion, including ours if we ever leave one standing." },
+      { h: "Costs that are not GeM's but still hit you", text: "These surprise sellers more than the charge table does.", items: [
+        "In a forward auction the transaction charge is paid by the buyer, not the seller",
+        "Performance security and bid security are real cash per bid; MSE and startup exemptions exist but do not apply to every bid automatically",
+        "Government buyers deduct GST TDS under section 51 on contracts above the prescribed value, plus income-tax TDS, which affects your cash flow rather than your profit",
+        "A digital signature is needed for parts of the bid flow. We supply those",
+        "Category rules can block a listing without any fee being involved, such as a BIS licence where the category demands one",
+      ] },
+      { h: "How we work on it", text: "", ordered: true, items: [
+        "You tell us what you sell and whether you are the manufacturer or a reseller, which decides whether vendor assessment applies",
+        "We register the seller account and complete the identity verification",
+        "We set up the catalogue listings in the right categories",
+        "Where vendor assessment is needed we confirm the current fee, then apply through RITES",
+        "For an existing seller, we check whether old caution money is still lying in the account",
+      ] },
+    ],
+    faqs: [
+      { q: "What does GeM registration cost?", a: "GeM charges no registration fee, and caution money was removed in August 2025. If you have been quoted a large registration fee, that is an agent's service charge rather than a government one. Our own fee is quoted before we start." },
+      { q: "When do I start paying GeM anything?", a: "When your GeM sales in a financial year cross twenty lakh rupees. Below that, neither the transaction charge nor the Annual Milestone Charge applies. Your first twenty lakh of GeM business in a year carries no GeM charge." },
+      { q: "Is the ten thousand rupee milestone charge a one-time payment?", a: "No, and this is the most commonly mis-stated figure about GeM. The threshold is set for each financial year, so the charge falls again in every year your sales cross twenty lakh, and not at all in a year they do not. We confirm the current slab at onboarding." },
+      { q: "What is the transaction charge?", a: "Nil on orders up to ten lakh rupees, 0.30 per cent of order value from ten lakh up to ten crore, and capped at three lakh rupees above that, with GST on the charge. It is paid by the seller, except in a forward auction where the buyer pays it." },
+      { q: "Do I need a GST number to sell on GeM?", a: "GeM does not impose GST registration itself; it defers to the GST Act, so your turnover and the GST law decide. You can register without a GSTIN, but the order value you may accept is restricted enough to shut you out of most bids. We confirm the current limit before you rely on it." },
+      { q: "Is Aadhaar compulsory to register?", a: "No. GeM's terms expressly provide PAN-based verification of the authorised person as an alternative to Aadhaar authentication, which most checklists online leave out." },
+      { q: "I registered years ago and paid caution money. Where is it?", a: "Probably still in your GeM account. Abolishing caution money did not refund the old deposits: the seller has to withdraw it from the dashboard, after recalculating the threshold, into a bank account verified on PFMS. We check this for every existing seller we take on." },
+      { q: "Can you guarantee I will win government orders?", a: "No. We get you registered, assessed and listed correctly, which is what we control. Winning a bid depends on your price, your category and your competition, and nobody can promise it." },
+    ],
+  },
+  {
     slug: "nri-income-tax-filing",
     guides: [
       { name: "ITR plans and prices", href: "/pricing/income-tax" },
