@@ -79,4 +79,6 @@ export const SERVICE_PAGE_SLUGS = {
   "Trademark Objection Reply": "trademark-objection-reply",
   "Trademark Renewal": "trademark-renewal",
   "ISO Certification": "iso-certification",
+  "Marketplace Seller Onboarding": "marketplace-seller-onboarding",
+  "E-commerce Seller GST Compliance": "ecommerce-seller-gst",
 };

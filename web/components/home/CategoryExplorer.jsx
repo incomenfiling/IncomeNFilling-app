@@ -10,7 +10,7 @@ import Link from "next/link";
 const PRICE_PAGE = { GST: "/pricing/gst", ITR: "/pricing/income-tax", ROC: "/pricing/roc", ACC: "/pricing/accounting", DOC: "/tools/dsc-class-guide" };
 // Categories with no published price list still need somewhere to go: the button
 // used to call onSelect(undefined) for them, which navigated nowhere.
-const HUB_PAGE = { INC: "/services/incorporation-registrations", LIC: "/services/licenses-registrations", ADV: "/services/advisory-notices", EXP: "/services/foreign-trade-dgft", TM: "/services/trademark-certifications" };
+const HUB_PAGE = { INC: "/services/incorporation-registrations", LIC: "/services/licenses-registrations", ADV: "/services/advisory-notices", EXP: "/services/foreign-trade-dgft", TM: "/services/trademark-certifications", EC: "/services/ecommerce-marketplaces" };
 
 export function CategoryExplorer({ categories, onSelect }) {
   const [active, setActive] = useState(0);

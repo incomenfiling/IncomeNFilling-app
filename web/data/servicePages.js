@@ -1544,7 +1544,7 @@ export const SERVICE_PAGES = [
     ],
     name: "GeM Seller Registration",
     h1: "GeM Seller Registration",
-    module: "Licences & Registrations",
+    module: "E-commerce & Marketplaces",
     listed: "GeM Seller Registration",
     metaTitle: "GeM Seller Registration and Charges | Income N Filing",
     metaDescription:
@@ -4014,6 +4014,146 @@ export const SERVICE_PAGES = [
       { q: "Is ISO certification compulsory in India?", a: "As a general rule no, it is voluntary or contractual: you get it because a buyer, a tender or a customer requires it. There are narrow places where a standard is written into regulation, and we check that against your specific sector rather than generalising." },
       { q: "How long does it take?", a: "It depends on how much of a system you already have, and the audit is in two stages with a decision after Stage 2. What we will not do is compress it into a week, because a certification body audits a system that is actually running, and a major non-conformity not corrected within six months of Stage 2 means Stage 2 is repeated." },
       { q: "Does ISO 22000 replace my FSSAI licence?", a: "No. The FSSAI licence is a statutory requirement and ISO 22000 is a voluntary management system standard that integrates HACCP principles. You can hold ISO 22000 and still need the licence, and the licence does not give you ISO 22000." },
+    ],
+  },
+  {
+    slug: "ecommerce-seller-gst",
+    guides: [
+      { name: "Marketplace seller onboarding", href: "/services/marketplace-seller-onboarding" },
+      { name: "GST registration", href: "/services/gst-registration" },
+      { name: "GST prices", href: "/pricing/gst" },
+    ],
+    name: "E-commerce Seller GST Compliance",
+    h1: "GST for Marketplace Sellers, Kolkata",
+    module: "E-commerce & Marketplaces",
+    listed: "E-commerce Seller GST Compliance",
+    metaTitle: "E-commerce Seller GST Compliance | Income N Filing",
+    metaDescription:
+      "Selling goods on a marketplace needs GST registration from the first rupee under section 24(ix). TCS is 0.5%, and the credit lands in your cash ledger.",
+    intro:
+      "Selling goods through a marketplace puts you under a different rule from every other small business. Section 24(ix) makes registration compulsory whatever your turnover, so the \u20b940 lakh threshold that protects an ordinary trader does not protect you. There is now one narrow exemption, and since 1 November 2026 there is also a new route for registering in a state where you have no office at all.",
+    whoNeeds: [
+      "Sellers on Flipkart, Meesho and other marketplaces",
+      "Sellers whose stock sits in a marketplace warehouse in another state",
+      "Anyone whose TCS credit has been building up unused",
+      "Sellers whose settlement report never matches their returns",
+    ],
+    sections: [
+      { h: "Registration: the rule, and the one exemption", text: "", items: [
+        "Section 24(ix): a person supplying goods through an e-commerce operator must register regardless of turnover",
+        "The exemption is Notification 34/2023-Central Tax, dated 31 July 2023 and effective 1 October 2023: a goods supplier below the registration threshold is exempt, but only on strict conditions",
+        "Those conditions: no inter-state supply at all, selling through operators in one state or union territory only, holding a PAN, declaring the PAN, address and state on the portal before supplying, and obtaining an enrolment number for that state",
+        "The enrolment number is not a GSTIN. It stops being valid from the date any registration under section 25 takes effect",
+      ], note: "Notification 37/2023 then tells the operator not to allow inter-state supply by such a person and not to collect TCS on those supplies, though it still reports them in GSTR-8. So the exemption only works for a genuinely local seller on one platform's state operation. The moment you ship across a state line, it is gone." },
+      { h: "Rule 14B: registering where you have no office, from 1 November 2026", text: "This is five weeks old and it solves the problem that has cost marketplace sellers the most. Until now a registration in another state needed a principal place of business in that state, which a small seller using a fulfilment centre simply did not have.", items: [
+        "Inserted by Notification 05/2026-Central Tax, G.S.R. 919(E), dated 26 October 2026, in force from 1 November 2026",
+        "A person already registered in one state can take a registration in another state on the same PAN, with no physical presence there",
+        "An approved warehouse of the e-commerce operator is declared as the principal place of business, or as an additional place of business",
+        "The operator must be one required to collect TCS under section 52, and it must consent to its warehouse being declared",
+        "There is a monthly output tax ceiling of \u20b92.5 lakh, and the route is for supplies through the operator",
+      ], note: "This is an option, not an exemption: section 24(ix) still applies. And the registration leans on the operator: it rests on the operator's consent and on the operator's own registration, so if either changes, the warehouse address can stop being usable as your principal place of business. We watch that rather than treating the registration as settled once granted." },
+      { h: "TCS: the rate, and where the credit goes", text: "The operator collects tax at source on what it pays you. Most published guides still show the old rate.", items: [
+        "The rate is 0.5 per cent in total: 0.25 per cent CGST plus 0.25 per cent SGST on an intra-state supply, or 0.5 per cent IGST inter-state",
+        "It came down from 1 per cent by Notification 15/2024-Central Tax dated 10 July 2024. The statutory ceiling in section 52(1) is still 1 per cent",
+        "It is collected on the net value of taxable supplies: supplies through that operator in the month, less supplies returned in the same month, worked out per GSTIN",
+        "If returns exceed supplies the excess is simply ignored; a negative figure cannot be declared",
+      ], note: "The operator files GSTR-8 within ten days after the month ends, and an annual statement in GSTR-9B by 31 December." },
+      { h: "Claiming the credit, which many guides get wrong", text: "TCS does not come to you as input tax credit in GSTR-3B. It goes into your electronic cash ledger, under Rule 67, and only after you act on it.", ordered: true, items: [
+        "The operator's GSTR-8 auto-populates records against your GSTIN",
+        "You open the TDS and TCS Credit Received statement on the portal",
+        "You accept or reject each record. Every auto-populated record has to be actioned before the statement can be filed",
+        "You file it with a digital signature or EVC, and the accepted amount is credited to your cash ledger",
+        "You then use that balance to pay tax",
+      ], note: "A record you reject goes back to the operator under Rejected by supplier in Table 4 of its GSTR-8, which it can amend once. Once you accept, it cannot be amended. Where the balance cannot be used, a refund of the excess can be claimed under section 54(1), and that is the step sellers with years of accumulated TCS never take." },
+      { h: "Where the settlement report stops matching your return", text: "This is the work. A marketplace pays you a net figure and your return reports a gross one, so the two are never the same document.", items: [
+        "The payout nets off commission, fees, shipping and collection charges before it reaches your bank",
+        "TCS has already been taken out, on the net value after same-month returns",
+        "Returns and RTO adjustments land in a different month from the sale",
+        "Your supplies through each operator are reported separately in Table 14 of GSTR-1",
+      ], note: "Commission and fee invoices from the marketplace carry GST. Whether you can take that credit depends on the invoice being raised to your GSTIN and on the ordinary input credit conditions being met, which we check rather than assume. A return of goods is handled by a credit note under section 34, and it must be declared no later than 30 November following the end of that financial year, or the date of the annual return, whichever is earlier." },
+      { h: "Two things worth knowing before an officer asks", text: "", items: [
+        "Section 52(12) lets a tax officer require an operator to furnish details of the stock of goods held by its suppliers in its warehouses",
+        "Composition taxpayers may supply goods through an operator intra-state under the special procedure in Notification 36/2023-Central Tax, effective 1 October 2023, and the operator collects TCS on those supplies",
+      ], note: "On the composition point the official FAQ published in February 2024 still says composition taxpayers cannot sell through an operator, which the 2023 notification changed. If someone quotes that FAQ at you, that is why." },
+      { h: "How we work on it", text: "", ordered: true, items: [
+        "We establish which registration position you are actually in, including whether Rule 14B is worth using for a warehouse state",
+        "Monthly reconciliation of the settlement report against your sales register and the operator's GSTR-8",
+        "The TDS and TCS Credit Received statement actioned each month, so the credit reaches your cash ledger instead of sitting there",
+        "Returns and RTO matched to credit notes inside the section 34 window",
+        "Where TCS has built up unused, we work out the refund position under section 54(1)",
+      ], note: "Fee fixed in writing before we start. Monthly reconciliation and filing for a marketplace seller is priced on the GST page as E-commerce GST Filing. One person prepares, another checks." },
+    ],
+    faqs: [
+      { q: "Do I need GST registration to sell on Flipkart or Meesho?", a: "For goods, yes, from the first rupee, under section 24(ix). The \u20b940 lakh threshold does not apply to you. The one exemption, under Notification 34/2023, needs you to sell only within one state, through operators in one state, with an enrolment number rather than a GSTIN." },
+      { q: "My stock sits in a warehouse in another state. Do I need to register there?", a: "A place where your stock is held is generally a place of business in that state. Since 1 November 2026 Rule 14B lets you register there without any premises of your own, by declaring the operator's approved warehouse as your principal place of business, with the operator's consent and subject to a \u20b92.5 lakh monthly output tax ceiling." },
+      { q: "What is the TCS rate now?", a: "0.5 per cent in total: 0.25 per cent CGST plus 0.25 per cent SGST intra-state, or 0.5 per cent IGST inter-state. It came down from 1 per cent on 10 July 2024. Guides still showing 1 per cent are out of date." },
+      { q: "Where does my TCS credit go?", a: "Into your electronic cash ledger, not into GSTR-3B as input tax credit. You have to accept the records in the TDS and TCS Credit Received statement and file it before the credit appears. Several popular guides get this wrong, which is why sellers find the credit missing." },
+      { q: "I have TCS sitting unused for years. Can I get it back?", a: "Where the cash ledger balance cannot be used against your liability, a refund of the excess can be claimed under section 54(1). Send us your ledger and we will tell you what is recoverable." },
+      { q: "Why does the marketplace payout never match my GST return?", a: "Because the payout is net and the return is gross. Commission, fees, shipping, collection charges and TCS all come off before the money reaches you, and returns land in a different month from the sale. Reconciling the two is the actual monthly work." },
+      { q: "Can a composition dealer sell online?", a: "For goods, intra-state, yes, under the special procedure effective 1 October 2023, with the operator collecting TCS. The official FAQ from February 2024 still says otherwise, so you may be told the opposite." },
+    ],
+  },
+  {
+    slug: "marketplace-seller-onboarding",
+    guides: [
+      { name: "E-commerce seller GST compliance", href: "/services/ecommerce-seller-gst" },
+      { name: "Trademark registration", href: "/services/trademark-registration" },
+      { name: "GeM seller registration", href: "/services/gem-seller-registration" },
+    ],
+    name: "Marketplace Seller Onboarding",
+    h1: "Marketplace Seller Onboarding in Kolkata",
+    module: "E-commerce & Marketplaces",
+    listed: "Marketplace Seller Onboarding",
+    metaTitle: "Marketplace Seller Onboarding | Income N Filing",
+    metaDescription:
+      "Account opening, category and brand approval, and catalogue listing for Flipkart and Meesho sellers, with the GST position checked before you start.",
+    intro:
+      "Getting listed is the easy half. We open the seller account, get the category and brand approvals through, and build the catalogue, but the first thing we look at is whether your registrations are in order, because a marketplace seller is under compulsory GST registration from the first rupee and a brand approval usually needs a trademark. Those two get discovered late by most sellers, after the account is already open and the orders have started.",
+    whoNeeds: [
+      "Businesses starting to sell on Flipkart or Meesho",
+      "Manufacturers and wholesalers going direct to consumers",
+      "Sellers stuck on a category or brand approval",
+      "Existing sellers whose catalogue is hurting their own sales",
+    ],
+    sections: [
+      { h: "What we do", text: "", items: [
+        "Seller account opening on Flipkart and Meesho, with the business details matching your registrations",
+        "Category approval, including the restricted categories that need extra documents",
+        "Brand approval, so you are listed as the brand owner rather than a reseller of your own product",
+        "Catalogue listing built to each platform's specification, from the product information and images you give us",
+        "Pricing set up, and returns and claims handled as they come",
+      ], note: "On images: we prepare and format what you send us to each platform's requirements. We are not a photography studio, so if you need product shots taken, that is someone else's job and we will say so rather than take the work." },
+      { h: "The two things to settle before the account is open", text: "", ordered: true, items: [
+        "GST. A goods seller on a marketplace must register regardless of turnover, under section 24(ix). The ordinary \u20b940 lakh threshold does not apply. If your stock will sit in a marketplace warehouse in another state, there is now a route to register there without premises, under Rule 14B from 1 November 2026.",
+        "Brand. Brand approval generally rests on a trademark. If the mark is not filed, that is the long lead item, because a trademark application has no fixed timeline.",
+      ], note: "We raise both at the first call. A seller who opens an account, starts shipping and then discovers the registration position has already created a problem that costs more to fix than to prevent." },
+      { h: "Why a catalogue decides what you sell", text: "A listing is a search result. The platform ranks and filters on what is in your catalogue fields, so an incomplete listing simply does not appear for the searches it should.", items: [
+        "Title, category and attribute fields filled to the platform's own specification, not approximately",
+        "Variants set up as variants, rather than as separate unlinked products",
+        "The same product not listed twice under two names, which splits its own ratings",
+      ] },
+      { h: "What this does not include", text: "", items: [
+        "Advertising and sponsored listings on the platform",
+        "Product photography and videography",
+        "Any promise about sales volume, ranking or how fast an approval will come",
+        "Warehousing, packing or shipping",
+      ], note: "We are a compliance consultancy that does this work because clients asked for it. We will not tell you we can grow your sales, because that depends on your product and your price, not on us." },
+      { h: "How we work on it", text: "", ordered: true, items: [
+        "A first call on the platforms you want and what you sell",
+        "Registration check: GST position, and the trademark position if brand approval matters",
+        "Account opened, with documents matching your registrations exactly",
+        "Category and brand approvals pursued, and queries answered",
+        "Catalogue built and loaded, then checked on the live listing",
+        "Monthly GST reconciliation handed to the GST team, if you want it, because that is where marketplace selling actually gets expensive",
+      ], note: "Fee fixed in writing before we start. Platform fees, commission and any charge the marketplace levies are yours and are not ours to quote. One person prepares, another checks." },
+    ],
+    faqs: [
+      { q: "Which platforms do you work on?", a: "Flipkart and Meesho. If you need another marketplace, ask us: we will tell you honestly whether we work on it rather than taking the engagement and learning on your account." },
+      { q: "Do I need GST registration before I start selling?", a: "For goods on a marketplace, yes, from the first rupee, under section 24(ix). The \u20b940 lakh threshold does not apply to marketplace sellers. This is the single most common thing new sellers get wrong." },
+      { q: "Do you take product photographs?", a: "No. We prepare and format the images you send us to each platform's specification. If you need the photography itself done, that is a different trade and we will tell you so." },
+      { q: "Can you get my brand approved?", a: "We pursue the approval and answer the platform's queries. Brand approval generally rests on a trademark, so if your mark is not filed that becomes the long lead item. We cannot promise an approval or a date, because the platform decides." },
+      { q: "Will this increase my sales?", a: "We will not claim that. A complete, correctly built catalogue means your products can appear for the right searches, which is a precondition rather than a guarantee. What sells is your product and your price." },
+      { q: "My stock will be in a Flipkart warehouse in another state. Is that a problem?", a: "It affects your GST registration, because stock held in a state is generally a place of business there. Since 1 November 2026, Rule 14B lets you register in that state using the operator's approved warehouse as your principal place of business, with the operator's consent and within a monthly output tax ceiling." },
     ],
   }
 ];
