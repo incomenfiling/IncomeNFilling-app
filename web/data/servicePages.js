@@ -513,7 +513,7 @@ export const SERVICE_PAGES = [
     h1: "Professional Tax Registration and Return in West Bengal",
     module: "Licences & Registrations",
     listed: "Professional Tax",
-    metaTitle: "Professional Tax in West Bengal: PTRC and PTEC | Income N Filing",
+    metaTitle: "Professional Tax West Bengal: PTRC, PTEC | Income N Filing",
     metaDescription:
       "West Bengal professional tax in Kolkata: PTRC and PTEC registration, monthly payment by the 21st and annual Form III, with the slabs from October 2026.",
     intro:
@@ -1427,7 +1427,7 @@ export const SERVICE_PAGES = [
     h1: "Trade Licence in Kolkata: the Certificate of Enlistment",
     module: "Licences & Registrations",
     listed: "Trade License",
-    metaTitle: "Kolkata Trade Licence (Certificate of Enlistment) | Income N Filing",
+    metaTitle: "Kolkata Trade Licence / Enlistment | Income N Filing",
     metaDescription:
       "The Kolkata trade licence is the Certificate of Enlistment under section 199 of the KMC Act. Two documents, fee by trade category, renewed on expiry.",
     intro:
@@ -1623,7 +1623,7 @@ export const SERVICE_PAGES = [
     h1: "Advance Authorisation",
     module: "Foreign Trade & DGFT",
     listed: "Advance Authorisation",
-    metaTitle: "Advance Authorisation Scheme (ANF 4A, EODC) | Income N Filing",
+    metaTitle: "Advance Authorisation: ANF 4A, EODC | Income N Filing",
     metaDescription:
       "Duty-free import of inputs against an export obligation: 12 months to import, 18 months to export, EODC six months after. We run the whole cycle.",
     intro:
@@ -1838,7 +1838,7 @@ export const SERVICE_PAGES = [
     h1: "Advance Tax",
     module: "Income Tax",
     listed: "Advance Tax",
-    metaTitle: "Advance Tax: Instalments, Dates and Interest | Income N Filing",
+    metaTitle: "Advance Tax: Instalments and Dates | Income N Filing",
     metaDescription:
       "Advance tax applies once your tax is Rs 10,000 or more. Four instalments, two interest sections, and one presumptive rule most pages get wrong.",
     intro:
@@ -2028,7 +2028,7 @@ export const SERVICE_PAGES = [
     h1: "Tax Planning",
     module: "Notices & Advisory",
     listed: "Tax Planning",
-    metaTitle: "Tax Planning for Businesses and Individuals | Income N Filing",
+    metaTitle: "Tax Planning for Businesses | Income N Filing",
     metaDescription:
       "Planning done before the year ends, not at filing time. Regime choice, timing, structure and advance tax, with the risky ideas named as risky.",
     intro:
