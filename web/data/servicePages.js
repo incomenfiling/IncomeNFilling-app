@@ -732,7 +732,7 @@ export const SERVICE_PAGES = [
     ],
     name: "Import Export Code (IEC)",
     h1: "Import Export Code (IEC) Registration",
-    module: "Licences & Registrations",
+    module: "Foreign Trade & DGFT",
     listed: "Import Export Code (IEC)",
     metaTitle: "Import Export Code (IEC) | Income N Filing",
     metaDescription:
