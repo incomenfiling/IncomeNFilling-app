@@ -75,4 +75,8 @@ export const SERVICE_PAGE_SLUGS = {
   "Board & AGM resolutions": "board-resolutions",
   "Charge registration": "charge-registration",
   "PF & ESI Registration": "pf-registration",
+  "Trademark Registration": "trademark-registration",
+  "Trademark Objection Reply": "trademark-objection-reply",
+  "Trademark Renewal": "trademark-renewal",
+  "ISO Certification": "iso-certification",
 };

@@ -8,6 +8,7 @@ export const MODULE_SLUGS = {
   "Licences & Registrations": "licenses-registrations",
   "Notices & Advisory": "advisory-notices",
   "Foreign Trade & DGFT": "foreign-trade-dgft",
+  "Trademark & Certifications": "trademark-certifications",
 };
 
 // A category may point at a page that already exists instead of minting a module
