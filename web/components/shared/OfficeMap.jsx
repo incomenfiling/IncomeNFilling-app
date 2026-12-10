@@ -36,6 +36,8 @@ const BTN = {
 };
 
 export function OfficeMap({ contactChannels }) {
+  // On /contact this block follows the H1 directly, so its heading is an h2; on the home page it sits under a section h2.
+  const Head = contactChannels ? "h2" : "h3";
   return (
     <div className="map-grid">
       <div style={{ boxSizing: "border-box", borderRadius: "var(--radius-xl)", background: "var(--white)", border: "1px solid var(--ink-100)", display: "flex", flexDirection: "column", boxShadow: "var(--shadow-md)", position: "relative", overflow: "hidden" }}>
@@ -54,7 +56,7 @@ export function OfficeMap({ contactChannels }) {
               <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--white)", letterSpacing: ".04em" }}>Serving clients across India</span>
             </span>
           </div>
-          <h3 style={{ position: "relative", margin: 0, fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--white)", lineHeight: 1.1 }}>Visit or reach us</h3>
+          <Head style={{ position: "relative", margin: 0, fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--white)", lineHeight: 1.1 }}>Visit or reach us</Head>
           <p style={{ position: "relative", margin: "3px 0 0", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)" }}>All three offices · clients across India</p>
         </div>
 
