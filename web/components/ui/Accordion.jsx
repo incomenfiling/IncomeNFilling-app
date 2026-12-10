@@ -23,11 +23,9 @@ export function Accordion({ items = [], defaultOpenIndex = -1 }) {
               <span aria-hidden="true" style={{ fontFamily: "var(--font-body)", color: "var(--gold-600)", transform: isOpen ? "rotate(45deg)" : "none", transition: "transform var(--duration-fast) var(--ease-standard)" }}>+</span>
             </button>
             </h3>
-            {isOpen && (
-              <div id={`acc-panel-${i}`} role="region" aria-labelledby={`acc-btn-${i}`} style={{ padding: "0 20px 18px", fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--ink-500)", lineHeight: "var(--leading-sm)" }}>
-                {it.answer}
-              </div>
-            )}
+            <div id={`acc-panel-${i}`} role="region" aria-labelledby={`acc-btn-${i}`} hidden={!isOpen} style={{ padding: "0 20px 18px", fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--ink-500)", lineHeight: "var(--leading-sm)" }}>
+              {it.answer}
+            </div>
           </div>
         );
       })}
