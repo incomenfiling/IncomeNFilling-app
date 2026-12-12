@@ -18,6 +18,8 @@ const QUICK_LINKS = [
   ["Client reviews", "/reviews"],
   ["FAQ", "/faq"],
   ["Kolkata office", "/kolkata"],
+  ["Ahmedabad office", "/ahmedabad"],
+  ["Bhagalpur office", "/bhagalpur"],
   ["Tax consultant in Kolkata", "/tax-consultant-kolkata"],
   ["Ask Ira", "/chat"],
   ["Contact", "/contact"],

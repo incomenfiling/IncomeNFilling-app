@@ -25,7 +25,7 @@ function servicePriceUrls(now) {
 export default async function sitemap() {
   const jobs = (await getOpenings()).map((o) => ({ url: `${SITE}/careers/${o.slug}`, lastModified: new Date("2026-12-03"), changeFrequency: "weekly", priority: 0.5 }));
   // Real last-edit date for static pages. Update this when page content changes; do not use the build time.
-  const now = new Date("2026-12-11");
+  const now = new Date("2026-12-13");
   const modules = HUB_CATEGORIES.filter((m) => MODULE_SLUGS[m.title]).map((m) => ({ url: `${SITE}/services/${MODULE_SLUGS[m.title]}`, lastModified: now, changeFrequency: "monthly", priority: 0.8 }));
   const services = SERVICE_PAGES.map((s) => ({ url: `${SITE}/services/${s.slug}`, lastModified: now, changeFrequency: "monthly", priority: 0.7 }));
   const blog = POSTS.length ? [{ url: `${SITE}/blog`, lastModified: new Date(POSTS.map((p) => p.updated || p.date).sort().at(-1)), changeFrequency: "weekly", priority: 0.7 }, ...POSTS.map((p) => ({ url: `${SITE}/blog/${p.slug}`, lastModified: new Date(p.updated || p.date), changeFrequency: "monthly", priority: 0.6 }))] : [];
@@ -46,6 +46,9 @@ export default async function sitemap() {
     ...servicePriceUrls(now),
     { url: `${SITE}/kolkata`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/tax-consultant-kolkata`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE}/ahmedabad`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE}/bhagalpur`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE}/gst-registration-tripura`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/contact`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/about`, lastModified: new Date("2026-11-18"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/privacy`, lastModified: new Date("2026-11-20"), changeFrequency: "yearly", priority: 0.2 },

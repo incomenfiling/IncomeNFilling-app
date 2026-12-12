@@ -80,6 +80,7 @@ export function OfficeMap({ contactChannels }) {
                   </a>
                 )}
                 <a href={o.maps || MAPS_URL} target="_blank" rel="noreferrer" style={{ ...BTN, color: "var(--white)", background: "var(--navy-900)" }}>Directions →</a>
+                {o.page && <a href={o.page} style={{ ...BTN, color: "var(--navy-800)", background: "var(--paper-alt)" }}>{o.city} office page</a>}
               </div>
             </div>
           ))}

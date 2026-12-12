@@ -7,6 +7,7 @@ export const SERVICE_PAGES = [
     slug: "gst-registration",
     guides: [
       { name: "GST registration prices", href: "/pricing/gst/gst-registration" },
+      { name: "GST registration in Tripura: the ₹10 lakh limit", href: "/gst-registration-tripura" },
       { name: "Monthly GST return filing: plans and prices", href: "/services/gst-return-filing" },
       { name: "GST NIL Return Filing", href: "/services/gst-nil-return-filing" },
       { name: "Input Tax Credit Claim", href: "/services/input-tax-credit-claim" },
@@ -15,9 +16,9 @@ export const SERVICE_PAGES = [
     h1: "GST Registration",
     module: "GST",
     listed: "GST Registration",
-    metaTitle: "GST Registration | Income N Filing",
+    metaTitle: "GST Registration Online in India | From ₹999 + 18% GST",
     metaDescription:
-      "GST registration in Kolkata for traders, service providers, e-commerce sellers and companies. We prepare the application and track it to your GSTIN.",
+      "Online GST registration anywhere in India for traders, service providers, online sellers and companies. From ₹999 + 18% GST. One prepares, another checks.",
     intro:
       "We handle GST registration from application to GSTIN. One person prepares the application and another checks it before it is submitted. Where you qualify, we also use the simplified Rule 14A route, which targets registration within three working days.",
     whoNeeds: [
@@ -99,9 +100,9 @@ export const SERVICE_PAGES = [
     h1: "GST Return Filing",
     module: "GST",
     listed: "GST Return Filing (GSTR-1 and 3B)",
-    metaTitle: "GST Return Filing | Income N Filing",
+    metaTitle: "GST Return Filing Online in India: GSTR-1, GSTR-3B, QRMP",
     metaDescription:
-      "GST return filing in Kolkata: GSTR-1, GSTR-3B, QRMP, composition and annual returns. One person prepares, another checks, and we file on time.",
+      "GSTR-1, GSTR-3B, QRMP, composition and annual returns filed online for businesses across India. From ₹1,200 a month + 18% GST. Checked before filing.",
     intro:
       "We prepare and file GST returns for traders, manufacturers, service providers and e-commerce sellers. We match your sales and purchase records with the GST portal, one person prepares the return and another checks it, and we file before the due date.",
     whoNeeds: [
@@ -827,9 +828,9 @@ export const SERVICE_PAGES = [
     h1: "FSSAI Registration and License",
     module: "Licences & Registrations",
     listed: "FSSAI License",
-    metaTitle: "FSSAI Registration and License | Income N Filing",
+    metaTitle: "FSSAI Licence or Registration: Basic, State or Central?",
     metaDescription:
-      "FSSAI registration, state licence or central licence in Kolkata. We pick the right category and prepare your application on FoSCoS, then follow it up.",
+      "Which FSSAI licence does your food business need: basic registration, state licence or central licence? Government fees, documents and how we apply on FoSCoS.",
     intro:
       "We pick the right FSSAI category for your food business, prepare the application on the FoSCoS portal and follow it up until you receive your registration or licence. One person prepares the application and another checks it. The fee is fixed in writing, and the government fee is paid at actuals.",
     whoNeeds: [
