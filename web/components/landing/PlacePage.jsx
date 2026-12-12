@@ -20,6 +20,8 @@ export function placeMetadata(pl) {
     description: pl.description,
     alternates: { canonical: pl.path },
     openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: pl.path, title: pl.h1, description: pl.description },
+    // Without this the page inherits the site-wide share text, which says "in Kolkata".
+    twitter: { card: "summary_large_image", title: pl.h1, description: pl.description, images: ["/og/default.png"] },
   };
 }
 
