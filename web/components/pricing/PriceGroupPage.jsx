@@ -26,7 +26,7 @@ export const PRICE_GROUPS = {
   udyam: { tab: "Udyam (MSME)", group: "Udyam (MSME)", h1: "Udyam (MSME) registration prices", lead: "Our fee + 18% GST, with the total shown. The government fee for Udyam is ₹0.", detailsName: "Udyam (MSME) Registration",
     title: "Udyam (MSME) Registration Price in Kolkata | Income N Filing", description: "Udyam registration, update, reprint and cancellation prices with our fee and GST shown. The Udyam portal charges nothing. Income N Filing, Kolkata." },
   accounting: { tab: "Accounting", group: "Accounting", h1: "Accounting and cash-flow desk prices", lead: "Monthly fee + 18% GST, plus a one-time setup fee. All work is done in Tally by our backend team.",
-    title: "Monthly Accounting Prices in Kolkata | Income N Filing", description: "Monthly accounting plans in Tally with GST and TDS filing and cash-flow reports, by number of entries. Income N Filing, Kolkata. Fixed in writing." },
+    title: "Tally Accounting in Kolkata: From ₹10,600 + GST a Month", description: "Accounting in Tally with GST and TDS filing and cash-flow reports. Monthly fee set by how your bills reach us, from ₹10,600 + GST. Kolkata, serving India." },
 };
 
 import { priceSlug as slug } from "@/lib/slug";

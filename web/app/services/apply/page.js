@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
 import { postLead } from "@/lib/postLead";
+import { LeadError } from "@/components/forms/LeadError";
 import { useRouter } from "next/navigation";
 import { useBP } from "@/lib/useBP";
 import { NavBar } from "@/components/layout/NavBar";
@@ -613,11 +614,7 @@ export default function ServicesApplyPage() {
                         <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)" }}>Where should we reach you?</div>
                         <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 4 }}>No obligation — an advisor calls to confirm scope, no payment needed to submit.</div>
                       </div>
-                      {submitError && (
-                        <div role="alert" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative)", background: "rgba(192,57,43,.08)", border: "1px solid rgba(192,57,43,.25)", borderRadius: "var(--radius-md)", padding: "10px 14px" }}>
-                          {submitError} You can also reach us on WhatsApp.
-                        </div>
-                      )}
+                      <LeadError message={submitError} style={{ background: "rgba(192,57,43,.08)", border: "1px solid rgba(192,57,43,.25)", borderRadius: "var(--radius-md)", padding: "10px 14px" }} />
                       <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "1fr 1fr", gap: 12 }}>
                         <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
                           <ApplyLabel htmlFor="ap-name">Full name</ApplyLabel>

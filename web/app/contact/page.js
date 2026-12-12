@@ -1,6 +1,7 @@
 "use client";
 import { Fragment, useEffect, useRef, useState } from "react";
 import { postLead } from "@/lib/postLead";
+import { LeadError } from "@/components/forms/LeadError";
 import { useBP } from "@/lib/useBP";
 import { NavBar } from "@/components/layout/NavBar";
 import { ldScript, webPage } from "@/lib/schema";
@@ -275,11 +276,7 @@ export default function ContactPage() {
                     </svg>
                   )}
                 </button>
-                {error && (
-                  <div role="alert" style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative)" }}>
-                    {error}
-                  </div>
-                )}
+                <LeadError message={error} style={{ textAlign: "center" }} />
                 <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)" }}>🔒 Your details stay private — used only to contact you back.</div>
                 <ConsentNote />
               </form>

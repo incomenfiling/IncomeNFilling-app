@@ -123,7 +123,13 @@ export async function POST(request) {
       }
       return NextResponse.json({ ok: true });
     } catch (err) {
-      if (attempt === RETRY_WAIT_MS.length - 1) console.error("Lead submission failed after retries:", err?.message || "unknown");
+      if (attempt === RETRY_WAIT_MS.length - 1) {
+        console.error("Lead submission failed after retries:", err?.message || "unknown");
+        // Last-resort copy. The sheet never got this enquiry, so write it to the Worker's
+        // own log, where it can be read back and entered by hand. One line, one marker
+        // to search for. The form also offers the customer a ready-written WhatsApp.
+        console.error("LEAD_BACKUP " + JSON.stringify({ at: new Date().toISOString(), name, phone, email, service: property, message: notes, source }));
+      }
     }
   }
   return NextResponse.json({ error: "We could not save your request. Please WhatsApp us on +91 78905 94600." }, { status: 502 });

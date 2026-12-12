@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { postLead } from "@/lib/postLead";
+import { LeadError } from "@/components/forms/LeadError";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { HeroCTAButton } from "@/components/ui/HeroCTAButton";
 import { HOME_CATEGORIES } from "@/data/categories";
@@ -172,12 +173,7 @@ export function ContactCTA() {
                       </a>
                     </span>
                   </div>
-                  {err && (
-                    <div role="alert" style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--status-negative)" }}>
-                      {err} Or{" "}
-                      <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ color: "var(--whatsapp-ink)", fontWeight: "var(--weight-semibold)" }}>message us on WhatsApp</a>.
-                    </div>
-                  )}
+                  <LeadError message={err} />
                 <ConsentNote />
                 </form>
               </>

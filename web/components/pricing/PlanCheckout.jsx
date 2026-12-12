@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import { postLead } from "@/lib/postLead";
+import { LeadError } from "@/components/forms/LeadError";
 import { track } from "@/lib/track";
 import { ConsentNote } from "@/components/ui/ConsentNote";
 import { PAY_URL, whatsappWith, whatsappFor } from "@/data/content";
@@ -85,7 +86,7 @@ export function PlanCheckout({ group, service, plan, total, quoted, online = fal
       <div><label htmlFor="pc-phone" style={lab}>Phone *</label><input id="pc-phone" name="phone" type="tel" inputMode="tel" required maxLength={20} autoComplete="tel" style={input} /></div>
       <div><label htmlFor="pc-email" style={lab}>Email *</label><input id="pc-email" name="email" type="email" required maxLength={120} autoComplete="email" style={input} /></div>
       <div><label htmlFor="pc-gstin" style={lab}>{idLabel} (optional)</label><input id="pc-gstin" name="gstin" maxLength={20} style={input} /></div>
-      {err && <div role="alert" style={{ color: "var(--status-negative)", fontFamily: "var(--font-body)", fontSize: 14 }}>{err}</div>}
+      <LeadError message={err} />
       {payable ? (
         <>
           <button type="submit" name="mode" value="pay" disabled={state === "sending"} style={btn}>{state === "sending" ? "Please wait..." : `Pay ${inr(total)} online`}</button>
