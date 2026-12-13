@@ -9,6 +9,7 @@ export const POSTS = [
 {
   "slug": "credit-note-debit-note-e-invoice-e-way-bill",
   "tag": "GST · Credit notes",
+  "image": "/images/blog/credit-note-debit-note-e-invoice-e-way-bill.webp",
   "title": "Credit Note or Debit Note Against a Sale: Do You Need an E-Invoice and an E-Way Bill?",
   "metaTitle": "Credit Note: E-Invoice and E-Way Bill Rules for GST",
   "description": "Credit or debit note against a sale bill? An e-invoice is needed if you are an e-invoice taxpayer. An e-way bill depends on goods moving. Rules explained.",
