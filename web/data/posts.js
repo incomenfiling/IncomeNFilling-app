@@ -7,6 +7,187 @@
 // Keep facts general (no fixed prices/deadlines that change by year) and add `updated` when revising.
 export const POSTS = [
 {
+  "slug": "credit-note-debit-note-e-invoice-e-way-bill",
+  "tag": "GST · Credit notes",
+  "title": "Credit Note or Debit Note Against a Sale: Do You Need an E-Invoice and an E-Way Bill?",
+  "metaTitle": "Credit Note: E-Invoice and E-Way Bill Rules for GST",
+  "description": "Credit or debit note against a sale bill? An e-invoice is needed if you are an e-invoice taxpayer. An e-way bill depends on goods moving. Rules explained.",
+  "date": "2026-12-13",
+  "updated": "2026-12-13",
+  "service": "gst-return-filing",
+  "body": [
+    {
+      "takeaways": [
+        "If your business must issue e-invoices, its credit and debit notes need an IRN too. The common belief that notes are exempt is wrong.",
+        "An e-way bill follows the movement of goods. A note that only changes a price, a discount or a tax amount has no goods to move.",
+        "When goods physically come back on a sales return, the return trip is a movement of goods and is looked at on its own.",
+        "A credit note against a sale must be declared by the earlier of 30 November after the financial year, or the date of the annual return.",
+        "From 1 November 2026, section 34 also covers credit notes for certain discounts given after the sale."
+      ]
+    },
+    {
+      "p": "Plenty of business owners believe that a credit or debit note is just an adjustment, so it needs neither an e-invoice nor an e-way bill. Half of that is right and half is not. The two documents work on different triggers, and mixing them up is how a note ends up missing from the portal."
+    },
+    {
+      "h2": "Does a credit or debit note need an e-invoice (IRN)?"
+    },
+    {
+      "p": "Yes, if your business is one that must issue e-invoices. Most people assume a note is exempt because it isn't a sale. The rule works the other way: a notified business has to report its credit and debit notes to the Invoice Registration Portal, the same as its sale invoices. Rule 48(5) of the CGST Rules says a document issued by such a business outside the e-invoice method is not treated as an invoice, and the GST e-invoice FAQs apply the same idea to credit and debit notes."
+    },
+    {
+      "p": "E-invoicing applies to registered businesses whose aggregate turnover in any financial year since 2017-18 has crossed ₹5 crore. Below that, you don't generate an IRN, and a normal credit note on your own letterhead or billing software is still the right document."
+    },
+    {
+      "p": "There is also a clock. For businesses with aggregate turnover of ₹10 crore and above, invoices and notes have to be reported to the portal within 30 days of the document date, from 1 April 2025. A note raised in March and reported in May is simply too late for that business."
+    },
+    {
+      "h2": "Does a credit or debit note need an e-way bill?"
+    },
+    {
+      "p": "Usually no, because an e-way bill is a movement document. It is needed when goods travel above the value limit, not when a price changes. A credit note for a rate difference, a volume discount or a tax correction has no vehicle and no consignment, so there's nothing to attach an e-way bill to."
+    },
+    {
+      "p": "The picture changes the moment goods physically come back. Whoever sends the goods back is moving them, and the CBIC e-way bill FAQ, dealing with goods the buyer refuses, says a fresh e-way bill can be generated, showing the supply as a sales return with the relevant documents. The credit note is not what travels with the goods. It is issued separately for the books."
+    },
+    {
+      "p": "Short version: the credit note settles the money, the movement document and e-way bill cover the goods."
+    },
+    {
+      "h2": "Which situation needs what"
+    },
+    {
+      "table": {
+        "caption": "Credit or debit note against a sale: what is normally needed (as understood from Rule 48(5) of the CGST Rules and the CBIC e-way bill FAQ; check your own facts)",
+        "head": [
+          "Situation",
+          "E-invoice taxpayer: IRN for the note",
+          "E-way bill"
+        ],
+        "rows": [
+          [
+            "Price or rate difference, no goods return",
+            "Yes",
+            "No goods move, so no"
+          ],
+          [
+            "Discount or incentive given after the sale",
+            "Yes",
+            "No goods move, so no"
+          ],
+          [
+            "Goods returned by the buyer",
+            "Yes, for the credit note",
+            "Yes, for the return trip if the value is above the limit"
+          ],
+          [
+            "Debit note for extra charges on an earlier sale",
+            "Yes",
+            "No goods move, so no"
+          ],
+          [
+            "Business below the e-invoice limit",
+            "No IRN",
+            "Only if goods move above the limit"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "West Bengal: the ₹50,000 rule for goods moving inside the state"
+    },
+    {
+      "p": "For a Kolkata business, the sales-return case matters more since 1 June 2026. West Bengal now requires an e-way bill for goods moving inside the state when the consignment value is above ₹50,000, as set out in Trade Circular 01/2026 and Notification 02/2026 dated 22 May 2026. So a return from a buyer in Howrah or Siliguri can need one even though it never leaves West Bengal. Below ₹50,000 inside the state, the state rule doesn't ask for it."
+    },
+    {
+      "p": "Other states have their own limits for movement within the state. Check the rule for the state where the goods start before you decide."
+    },
+    {
+      "h2": "How late can you issue a credit note?"
+    },
+    {
+      "p": "Section 34(2) of the CGST Act says a credit note against a sale has to be declared in the return for the month in which it is issued, and not later than the earlier of two dates: 30 November following the end of the financial year of the sale, or the date you file the annual return for that year. For sales made in FY 2025-26, the 30 November 2026 limit has already passed, so a credit note issued now for those sales cannot be used to reduce your output tax under section 34(2)."
+    },
+    {
+      "p": "One change is worth knowing. Notification 03/2026-Central Tax dated 26 October 2026 brought sections 153 to 155 of the Finance Act 2026 into force from 1 November 2026. Among other things, this adds credit notes for discounts of the kind described in section 15(3)(b) to section 34(1). That adds a reason for issuing a note. It does not change the 30 November limit. We have not covered the conditions for the discount itself here, so read the notification text before relying on it."
+    },
+    {
+      "h2": "Mistakes we check for before a note goes out"
+    },
+    {
+      "ul": [
+        "An IRN missing on the credit note of a business that must e-invoice.",
+        "A note reported to the portal after the 30-day window for businesses at ₹10 crore and above.",
+        "No e-way bill for a sales return that moves above the limit, because the team assumed a credit note covers it.",
+        "A credit note issued after the section 34(2) cut-off and still deducted from tax.",
+        "Sending returned goods with only a credit note and no movement document."
+      ]
+    },
+    {
+      "h2": "Before you issue the next note"
+    },
+    {
+      "ul": [
+        "Ask first: is my business an e-invoice taxpayer? If yes, get the IRN before the note leaves.",
+        "Ask second: are goods physically coming back? If yes, check the e-way bill for that movement.",
+        "Check the date against the 30 November rule and your annual return date."
+      ]
+    },
+    {
+      "p": "If you'd rather not track these triggers every month, we prepare your notes and returns, and a second person checks them before filing. See our [GST return filing](/services/gst-return-filing) service, or read how the [GSTR-9 and GSTR-9C for FY 2025-26](/blog/gstr-9-9c-fy-2025-26-due-date-31-december-2026) annual return picks up credit notes that were never reported. You can also [book a 20-minute call](https://calendly.com/incomenfiling_/20min)."
+    },
+    {
+      "h2": "How we checked this"
+    },
+    {
+      "p": "The e-invoice point comes from Rule 48 of the CGST Rules and the GST e-invoice FAQs. The e-way bill points come from the CBIC e-way bill FAQ and West Bengal Trade Circular 01/2026. The time limit comes from section 34 of the CGST Act, and the 1 November 2026 change from Notification 03/2026-Central Tax. We left out points that we could not confirm, including which e-way bill document type the portal expects for a return. This is general information, not advice on your own facts. Check the portal or ask us before you act."
+    },
+    {
+      "sources": [
+        {
+          "name": "Section 34 of the CGST Act, 2017 (credit notes), CBIC tax information",
+          "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/acts/2017_CGST_act/active/chapter7/section34_v1.00.html"
+        },
+        {
+          "name": "CBIC FAQs on the e-way bill",
+          "url": "https://cbic-gst.gov.in/pdf/18062019-FAQs-EwayBill-Faq.pdf"
+        },
+        {
+          "name": "GST e-invoice system FAQs, West Bengal Commercial Taxes copy",
+          "url": "https://comtax.wb.gov.in/GST/e-invoicing/GST e-invoice System - FAQs - Version 1.3 Dt. 11-11-2020.pdf"
+        },
+        {
+          "name": "CBIC GST notifications and circulars",
+          "url": "https://cbic-gst.gov.in/"
+        }
+      ]
+    },
+    {
+      "faq": [
+        {
+          "q": "Does a debit note need an IRN as well?",
+          "a": "Yes, if your business must issue e-invoices. Credit and debit notes are both reported to the Invoice Registration Portal."
+        },
+        {
+          "q": "Is an e-way bill needed for a price-difference credit note?",
+          "a": "Normally no. An e-way bill is tied to the movement of goods, and a price change moves nothing."
+        },
+        {
+          "q": "My buyer sent goods back. What do I need?",
+          "a": "The returned goods need their own movement document and, above the limit, an e-way bill. The credit note is issued separately."
+        },
+        {
+          "q": "Is the e-way bill limit different in West Bengal?",
+          "a": "For movement inside West Bengal, an e-way bill is needed above ₹50,000 from 1 June 2026."
+        },
+        {
+          "q": "What is the last date to issue a credit note for FY 2025-26 sales?",
+          "a": "The earlier of 30 November 2026 and the date you file the annual return for FY 2025-26. 30 November 2026 has already passed."
+        }
+      ]
+    }
+  ]
+},
+{
   "slug": "gstr-9-9c-fy-2025-26-due-date-31-december-2026",
   "tag": "GST · Annual return",
   "image": "/images/blog/gstr-9-9c-fy-2025-26-due-date-31-december-2026.webp",
