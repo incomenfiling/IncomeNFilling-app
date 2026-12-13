@@ -22,14 +22,22 @@ function servicePriceUrls(now) {
   return out;
 }
 
+// Path -> date (YYYY-MM-DD) of the page's last real content change. Overrides every
+// other date in this file. Example: "/services/gst-registration": "2027-01-04".
+const CHANGED = {};
+
 export default async function sitemap() {
   const jobs = (await getOpenings()).map((o) => ({ url: `${SITE}/careers/${o.slug}`, lastModified: new Date("2026-12-03"), changeFrequency: "weekly", priority: 0.5 }));
-  // Real last-edit date for static pages. Update this when page content changes; do not use the build time.
+  // BASELINE date for static pages. FROZEN on 13 Dec 2026: do NOT bump it. One date
+  // on 130 URLs tells Google nothing changed in particular, and Google ignores
+  // lastmod it cannot trust. When ONE page's content really changes for a reader,
+  // add its path to CHANGED below (or set `updated` on its entry in
+  // data/servicePages.js). A new page gets its launch date the same way.
   const now = new Date("2026-12-13");
   const modules = HUB_CATEGORIES.filter((m) => MODULE_SLUGS[m.title]).map((m) => ({ url: `${SITE}/services/${MODULE_SLUGS[m.title]}`, lastModified: now, changeFrequency: "monthly", priority: 0.8 }));
-  const services = SERVICE_PAGES.map((s) => ({ url: `${SITE}/services/${s.slug}`, lastModified: now, changeFrequency: "monthly", priority: 0.7 }));
+  const services = SERVICE_PAGES.map((s) => ({ url: `${SITE}/services/${s.slug}`, lastModified: s.updated ? new Date(s.updated) : now, changeFrequency: "monthly", priority: 0.7 }));
   const blog = POSTS.length ? [{ url: `${SITE}/blog`, lastModified: new Date(POSTS.map((p) => p.updated || p.date).sort().at(-1)), changeFrequency: "weekly", priority: 0.7 }, ...POSTS.map((p) => ({ url: `${SITE}/blog/${p.slug}`, lastModified: new Date(p.updated || p.date), changeFrequency: "monthly", priority: 0.6 }))] : [];
-  return [
+  const all = [
     { url: `${SITE}/`, lastModified: now, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE}/services`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE}/services/itr-filing`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
@@ -75,4 +83,8 @@ export default async function sitemap() {
     ...services,
     ...blog,
   ];
+  return all.map((e) => {
+    const changed = CHANGED[e.url.slice(SITE.length) || "/"];
+    return changed ? { ...e, lastModified: new Date(changed) } : e;
+  });
 }
