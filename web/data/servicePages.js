@@ -2560,6 +2560,7 @@ export const SERVICE_PAGES = [
     slug: "nri-income-tax-filing",
     guides: [
       { name: "ITR plans and prices", href: "/pricing/income-tax" },
+      { name: "Living in the USA: India tax filing and treaty papers", href: "/services/nri-income-tax-filing-usa" },
       { name: "Foreign income, RSU and Schedule FA filing", href: "/services/foreign-income-rsu-filing" },
       { name: "If a foreign asset was never disclosed", href: "/services/fast-ds-foreign-asset-disclosure" },
       { name: "Selling property or shares in India", href: "/services/capital-gains-advisory" },
@@ -2623,6 +2624,88 @@ export const SERVICE_PAGES = [
       { q: "How do I claim treaty benefit?", a: "File Form 41, which replaced Form 10F, electronically, with a valid tax residency certificate from your country and a tax identification number from there." },
       { q: "What forms do I need to send money abroad?", a: "Form 145, which replaced Form 15CA, and where a certificate is needed, Form 146, which replaced Form 15CB. Talk to us before the transfer, not after the bank asks." },
       { q: "I sold a flat in India and the buyer deducted a lot of tax. Can I get it back?", a: "Usually part of it. Tax is deducted on the sale value while you are taxed on the gain, so the deduction is often higher than the final liability. The return is how the difference comes back." },
+    ],
+  },
+  {
+    slug: "nri-income-tax-filing-usa",
+    updated: "2026-12-13",
+    guides: [
+      { name: "NRI income tax filing: status, forms and refunds", href: "/services/nri-income-tax-filing" },
+      { name: "ITR plans and prices", href: "/pricing/income-tax" },
+      { name: "Moving back to India: foreign income, RSU and Schedule FA", href: "/services/foreign-income-rsu-filing" },
+      { name: "Sending money out of India: Forms 145 and 146", href: "/services/form-145-146-foreign-remittance" },
+    ],
+    name: "India Tax Filing for NRIs in the USA",
+    h1: "India Tax Filing for NRIs Living in the USA",
+    module: "Notices & Advisory",
+    listed: "NRI Tax Filing from the USA",
+    metaTitle: "India Tax Filing for NRIs in the USA | Income N Filing",
+    metaDescription:
+      "Indian income tax return for NRIs in the USA: NRE and NRO interest, the 15% treaty rate, Form 6166, and the papers your US preparer needs.",
+    intro:
+      "If you live in the United States and still have a flat, an NRO or NRE account, shares or family property in India, you deal with two tax systems that count the year differently. We file the Indian return, recover the excess tax deducted in India, and give you the Indian figures your US preparer needs. One person prepares, another checks.",
+    whoNeeds: [
+      "Green card holders and US citizens with rent, interest or shares in India",
+      "People on H-1B or L-1 visas who kept Indian accounts and investments",
+      "NRIs in the USA whose bank deducted 30 percent on NRO interest",
+      "Anyone in the USA who sold or is selling property in India",
+      "People whose US preparer has asked for Indian income and tax papers",
+    ],
+    sections: [
+      { h: "What we do, and what we do not", text: "We prepare and file your Indian income tax return, match the tax deducted in India against what you actually owe here, and claim back the excess. We do not prepare the US return. That stays with your US tax preparer, and this page tells you what to hand them so the two returns agree." },
+      { h: "Two tax years that do not line up", text: "India taxes the year from 1 April to 31 March. The United States taxes the calendar year. So one Indian return covers parts of two US returns, and the figures on your Indian return will never match one US year as they stand.", items: [
+        "Keep Indian bank and broker statements month by month, not only the yearly summary",
+        "Ask us for your Indian income and the Indian tax paid split by calendar year, so your US preparer does not have to rebuild it",
+        "The US foreign account reports described below also run on the calendar year",
+      ] },
+      { h: "NRE and NRO interest: the point most people miss", text: "Interest on an NRE account is exempt from Indian income tax while you qualify as a person resident outside India. That exemption is Indian law only. The United States taxes its citizens and residents on worldwide income, so the same interest is reported on the US return.", items: [
+        "NRO interest is taxable in India, and the bank deducts 30 percent plus surcharge and cess before crediting it",
+        "The India-US treaty caps Indian tax on interest at 15 percent, but the bank applies that only when your treaty papers are in place",
+        "If the higher rate was deducted, the difference comes back through the Indian return",
+      ], note: "Exempt in India does not mean exempt in the United States. Tell your US preparer about every Indian account, including NRE and FCNR deposits." },
+      { h: "What the India-US treaty changes, and what it does not", text: "The treaty limits the tax India can deduct at source on some income paid to a US resident.", items: [
+        "Interest: not more than 15 percent",
+        "Dividends: 25 percent for an individual. The 15 percent rate is only for a company that owns at least 10 percent of the voting stock of the company paying the dividend",
+        "For an individual, the 25 percent treaty rate on dividends is not lower than what Indian law already deducts, so the treaty usually gives nothing on dividends",
+        "Rent and gains on property in India stay taxable in India",
+      ], note: "The treaty rate is a ceiling on Indian tax. It does not remove the income from your US return." },
+      { h: "Proving you are a US resident", text: "India gives the treaty rate only against proof of residence. From the United States that proof is Form 6166, the certification of US tax residency, which the Internal Revenue Service issues when you apply in Form 8802.", items: [
+        "The fee is 105 US dollars per Form 8802 for an individual, for applications postmarked on or after 1 October 2026",
+        "The Internal Revenue Service asks you to send the application at least 45 days before you need the certificate",
+        "On the Indian side you then file Form 41, which replaced Form 10F, on the e-filing portal and upload the certificate with it",
+      ], note: "Apply early in the year. A certificate that arrives after the bank has deducted tax only helps through a refund." },
+      { h: "Tax paid in India, credit in the United States", text: "Tax you pay in India on Indian income can generally be claimed as a foreign tax credit on the US return. Individuals claim it in Form 1116, filed with Form 1040. The credit is limited to the US tax on that foreign income, and your US preparer works that out.", items: [
+        "Your filed Indian return and its acknowledgement",
+        "The tax credit statement from the Indian portal showing tax deducted and paid",
+        "TDS certificates from the bank, tenant or buyer",
+      ], note: "These three are what a US preparer asks for. We send them with every return we file." },
+      { h: "US reports on your Indian accounts", text: "These are US filings, done by you or your US preparer, not by us. We list them because they depend on Indian balances that we can help you pull together.", items: [
+        "FBAR, FinCEN Form 114: required when your foreign financial accounts together were above 10,000 US dollars at any time in the calendar year. It is filed with FinCEN, not with the tax return. It is due on 15 April, with an automatic extension to 15 October",
+        "Form 8938: filed with the US return when specified foreign financial assets are above 50,000 US dollars on the last day of the year or above 75,000 US dollars at any time, for an unmarried person living in the United States. The limits are higher for a joint return",
+        "Indian mutual funds: before you buy or keep them as a US resident, ask your US preparer how they are treated and whether Form 8621 applies",
+      ], note: "Figures are from the Internal Revenue Service and FinCEN pages, checked in December 2026. Confirm the current figures with your US preparer before filing." },
+      { h: "Visits to India and your status", text: "Your Indian status is decided by days in India each year, and the full test is on our NRI income tax filing page. Two points matter most for someone settled in the United States.", items: [
+        "An Indian citizen or person of Indian origin visiting India, with Indian income above fifteen lakh rupees, is tested on 120 days instead of 60. A long stay with family can cross it",
+        "The deemed resident rule applies to a citizen who is not liable to tax in any other country. A person taxed in the United States as a resident is generally outside it",
+      ], note: "Send us your travel dates before you book a long trip, not after." },
+      { h: "How we work with clients in the United States", text: "", ordered: true, items: [
+        "You send travel dates, Indian bank and broker statements and TDS certificates by email, WhatsApp or a shared Drive folder",
+        "We fix your status for the year and tell you what India can tax",
+        "We compute the Indian tax, match it with what was deducted and file the return",
+        "We send you the filed return and the Indian tax papers for your US preparer",
+        "Calls are on Indian time, Monday to Saturday, 10:00 to 19:00 IST, by booking",
+      ] },
+    ],
+    faqs: [
+      { q: "I live in the USA. Do I still have to file a return in India?", a: "You file in India if your Indian income for the year is above the basic exemption limit. Many people file below it too, because the Indian return is how excess tax deducted by the bank, tenant or buyer is refunded." },
+      { q: "Is NRE interest taxable in the USA?", a: "NRE interest is exempt in India while you are a person resident outside India, but the United States taxes its citizens and residents on worldwide income. Report it to your US preparer." },
+      { q: "My bank deducted 30 percent on NRO interest. Can it be 15 percent?", a: "The India-US treaty caps Indian tax on interest at 15 percent. The bank applies it only with Form 6166 from the Internal Revenue Service and Form 41 filed in India. If the higher rate was already deducted, the Indian return claims the difference back." },
+      { q: "What is Form 6166 and how do I get it?", a: "It is the US certification of tax residency. You apply to the Internal Revenue Service in Form 8802. The fee for an individual is 105 US dollars per application from 1 October 2026, and the application should go in at least 45 days before you need it." },
+      { q: "Will I pay tax twice on rent from my flat in India?", a: "Rent from an Indian property is taxed in India and is also reported on the US return. The tax paid in India can generally be claimed as a foreign tax credit in Form 1116, up to the US tax on that income." },
+      { q: "Do you file my US tax return or FBAR?", a: "No. We prepare and file the Indian return and give you the Indian figures and tax papers. The US return, FBAR and Form 8938 are filed by you or your US tax preparer." },
+      { q: "Does the treaty reduce tax on dividends from Indian shares?", a: "Usually not for an individual. The treaty rate on dividends is 25 percent for an individual, which is not lower than what Indian law already deducts." },
+      { q: "Why do my Indian and US figures never match?", a: "India taxes April to March and the United States taxes January to December. One Indian year falls across two US years, so the figures have to be split by calendar year before they go on the US return." },
+      { q: "What does it cost?", a: "The NRI plan and what it covers are on our income tax price page. The fee is fixed in writing before we start, and government charges, if any, are separate." },
     ],
   },
   {

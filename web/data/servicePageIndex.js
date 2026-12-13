@@ -20,6 +20,7 @@ export const SERVICE_PAGE_SLUGS = {
   "TCS Return": "tcs-return-filing",
   "Capital Gains Computation": "capital-gains-advisory",
   "NRI Advisory": "nri-income-tax-filing",
+  "NRI Tax Filing from the USA": "nri-income-tax-filing-usa",
   "Foreign Income & RSU": "foreign-income-rsu-filing",
   "FAST-DS Disclosure": "fast-ds-foreign-asset-disclosure",
   "Appeal Filing": "gst-appeal",
