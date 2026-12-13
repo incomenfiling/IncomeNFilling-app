@@ -2558,6 +2558,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "nri-income-tax-filing",
+    updated: "2026-12-13",
     guides: [
       { name: "ITR plans and prices", href: "/pricing/income-tax" },
       { name: "Living in the USA: India tax filing and treaty papers", href: "/services/nri-income-tax-filing-usa" },
@@ -2566,14 +2567,14 @@ export const SERVICE_PAGES = [
       { name: "Selling property or shares in India", href: "/services/capital-gains-advisory" },
     ],
     name: "NRI Income Tax Filing",
-    h1: "NRI Income Tax Filing",
+    h1: "NRI Tax Consultant in India: Income Tax Filing for NRIs",
     module: "Notices & Advisory",
     listed: "NRI Advisory",
-    metaTitle: "NRI Income Tax Filing | Income N Filing",
+    metaTitle: "NRI Tax Consultant in India | NRI Tax Filing | Income N Filing",
     metaDescription:
-      "Income tax filing for NRIs: residential status, what India taxes, lower deduction certificates, DTAA relief and the forms for sending money abroad.",
+      "NRI tax consultant in India for income tax return filing: residential status, TDS refunds, lower deduction certificates, DTAA relief and remittance forms.",
     intro:
-      "If you live abroad and still have rent, interest, shares or property in India, India taxes some of that income and your bank often deducts more than you owe. We work out your residential status, compute what is actually taxable here, file the return, and help you claim back the excess. One person prepares, another checks.",
+      "Income N Filing is a tax consultant in India for NRIs, working with clients abroad entirely online. If you live abroad and still have rent, interest, shares or property in India, India taxes some of that income and your bank often deducts more than you owe. We work out your residential status, compute what is actually taxable here, file the return, and help you claim back the excess. One person prepares, another checks.",
     whoNeeds: [
       "NRIs with rent from a flat or house in India",
       "NRIs who sold property in India and had tax deducted at source",
@@ -2615,6 +2616,7 @@ export const SERVICE_PAGES = [
       ] },
     ],
     faqs: [
+      { q: "I live outside India. Can you handle my Indian tax return fully online?", a: "Yes. You send documents by email, WhatsApp or a shared Drive folder, we prepare and file the return on the e-filing portal, and calls are booked on Indian time, Monday to Saturday, 10:00 to 19:00 IST. You do not need to visit India or our office." },
       { q: "How do I know if I am a non-resident?", a: "By days in India. 182 days or more in the year makes you a resident, and so does 60 days or more in the year together with 365 days or more over the previous four years. There are separate tests at 120 days and 182 days for citizens and people of Indian origin." },
       { q: "What is the 120-day rule?", a: "An Indian citizen or person of Indian origin visiting India whose Indian income is above fifteen lakh rupees is tested on 120 days rather than 60. It catches people who come back for long holidays." },
       { q: "Is my foreign salary taxed in India?", a: "Income that is received in India or accrues in India is taxable here. Salary earned and received abroad as a non-resident generally is not. Send us the details and we will tell you which side of the line yours falls on." },
