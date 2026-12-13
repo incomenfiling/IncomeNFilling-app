@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
 import { PostBody, plain } from "@/components/blog/PostBody";
-import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
+import { WHATSAPP_URL, BOOKING_URL, PHONE_HREF, PHONE_DISPLAY } from "@/data/content";
 import { POSTS, POST_BY_SLUG } from "@/data/posts";
 import { SERVICE_BY_SLUG } from "@/data/servicePages";
 import { SITE_URL, ORG_ID, jsonLd } from "@/lib/site";
@@ -83,13 +83,14 @@ export default async function PostPage({ params }) {
           <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
             <a href={`${BOOKING_URL}?utm_source=blog&utm_medium=post&utm_campaign=${p.slug}`} target="_blank" rel="noopener noreferrer" data-source={`blog:${p.slug}`} style={{ fontFamily: "var(--font-body)", fontWeight: 600, padding: "10px 16px", borderRadius: 10, background: "var(--navy-900)", color: "var(--white)", textDecoration: "none" }}>Book a 20-min call</a>
             <a href={`${WHATSAPP_URL}?text=${encodeURIComponent(`Hi, I read your guide "${p.title}" and need help.`)}`} target="_blank" rel="noopener noreferrer" data-source={`blog:${p.slug}`} style={{ fontFamily: "var(--font-body)", fontWeight: 600, padding: "10px 16px", borderRadius: 10, border: "2px solid var(--navy-900)", color: "var(--navy-900)", textDecoration: "none" }}>Chat on WhatsApp</a>
+            <a href={PHONE_HREF} data-source={`blog:${p.slug}`} style={{ fontFamily: "var(--font-body)", fontWeight: 600, padding: "10px 16px", borderRadius: 10, border: "2px solid var(--navy-900)", color: "var(--navy-900)", textDecoration: "none" }}>Call {PHONE_DISPLAY}</a>
           </div>
         </div>
         {POSTS.some((o) => o.slug !== p.slug) && (
           <nav aria-label="More guides" style={{ marginTop: 32 }}>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "var(--navy-900)", marginBottom: 8 }}>More guides</div>
             <ul style={{ margin: 0, paddingLeft: 22 }}>
-              {POSTS.filter((o) => o.slug !== p.slug).slice(0, 3).map((o) => (
+              {[...POSTS.filter((o) => o.slug !== p.slug && p.service && o.service === p.service), ...POSTS.filter((o) => o.slug !== p.slug && !(p.service && o.service === p.service))].slice(0, 3).map((o) => (
                 <li key={o.slug} style={{ marginBottom: 6 }}><Link href={`/blog/${o.slug}`} style={{ fontFamily: "var(--font-body)", color: "var(--navy-800)" }}>{o.title}</Link></li>
               ))}
             </ul>

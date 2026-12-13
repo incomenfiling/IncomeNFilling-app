@@ -114,6 +114,13 @@ if (arg) {
       if (/!/.test(plain)) err(t.slug, `exclamation mark in "${plain.slice(0, 60)}"`);
       if (/\bwe see\b|\bin our files\b|\bin our experience\b/i.test(plain)) warn(t.slug, `experience claim, allowed only if the owner gave it: "${plain.slice(0, 60)}"`);
     }
+    // Linkage: a new post must name its service page and link to it in the text.
+    const body = t._texts.join(" ");
+    const inner = [...body.matchAll(LINK_RE)].map((m) => m[2]).filter((h) => h.startsWith("/"));
+    const linkFlag = t.date && (Date.now() - new Date(t.date).getTime()) < 4 * 86400000 ? err : warn;
+    if (!t.service) linkFlag(t.slug, "no service field: the post will not show on any service page");
+    else if (!inner.some((h) => h.split(/[?#]/)[0] === `/services/${t.service}`)) linkFlag(t.slug, `no in-text link to /services/${t.service}`);
+    if (new Set(inner).size < 2) linkFlag(t.slug, `only ${new Set(inner).size} internal link(s) in the text (need 2 or more)`);
     const q = t._heads.filter((h) => h.trim().endsWith("?")).length;
     // A new post fails on this; an older post being refreshed or re-titled only warns,
     // because the body of a ranking post is not rewritten for it.
