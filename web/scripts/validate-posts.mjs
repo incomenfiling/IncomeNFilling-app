@@ -64,6 +64,7 @@ for (const p of POSTS) {
   if (p.service && !serviceSlugs.has(p.service)) err(s, `service "${p.service}" is not a slug in data/servicePages.js`);
   if (!Array.isArray(p.body) || !p.body.length) { err(s, "body missing or empty"); continue; }
   const words = [];
+  const heads = [];
   let faqCount = 0;
   for (const [i, b] of p.body.entries()) {
     const keys = Object.keys(b);
@@ -79,6 +80,7 @@ for (const p of POSTS) {
     for (const t of texts(b)) {
       if (typeof t !== "string") continue;
       words.push(t);
+      if (b.h2) heads.push(t);
       checkLinks(s, t);
       if (/—/.test(t)) err(s, "em dash found");
       if (/[​-‍ ﻿]/.test(t)) err(s, "hidden or non-breaking space found");
@@ -86,6 +88,8 @@ for (const p of POSTS) {
     }
   }
   p.wordCount = words.join(" ").replace(LINK_RE, "$1").split(/\s+/).filter(Boolean).length;
+  p._texts = words;
+  p._heads = heads;
   if (faqCount > 0 && faqCount < 3) err(s, "FAQ needs at least 3 questions if present");
 }
 
@@ -95,7 +99,28 @@ const arg = process.argv.find((a) => a.startsWith("--check="));
 if (arg) {
   const t = POSTS.find((p) => p.slug === arg.slice(8));
   if (!t) err(arg.slice(8), "post not found in data/posts.js");
-  else if (t.wordCount < 700) err(t.slug, `only ${t.wordCount} words (min 700)`);
+  else {
+    if (t.wordCount < 700) err(t.slug, `only ${t.wordCount} words (min 700)`);
+    else if (t.wordCount < 900) warn(t.slug, `${t.wordCount} words: a NEW post needs 900 (700 is allowed only for a deadline post)`);
+    // Stricter wording and voice checks, applied only to the post being published,
+    // so older posts never block a new one.
+    const STRICT = /(?<![-\w])free\b|\bbest\b|\btop[- ]rated\b|\bgst practitioner\b|\baudit firm\b|\bkasba\b/i;
+    for (const x of t._texts) {
+      const plain = x.replace(LINK_RE, "$1");
+      const m = plain.match(STRICT);
+      if (m) err(t.slug, `banned wording: "${m[0]}" in "${plain.slice(0, 60)}"`);
+      if (/ {2,}/.test(plain)) err(t.slug, `double space in "${plain.slice(0, 60)}"`);
+      if (/\u2026|\.\.\./.test(plain)) err(t.slug, `ellipsis in "${plain.slice(0, 60)}"`);
+      if (/!/.test(plain)) err(t.slug, `exclamation mark in "${plain.slice(0, 60)}"`);
+      if (/\bwe see\b|\bin our files\b|\bin our experience\b/i.test(plain)) warn(t.slug, `experience claim, allowed only if the owner gave it: "${plain.slice(0, 60)}"`);
+    }
+    const q = t._heads.filter((h) => h.trim().endsWith("?")).length;
+    // A new post fails on this; an older post being refreshed or re-titled only warns,
+    // because the body of a ranking post is not rewritten for it.
+    const isNew = t.date && (Date.now() - new Date(t.date).getTime()) < 4 * 86400000;
+    const flag = isNew ? err : warn;
+    if (t._heads.length && q * 2 > t._heads.length) flag(t.slug, `${q} of ${t._heads.length} headings are questions (max half)`);
+  }
 }
 console.log(`Posts: ${POSTS.length}. Newest: ${top?.slug} (${top?.wordCount} words).`);
 if (warnings.length) console.log("WARN (does not block)\n- " + warnings.join("\n- "));
