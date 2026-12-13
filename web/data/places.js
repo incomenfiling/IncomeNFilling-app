@@ -54,10 +54,10 @@ export const PLACES = {
         ],
       },
     ],
-    office: { city: "Ahmedabad", state: "Gujarat", pin: "380061", street: "6, Shri Nath Nagar Society, Near Karmachari Char Rasta, Karmachari Nagar, Ghatlodia", maps: "https://maps.google.com/maps?cid=7106912742210531539" },
+    office: { city: "Ahmedabad", state: "Gujarat", pin: "380061", street: "6, Shri Nath Nagar Society, Near Karmachari Char Rasta, Karmachari Nagar, Near Panchdev Mahadev Mandir, Ghatlodia", maps: "https://maps.google.com/maps?cid=7106912742210531539" },
     faqTitle: "Questions about our Ahmedabad office",
     faqs: [
-      { q: "Where is the Income N Filing office in Ahmedabad?", a: "At 6, Shri Nath Nagar Society, Near Karmachari Char Rasta, Karmachari Nagar, Ghatlodia, Ahmedabad, Gujarat 380061. Please call or message before you visit." },
+      { q: "Where is the Income N Filing office in Ahmedabad?", a: "At 6, Shri Nath Nagar Society, Near Karmachari Char Rasta, Karmachari Nagar, Near Panchdev Mahadev Mandir, Ghatlodia, Ahmedabad, Gujarat 380061. Please call or message before you visit." },
       { q: "Who collects professional tax in Ahmedabad?", a: "Inside city limits the Amdavad Municipal Corporation collects it, under the Gujarat State Tax on Professions, Trades, Callings and Employments Act, 1976. It is not paid to the state GST office." },
       { q: "Which Registrar of Companies covers a company in Ahmedabad?", a: "The Registrar of Companies, Ahmedabad, which covers the whole of Gujarat." },
       { q: "Do I have to come to the office?", a: "No. Most clients send documents by WhatsApp, email or a shared folder. You are welcome to visit if you prefer to meet." },
