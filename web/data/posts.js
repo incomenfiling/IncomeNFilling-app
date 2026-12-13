@@ -399,6 +399,7 @@ export const POSTS = [
 {
   slug: "freelancer-in-kolkata-which-taxes-apply-2026-27",
   tag: "Income tax · Freelancers",
+  service: "advance-tax",
   image: "/images/blog/freelancer-in-kolkata-which-taxes-apply-2026-27.webp",
   title: "Freelancer in Kolkata: Which Taxes Apply in 2026-27?",
   metaTitle: "Freelancer Tax in Kolkata 2026-27 | Income N Filing",
@@ -430,7 +431,7 @@ export const POSTS = [
     { p: "An illustration, using our own arithmetic: a software developer in Kolkata bills ₹18,00,000 in a year, all through the bank. Presumptive income is ₹9,00,000. No books of account are needed, and tax is then worked out on that figure at the applicable slab." },
     { p: "If you declare less than 50% and your income is above the basic exemption limit, books and a tax audit come into play. If your work is not on the list, for example some writers, designers and content creators, the 50% relief may not apply to you. The tax department has not settled this for content creation, so check before you choose a route." },
     { h2: "When do I pay advance tax?" },
-    { p: "On the 50% route, you pay the whole advance tax once, by 15 March. Under the normal books route you pay in four instalments." },
+    { p: "On the 50% route, you pay the whole advance tax once, by 15 March. Under the normal books route you pay in four instalments. We can work out each [advance tax instalment](/services/advance-tax) from your invoices." },
     { table: { caption: "Advance tax due dates for a freelancer", head: ["Route", "Due dates"], rows: [
       ["50% presumptive route", "100% by 15 March (payment made by 31 March is also treated as advance tax)"],
       ["Normal books route", "15% by 15 June, 45% by 15 September, 75% by 15 December, 100% by 15 March"]
