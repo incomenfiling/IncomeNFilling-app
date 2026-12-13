@@ -19,6 +19,7 @@ export const SERVICE_PAGE_SLUGS = {
   "GST NIL Return Filing": "gst-nil-return-filing",
   "TCS Return": "tcs-return-filing",
   "Capital Gains Computation": "capital-gains-advisory",
+  "Company Registration for Foreign Owners": "company-registration-in-india-for-foreigners",
   "NRI Advisory": "nri-income-tax-filing",
   "NRI Tax Filing from the USA": "nri-income-tax-filing-usa",
   "Foreign Income & RSU": "foreign-income-rsu-filing",

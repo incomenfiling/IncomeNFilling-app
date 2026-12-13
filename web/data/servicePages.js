@@ -234,6 +234,7 @@ export const SERVICE_PAGES = [
   {
     slug: "private-limited-company-registration",
     guides: [
+      { name: "Owner abroad: company registration for foreigners and NRIs", href: "/services/company-registration-in-india-for-foreigners" },
       { name: "All our published prices", href: "/pricing" },
       { name: "Which DSC class do you need? Prices, validity and delivery", href: "/tools/dsc-class-guide" },
       { name: "One Person Company", href: "/services/one-person-company-registration" },
@@ -324,6 +325,86 @@ export const SERVICE_PAGES = [
       { q: "What is INC-20A and why does it matter?", a: "It is the declaration of commencement of business. A company with share capital must file it within 180 days of incorporation, after the subscribers have paid for their shares." },
       { q: "What happens after incorporation?", a: "The company must open a bank account, appoint its first auditor within 30 days, file INC-20A, and then start annual compliance, including filings with the Registrar and income tax returns. We can handle those through our corporate compliance services." },
       { q: "What if you make a mistake in the filing?", a: "We tell you, fix it, and cover any government fee for re-filing that arises from our error, provided you gave accurate documents on time. Terms apply." },
+    ],
+  },
+  {
+    slug: "company-registration-in-india-for-foreigners",
+    updated: "2026-12-13",
+    guides: [
+      { name: "Private limited company registration: the full process", href: "/services/private-limited-company-registration" },
+      { name: "Digital signature: which class and what it costs", href: "/tools/dsc-class-guide" },
+      { name: "Yearly Registrar filings for a company", href: "/services/annual-roc-filing" },
+      { name: "GST registration", href: "/services/gst-registration" },
+      { name: "Monthly accounting", href: "/services/monthly-bookkeeping" },
+    ],
+    name: "Company Registration in India for Foreigners",
+    h1: "Company Registration in India for Foreigners and Foreign Companies",
+    module: "Company Registration",
+    listed: "Company Registration for Foreign Owners",
+    metaTitle: "Company Registration in India for Foreigners | Income N Filing",
+    metaDescription:
+      "Register an Indian company from the USA or anywhere abroad: 100% foreign ownership, the resident director rule, apostilled papers and FC-GPR.",
+    intro:
+      "A foreign national, an NRI or a foreign company can set up and own a company in India, and the filing is done online. What trips people up is not the form: it is the resident director rule, the papers that must be apostilled abroad, and the Reserve Bank report due after the shares are issued. We handle the incorporation and the yearly filings that follow. One person prepares, another checks.",
+    whoNeeds: [
+      "A foreign company opening an Indian subsidiary",
+      "A founder in the USA, UK, UAE or Singapore starting a company in India",
+      "NRIs who want an Indian company with a family member or partner in India",
+      "An overseas business that needs an Indian entity to hire, invoice or sell in India",
+    ],
+    sections: [
+      { h: "Can a foreigner or a foreign company own a company in India?", text: "Yes. India allows foreign direct investment of up to 100 percent in most sectors under the automatic route, which means no prior approval from the government or the Reserve Bank of India. Some sectors have a cap or need government approval first.", items: [
+        "Check your sector before anything else: the route and the cap are set sector by sector in the FDI policy",
+        "An investor from a country that shares a land border with India, or whose beneficial owner is in such a country, can invest only with government approval",
+        "A US, UK, UAE or Singapore owner in an automatic-route sector needs no approval to start",
+      ], note: "Tell us the business activity in one line and who the owners are. That decides the route." },
+      { h: "Three ways to set up", text: "Most foreign owners choose the first. The other two are for a foreign company that wants a presence in India without a separate Indian company.", items: [
+        "An Indian private limited company, owned partly or wholly by the foreign person or company. It is a separate legal entity, registered with the Ministry of Corporate Affairs",
+        "A branch office or a liaison office of the foreign company. This needs an application in Form FNC through an Authorised Dealer Category-I bank under the Reserve Bank of India's directions, and the activities allowed are limited",
+        "A project office, for a foreign company carrying out a specific project in India, under the same Reserve Bank directions",
+      ], note: "This page is about the first route, the Indian company." },
+      { h: "The resident director rule", text: "Every Indian company must have at least one director who stays in India for at least 182 days during the financial year. This is section 149(3) of the Companies Act, 2013. For a company formed part-way through a year, the rule applies in proportion at the end of that first financial year.", items: [
+        "The test is days in India, not citizenship. A foreign national who lives in India meets it; an Indian citizen who lives abroad does not",
+        "A private limited company needs at least two directors and two shareholders, so the other director can live abroad",
+        "The foreign owner keeps the shareholding. The rule is about who sits on the board, not who owns the company",
+      ], note: "Many pages still describe this rule by the previous calendar year. The section as it stands today reads 'during the financial year'. Decide who your resident director is before filing, not after." },
+      { h: "Papers signed outside India", text: "A director or shareholder who signs outside India cannot simply scan and send the papers. Documents signed abroad are notarised in that country and then apostilled, or legalised through the Indian consulate where the country does not issue apostilles.", items: [
+        "Passport and address proof of each foreign director and shareholder",
+        "For a foreign company as shareholder: its certificate of incorporation, charter documents and a board resolution naming the person who will sign",
+        "A digital signature certificate for each person who signs the incorporation forms",
+      ], note: "Apostille and courier take longer than the Indian filing itself. Start them first." },
+      { h: "The steps, in order", text: "", ordered: true, items: [
+        "Fix the sector, the owners and the resident director",
+        "Get digital signatures and reserve the company name",
+        "File the incorporation application in SPICe+ with the Ministry of Corporate Affairs. The company's PAN and TAN come with the certificate of incorporation",
+        "Open the company's bank account in India and bring in the share capital through banking channels",
+        "Allot the shares and report the allotment to the Reserve Bank in Form FC-GPR within 30 days. It is filed on the FIRMS portal and goes through the company's bank",
+        "File the commencement of business declaration, Form INC-20A, within 180 days of incorporation",
+      ], note: "The FC-GPR date is the one foreign-owned companies miss most. It runs from the date of allotment." },
+      { h: "What the company must do every year", text: "An Indian company has yearly filings whether or not it has started earning. Plan for them from the first day.", items: [
+        "Annual filings with the Registrar of Companies",
+        "An income tax return for the company",
+        "GST registration and returns, where the business needs them",
+        "Books of account kept in India",
+      ] },
+      { h: "What we do, and how we charge", text: "We prepare and file the incorporation, arrange the digital signatures, and then run the yearly work: the Registrar filings, GST, accounting and the income tax return. The fee for a foreign-owned company depends on the number of foreign signers, the papers to be apostilled and the sector, so it is quoted in writing after we see the details. Government charges are separate.", note: "Where your sector needs government approval, or you want a branch or liaison office instead, tell us first: those are separate processes with their own timelines." },
+      { h: "How we work with owners abroad", text: "", ordered: true, items: [
+        "You send the owners' details and the business activity by email or WhatsApp",
+        "We tell you the route, the papers needed from each person and where each must be notarised and apostilled",
+        "We prepare the forms, you sign, and we file",
+        "After incorporation we send the certificate, PAN and TAN and the list of dates that follow",
+        "Calls are on Indian time, Monday to Saturday, 10:00 to 19:00 IST, by booking",
+      ] },
+    ],
+    faqs: [
+      { q: "Can a foreigner register a company in India?", a: "Yes. A foreign national or a foreign company can own an Indian private limited company, up to 100 percent in most sectors under the automatic route. The company needs at least two directors, and one of them must stay in India for at least 182 days in the financial year." },
+      { q: "Can I register a company in India from the USA without travelling?", a: "The filing is online, so travel is not needed for the filing itself. The papers you sign in the United States have to be notarised and apostilled there, and the company still needs one director who stays in India." },
+      { q: "Does the resident director have to be an Indian citizen?", a: "No. Section 149(3) of the Companies Act, 2013 looks at days stayed in India during the financial year, at least 182, and not at citizenship." },
+      { q: "Can a foreign company hold 100 percent of an Indian subsidiary?", a: "In most sectors, yes, under the automatic route. Some sectors have a cap or need government approval, and investors from countries sharing a land border with India need approval in every sector." },
+      { q: "What is Form FC-GPR?", a: "It is the report an Indian company files with the Reserve Bank of India when it issues shares to a person resident outside India. It is filed on the FIRMS portal, through the company's bank, within 30 days of the allotment." },
+      { q: "What is the difference between a subsidiary and a branch office?", a: "A subsidiary is a separate Indian company registered with the Ministry of Corporate Affairs. A branch or liaison office is the foreign company itself operating in India, which needs an application in Form FNC through an Authorised Dealer bank under Reserve Bank directions." },
+      { q: "How long does it take?", a: "We do not promise a number of days. The Indian filing is usually the short part. Notarisation, apostille and courier of the papers signed abroad take the most time, so start those first." },
+      { q: "What does it cost?", a: "We quote in writing after seeing the owners, the sector and the papers needed. Government charges are separate and depend on the capital and the state." },
     ],
   },
   {
