@@ -7,6 +7,214 @@
 // Keep facts general (no fixed prices/deadlines that change by year) and add `updated` when revising.
 export const POSTS = [
 {
+  "slug": "gstr-9-9c-fy-2025-26-due-date-31-december-2026",
+  "tag": "GST · Annual return",
+  "image": "/images/blog/gstr-9-9c-fy-2025-26-due-date-31-december-2026.webp",
+  "title": "GSTR-9 and GSTR-9C for FY 2025-26: Who Must File by 31 December 2026",
+  "metaTitle": "GSTR-9 Due Date FY 2025-26: 31 Dec 2026, Who Must File",
+  "description": "GSTR-9 for FY 2025-26 is due 31 December 2026. See who must file, when GSTR-9C applies, the late fee, and the four mistakes we see most.",
+  "date": "2026-12-13",
+  "updated": "2026-12-13",
+  "service": "gst-return-filing",
+  "body": [
+    {
+      "takeaways": [
+        "GSTR-9 and GSTR-9C for FY 2025-26 are due by 31 December 2026.",
+        "GSTR-9 is not compulsory if your aggregate turnover for the year is ₹2 crore or less.",
+        "GSTR-9C, the self-certified reconciliation statement, applies above ₹5 crore.",
+        "The late fee starts at ₹50 a day and runs until both forms are filed.",
+        "GSTR-9 can't be revised once filed, so the checking has to happen before you submit."
+      ]
+    },
+    {
+      "p": "The annual return is where a whole year of monthly filings gets added up and compared with your books. Most of the work is not typing figures into the portal. It's finding out why three sets of numbers don't agree."
+    },
+    {
+      "h2": "Who has to file GSTR-9 for FY 2025-26?"
+    },
+    {
+      "p": "Every regular GST taxpayer with aggregate turnover above ₹2 crore in FY 2025-26 must file GSTR-9. At ₹2 crore or below it is optional, under Notification 15/2025-Central Tax, which applies from FY 2024-25 onwards."
+    },
+    {
+      "p": "Aggregate turnover is counted for the whole PAN, across every GST registration you hold in India. The return itself is filed separately for each registration. So a business with ₹1.5 crore in West Bengal and ₹1 crore in Gujarat is above the limit and files two returns."
+    },
+    {
+      "p": "Composition dealers, casual taxable persons, non-resident taxable persons and input service distributors don't file GSTR-9."
+    },
+    {
+      "table": {
+        "caption": "GSTR-9 and GSTR-9C by aggregate turnover, FY 2025-26 (Notification 15/2025-Central Tax; Rule 80 of the CGST Rules)",
+        "head": [
+          "Aggregate turnover",
+          "GSTR-9",
+          "GSTR-9C"
+        ],
+        "rows": [
+          [
+            "Up to ₹2 crore",
+            "Optional",
+            "Not required"
+          ],
+          [
+            "Above ₹2 crore and up to ₹5 crore",
+            "Required",
+            "Not required"
+          ],
+          [
+            "Above ₹5 crore",
+            "Required",
+            "Required, self-certified"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "Below ₹2 crore: file it or skip it?"
+    },
+    {
+      "p": "Our advice is to file only where it is needed. That means a year with mismatches you want to settle on record, a bank loan where the lender asks for it, or a notice risk you already know about. If the monthly returns and the books agree, skipping it is fine. The law allows that."
+    },
+    {
+      "h2": "What is the late fee?"
+    },
+    {
+      "p": "The late fee depends on turnover and is charged for each day of delay, up to a cap. The figures below are central and state tax together."
+    },
+    {
+      "table": {
+        "caption": "Late fee for GSTR-9 (Notification 07/2023-Central Tax and Section 47(2) of the CGST Act)",
+        "head": [
+          "Aggregate turnover",
+          "Late fee per day",
+          "Cap"
+        ],
+        "rows": [
+          [
+            "Up to ₹5 crore",
+            "₹50",
+            "0.04% of turnover in the State"
+          ],
+          [
+            "Above ₹5 crore and up to ₹20 crore",
+            "₹100",
+            "0.04% of turnover in the State"
+          ],
+          [
+            "Above ₹20 crore",
+            "₹200",
+            "0.50% of turnover in the State"
+          ]
+        ]
+      }
+    },
+    {
+      "p": "An illustration, using our own arithmetic: turnover of ₹3 crore in the State, return filed 40 days late. The fee is 40 days at ₹50, which is ₹2,000. The cap would be ₹12,000, so ₹2,000 applies."
+    },
+    {
+      "p": "Where GSTR-9C also applies, there is one late fee for the pair, not two. It keeps running until the later of the two forms is filed, as CBIC clarified in Circular 246/03/2025-GST. Filing GSTR-9 on time and GSTR-9C three weeks later still means three weeks of late fee. No waiver had been notified for FY 2025-26 as on 13 December 2026."
+    },
+    {
+      "h2": "The four mistakes we see most"
+    },
+    {
+      "p": "These come from our own files, year after year."
+    },
+    {
+      "ul": [
+        "Input credit not matched with GSTR-2B. The credit claimed in GSTR-3B is higher or lower than what suppliers reported, and nobody checked month by month.",
+        "Last year's corrections entered in the wrong table. Amendments made after March belong in their own tables. Put elsewhere, they distort the year's figures.",
+        "Trying to claim missed credit through GSTR-9. It can't be done. The annual return reports credit. It doesn't allow a new claim.",
+        "Books that don't agree with the returns. Sales in the accounts and sales in GSTR-1 and GSTR-3B are three different numbers, and the difference has no explanation."
+      ]
+    },
+    {
+      "h2": "Why extra tax turns up at this stage"
+    },
+    {
+      "p": "When we prepare an annual return, extra tax usually comes from one of four places: sales that were missed in GSTR-3B, too much credit claimed, reverse charge that was never paid, and credit notes that were never reported. Any shortfall found now is paid through Form DRC-03, together with any interest due. Because GSTR-9 can't be revised, it is far cheaper to find these before filing than after."
+    },
+    {
+      "h2": "If GSTR-3B is still pending for some months"
+    },
+    {
+      "p": "File every pending GSTR-3B first. The annual return will not open on the portal until all GSTR-1 (or IFF) and GSTR-3B for the year are filed. If that pushes the annual return past 31 December, file it late and pay the fee. A late return is better than an annual return built on incomplete months. If months are already overdue, see how we handle [late GST return filing](/services/late-gst-return-filing)."
+    },
+    {
+      "h2": "What to do this week"
+    },
+    {
+      "ul": [
+        "Check that all twelve months of GSTR-1 and GSTR-3B are filed.",
+        "Match credit claimed against GSTR-2B for the full year.",
+        "Compare sales in your books with GSTR-1 and GSTR-3B, and write down every difference.",
+        "Read the instructions on the portal for which tables are optional this year before you start.",
+        "No extension had been notified as on 13 December 2026. Check the portal before relying on any later date."
+      ]
+    },
+    {
+      "p": "If you'd like us to prepare it, our [GST annual return fee](/pricing/gst) is from ₹2,500 + 18% GST, and it is lower where we already handle your [GST return filing](/services/gst-return-filing) each month. One person prepares the return and a second person checks it before it is filed."
+    },
+    {
+      "h2": "How we checked this"
+    },
+    {
+      "p": "The due date and the ₹5 crore limit come from Rule 80 of the CGST Rules. The ₹2 crore exemption comes from Notification 15/2025-Central Tax. The late fee comes from Notification 07/2023-Central Tax and Circular 246/03/2025-GST. Points about revision, missed credit and pending returns come from the GST portal's own GSTR-9 questions and answers. We left out which tables are optional this year, because the instructions on the portal are the place to read that."
+    },
+    {
+      "sources": [
+        {
+          "name": "GST Council newsletter, September 2025: Notification 15/2025-Central Tax (exemption up to ₹2 crore)",
+          "url": "https://gstcouncil.gov.in/sites/default/files/2025-10/september_newsletter.pdf"
+        },
+        {
+          "name": "CBIC Circular 246/03/2025-GST, 30 January 2025 (late fee where GSTR-9C is delayed)",
+          "url": "https://cbic-gst.gov.in/pdf/cir-cgst-246-03-2025.pdf"
+        },
+        {
+          "name": "Notification 07/2023-Central Tax, 31 March 2023 (late fee by turnover)",
+          "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/07_eng.pdf"
+        },
+        {
+          "name": "Rule 80 of the CGST Rules, as substituted by Notification 30/2021-Central Tax",
+          "url": "https://gstcouncil.gov.in/sites/default/files/2024-05/notfctn-30-central-tax-english-2021.pdf"
+        },
+        {
+          "name": "GST portal: GSTR-9 questions and answers",
+          "url": "https://tutorial.gst.gov.in/userguide/returns/FAQs_gstr9.htm"
+        }
+      ]
+    },
+    {
+      "faq": [
+        {
+          "q": "Is GSTR-9 compulsory for turnover below ₹2 crore?",
+          "a": "No. For FY 2025-26 it is optional where aggregate turnover is ₹2 crore or less."
+        },
+        {
+          "q": "Do I need a professional to certify GSTR-9C?",
+          "a": "No. GSTR-9C is self-certified by the taxpayer."
+        },
+        {
+          "q": "Can I revise GSTR-9 after filing?",
+          "a": "No. The portal does not allow a revised GSTR-9, so check the figures before you submit."
+        },
+        {
+          "q": "Can I claim input credit I missed during the year?",
+          "a": "No. Missed credit can't be claimed through the annual return."
+        },
+        {
+          "q": "I have two GST registrations. Is the ₹2 crore limit for each one?",
+          "a": "No. Turnover of all registrations under the same PAN is added together, and each registration then files its own return."
+        },
+        {
+          "q": "What if I file GSTR-9 on time but GSTR-9C late?",
+          "a": "The late fee runs until the later of the two is filed. There is one fee for both forms, not a separate fee for each."
+        }
+      ]
+    }
+  ]
+},
+{
   slug: "freelancer-in-kolkata-which-taxes-apply-2026-27",
   tag: "Income tax · Freelancers",
   image: "/images/blog/freelancer-in-kolkata-which-taxes-apply-2026-27.webp",
