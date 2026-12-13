@@ -1,0 +1,48 @@
+# Makes the cover image for any new blog post and adds its image field.
+# Runs by itself when data/posts.js changes, so a post published from the cloud never stays without a cover.
+name: Blog covers
+on:
+  push:
+    branches: [main]
+    paths: ["web/data/posts.js"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: blog-covers
+  cancel-in-progress: false
+jobs:
+  covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright pillow
+      - name: Make missing covers
+        run: python3 scripts/make-blog-covers.py
+      - name: Add image fields
+        run: python3 scripts/add-cover-fields.py
+      - name: Check posts still valid
+        run: node --no-warnings scripts/validate-posts.mjs
+      - name: Commit if anything changed
+        run: |
+          cd ..
+          if [ -n "$(git status --porcelain web/data/posts.js web/public/images/blog)" ]; then
+            git config user.name "incomenfiling"
+            git config user.email "incomenfiling@gmail.com"
+            git add web/data/posts.js web/public/images/blog
+            git commit -m "Blog: add cover image (automatic)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          else
+            echo "No new cover needed."
+          fi
