@@ -1,0 +1,32 @@
+# Tells Bing about new and changed blog posts through IndexNow, by itself, after every blog publish.
+# This replaces the Cloudflare "Crawler Hints" switch, so nobody has to turn anything on.
+name: Blog IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ["web/data/posts.js"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Wait for the site to finish deploying
+        if: github.event_name == 'push'
+        run: sleep 540
+      - name: Send changed blog URLs
+        run: |
+          cp web/data/posts.js /tmp/cur-posts.mjs
+          if [ "${{ github.event_name }}" = "push" ] && git show HEAD~1:web/data/posts.js > /tmp/prev-posts.mjs 2>/dev/null; then
+            node web/scripts/indexnow.mjs /tmp/cur-posts.mjs /tmp/prev-posts.mjs
+          else
+            node web/scripts/indexnow.mjs /tmp/cur-posts.mjs
+          fi
