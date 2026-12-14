@@ -22,9 +22,16 @@ export function siteGraph() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["ProfessionalService", "Organization"],
+        "@type": ["ProfessionalService", "AccountingService", "Organization"],
         "@id": ORG_ID,
         name: SITE_NAME,
+        alternateName: "IncomeNFiling",
+        knowsAbout: [
+          "Income tax return filing", "GST registration", "GST return filing", "TDS return filing",
+          "Accounting in Tally", "ROC annual filing", "Company registration", "LLP registration",
+          "Digital Signature Certificate", "Professional tax", "NRI income tax", "FSSAI licence",
+          "Import Export Code", "Trademark registration", "Udyam MSME registration", "Payroll", "ISO certification",
+        ],
         url: SITE_URL,
         logo: `${SITE_URL}/logo.jpg`,
         image: `${SITE_URL}/logo.jpg`,
@@ -70,6 +77,8 @@ export function siteGraph() {
           "https://www.instagram.com/incomenfiling/",
           "https://www.linkedin.com/company/incomenfiling/",
           "https://www.youtube.com/channel/UCEOCg1sR6gl1nGg5XkytcPg",
+          "https://x.com/incomenfiling",
+          MAPS_URL,
         ],
         contactPoint: [
           {

@@ -5,6 +5,7 @@ import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { BOOKING_URL, whatsappFor } from "@/data/content";
 import { PRICE_LIST } from "@/data/pricing";
 import { ldScript, webPage, priceCatalog } from "@/lib/schema";
+import { groupFaqs, faqLd } from "@/lib/priceFaqs";
 import { PriceDetails } from "@/components/pricing/PriceDetails";
 import { PRICE_DETAILS } from "@/data/pricingDetails";
 import { planLabel, planHref } from "@/lib/plans";
@@ -35,11 +36,12 @@ const T = { fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", lineHeig
 export function PriceGroupPage({ groupKey }) {
   const g = PRICE_GROUPS[groupKey];
   const items = PRICE_LIST.filter((x) => (x.group || "GST") === g.group);
+  const faqs = groupFaqs(items);
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <WhatsAppButton />
       <NavBar active="pricing" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage(`/pricing/${groupKey}`, g.h1, g.description), priceCatalog(`/pricing/${groupKey}`, g.tab, items)])} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage(`/pricing/${groupKey}`, g.h1, g.description), priceCatalog(`/pricing/${groupKey}`, g.tab, items), ...(faqs.length ? [faqLd(faqs)] : [])])} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://incomenfiling.com/" }, { "@type": "ListItem", position: 2, name: "Pricing", item: "https://incomenfiling.com/pricing" }, { "@type": "ListItem", position: 3, name: g.tab, item: `https://incomenfiling.com/pricing/${groupKey}` }] }) }} />
       <section style={{ background: "var(--navy-900)", padding: "clamp(36px,6vw,64px) 20px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
@@ -122,6 +124,19 @@ export function PriceGroupPage({ groupKey }) {
           <section style={{ marginBottom: 28, background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", padding: 20 }}>
             <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: 0 }}>Package guide for {g.detailsName}, what we need and terms</h2>
             <PriceDetails name={g.detailsName} skipTables={!!g.entryTop} />
+          </section>
+        )}
+        {faqs.length > 0 && (
+          <section aria-labelledby="price-answers" style={{ marginBottom: 28 }}>
+            <h2 id="price-answers" style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: "0 0 12px" }}>{g.tab} prices: quick answers</h2>
+            <div style={{ display: "grid", gap: 14 }}>
+              {faqs.map((f) => (
+                <div key={f.q}>
+                  <h3 style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: 16, color: "var(--navy-900)", margin: "0 0 4px" }}>{f.q}</h3>
+                  <p style={T}>{f.a}</p>
+                </div>
+              ))}
+            </div>
           </section>
         )}
         <div style={{ background: "var(--gold-050)", border: "1px solid var(--gold-200)", borderRadius: "var(--radius-lg)", padding: 18 }}>

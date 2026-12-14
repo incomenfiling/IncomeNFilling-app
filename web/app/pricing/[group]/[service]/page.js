@@ -7,7 +7,8 @@ import { PRICE_GROUPS } from "@/components/pricing/PriceGroupPage";
 import { PriceDetails } from "@/components/pricing/PriceDetails";
 import { PRICE_LIST } from "@/data/pricing";
 import { PRICE_DETAILS } from "@/data/pricingDetails";
-import { ldScript, webPage } from "@/lib/schema";
+import { ldScript, webPage, priceCatalog } from "@/lib/schema";
+import { priceFaqs, faqLd } from "@/lib/priceFaqs";
 import { planLabel, planHref } from "@/lib/plans";
 import { BOOKING_URL, whatsappFor } from "@/data/content";
 
@@ -48,11 +49,12 @@ export default async function Page({ params }) {
   if (!r) notFound();
   const { g, s } = r;
   const url = `/pricing/${group}/${service}`;
+  const faqs = priceFaqs(s, g.group);
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <WhatsAppButton />
       <NavBar active="pricing" />
-      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage(url, `${s.name} price and inclusions`, `${s.name} plans, inclusions and terms.`)])} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage(url, `${s.name} price and inclusions`, `${s.name} plans, inclusions and terms.`), priceCatalog(url, s.name, [s]), faqLd(faqs)])} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://incomenfiling.com/" },
         { "@type": "ListItem", position: 2, name: "Pricing", item: "https://incomenfiling.com/pricing" },
@@ -98,6 +100,18 @@ export default async function Page({ params }) {
         </section>
 
         <PriceDetails name={s.name} variant="full" />
+
+        <section aria-labelledby="quick-answers">
+          <h2 id="quick-answers" style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: "0 0 12px" }}>Quick answers</h2>
+          <div style={{ display: "grid", gap: 14 }}>
+            {faqs.map((f) => (
+              <div key={f.q}>
+                <h3 style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: 16, color: "var(--navy-900)", margin: "0 0 4px" }}>{f.q}</h3>
+                <p style={{ ...T }}>{f.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
 
         {s.href && <p style={{ ...T }}><Link prefetch={false} href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700, display: "inline-flex", alignItems: "center", minHeight: 24 }}>Read the full {s.name} guide →</Link></p>}
         <p style={{ ...T }}><Link prefetch={false} href={`/pricing/${group}`} style={{ color: "var(--navy-800)", fontWeight: 700, display: "inline-flex", alignItems: "center", minHeight: 24 }}>← Back to all {g.tab} prices</Link></p>
