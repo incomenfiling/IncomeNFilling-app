@@ -405,7 +405,7 @@ export const POSTS = [
   metaTitle: "Freelancer Tax in Kolkata 2026-27 | Income N Filing",
   description: "Freelancing from Kolkata? See which taxes apply: income tax, advance tax, GST at ₹20 lakh, TDS, professional tax and the new export form.",
   date: "2026-11-23",
-  updated: "2026-11-23",
+  updated: "2026-12-16",
   body: [
     { takeaways: [
       "There is no separate freelancer tax. Your fees are taxed as business or professional income, and the rules depend on the work you do.",
@@ -446,7 +446,7 @@ export const POSTS = [
     { h2: "New from 1 October 2026: the export declaration" },
     { p: "RBI's new export rules require service exporters to furnish an Export Declaration Form to their bank. One monthly declaration can cover all invoices raised in that month. SOFTEX for software exports is replaced by the same form. Ask your bank how it wants this submitted, since practice differs between banks." },
     { h2: "Professional tax in West Bengal" },
-    { p: "Some independent digital professions, such as software, data science and UI/UX, appear in the flat ₹2,500-a-year list. Other individuals in a profession move to income bands from 1 April 2027. Read the exact entry for your work in our [West Bengal professional tax guide](/blog/west-bengal-professional-tax-new-slabs-october-2026)." },
+    { p: "From 1 April 2027, some independent digital professions, such as software, data science and UI/UX, appear in the flat ₹2,500-a-year list, and other individuals in a profession move to income bands. Read the exact entry for your work in our [West Bengal professional tax guide](/blog/west-bengal-professional-tax-new-slabs-october-2026)." },
     { h2: "Mistakes worth avoiding" },
     { ul: [
       "Treating freelancer as a tax category and picking ITR-4 without checking whether your work is on the list.",
@@ -494,12 +494,12 @@ export const POSTS = [
   description: "From 1 October 2026 West Bengal exempts monthly salaries up to ₹20,000 from professional tax. New slabs beside the old ones, plus employer due dates.",
   service: "professional-tax",
   date: "2026-11-20",
-  updated: "2026-11-20",
+  updated: "2026-12-16",
   body: [
     { takeaways: [
       "From 1 October 2026, employees earning up to ₹20,000 a month pay no professional tax in West Bengal. The old limit was ₹10,000.",
       "Above that, the monthly tax is ₹100, ₹140, ₹170 or ₹208, depending on the salary band. The most anyone pays on salary is ₹2,496 a year.",
-      "A flat ₹2,500 a year applies to a listed set of businesses and professions, including companies, directors and several consulting and digital professions.",
+      "From the financial year starting 1 April 2027, a flat ₹2,500 a year applies to a listed set of businesses and professions, including companies, directors and several consulting and digital professions. It does not apply before then.",
       "Self-employed people and traders move to income and turnover bands from the financial year starting 1 April 2027.",
       "Registered employers pay by the 21st of the following month. Late payment carries interest of 1% for each month or part of a month."
     ] },
@@ -520,8 +520,8 @@ export const POSTS = [
     ] } },
     { p: "Two quick examples of the arithmetic. An employee on ₹45,000 a month paid ₹200 before and pays ₹140 now, ₹60 less each month. An employee on ₹1,50,000 pays ₹208 now, ₹8 more than before. These are our own calculations from the table above." },
     { p: "Salary for September 2026 and earlier months stays on the old table." },
-    { h2: "Who pays a flat ₹2,500 a year?" },
-    { p: "Some categories pay ₹2,500 a year whatever their income or turnover. The new schedule lists 25 of them, and the list now names several consulting and digital professions along with older entries such as companies and directors. From the schedule, as we read it:" },
+    { h2: "Who pays a flat ₹2,500 a year from April 2027?" },
+    { p: "From the financial year starting 1 April 2027, some categories pay ₹2,500 a year whatever their income or turnover. The notification says this part of the schedule takes effect from that date, not from 1 October 2026. The new schedule lists 25 of them, and the list now names several consulting and digital professions along with older entries such as companies and directors. From the schedule, as we read it:" },
     { ul: [
       "Companies registered under the Companies Act, and their directors (other than government nominees).",
       "Banks, factories, jute and rice mills, chit fund operators, licensed money lenders.",
@@ -534,7 +534,7 @@ export const POSTS = [
     ] },
     { p: "If a person falls under more than one entry, the higher rate applies. The entries are worded at length, so read the exact entry before you assume it does or does not cover you." },
     { h2: "What changes for self-employed people and traders?" },
-    { p: "The income and turnover bands for self-employed professionals and traders start from the financial year beginning 1 April 2027, not from 1 October 2026. Anyone in the flat ₹2,500 list pays that amount instead of the band rate." },
+    { p: "The income and turnover bands for self-employed professionals and traders start from the financial year beginning 1 April 2027, not from 1 October 2026. The flat ₹2,500 list starts on the same date, and anyone in it pays that amount instead of the band rate." },
     { table: { caption: "Individuals in a profession, by annual gross income", head: ["Annual gross income", "Tax per year"], rows: [
       ["Up to ₹2,50,000", "Nil"],
       ["₹2,50,001 to ₹5,00,000", "₹1,000"],
@@ -570,7 +570,7 @@ export const POSTS = [
     { h2: "How we help at Income N Filing" },
     { p: "We check whether your business needs [registration, enrolment or both](/services/professional-tax), set up the payments, and flag where your payroll table is out of date. One person prepares the work and another checks it before submission. We confirm the scope and fee in writing first, and government charges are separate. Our office is at New Ballygunge Palace, Kolkata. Our fees are on the [professional tax price page](/pricing/professional-tax)." },
     { h2: "How we checked this" },
-    { p: "Rates come from the West Bengal notifications: the draft schedule (No. 1407-F.T., 18 August 2026) and the final one (No. 1607-F.T., 16 September 2026). We could not find the final Gazette copy on the department websites on 20 November 2026. The rates we have match the official draft and the summaries published by several practitioners. Due dates, interest and registration rules come from the Act and the department's FAQ. This is general information, so confirm the current position on the portal before you act." },
+    { p: "Rates come from the West Bengal notifications: the draft schedule (No. 1407-F.T., 18 August 2026) and the final one (No. 1607-F.T., 16 September 2026). On 16 December 2026 we checked the final Gazette copy: its note brings the salary slabs and Part B into force from 1 October 2026, and the professional and trader bands and the flat ₹2,500 list (Part C) from the financial year starting 1 April 2027. Due dates, interest and registration rules come from the Act and the department's FAQ. This is general information, so confirm the current position on the portal before you act." },
     { sources: [
       { name: "West Bengal State Tax on Professions, Trades, Callings and Employments Act, 1979 (Finance Department)", url: "https://finance.wb.gov.in/writereaddata/PT_Act.pdf" },
       { name: "Directorate of Commercial Taxes, Profession Tax FAQs", url: "https://egov.wbcomtax.gov.in/PT_Registration/uploads/FAQs-ptax.pdf" },
@@ -579,9 +579,9 @@ export const POSTS = [
     ] },
     { faq: [
       { q: "Do I pay professional tax if my salary is ₹18,000 a month?", a: "No, not from October 2026. Salary up to ₹20,000 a month is exempt. Earlier months were taxed at ₹130 on this salary." },
-      { q: "Is professional tax compulsory for freelancers in Kolkata?", a: "It depends on the work you do. Independent digital professionals, such as software, data science or UI/UX work, appear in the flat ₹2,500 list. Other individuals in a profession move to income bands from 1 April 2027. Read the exact entry for your work." },
+      { q: "Is professional tax compulsory for freelancers in Kolkata?", a: "It depends on the work you do. From 1 April 2027, independent digital professionals, such as software, data science or UI/UX work, appear in the flat ₹2,500 list, and other individuals in a profession move to income bands. Read the exact entry for your work." },
       { q: "Can professional tax be more than ₹2,500 a year?", a: "No. The constitutional ceiling is ₹2,500 a year. The top salary slab of ₹208 a month comes to ₹2,496." },
-      { q: "Does a company with no employees pay professional tax?", a: "Companies registered under the Companies Act appear in the flat ₹2,500 list, and the entry does not depend on income or turnover. Confirm enrolment and the payment date on the portal." },
+      { q: "Does a company with no employees pay professional tax?", a: "From the financial year starting 1 April 2027, companies registered under the Companies Act appear in the flat ₹2,500 list, and the entry does not depend on income or turnover. Confirm enrolment and the payment date on the portal." },
       { q: "How long do I have to register after becoming liable?", a: "Ninety days from the date you become liable, under Section 5 of the Act. Missing it can lead to a penalty." },
       { q: "What about salary for September 2026 and earlier?", a: "Those months stay on the old slabs. Only salary from October 2026 onward uses the new table." }
     ] }
