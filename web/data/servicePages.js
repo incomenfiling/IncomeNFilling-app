@@ -970,6 +970,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "belated-revised-itr-filing",
+    updated: "2026-12-16",
     guides: [
       { name: "ITR plans and prices", href: "/pricing/income-tax" },
       { name: "Income tax return filing: plans and prices", href: "/services/itr-filing" },
@@ -1027,6 +1028,7 @@ export const SERVICE_PAGES = [
         "Ignoring a defective return notice",
       ] },
       { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and file belated and revised returns for clients across India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      {"h": "Documents we need", "text": "Keep these ready before we prepare a belated or revised return.", "items": ["PAN and Aadhaar, with the mobile number and email linked to your e-filing account", "Form 16 from each employer, if you had salary income", "Form 26AS and the Annual Information Statement (AIS) from the e-filing portal", "Bank statements for every account, including savings interest", "Details and proofs of deductions you wish to claim, such as insurance premium, home loan interest and donation receipts", "Capital gains statements from your broker or mutual fund, if you sold anything", "For a revised return, the acknowledgement of the return you filed earlier"]},
     ],
     faqs: [
       { q: "What is the last date for a belated return for AY 2026-27?", a: "31 December 2026, or before assessment is completed, whichever is earlier." },
@@ -1042,6 +1044,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "gst-nil-return-filing",
+    updated: "2026-12-16",
     guides: [
       { name: "GST NIL return plans and prices", href: "/pricing/gst" },
       { name: "Behind on returns? Late GST return filing", href: "/services/late-gst-return-filing" },
@@ -1096,6 +1099,7 @@ export const SERVICE_PAGES = [
       ] },
       { h: "If you would rather close the registration", text: "If the business has stopped and you do not expect to trade again, filing nil returns forever is not the answer. Cancelling the registration ends the obligation, and there is a final return to file with it. Tell us and we will price that instead." },
       { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and file for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      {"h": "Documents we need", "text": "Keep these ready so that we can check each period and file the nil return.", "items": ["Your GSTIN and the GST portal login, or the registered mobile number if you file by SMS", "A written confirmation that the period had no sales and no purchases", "Bank statement for the period, so that we can confirm no business receipts came in", "The return period or periods that are pending", "Acknowledgements of the last GSTR-1 and GSTR-3B filed", "Any notice or reminder received from the GST department"]},
     ],
     faqs: [
       { q: "Do I have to file a GST return if I had no sales at all?", a: "Yes. The obligation follows the registration, not the trading. A period with no sales, no tax and no credit is filed as a nil return." },
@@ -1181,6 +1185,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "tcs-return-filing",
+    updated: "2026-12-16",
     guides: [
       { name: "All our published prices", href: "/pricing" },
       { name: "ITR filing: plans and prices", href: "/services/itr-filing" },
@@ -1231,6 +1236,7 @@ export const SERVICE_PAGES = [
         "We file Form 143 and send you the acknowledgement",
         "We generate Form 133 certificates for your buyers",
       ] },
+      {"h": "Documents we need", "text": "Keep these ready for each quarter's collection statement.", "items": ["Your TAN and the login for the income tax and TRACES portals", "A list of each sale on which you collected tax, with the buyer's name and PAN", "The nature of each sale, the amount received and the rate at which tax was collected", "Challan details for every deposit: BSR code, date and serial number", "The acknowledgement of the previous quarter's statement", "For a correction, the original statement and the error to be fixed"]},
     ],
     faqs: [
       { q: "What replaced Form 27EQ?", a: "Form 143. It is the quarterly TCS statement under the Income-tax Act, 2025, filed under Rule 219 of the Income-tax Rules, 2026. Quarters before April 2026 still use Form 27EQ." },
@@ -1246,6 +1252,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "capital-gains-advisory",
+    updated: "2026-12-16",
     guides: [
       { name: "Capital gains ITR prices", href: "/pricing/income-tax/itr-2-capital-gains-and-investors" },
       { name: "ITR-2 and the other ITR plans", href: "/services/itr-filing" },
@@ -1279,8 +1286,8 @@ export const SERVICE_PAGES = [
         "Long-term gain on listed equity and equity funds where STT was paid: 12.5% on the amount above one lakh twenty-five thousand rupees in the year, under section 198",
         "Long-term gain on everything else, including property and unlisted shares: 12.5% under section 197",
       ], note: "The one lakh twenty-five thousand rupee threshold is for the whole year, not for each share or each sale." },
-      { h: "Indexation, and who still gets it", text: "Indexation was removed for transfers on or after 23 July 2024. One group kept it. A resident individual or HUF selling land or a building that was acquired before 23 July 2024 may pay whichever is lower: 12.5% without indexation, or 20% with it. That choice is in section 197(3) of the Income-tax Act, 2025, which governs sales made on or after 1 April 2026. It is not available on shares, on gold, or to companies and firms." },
-      { h: "Putting the gain into another house", text: "If you sold a residential house, the exemption is section 82 of the Income-tax Act, 2025. If you sold any other long-term asset, it is section 86 of the same Act. The old numbers were 54 and 54F.", items: [
+      { h: "Indexation, and who still gets it", text: "Indexation was removed for transfers on or after 23 July 2024. One group kept it. A resident individual or HUF selling land or a building that was acquired before 23 July 2024 may pay whichever is lower: 12.5% without indexation, or 20% with it. That choice is in section 197(3) of the Income-tax Act, 2025, which governs sales made on or after 1 April 2026. For a sale made in FY 2025-26, the same choice is the proviso to section 112(1)(a) of the Income-tax Act, 1961. It is not available on shares, on gold, or to companies and firms." },
+      { h: "Putting the gain into another house", text: "If you sold a residential house, the exemption is section 82 of the Income-tax Act, 2025 (section 54 of the Income-tax Act, 1961 for a sale made up to 31 March 2026). If you sold any other long-term asset, it is section 86 of the 2025 Act (section 54F of the 1961 Act). The old numbers were 54 and 54F.", items: [
         "Buy the new house within one year before or two years after the sale, or build within three years after",
         "Money you have not used by the time your return is due goes into the notified deposit scheme",
         "The cost of the new house counts up to ten crore rupees",
@@ -1300,6 +1307,7 @@ export const SERVICE_PAGES = [
         "You decide what to reinvest",
         "We file the return and keep the computation on file",
       ] },
+      {"h": "Documents we need", "text": "Keep the sale and purchase papers together, because the gain is worked out asset by asset.", "items": ["Sale deed or sale agreement, with the date and the sale price", "Purchase deed or purchase statement showing what you originally paid and when", "Receipts for improvement work and for brokerage or other transfer costs", "Broker contract notes and the capital gains statement for shares", "Mutual fund account statement and capital gains report", "Form 26AS and the Annual Information Statement from the e-filing portal", "If you plan to reinvest, the agreement for the new house or the receipt for the bonds"]},
     ],
     faqs: [
       { q: "How long must I hold shares for the lower rate?", a: "Twelve months for listed shares and equity-oriented mutual fund units. Twenty-four months for unlisted shares." },
@@ -1315,6 +1323,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "foreign-income-rsu-filing",
+    updated: "2026-12-16",
     guides: [
       { name: "ITR plans and prices", href: "/pricing/income-tax" },
       { name: "If you never disclosed a foreign asset", href: "/services/fast-ds-foreign-asset-disclosure" },
@@ -1376,6 +1385,7 @@ export const SERVICE_PAGES = [
         "We prepare Schedule FA from your calendar-year position and show you each line before filing",
         "We file the credit statement and the return, and send you the working papers",
       ] },
+      {"h": "Documents we need", "text": "Keep these ready, along with statements from the foreign platform, before we compute the return.", "items": ["Form 16 from your Indian employer showing the vesting value in salary", "Vesting and sale statements from the share platform, with dates and prices", "Brokerage account statements for the calendar year, with the year-end value of each holding", "Statements of every foreign bank account and other foreign asset held during the calendar year", "A certificate or statement of the foreign tax deducted, and proof that it was paid or deducted", "Foreign dividend and interest statements, if any", "Form 26AS and the Annual Information Statement from the e-filing portal"]},
     ],
     faqs: [
       { q: "My RSUs vested but I did not sell. Do I owe tax?", a: "Yes. Vesting is a salary event. The market value of the shares on the vest date is taxed at your slab rate in that year, whether or not you ever sell. Your employer normally deducts it and you will see it in your Form 16." },
@@ -1455,6 +1465,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "gst-appeal",
+    updated: "2026-12-16",
     guides: [
       { name: "GST service prices", href: "/pricing/gst" },
       { name: "GST notice reply", href: "/services/gst-notice-reply" },
@@ -1505,6 +1516,7 @@ export const SERVICE_PAGES = [
         "We tell you where the case is strong and where it is weak, in writing",
         "We draft the grounds, file APL-01 and track it to the hearing",
       ] },
+      {"h": "Documents we need", "text": "Send these the week the order arrives, because the time limit runs from the date the order is communicated to you.", "items": ["The order you want to appeal, with the date you received it", "The show cause notice, your reply and every other notice or letter before the order", "Your GST portal login, or authorisation for us to act on your behalf", "Proof of payment of the amount you admit and of the pre-deposit, once paid", "The annexure to Form GST APL-01 setting out the grounds, which we prepare with you", "Up to four supporting documents in PDF or JPEG, each within the portal size limit, such as invoices and e-way bills", "Your reconciliations and returns for the period in dispute"]},
     ],
     faqs: [
       { q: "How long do I have to appeal a GST order?", a: "Three months from the date the order is communicated to you. The Appellate Authority can condone one further month and no more. After four months there is no appeal route left under section 107." },
@@ -1583,6 +1595,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "shops-establishments-registration",
+    updated: "2026-12-16",
     guides: [
       { name: "All our published prices", href: "/pricing" },
       { name: "Kolkata trade licence (Certificate of Enlistment)", href: "/services/trade-licence-kolkata" },
@@ -1624,6 +1637,7 @@ export const SERVICE_PAGES = [
         "We send you the registration certificate and put the three-year renewal in your calendar",
         "For a late case, we tell you where you stand before filing anything",
       ] },
+      {"h": "Documents we need", "text": "Keep these ready, and we will confirm the rest once we see your premises.", "items": ["PAN of the owner, firm or company", "Identity and address proof of the owner, partners or directors", "Proof of the address of the shop or establishment", "The date the business started", "Number of people you employ", "Bank account details"]},
     ],
     faqs: [
       { q: "When do I have to register?", a: "Within thirty days of commencing business, if you are the employer of a newly opened shop or commercial establishment in West Bengal." },
@@ -1637,6 +1651,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "gem-seller-registration",
+    updated: "2026-12-16",
     guides: [
       { name: "All our published prices", href: "/pricing" },
       { name: "Digital Signature Certificate", href: "/tools/dsc-class-guide" },
@@ -1700,6 +1715,7 @@ export const SERVICE_PAGES = [
         "Where vendor assessment is needed we confirm the current fee, then apply through RITES",
         "For an existing seller, we check whether old caution money is still lying in the account",
       ] },
+      {"h": "Documents we need", "text": "Keep these ready before we open the seller account.", "items": ["PAN of the business or the proprietor", "Aadhaar or PAN of the authorised person, for identity verification", "Mobile number and email linked to the authorised person", "GSTIN, if you have one", "Bank account details", "Address proof of the business premises", "A list of what you sell, and whether you are the manufacturer or a reseller"]},
     ],
     faqs: [
       { q: "What does GeM registration cost?", a: "GeM charges no registration fee, and caution money was removed in August 2025. If you have been quoted a large registration fee, that is an agent's service charge rather than a government one. Our own fee is quoted before we start." },
@@ -1714,6 +1730,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "advance-authorisation",
+    updated: "2026-12-16",
     guides: [
       { name: "Import Export Code (IEC)", href: "/services/import-export-code" },
       { name: "EPCG scheme", href: "/services/epcg-scheme" },
@@ -1772,6 +1789,7 @@ export const SERVICE_PAGES = [
         "We put the import date, the export obligation date and the EODC date in your compliance calendar",
         "We file the EODC and, for an old authorisation, tell you where you stand before anything is filed",
       ] },
+      {"h": "Documents we need", "text": "Keep these ready before the online application is filed.", "items": ["Your Importer Exporter Code and the digital signature of the code holder", "Export registration details, where the unit filing needs them", "Description of the export product and the standard input output norm, if one exists", "List of imported inputs with their 8-digit ITC(HS) codes and quantities", "Three years of production and consumption data, where you need norms fixed", "Details of the supporting manufacturer, if you use one"]},
     ],
     faqs: [
       { q: "How long do I get to export?", a: "Eighteen months from the date the authorisation is issued, and that clock starts at issue rather than when your imports finish. Imports themselves have to be done inside twelve months." },
@@ -1786,6 +1804,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "epcg-scheme",
+    updated: "2026-12-16",
     guides: [
       { name: "Advance Authorisation", href: "/services/advance-authorisation" },
       { name: "Import Export Code (IEC)", href: "/services/import-export-code" },
@@ -1843,6 +1862,7 @@ export const SERVICE_PAGES = [
         "Every deadline goes into your compliance calendar: installation, each block, each annual report",
         "We file the EODC in ANF 5B at the end, or tell you honestly where an old authorisation stands",
       ] },
+      {"h": "Documents we need", "text": "Keep these ready before the EPCG application is filed.", "items": ["Your Importer Exporter Code", "Description of each capital good to be imported, with its value", "Details of the product you will export to meet the export obligation", "The nexus certificate from an independent Chartered Engineer, in the format the DGFT handbook sets", "For spares, tools, refractories or catalysts, a list of the plant and machinery at your premises, certified as the handbook requires"]},
     ],
     faqs: [
       { q: "How much do I have to export?", a: "Six times the duties, taxes and cess saved, over six years from the date the authorisation is issued. Separately, you must also maintain your average exports of the preceding three licensing years in every financial year until the obligation is complete." },
@@ -1857,6 +1877,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "input-tax-credit-claim",
+    updated: "2026-12-16",
     guides: [
       { name: "GST reconciliation prices", href: "/pricing/gst/gst-reconciliation-only" },
       { name: "Input tax credit sweep", href: "/pricing/gst/input-tax-credit-sweep" },
@@ -1915,6 +1936,7 @@ export const SERVICE_PAGES = [
         "We compute what must be reversed and in which row it is reported",
         "We track the 180-day and supplier-default dates each month so a reversal never arrives as a surprise",
       ] },
+      {"h": "Documents we need", "text": "Keep these ready for the period whose credit we are checking.", "items": ["Purchase invoices and debit notes received from suppliers", "GSTR-2B for each month in the period", "Filed GSTR-3B and GSTR-1 for the same months", "Proof of payment to each supplier, such as bank statements", "Credit notes issued or received", "A list of purchases that fall in the blocked credit category", "Your GST portal login, or authorisation for us to view the returns"]},
     ],
     faqs: [
       { q: "My supplier has not filed. Can I still claim the credit?", a: "No. Since 1 January 2022 credit is limited to what appears in your GSTR-2B, and that depends on your supplier having reported the invoice. The invoice being genuine is not the test. We can tell you which suppliers are costing you credit and how much." },
@@ -1929,6 +1951,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "advance-tax",
+    updated: "2026-12-16",
     guides: [
       { name: "Income tax prices", href: "/pricing/income-tax" },
       { name: "ITR filing", href: "/services/itr-filing" },
@@ -1982,6 +2005,7 @@ export const SERVICE_PAGES = [
         "We recompute in December and March, because a late gain changes everything",
         "Where interest has already been charged, we show you which section it came from and whether it was avoidable",
       ] },
+      {"h": "Documents we need", "text": "Keep these ready so that we can estimate the year's income and each instalment.", "items": ["Last year's return and tax computation", "Your estimate of salary, business and other income for the year", "Form 26AS and the Annual Information Statement, to see tax already deducted", "Challan details of advance tax already paid", "Interest, dividend, rent and capital gains received so far", "Business books or a statement of receipts and expenses so far, if you have business income"]},
     ],
     faqs: [
       { q: "Do I have to pay advance tax?", a: "If your tax payable for the year will be ten thousand rupees or more, yes. The threshold is on tax, not income, so TDS already deducted counts against it. A resident aged sixty or more with no business or professional income is exempt." },
@@ -1996,6 +2020,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "form-145-146-foreign-remittance",
+    updated: "2026-12-16",
     guides: [
       { name: "Foreign income and RSU filing", href: "/services/foreign-income-rsu-filing" },
       { name: "NRI income tax filing", href: "/services/nri-income-tax-filing" },
@@ -2048,6 +2073,7 @@ export const SERVICE_PAGES = [
         "Where a certificate is needed we prepare the working and arrange Form 146",
         "We file Form 145 and give your bank what it needs before the remittance",
       ] },
+      {"h": "Documents we need", "text": "Keep these ready before the remittance form is prepared and before you instruct your bank.", "items": ["Invoice, agreement or contract for the payment", "Name, address and country of the person receiving the money", "PAN of the recipient, or the tax identification number where the recipient has no PAN", "Nature and amount of the remittance, and your bank details for it", "Your own PAN and TAN, if you deduct tax at source", "For a treaty claim, the recipient's tax residency certificate and the treaty form", "A copy of any order or certificate from the tax officer, if you have already applied for one"]},
     ],
     faqs: [
       { q: "My bank asked for Form 15CB. Does that still exist?", a: "Not under that name. Form 15CB became Form 146 and Form 15CA became Form 145, from 1 April 2026 under the Income-tax Rules, 2026. Banks and a lot of published material still use the old names. We will confirm it to your bank in writing." },
@@ -2062,6 +2088,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "tax-assessment-support",
+    updated: "2026-12-16",
     guides: [
       { name: "Income tax notice handling", href: "/services/income-tax-notice-handling" },
       { name: "Income tax prices", href: "/pricing/income-tax" },
@@ -2107,6 +2134,7 @@ export const SERVICE_PAGES = [
         "We will tell you where your case is weak in writing before you spend money on it",
         "We do not promise an outcome, and you should be wary of anyone who does",
       ] },
+      {"h": "Documents we need", "text": "Send these as soon as the notice or intimation arrives.", "items": ["The notice, intimation or order, with the date you received it", "The return you filed and its acknowledgement", "Your tax computation and the schedules filed with the return", "Form 26AS and the Annual Information Statement for the year", "Books of account, bank statements and invoices for the year in question", "Your e-filing portal login, or authorisation for us to see the e-proceeding", "Replies and letters already sent to the department"]},
     ],
     faqs: [
       { q: "My notice is for an old year. Which law applies?", a: "Proceedings for years before 1 April 2026 continue under the Income-tax Act, 1961, with its section numbers and its time limits, even though the 2025 Act is now in force. Most notices arriving today are old-Act matters. We establish this first because the deadline depends on it." },
@@ -2121,6 +2149,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "tax-planning",
+    updated: "2026-12-16",
     guides: [
       { name: "Income tax prices", href: "/pricing/income-tax" },
       { name: "Advance tax", href: "/services/advance-tax" },
@@ -2165,6 +2194,7 @@ export const SERVICE_PAGES = [
         "You decide, and we tell you what has to be done and by when",
         "We check in before the year closes, because a plan nobody executed saves nothing",
       ] },
+      {"h": "Documents we need", "text": "Keep these ready so that the plan is built on your actual numbers.", "items": ["Form 16, or salary slips if Form 16 is not yet issued", "Form 26AS and the Annual Information Statement", "Proofs of investments and insurance premiums paid this year", "Home loan interest certificate or education loan certificate, if any", "Rent receipts and landlord details, if you claim house rent allowance", "Details of capital gains made or expected", "Details of foreign income or foreign assets, if any"]},
     ],
     faqs: [
       { q: "When should tax planning start?", a: "While the year is still running, ideally by the second quarter when your profit is becoming visible. By March the income is earned and the only lever left is a few investment choices, which is the smallest one available." },
@@ -2228,6 +2258,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "bank-reconciliation",
+    updated: "2026-12-16",
     guides: [
       { name: "Accounting prices", href: "/pricing/accounting" },
       { name: "Monthly bookkeeping", href: "/services/monthly-bookkeeping" },
@@ -2270,6 +2301,9 @@ export const SERVICE_PAGES = [
         "A senior accountant checks the reconciliation before the books are locked",
         "The closing position goes into your monthly reports so you see it rather than take it on trust",
       ] },
+      {"h": "Documents we need", "text": "Statements reach us by WhatsApp, email or Drive upload. A full month from the first day to the last is better than a part month, because this month's opening balance has to agree with last month's closing balance.", "items": ["Bank statements for every account, as PDF or Excel, covering the full month", "Cash credit and overdraft statements, including the page that shows interest and charges", "Payment gateway settlement reports, not only the bank credit that the settlement produced", "Your cheque issue record or cheque book counterfoils", "Loan EMI schedules and details of any standing instructions", "A note of anything unusual that month, such as a large receipt from a new party"]},
+      {"h": "Common mistakes we see", "text": "Most reconciliation errors are not arithmetic. They come from habits in how entries are passed.", "items": ["Agreeing only the closing balance. Two errors of the same size in opposite directions cancel out and the balance looks right while both entries are wrong.", "Recording a cheque only when it clears. The liability existed from the day it was issued, and booking it late hides what you owe.", "Booking a gateway settlement as a sale. The settlement is net of fees and sometimes of refunds, so the sale, the fee and the refund each need their own entry.", "Passing one entry for a bank deposit that was made up of several customer receipts, which makes it impossible to match against any invoice.", "Changing an opening balance to force agreement. If the opening balance is wrong, the earlier month needs fixing, not this one.", "Passing entries from the statement narration without seeing the bill behind them."]},
+      {"h": "Gateways, cash credit and overdraft accounts", "text": "These three behave differently from a plain current account, and each needs its own handling in Tally. A payment gateway pays you after deducting its charges, so we book the gross sale, the charge and the settlement separately and match the settlement to the bank credit. A cash credit or overdraft account has a limit rather than a balance in the ordinary sense, and the bank debits interest and charges on dates of its own. We pick those up from the statement every month so they are booked in the month they were charged, not discovered at year end."},
     ],
     faqs: [
       { q: "Is bank reconciliation charged separately?", a: "No. It is included in every accounting plan. Two bank, cash credit or overdraft accounts are in the fee, and each additional account or payment gateway is seven hundred rupees." },
@@ -2277,10 +2311,13 @@ export const SERVICE_PAGES = [
       { q: "What happens to entries you cannot identify?", a: "They come to you on one query sheet by the tenth of the month. Once you answer, the books are locked by the fifteenth after a senior accountant has checked them." },
       { q: "Do you need my bank login?", a: "No. Statements are enough. If you prefer to give read-only access that is fine too, but we do not need and will not ask for transaction rights." },
       { q: "My books have not been reconciled for two years. Can you fix it?", a: "Yes, as backlog work, which is priced at the band rate plus twenty five per cent on the accounting page. We tell you the figure before starting, not after." },
+      {"q": "What does a reconciliation statement actually show?", "a": "It starts with the balance in your books and the balance on the bank statement, and lists what explains the gap: cheques issued but not yet presented, deposits not yet credited, and items the bank has recorded that your books have not. When every difference is listed and nothing is left unexplained, the account is reconciled."},
+      {"q": "Can you work from a PDF statement, or do you need Excel?", "a": "Either works. A PDF statement is fine. Excel is easier to import, but we do not ask you to convert anything just for us."},
     ],
   },
   {
     slug: "accounts-payable-receivable",
+    updated: "2026-12-16",
     guides: [
       { name: "Accounting prices", href: "/pricing/accounting" },
       { name: "Monthly bookkeeping", href: "/services/monthly-bookkeeping" },
@@ -2321,6 +2358,9 @@ export const SERVICE_PAGES = [
         "Bills approaching the 180 day GST line are flagged to you",
         "The ageing goes out with your monthly reports",
       ] },
+      {"h": "Documents we need", "text": "Ageing is only as accurate as the matching behind it, and matching needs documents on both sides. Files arrive by WhatsApp, email or Drive upload.", "items": ["Sales invoices and purchase bills for the month, including credit notes and debit notes", "Receipts and payment advices, so each payment can be tied to the invoice it settles", "A party list with GSTIN and the credit period you have agreed with each party", "A list of advances received and advances paid that have not yet been adjusted", "Last month's ageing, if you have one, so we can see what has moved"]},
+      {"h": "How to read an ageing report", "text": "An ageing report groups unpaid amounts by how long they have been outstanding. The groupings are chosen to suit the business, for example current, up to thirty days overdue, thirty to sixty and so on. Read it in this order.", "items": ["Look at the largest balances first, because a few parties usually hold most of the money", "Look at the oldest invoices next, since the older a dues item is, the harder it is to collect or settle", "Check for advances and on-account receipts that have not been matched to an invoice", "Check for credit notes that were issued but never set off against anything", "Compare with last month and see whether the old balances shrank or only moved down a bucket"], "ordered": true},
+      {"h": "Common mistakes in payables and receivables", "text": "", "items": ["Receipts booked on account and never matched, so an invoice looks unpaid when the money has arrived", "Advances treated as expenses, which hides money that is still owed to you by the supplier", "Discounts and short payments written off without a note, so the party ledger never agrees with theirs", "Disputed invoices left in debtors as if they were collectable", "Bills entered only when paid, which means creditors are understated all year", "The same party set up under two names, so the balance is split and neither half is right"]},
     ],
     faqs: [
       { q: "Is ageing included or extra?", a: "Included. Debtor and creditor ageing and the cash-flow report come with every accounting plan." },
@@ -2328,10 +2368,13 @@ export const SERVICE_PAGES = [
       { q: "Will you chase my customers for payment?", a: "No. We give you the list, the ages and the amounts and flag anything with a tax consequence. Collection involves your own relationship with the customer and is better done by you." },
       { q: "Can I get the ageing more often than monthly?", a: "The standard report is monthly, with the rest of your pack. If you need it more often, say so and we will tell you what that involves before agreeing to it." },
       { q: "My ledgers have never agreed with my parties. Can you sort that out?", a: "That usually comes out of reconciliation and a party-wise review. If the books are far behind, it is backlog work priced at the band rate plus twenty five per cent, and we tell you the figure first." },
+      {"q": "What is an on-account receipt?", "a": "It is money received from a party that has not yet been tied to a particular invoice. It needs to be matched, because until it is, the party's invoices look unpaid and the receipt looks like an unexplained balance."},
+      {"q": "How do you treat a disputed invoice?", "a": "We list it separately in the ageing so it is visible and does not distort the rest. Whether to provide for it or write it off is your decision, and we give you the information to make it."},
     ],
   },
   {
     slug: "financial-statement-preparation",
+    updated: "2026-12-16",
     guides: [
       { name: "Accounting prices", href: "/pricing/accounting" },
       { name: "Year-end review support", href: "/services/year-end-review-support" },
@@ -2368,6 +2411,9 @@ export const SERVICE_PAGES = [
         "At year end we assemble the full set with its supporting schedules",
         "Where an audit or certificate is required we tell you before the year closes",
       ] },
+      {"h": "Documents we need", "text": "If your books are already with us in Tally, most of this is on hand. If they are not, this is the list that takes the most time to collect, so it is worth starting early. Documents come by WhatsApp, email or Drive upload.", "items": ["Bank statements for every account for the whole year, and loan account statements", "Purchase bills for anything bought for use over several years, such as machinery, furniture or vehicles", "A closing stock list with quantities and rates, if you carry stock", "Last year's signed statements, so opening balances agree", "GST returns and TDS statements for the year", "Details of capital introduced or withdrawn, partner or director remuneration and any loans from or to related people"]},
+      {"h": "What the set contains", "text": "A year-end set is more than two statements. Lenders and reviewers read the schedules behind them.", "items": ["Profit and loss account and balance sheet", "A fixed asset schedule with additions, sales and depreciation", "Schedules of debtors, creditors and loans, with party balances", "A stock schedule where stock is carried", "Notes that explain groupings and any unusual item"]},
+      {"h": "Common mistakes that make statements unreliable", "text": "", "items": ["A suspense or miscellaneous ledger carried into the final set with a balance still in it", "A negative cash balance, which is not possible in real life and almost always means receipts were not entered", "Opening balances that do not match last year's closing balances", "Personal expenses of the owner left in business expenses", "Depreciation forgotten, or applied to an asset that was bought but not yet put to use", "Expenses accounted for only when paid, so that a bill received in March but paid in April lands in the wrong year"]},
     ],
     faqs: [
       { q: "Do I get a balance sheet every month?", a: "Yes. A monthly profit and loss account and balance sheet are included in every accounting plan, with the ageing, sales and expense breakup and cash-flow report." },
@@ -2375,10 +2421,13 @@ export const SERVICE_PAGES = [
       { q: "I need statements for a bank. Can you give them quickly?", a: "If your books are current, yes, because the statements come out of closed books. If they are behind, the honest answer is that they have to be brought up to date first, and we will tell you what that takes." },
       { q: "My statements never match my GST returns. Why?", a: "Usually because the books were written from the returns instead of the other way round. We rebuild from your bills and reconcile both, which is slower the first time and correct afterwards." },
       { q: "Do you file the accounts with the ROC?", a: "ROC filing is a separate service with its own price page. We prepare the accounts it needs." },
+      {"q": "Why should the suspense ledger be empty at year end?", "a": "A suspense ledger holds entries nobody could place. If one still has a balance in the final statements, the statements contain an amount that is not classified as income, expense, asset or liability, and a lender or reviewer will ask about it first."},
+      {"q": "Do the statements need to agree with last year's closing figures?", "a": "Yes. This year's opening balances must equal last year's closing balances. If they do not, something was changed after last year was closed, and we find out what and tell you before building anything further on it."},
     ],
   },
   {
     slug: "mis-reports",
+    updated: "2026-12-16",
     guides: [
       { name: "Accounting prices", href: "/pricing/accounting" },
       { name: "Financial statement preparation", href: "/services/financial-statement-preparation" },
@@ -2419,6 +2468,9 @@ export const SERVICE_PAGES = [
         "We check whether your current data supports it before quoting",
         "Where it does not, we tell you what would have to change in capture",
       ] },
+      {"h": "What we need if you want a branch, product or party wise cut", "text": "The standard pack comes from the books as they stand. A detailed cut needs a little more from you, and it is better to settle it before the first voucher than after the year.", "items": ["A list of the branches, products, projects or cost centres you want to see, with the exact names you want used", "Bills that name the branch or product they belong to, or a rule we can follow to work it out", "Any budget or target figures, if you want actual against plan", "A note of the decision the report is meant to support, such as whether to close a line or add a branch"]},
+      {"h": "How to read the monthly pack, in order", "text": "The pack has several reports, and reading them in a fixed order saves time.", "items": ["Start with the money-stuck report to see how much cash is tied up in debtors, stock and unpaid bills", "Open the debtor ageing and find the oldest and largest amounts", "Open the creditor ageing and see what is coming due and what is overdue", "Read the sales and expense breakup against the previous month and ask what changed", "Only then read the profit and loss account, with those answers in mind", "Finish with the balance sheet and check that the cash and bank figures match what you know"], "ordered": true},
+      {"h": "Common mistakes in reading MIS", "text": "", "items": ["Judging the month by profit alone, when a profitable month can still leave the bank empty", "Comparing a month with the one before it and ignoring that your business has busy and quiet seasons", "Treating a one-time item, such as a large repair or an advance, as the new normal", "Asking for many different cuts when only two decisions are actually open", "Coding bills differently each month, which makes any product or branch comparison unreliable", "Reading the numbers once and never going back to ask the accountant why a figure moved"]},
     ],
     faqs: [
       { q: "Which reports are included?", a: "Debtor and creditor ageing, sales and expense breakup, a cash-flow and money-stuck report, and a monthly profit and loss account and balance sheet. All in the plan fee." },
@@ -2426,6 +2478,8 @@ export const SERVICE_PAGES = [
       { q: "Why can't you just split my sales by product?", a: "Only if each bill was coded to a product when it was entered. If it was not, the work is in the capture rather than the report, and we would rather say so than produce a split that is guesswork." },
       { q: "Can I get reports weekly?", a: "The standard pack is monthly because it comes from closed books. Anything more frequent is a different arrangement and we will tell you what it involves before agreeing." },
       { q: "Which report should I look at first?", a: "The money-stuck report. Profit is an opinion about a period; cash is a fact about today, and it is the one that decides whether salaries go out this month." },
+      {"q": "Can I share the reports with my bank or lender?", "a": "The figures come from books that were closed and checked, so you can show them. Lenders often want a particular layout, so tell us what yours asks for and we will say whether the pack already fits or needs a different arrangement."},
+      {"q": "How do I tell you which report I need?", "a": "Start with the decision, not the report. Tell us what you are trying to decide and we will say which existing report answers it, or what would have to change in how bills are coded before a new one could."},
     ],
   },
   {
@@ -2483,6 +2537,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "year-end-review-support",
+    updated: "2026-12-16",
     guides: [
       { name: "Accounting prices", href: "/pricing/accounting" },
       { name: "Financial statement preparation", href: "/services/financial-statement-preparation" },
@@ -2520,6 +2575,9 @@ export const SERVICE_PAGES = [
         "Schedules and groupings are assembled with the supporting documents",
         "You get a clean file, and a written list of anything still open with what it needs",
       ] },
+      {"h": "Documents we need", "text": "The sooner these arrive, the sooner differences can be found while there is still time to deal with them. Documents come by WhatsApp, email or Drive upload.", "items": ["Bank statements for the whole year and the bank's confirmation of year-end balances where you have it", "Loan account statements and interest certificates", "A fixed asset list with purchase dates and purchase bills for anything added this year", "A closing stock list, signed and dated, if you carry stock", "GST returns and TDS statements for the year", "Last year's final statements, so opening balances can be agreed", "Any notices or letters received from a department during the year"]},
+      {"h": "What a clean handover file looks like", "text": "The aim is that whoever receives the file next can start work without ringing us.", "items": ["Trial balance from Tally, agreed to the statements", "Schedules for fixed assets, loans, debtors, creditors and stock", "The reconciliation of books turnover to GST turnover, with each difference explained", "The reconciliation of TDS in the books to TDS on the portal", "A written list of anything still open, with who has to act on it", "A second person's check noted on the file, since every file here is prepared by one person and checked by another"]},
+      {"h": "Common mistakes at year end", "text": "", "items": ["Expenses booked when paid, so that a March bill paid in April falls in the wrong year", "Entries added to Tally after the reviewer has started work, which means the reviewer has a different version from the one you hold", "A bank account that was never reconciled, with a year of differences waiting to be found in one sitting", "Repairs and capital purchases mixed together, which understates profit in one year and overstates it later", "Closing stock estimated rather than counted", "The same bill entered twice, once from the supplier and once from a reimbursement claim"]},
     ],
     faqs: [
       { q: "Is year-end review part of the monthly fee?", a: "The monthly closing that makes it quick is included. Statutory filings at the year end, such as the income tax return, GSTR-9 and ROC filing, have their own price pages and are charged the same as for anyone buying them on their own." },
@@ -2527,10 +2585,13 @@ export const SERVICE_PAGES = [
       { q: "My books and GST returns do not match. Is that a problem?", a: "It is normal to have differences; it is a problem when nobody can explain them. We reconcile the two and document each difference, which is exactly what gets asked about later." },
       { q: "We are changing accountant. Can you take over mid-year?", a: "Yes. Expect the first month to be slower while we agree opening balances, and expect us to tell you honestly what state the books arrived in." },
       { q: "How long does it take?", a: "If the books have been closed monthly, days. If the year is being reconstructed from scratch, it is backlog work priced at the band rate plus twenty five per cent, and we give you the figure before starting." },
+      {"q": "What should I send first?", "a": "Bank statements and last year's final statements. Everything else depends on the books agreeing with the bank and the opening balances, so those two decide whether the rest goes smoothly or not."},
+      {"q": "What happens to items you cannot resolve?", "a": "They go onto a written list of open items with what each one needs and who has to provide it. We do not post an adjusting entry to make a difference disappear, because a hidden difference is the one that causes trouble later."},
     ],
   },
   {
     slug: "inventory-accounting",
+    updated: "2026-12-16",
     guides: [
       { name: "Accounting prices", href: "/pricing/accounting" },
       { name: "Monthly bookkeeping", href: "/services/monthly-bookkeeping" },
@@ -2572,6 +2633,9 @@ export const SERVICE_PAGES = [
         "Purchases and sales are entered with quantities from the first month",
         "Your count is reconciled against the books and the differences are listed, not absorbed",
       ] },
+      {"h": "Documents we need", "text": "Stock accounting is only as good as the documents behind each movement. We work from what you already produce, and we say so plainly where something is missing.", "items": ["Your item list, with units of measure and the name you want used for each item", "Your latest physical count sheet, signed and dated", "Purchase bills with quantity and rate", "Sales invoices and delivery challans", "Credit notes and debit notes, including returns from customers and to suppliers", "Records of stock moved between your own locations", "For manufacturers, a record of what was issued to production and what came out"]},
+      {"h": "Choosing a valuation method and sticking to it", "text": "Closing stock is valued by a method, and the method changes your profit. Two methods are common in practice: first in first out, where the oldest purchases are treated as sold first, and weighted average cost, where each new purchase blends into a running average. We ask which one your business has used so far and keep to it. If there is a good reason to change, we explain what it does to the numbers before anything is switched, because a method that changes quietly from one year to the next makes two years impossible to compare."},
+      {"h": "Common mistakes in stock records", "text": "", "items": ["The same item bought in boxes and sold in pieces, with no conversion, so the quantity never agrees", "Negative stock, which means something was sold before the purchase was entered", "A transfer between two of your own locations recorded as a sale and a purchase", "Customer returns ignored, so stock and sales are both overstated", "Damaged, expired or obsolete goods left in closing stock at full value", "Sales entered at value only, with no quantity, so the stock register cannot be tied back to anything"]},
     ],
     faqs: [
       { q: "Why is there no price on this page?", a: "Because the work scales with your item count and how your bills reach us rather than with turnover. Forty items with clean bills and a thousand components with batches are different exercises. We look, then quote in writing." },
@@ -2579,6 +2643,8 @@ export const SERVICE_PAGES = [
       { q: "My physical stock never matches my books. Can you fix it?", a: "We can establish an agreed opening position and keep it correct from there. Reconciling the past depends on what records exist, and we will tell you honestly what can and cannot be reconstructed." },
       { q: "Does stock affect my GST?", a: "Yes. Quantities and values feed your returns, an unexplained shortage invites questions about supply without invoice, and goods written off, lost or given as samples carry an input tax credit consequence." },
       { q: "Do you do physical stock counting?", a: "No. The count is yours to take. We reconcile it against the books and investigate the differences, which is where the useful information is." },
+      {"q": "What does negative stock mean, and does it matter?", "a": "It means the books show more going out than ever came in. The usual cause is a sale entered before the purchase bill. It matters because the cost of those sales is wrong until the purchase is entered, and your margin for the month is wrong with it."},
+      {"q": "Can you work from a stock list in Excel?", "a": "Yes. We can load an Excel item list into Tally, but we check it first for duplicate names and mixed units, because loading a messy list only moves the mess into the books."},
     ],
   },
   {
@@ -2639,7 +2705,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "nri-income-tax-filing",
-    updated: "2026-12-13",
+    updated: "2026-12-16",
     guides: [
       { name: "ITR plans and prices", href: "/pricing/income-tax" },
       { name: "Living in the USA: India tax filing and treaty papers", href: "/services/nri-income-tax-filing-usa" },
@@ -2695,6 +2761,7 @@ export const SERVICE_PAGES = [
         "We file the return and track the refund",
         "If you are remitting money, we prepare the forms before the transfer",
       ] },
+      {"h": "Documents we need", "text": "Keep these ready, because your days of stay in India decide your residential status.", "items": ["PAN, and passport pages showing your entry and exit dates for the year", "NRE and NRO account statements for the whole year", "Form 26AS and the Annual Information Statement", "TDS certificates for interest, rent or other income", "Sale and purchase papers for any property or shares sold", "Tax residency certificate of the country where you live, if you claim treaty relief", "Statement and proof of foreign tax paid, if you claim credit"]},
     ],
     faqs: [
       { q: "I live outside India. Can you handle my Indian tax return fully online?", a: "Yes. You send documents by email, WhatsApp or a shared Drive folder, we prepare and file the return on the e-filing portal, and calls are booked on Indian time, Monday to Saturday, 10:00 to 19:00 IST. You do not need to visit India or our office." },
@@ -2711,7 +2778,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "nri-income-tax-filing-usa",
-    updated: "2026-12-13",
+    updated: "2026-12-16",
     guides: [
       { name: "NRI income tax filing: status, forms and refunds", href: "/services/nri-income-tax-filing" },
       { name: "ITR plans and prices", href: "/pricing/income-tax" },
@@ -2778,6 +2845,7 @@ export const SERVICE_PAGES = [
         "We send you the filed return and the Indian tax papers for your US preparer",
         "Calls are on Indian time, Monday to Saturday, 10:00 to 19:00 IST, by booking",
       ] },
+      {"h": "Documents we need", "text": "Keep these ready, with your US tax papers for the same period.", "items": ["PAN, and passport pages showing your entry and exit dates in India", "NRE and NRO account statements for the year", "Form 26AS and the Annual Information Statement", "TDS certificates for Indian interest, rent or other income", "Papers for any Indian property or shares sold or bought", "Tax residency certificate from the United States, if you claim treaty relief", "Your US tax return and proof of US tax paid, if you claim credit"]},
     ],
     faqs: [
       { q: "I live in the USA. Do I still have to file a return in India?", a: "You file in India if your Indian income for the year is above the basic exemption limit. Many people file below it too, because the Indian return is how excess tax deducted by the bank, tenant or buyer is refunded." },
@@ -2793,6 +2861,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "startup-india-registration",
+    updated: "2026-12-16",
     guides: [
       { name: "DPIIT recognition", href: "/services/dpiit-recognition" },
       { name: "Private limited company registration", href: "/services/private-limited-company-registration" },
@@ -2840,6 +2909,7 @@ export const SERVICE_PAGES = [
         "We file the recognition application and track it to the certificate",
         "If the tax holiday is wanted, we prepare the Inter-Ministerial Board application as a separate piece of work",
       ], note: "The fee is fixed in writing before we start. Government fee for recognition is \u20b90. One person prepares the application and another checks it before it goes." },
+      {"h": "Documents we need", "text": "Keep these ready before the recognition application is filed.", "items": ["Certificate of incorporation or registration, with the CIN or LLPIN", "PAN of the entity", "Names and identity details of the directors or partners", "Turnover for each financial year since incorporation", "A short note on what the business does and what is new about it", "Your digital signature, if the portal asks for it at the time"]},
     ],
     faqs: [
       { q: "Is Startup India registration the same as DPIIT recognition?", a: "No, and this is the most common misunderstanding. A Startup India profile is a listing on a government portal. DPIIT recognition is a separate application that produces a certificate and carries the scheme benefits. If someone sold you registration and you have no recognition certificate, you have the listing only." },
@@ -2920,6 +2990,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "one-person-company-registration",
+    updated: "2026-12-16",
     guides: [
       { name: "Private limited company registration", href: "/services/private-limited-company-registration" },
       { name: "LLP registration", href: "/services/llp-registration" },
@@ -2978,6 +3049,7 @@ export const SERVICE_PAGES = [
         "Incorporation certificate, PAN and TAN, and the registrations you opted for",
         "A dated compliance calendar, so the first board meeting and first auditor appointment are not missed",
       ], note: "Our fee is fixed in writing before we start. Government fees are separate and at actuals, and we tell you the amount before you pay it. The SPICe+ filing fee is not charged where authorised capital is up to \u20b915 lakh, but state stamp duty on the memorandum and articles still applies and is not nil." },
+      {"h": "Documents we need", "text": "Keep these ready for the member, the nominee and the registered office.", "items": ["PAN and identity proof of the sole member, who will also be a director", "Residential address proof of the member, not an old one", "PAN and identity proof of the nominee, with address proof", "The nominee's signed consent in Form INC-3", "Passport size photographs of the member and the nominee", "Latest utility bill for the registered office", "No objection letter from the owner of the premises, and the rent agreement if it is rented", "Two or three proposed company names"]},
     ],
     faqs: [
       { q: "Will my OPC be forced to convert if it grows?", a: "No. The \u20b950 lakh capital and \u20b92 crore turnover limits that used to trigger mandatory conversion were removed from 1 April 2021. Advice saying otherwise is written against the old rules." },
@@ -2990,6 +3062,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "nidhi-company-registration",
+    updated: "2026-12-16",
     guides: [
       { name: "Private limited company registration", href: "/services/private-limited-company-registration" },
       { name: "Annual ROC filing", href: "/services/annual-roc-filing" },
@@ -3057,6 +3130,7 @@ export const SERVICE_PAGES = [
         "NDH-4 filed inside 120 days, with the fit and proper declarations",
         "After approval, a filing calendar for the half-yearly return and the ordinary company filings",
       ], note: "Fee fixed in writing before we start. Government fees separate and at actuals. One person prepares the filing and another checks it. We do not take on a Nidhi where the member and fund position looks like it will be assembled on paper rather than in fact." },
+      {"h": "Documents we need", "text": "Keep these ready for every subscriber and director and for the registered office.", "items": ["PAN and identity proof of every subscriber and director", "Residential address proof of each, not an old one", "Passport size photographs of each", "Latest utility bill for the registered office", "No objection letter from the owner of the premises, and the rent agreement if it is rented", "Proposed company names", "Email and mobile number of each director"]},
     ],
     faqs: [
       { q: "Can I incorporate a Nidhi first and find members later?", a: "Not usefully. For companies incorporated on or after 19 April 2022 you need 200 members and \u20b920 lakh of net owned funds when you file NDH-4, and that is due within 120 days of incorporation. You cannot start Nidhi business until it is approved, so an incorporation without the members behind it leaves you with a company you cannot operate." },
@@ -3069,6 +3143,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "section-8-company-registration",
+    updated: "2026-12-16",
     guides: [
       { name: "Private limited company registration", href: "/services/private-limited-company-registration" },
       { name: "Annual ROC filing", href: "/services/annual-roc-filing" },
@@ -3123,6 +3198,7 @@ export const SERVICE_PAGES = [
         "The income tax registration application in Form 105, and the donor approval application where you want it",
         "A filing calendar for the annual returns and the auditor appointment",
       ], note: "Fee fixed in writing before we start. Government fees separate and at actuals. One person prepares, another checks." },
+      {"h": "Documents we need", "text": "Keep these ready, because a Section 8 company needs more than an ordinary company.", "items": ["PAN, identity proof and recent address proof of every subscriber and director", "Notarised rent agreement for the registered office, if it is rented", "No objection letter from the owner of the premises", "Utility bill of the premises, not older than two months", "Estimated income and expenditure for the next three years, with the sources of income and objects of expenditure"]},
     ],
     faqs: [
       { q: "Do I need to file INC-12?", a: "Not for a new Section 8 company. The licence now comes through SPICe+ at incorporation, and the MCA says INC-12 is not to be filed for that purpose. INC-12 is used where a company that already exists wants to be registered under Section 8." },
@@ -3414,6 +3490,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "pf-registration",
+    updated: "2026-12-16",
     guides: [
       { name: "ESI registration", href: "/services/esi-registration" },
       { name: "Payroll processing", href: "/services/payroll-processing" },
@@ -3471,6 +3548,7 @@ export const SERVICE_PAGES = [
         "The first month's challan and return filed with you, so your staff see how it is done",
         "A monthly calendar, and the payroll updated to the current ceiling",
       ], note: "Fee fixed in writing before we start. There is no government fee for the registration itself; contributions and any interest or damages are yours and are paid to the department directly. One person prepares, another checks." },
+      {"h": "Documents we need", "text": "Keep these ready, because registration is online on the Shram Suvidha portal, each document is uploaded as a scanned file and the application is signed with the employer's digital signature.", "items": ["PAN of the establishment", "One proof of the establishment's address, such as a licence, bank statement or utility bill in its name", "Proof of the date the establishment started", "One licence or registration proof, such as GST or shops registration", "A cancelled cheque of the establishment's bank account", "Specimen signature of the authorised signatory", "Details of the owners or directors, with the DIN for a company", "Number of employees and the date the count reached the threshold", "Digital signature of the authorised signatory"]},
     ],
     faqs: [
       { q: "Is the PF wage ceiling still \u20b915,000?", a: "No. It rose to \u20b925,000 a month with effect from 17 September 2026, under a notification issued under the Code on Social Security, 2020. The \u20b915,000 figure had been in place since September 2014, which is why so much published material still shows it." },
@@ -3483,6 +3561,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "esi-registration",
+    updated: "2026-12-16",
     guides: [
       { name: "PF registration", href: "/services/pf-registration" },
       { name: "Payroll processing", href: "/services/payroll-processing" },
@@ -3539,6 +3618,7 @@ export const SERVICE_PAGES = [
         "The first month's contribution and return filed with your staff watching",
         "A short note your staff can read on what the deduction actually buys them",
       ], note: "Fee fixed in writing before we start. There is no government fee for the registration itself; contributions, interest and damages are paid to the Corporation directly. One person prepares, another checks." },
+      {"h": "Documents we need", "text": "Keep these ready, because ESIC registration is done online and no paper copies are needed.", "items": ["PAN of the establishment", "Name of the principal employer, with email and mobile number", "Address of the establishment, and of any branch", "Type of employer and nature of business", "The licence or registration the establishment holds", "Designations of the staff you employ", "Your choice of dispensary"]},
     ],
     faqs: [
       { q: "Is ESI 10 employees or 20?", a: "Ten or more in the general case. For certain centrally notified categories, including shops, hotels, restaurants, insurance, non-banking financial companies, ports, airports and warehousing, it is 20. A notified hazardous occupation is covered with even one employee." },
@@ -3551,6 +3631,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "director-appointment",
+    updated: "2026-12-16",
     guides: [
       { name: "Annual ROC filing", href: "/services/annual-roc-filing" },
       { name: "ROC compliance prices", href: "/pricing/roc" },
@@ -3593,6 +3674,9 @@ export const SERVICE_PAGES = [
         "The digital signature of an existing director or authorised signatory",
       ] },
       { h: "How this is priced", text: "Event filings like this are not part of the yearly ROC plan fee. They are quoted separately, and the quote is in writing before we start.", note: "Our annual plan covers the regular yearly filings. A director change is an event, so it is priced on its own. Government fees and any additional fee for delay are separate and at actuals, and we tell you the figure before you pay." },
+      {"h": "The two forms the incoming director signs", "text": "Both are given by the incoming director to the company. They are not extra filings of their own, and they are what DIR-12 stands on.", "items": ["Consent to act, in Form DIR-2. Section 152(5) of the Companies Act, 2013 says a person appointed as a director must not act without giving written consent, and rule 8 of the Companies (Appointment and Qualification of Directors) Rules, 2014 asks for it on or before the appointment. The company attaches it to DIR-12.", "Declaration of non-disqualification, in Form DIR-8. It confirms that the person is not disqualified under section 164 of the Companies Act, 2013, and rule 14(1) of the Companies (Appointment and Qualification of Directors) Rules, 2014 prescribes the form."]},
+      {"h": "Checks before the board or members meet", "text": "A few checks done before the meeting prevent most of the problems that appear afterwards.", "items": ["Confirm the person's DIN is allotted and active. A deactivated DIN is a common reason a filing is held up.", "Check your articles of association for who may appoint a director and in what way, since not every company's articles allow the same thing.", "Have the person sign the consent so that it is dated on or before the date of appointment, not after it", "Settle the date of appointment in the resolution and write it the same way everywhere", "Collect the person's contact details and address proof before the meeting, not after"]},
+      {"h": "Common mistakes", "text": "", "items": ["A consent dated after the appointment, which makes it look as though the person acted before agreeing", "Counting the 30 days from the day the form was prepared instead of the date of appointment", "A DIN that is deactivated for missed KYC, discovered only when the form is rejected", "Different dates of appointment in the resolution, the consent and the form", "Not updating the bank, the GST and income tax registrations and the company's own register once the director is in place"]},
     ],
     faqs: [
       { q: "How long do I have to file a director appointment?", a: "Thirty days from the appointment. After that an additional fee applies as a multiple of the normal filing fee, starting at twice and rising in steps to twelve times beyond 180 days." },
@@ -3600,10 +3684,13 @@ export const SERVICE_PAGES = [
       { q: "We appointed a director eight months ago and never filed. What happens?", a: "File it now. The additional fee at that stage is twelve times the normal filing fee, and it does not get better by waiting. Send us the resolution date and we will tell you the exact amount before anything is filed." },
       { q: "Is this covered by our annual ROC plan?", a: "No. The annual plan covers the regular yearly filings. A director appointment is an event filing and is quoted separately, with the government fee at actuals on top." },
       { q: "Can a person be appointed before they have a DIN?", a: "In practice no, because the filing that records the appointment needs the DIN. Plan the DIN first; it is the step that takes the time." },
+      {"q": "Does the consent come before or after the resolution?", "a": "On or before the appointment. Rule 8 of the Companies (Appointment and Qualification of Directors) Rules, 2014 asks the director to give the consent in Form DIR-2 on or before the appointment, so we collect it before the meeting and attach it to DIR-12."},
+      {"q": "What is the DIR-8 declaration for?", "a": "It is the incoming director's confirmation that he or she is not disqualified under section 164 of the Companies Act, 2013. Because it is a self-declaration, we also check the person's DIN status before the resolution is passed."},
     ],
   },
   {
     slug: "director-resignation",
+    updated: "2026-12-16",
     guides: [
       { name: "Annual ROC filing", href: "/services/annual-roc-filing" },
       { name: "ROC compliance prices", href: "/pricing/roc" },
@@ -3635,7 +3722,7 @@ export const SERVICE_PAGES = [
         "If the company files DIR-12 promptly, the record is corrected and DIR-11 adds little",
         "If the company does not file, DIR-11 is the only thing that puts your resignation on the Registrar's record",
         "Where the company is dormant, in dispute with you, or has stopped filing altogether, file it",
-      ], note: "This is the single piece of advice on this page worth money. A director who resigns from a company that then stops filing, and who filed nothing himself, can end up carrying the consequences of defaults that happened after he left." },
+      ], note: "This is the single piece of advice on this page worth money. A director who resigns from a company that then stops filing, and who filed nothing himself, can find the company's later defaults linked to his DIN, and has to prove his resignation date to clear them." },
       { h: "What we need from you", text: "", items: [
         "The resignation letter, and proof of when the company received it",
         "The date the company received it, and any later effective date named in it",
@@ -3643,17 +3730,23 @@ export const SERVICE_PAGES = [
         "Digital signature of a continuing director for the company's filing, or of the resigning director for DIR-11",
       ] },
       { h: "How this is priced", text: "A resignation is an event filing and is quoted separately from the yearly ROC plan. If you want both DIR-12 and DIR-11 done, we will quote them together.", note: "Fee in writing before we start. Government fees and any additional fee for delay are separate and at actuals." },
+      {"h": "How it works, step by step", "text": "", "items": ["The director gives written notice to the company and keeps proof that it was sent and received.", "We confirm the date the company received the notice and any later date the notice names, because the effective date follows from those.", "The board takes note of the resignation, and the company's records are updated.", "We prepare DIR-12 for the company, with the resignation letter, the board record and proof of dispatch attached.", "A second person checks the dates and the director's details, and the form is signed and filed.", "If the director also wants to file DIR-11 on his own, we prepare it with the notice and proof of dispatch and sign it with his own digital signature."], "ordered": true},
+      {"h": "What the company has to do after it receives a resignation", "text": "The filing is only part of the job. Section 168 of the Companies Act, 2013 asks the company to take note of the resignation and to report it, and the director's position afterwards has limits.", "items": ["The board takes note of the resignation under section 168(1) of the Companies Act, 2013.", "The fact of the resignation is reported in the directors' report that is laid at the immediately following general meeting, as section 168 requires.", "Under the proviso to section 168(2) of the Companies Act, 2013, a director who has resigned remains liable for offences which occurred during his tenure.", "The company's own register of directors is updated to match."]},
+      {"h": "Common mistakes", "text": "", "items": ["A resignation letter with no date, or one that was only handed over in person and never sent in a way that leaves a record", "Leaving the effective date unclear because the notice names a later date and nobody noted it", "Treating the Registrar's record as the only record. Bank mandates, GST and income tax registrations and agreements with outside parties may still name the director.", "Assuming that resigning ends responsibility for the period served. The proviso to section 168(2) of the Companies Act, 2013 says it does not.", "Resigning from a company that has stopped filing and then doing nothing further"]},
     ],
     faqs: [
       { q: "When does my resignation take effect?", a: "On the date the company receives your notice, or a later date you specified in it, whichever is later. It does not depend on the board accepting it." },
       { q: "Do I have to file DIR-11 myself?", a: "It is no longer mandatory. But if the company does not file DIR-12, your resignation never reaches the Registrar's record, and then you remain a director as far as the register is concerned. Where there is any doubt about whether the company will file, file it." },
       { q: "The company refuses to file my resignation. What can I do?", a: "File DIR-11 yourself with your resignation letter and proof of delivery. It puts your position on the record independently of the company. Send us what you have and we will tell you whether it is enough." },
-      { q: "I resigned two years ago and I am still shown as a director. Is that a problem?", a: "It can be, because defaults by the company after you left may still show against you. It is worth putting your resignation on the record now rather than when something has already gone wrong." },
+      { q: "I resigned two years ago and I am still shown as a director. Is that a problem?", a: "It can be. In law you answer only for offences that occurred while you were a director, but while the register still names you, the company's later defaults can be linked to your DIN, including disqualification under section 164(2) of the Companies Act, 2013, and you would have to prove your resignation date to clear it. It is worth putting your resignation on the record now rather than when something has already gone wrong." },
       { q: "Is this part of the annual plan?", a: "No. It is an event filing, quoted separately, with government fees at actuals." },
+      {"q": "What should I attach if I file DIR-11 myself?", "a": "The notice of resignation you gave the company and the proof that it was sent. If the company acknowledged receipt, that acknowledgement helps, and the form lets you say whether you received one."},
+      {"q": "Am I still responsible for anything after I resign?", "a": "For the time you were a director, yes. Under the proviso to section 168(2) of the Companies Act, 2013, a resigned director remains liable for offences which occurred during his tenure. Resigning ends the future, not the past."},
     ],
   },
   {
     slug: "dir-3-kyc",
+    updated: "2026-12-16",
     guides: [
       { name: "Annual ROC filing", href: "/services/annual-roc-filing" },
       { name: "ROC compliance prices", href: "/pricing/roc" },
@@ -3697,6 +3790,9 @@ export const SERVICE_PAGES = [
         "We file, and confirm the status afterwards",
         "We put each director's next due year into your compliance calendar",
       ], note: "Our yearly ROC plan covers KYC for two directors when it falls due; additional directors are a small separate fee shown on the ROC price page. Government fee is nil on a timely filing." },
+      {"h": "Documents and details we need", "text": "The KYC form is verified through the director's own phone and email, so this is as much about access as about papers.", "items": ["The director's DIN", "PAN, which is required for an Indian citizen", "Aadhaar, where one has been assigned. Where it has not, another identity document such as a passport, voter ID or driving licence is attached in its place.", "A personal mobile number and personal email address that the director can receive a one-time password on, at the time we file", "Current address, and an address proof where the form asks for one"]},
+      {"h": "How it works, step by step", "text": "", "items": ["You send the DINs of every director, including anyone who has left the board but still holds a DIN.", "We check each DIN's status on the MCA portal and note the last year of KYC filed.", "We compare the contact details on record with what the director uses now.", "The director receives a one-time password on the mobile number and another on the email address, and passes them to us or enters them, whichever is practical.", "We file, a second person checks the acknowledgement, and the status is confirmed afterwards."], "ordered": true},
+      {"h": "Common mistakes", "text": "", "items": ["Using the accountant's, an assistant's or a company's phone number or email, when the form verifies the director's personal ones", "Starting the filing when the director cannot be reached, so the one-time password expires", "Forgetting directors who resigned years ago but still hold a DIN", "Updating contact details and assuming that this counted as the periodic filing", "Keeping the old calendar date in the team's reminders and not noticing the rules changed"]},
     ],
     faqs: [
       { q: "Is DIR-3 KYC due on 30 September?", a: "Not any more. From 31 March 2026 it is once every three consecutive financial years, due by 30 June of the year it falls due. A lot of published calendars have not been updated." },
@@ -3704,10 +3800,13 @@ export const SERVICE_PAGES = [
       { q: "What does it cost?", a: "Nothing in government fee if filed on time. \u20b95,000 if late, and \u20b95,000 to reactivate a DIN that was deactivated for non-filing. A mid-cycle change of contact details is \u20b9500." },
       { q: "I changed my mobile number. Do I file something?", a: "Yes, within 30 days, with a \u20b9500 fee. It does not reset your three-year cycle, so you will still have your periodic filing due in its own year." },
       { q: "My DIN says deactivated. What happens to the company?", a: "You cannot be shown as a director in filings until it is active, so an unrelated filing can get blocked. Reactivation is the KYC filing with the \u20b95,000 fee, and it is quick once we have your details." },
+      {"q": "Which mobile number and email should I use?", "a": "Your own personal ones, not the company's or your accountant's. The MCA verifies the mobile number and email of the director by a one-time password, so the person who holds that phone and inbox must be able to read it."},
+      {"q": "What if I do not have an Aadhaar number?", "a": "The form asks for Aadhaar where one is assigned. If it is not, you attach another identity document such as a passport, voter ID or driving licence instead. PAN is still required for an Indian citizen."},
     ],
   },
   {
     slug: "adt-1-filing",
+    updated: "2026-12-16",
     guides: [
       { name: "Annual ROC filing", href: "/services/annual-roc-filing" },
       { name: "ROC compliance prices", href: "/pricing/roc" },
@@ -3747,6 +3846,9 @@ export const SERVICE_PAGES = [
         "Digital signature of a director or authorised signatory",
       ] },
       { h: "How this is priced", text: "Auditor appointment at each AGM is inside our yearly ROC plan. A mid-year appointment, a casual vacancy or a change of auditor is an event filing and is quoted separately.", note: "The statutory audit itself is not ours to do and is not in our fee. An independent professional carries out the audit and sets their own fee. We handle the filing." },
+      {"h": "How it works, step by step", "text": "", "items": ["Before the meeting, the company proposes the auditor and obtains the auditor's written consent and a certificate, as section 139(1) of the Companies Act, 2013 requires before an appointment is made.", "The notice of the annual general meeting carries the appointment as an item of business, and the members pass the resolution at the meeting.", "After the meeting we collect the resolution, the consent, the certificate and the auditor's firm details, and prepare ADT-1.", "A second person checks the meeting date, the period of appointment and the auditor's registration number against the documents.", "The form is signed with the digital signature of a director or authorised signatory and filed, and the Registrar's acknowledgement goes to you."], "ordered": true},
+      {"h": "Common mistakes", "text": "", "items": ["Counting the days from the year end or from the date the auditor was told, when the clock runs from the meeting", "Collecting the auditor's consent after the meeting instead of before the appointment", "A firm name in the resolution that is spelled differently from the name on the auditor's registration", "A period of appointment that is missing from the resolution or does not match what is typed in the form", "Filing ADT-1 when the real event is a resignation, which is a different form filed by the auditor", "Signing with a digital signature that has not been registered for the person who signs"]},
+      {"h": "What to settle with your auditor before the meeting", "text": "Half of the delay in this filing comes from papers that were not ready on the day. A short conversation before the notice goes out saves it.", "items": ["Has the auditor signed the consent, and is it dated before the meeting?", "Has the certificate been issued, and does it name the same firm that the resolution names?", "Is the firm's registration number on hand, along with the membership details of the partner who signs?", "Is the period of appointment agreed and written the same way everywhere?"]},
     ],
     faqs: [
       { q: "When is ADT-1 due?", a: "Within 15 days of the annual general meeting at which the auditor was appointed. The clock runs from the meeting date, so a late AGM makes a late ADT-1 too." },
@@ -3754,6 +3856,8 @@ export const SERVICE_PAGES = [
       { q: "Who files when the auditor resigns?", a: "The auditor files ADT-3 within 30 days of resigning. The company then needs to fill the vacancy, and that appointment has its own filing." },
       { q: "Is ADT-1 in the annual plan?", a: "Yes, the auditor appointment at each AGM is covered by the yearly ROC plan. A change of auditor or a casual vacancy during the year is an event filing, quoted separately." },
       { q: "Do you do the audit as well?", a: "No. The statutory audit is carried out by an independent professional who sets their own fee. We prepare and file the company's forms, including ADT-1." },
+      {"q": "Does the auditor have to agree before the company appoints them?", "a": "Yes. Under section 139(1) of the Companies Act, 2013, the company must obtain the auditor's written consent and a certificate before the appointment is made. We ask for both before the meeting so the filing is not held up afterwards."},
+      {"q": "Why does the auditor's registration number matter?", "a": "ADT-1 identifies the auditor by firm details, and a mismatch between the form, the resolution and the certificate is an easy way to get a form queried. We check all three against each other before filing."},
     ],
   },
   {
@@ -3968,6 +4072,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "trademark-registration",
+    updated: "2026-12-16",
     guides: [
       { name: "Trademark objection reply", href: "/services/trademark-objection-reply" },
       { name: "Trademark renewal", href: "/services/trademark-renewal" },
@@ -4019,6 +4124,7 @@ export const SERVICE_PAGES = [
         "Examination report answered inside the one month, and the hearing attended",
         "The journal watched, and opposition handled if it comes",
       ], note: "Fee fixed in writing before we start. Government fees separate and at actuals. One person prepares, another checks. We do not promise registration: the registry decides." },
+      {"h": "Documents we need", "text": "Keep these ready before the application is filed.", "items": ["Name and address of the applicant, and whether the applicant is an individual, startup, small enterprise or other", "Identity proof of the applicant", "The mark itself: the word, or the logo as an image file", "Description of the goods or services, so that we can pick the class", "A user affidavit with proof of use, if the mark is already in use and you claim a date of first use", "Power of attorney signed by the applicant, which we prepare"]},
     ],
     faqs: [
       { q: "What does a trademark cost?", a: "The government fee is \u20b94,500 per class on e-filing if you are an individual, startup or small enterprise, and \u20b99,000 per class for anyone else. It is charged per class, so three classes cost three times as much. Our fee is quoted separately in writing." },
@@ -4031,6 +4137,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "trademark-objection-reply",
+    updated: "2026-12-16",
     guides: [
       { name: "Trademark registration", href: "/services/trademark-registration" },
       { name: "Trademark renewal", href: "/services/trademark-renewal" },
@@ -4080,6 +4187,7 @@ export const SERVICE_PAGES = [
         "Filed inside the one month, with an extension sought only if genuinely needed",
         "The hearing is attended, and the written grounds obtained if the mark is refused",
       ], note: "Fee fixed in writing before we start. Government fees separate and at actuals. One person prepares, another checks. No outcome is promised: the registry decides." },
+      {"h": "Documents we need", "text": "Send these as soon as the examination report arrives.", "items": ["The examination report, with the date it was issued", "The application number and a copy of the application as filed", "Power of attorney in favour of the person who will reply, if a new representative is appointed", "The user affidavit already filed, if any, and records that support the date of first use", "The hearing notice, if a hearing has been fixed"]},
     ],
     faqs: [
       { q: "How long do I have to reply to an examination report?", a: "One month from the date you receive it, under Rule 33(4). Many pages say thirty days, which is not the same thing. An extension can be sought in Form TM-M for \u20b9900 on e-filing." },
@@ -4224,6 +4332,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "ecommerce-seller-gst",
+    updated: "2026-12-16",
     guides: [
       { name: "Marketplace seller onboarding", href: "/services/marketplace-seller-onboarding" },
       { name: "GST registration", href: "/services/gst-registration" },
@@ -4288,6 +4397,7 @@ export const SERVICE_PAGES = [
         "Returns and RTO matched to credit notes inside the section 34 window",
         "Where TCS has built up unused, we work out the refund position under section 54(1)",
       ], note: "Fee fixed in writing before we start. Monthly reconciliation and filing for a marketplace seller is priced on the GST page as E-commerce GST Filing. One person prepares, another checks." },
+      {"h": "Documents we need", "text": "Keep these ready so that your sales reports match your return.", "items": ["Your GSTIN and the GST portal login, or authorisation for us to view the returns", "Monthly settlement and sales reports from every marketplace", "Sales invoices, returns and credit notes", "GSTR-1 and GSTR-3B for the same months", "Details of the tax collected at source by each marketplace, as shown on the GST portal", "Purchase invoices for stock and for fees, and GSTR-2B", "Registration details for each state where you hold stock, if any"]},
     ],
     faqs: [
       { q: "Do I need GST registration to sell on Flipkart or Meesho?", a: "For goods, yes, from the first rupee, under section 24(ix). The \u20b940 lakh threshold does not apply to you. The one exemption, under Notification 34/2023, needs you to sell only within one state, through operators in one state, with an enrolment number rather than a GSTIN." },
@@ -4301,6 +4411,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "marketplace-seller-onboarding",
+    updated: "2026-12-16",
     guides: [
       { name: "E-commerce seller GST compliance", href: "/services/ecommerce-seller-gst" },
       { name: "Trademark registration", href: "/services/trademark-registration" },
@@ -4352,6 +4463,7 @@ export const SERVICE_PAGES = [
         "Catalogue built and loaded, then checked on the live listing",
         "Monthly GST reconciliation handed to the GST team, if you want it, because that is where marketplace selling actually gets expensive",
       ], note: "Fee fixed in writing before we start. Platform fees, commission and any charge the marketplace levies are yours and are not ours to quote. One person prepares, another checks." },
+      {"h": "Documents we need", "text": "Keep these ready before we open the seller account.", "items": ["PAN of the business or the proprietor", "GSTIN certificate", "Identity proof of the authorised person", "Bank account details of the business", "Address proof of the pickup location", "Brand name and the list of products with their categories", "Product photographs, which the platform asks for in each listing"]},
     ],
     faqs: [
       { q: "Which platforms do you work on?", a: "Flipkart and Meesho. If you need another marketplace, ask us: we will tell you honestly whether we work on it rather than taking the engagement and learning on your account." },

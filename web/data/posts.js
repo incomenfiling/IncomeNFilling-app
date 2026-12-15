@@ -664,41 +664,191 @@ export const POSTS = [
   metaTitle: "Income Tax Notice Received? First Steps | Income N Filing",
   description: "Got a notice from the Income Tax Department? How to verify it, find the section it is under, and reply on the e-filing portal before the date.",
   date: "2026-11-20",
-  updated: "2026-11-20",
+  updated: "2026-12-16",
   service: "income-tax-notice-handling",
   body: [
-    { p: "An income tax notice is not always a sign of trouble. Many are routine, such as an intimation after your return is processed. Whatever it is, do not ignore it. Each notice states what the department wants and by when." },
-    { h2: "Step 1: Read it fully" },
-    { p: "Note the section, the assessment year, what is being asked, and the date by which you must reply. Keep the original and any attachments." },
-    { h2: "Step 2: Check that it is genuine" },
-    { p: "Log in to the income tax e-filing portal and look under Pending Actions and then e-Proceedings. You can also use the option to authenticate a notice or order, using the Document Identification Number (DIN) printed on it. If the notice does not appear on your account or the DIN does not match, be careful before you reply or pay." },
-    { h2: "Step 3: Find out what kind of notice it is" },
-    { ul: [
-      "Section 143(1): an intimation after your return is processed. It may show a refund, a demand, or a difference from your return.",
-      "Section 142(1): the officer is asking for information or documents before assessment.",
-      "Section 143(2): your return has been selected for scrutiny and needs a detailed reply with records.",
-      "Section 148: a notice that the department believes income may have escaped assessment.",
-      "Section 156: a notice of demand asking you to pay tax."
-    ] },
-    { h2: "Step 4: Gather your records" },
-    { ul: [
+  {
+    "takeaways": [
+      "If you got an income tax notice, do not reply or pay yet. First read the section, the assessment year and the date in the notice, then check on the e-filing portal that it is genuine, and only then collect your records and reply online before the date written in the notice.",
+      "A notice is genuine if it appears under Pending Actions and then e-Proceedings after you log in, or if the portal accepts its Document Identification Number (DIN).",
+      "The section number tells you what kind of notice it is. An intimation under section 143(1) is routine, while scrutiny under 143(2) or reassessment under 148 needs a careful, documented reply.",
+      "Never ignore a notice, and never pay a demand you have not checked."
+    ]
+  },
+  {
+    "h2": "What should I do first when I get an income tax notice?"
+  },
+  {
+    "p": "Read it fully and note four things: the section, the assessment year, what is being asked, and the date by which you must respond. Then verify it on the e-filing portal before you reply, pay or send anything."
+  },
+  {
+    "p": "Keep the original notice and every attachment exactly as received. If the notice asks you to pay, hold off until you have confirmed the amount against your return."
+  },
+  {
+    "h2": "How do I check that an income tax notice is genuine?"
+  },
+  {
+    "p": "Log in to the e-filing portal and look for the notice under Pending Actions and then e-Proceedings. If it is not there, use the Authenticate Notice or Order issued by ITD option and enter the DIN printed on the notice."
+  },
+  {
+    "p": "According to the portal's help page, this authentication service works before login, so you do not need your password. You enter the DIN and your mobile number, then confirm with a 6-digit OTP. If the department issued a notice under that DIN, the portal confirms it. If not, it shows that no record was found for the document number."
+  },
+  {
+    "ul": [
+      "A notice that cannot be found on your account and fails the DIN check should not be answered or paid until you have checked further.",
+      "Do not click links or share an OTP with anyone who contacts you about a notice.",
+      "If the notice is real but the details look wrong, such as the wrong year, say so in your response."
+    ]
+  },
+  {
+    "h2": "What do the common income tax notice sections mean?"
+  },
+  {
+    "p": "The section number tells you the purpose of the notice, and that decides how much work the reply needs. The sections below are from the Income-tax Act, 1961."
+  },
+  {
+    "table": {
+      "caption": "Common notices and what they usually ask for",
+      "head": [
+        "Section",
+        "What it is",
+        "What you usually do"
+      ],
+      "rows": [
+        [
+          "143(1)",
+          "Intimation after your return is processed. It may show a refund, a demand or a difference from your return.",
+          "Compare it with your return. Agree, or file a rectification or response if it is wrong."
+        ],
+        [
+          "139(9)",
+          "Defective return notice, issued when the return has a defect the department wants fixed.",
+          "Correct the defect and file the response on the portal. On the portal you choose Agree and upload the corrected file, or Disagree and give your reason."
+        ],
+        [
+          "142(1)",
+          "The officer asks for information or documents before assessment.",
+          "Send the documents asked for, through e-Proceedings."
+        ],
+        [
+          "143(2)",
+          "Your return has been selected for scrutiny.",
+          "Prepare a detailed, documented reply for each point raised."
+        ],
+        [
+          "148 and 148A",
+          "Reassessment, where the officer believes income may have escaped assessment. Section 148A is the inquiry step before a 148 notice.",
+          "Read the reasons carefully and reply with proof of what was reported."
+        ],
+        [
+          "156",
+          "Notice of demand asking you to pay tax.",
+          "Check the amount before paying. If it is wrong, respond with proof."
+        ]
+      ]
+    }
+  },
+  {
+    "p": "The Income-tax Act, 2025 has new section numbers and applies from 1 April 2026. Its section 280, headed as the notice where income has escaped assessment, and section 281 are the places where the 148 and 148A subjects now sit, according to the Income Tax Department's own section pages and two concordance tables. Always check which Act and which section your notice names, and reply to that section."
+  },
+  {
+    "h2": "How much time do I have to respond?"
+  },
+  {
+    "p": "The time limit is the one written in your notice, so use that date and nothing else."
+  },
+  {
+    "p": "If you cannot meet the date, the portal's e-Proceedings screen has a Seek Adjournment option for notices from the Assessing Officer. Ask early and keep the transaction record."
+  },
+  {
+    "h2": "Documents to keep ready"
+  },
+  {
+    "ul": [
+      "The notice with its DIN, and any earlier correspondence on the same matter.",
       "A copy of the return you filed and its acknowledgement.",
-      "Form 26AS, AIS and TIS for the year.",
-      "Bank statements, invoices and proofs for the points raised.",
-      "Previous correspondence on the same matter."
-    ] },
-    { h2: "Step 5: Reply on the portal before the date" },
-    { p: "Most replies are submitted through e-Proceedings on the portal. Explain your position clearly, attach supporting documents, and keep the acknowledgement. If you agree with the department, say so; if you disagree, give reasons with proof." },
-    { h2: "What happens if you do not reply?" },
-    { p: "Ignoring a notice can lead to an assessment made without your input, and for some notices a separate penalty can apply for not complying. The consequences depend on the section, which is why the date and the section matter." },
-    { h2: "What we do at Income N Filing" },
-    { p: "We [read the notice](/services/income-tax-notice-handling), check it against your return and records, and tell you in writing what is being asked and what we need from you. One person prepares the reply and another checks it before it is submitted. No one can promise the outcome of a notice, because it depends on the facts and the department's view. We are at New Ballygunge Palace, Kolkata, and we reply to notices for clients across India." },
-    { faq: [
-      { q: "Should I pay the demand straight away?", a: "Not before you have understood it. Check whether the demand is correct against your return and records. If it is wrong, reply with proof. If it is right, pay by the date stated." },
-      { q: "Can I reply without visiting an office?", a: "Yes. Most replies are submitted online through e-Proceedings on the e-filing portal." },
-      { q: "How much time do I have to reply?", a: "Each notice states its own date. Follow the date written in your notice." }
-    ] }
-  ],
+      "Form 26AS, the Annual Information Statement (AIS) and the Taxpayer Information Summary (TIS) for the year.",
+      "Bank statements, invoices, loan papers, sale or purchase deeds and proofs for each point raised.",
+      "Proof of tax already paid, such as challans."
+    ]
+  },
+  {
+    "p": "The portal allows attachments of up to 5 MB each on responses to Assessing Officer notices, so keep your files organised before you start."
+  },
+  {
+    "h2": "What not to do after getting a notice"
+  },
+  {
+    "ul": [
+      "Do not ignore it. An assessment can be made without your input and some defaults can attract a separate penalty.",
+      "Do not pay a demand you have not checked against your return and records.",
+      "Do not submit a reply that has not been checked for figures, dates and the year.",
+      "Do not file a revised or fresh return unless the notice or the section calls for it."
+    ]
+  },
+  {
+    "h2": "Where we come in"
+  },
+  {
+    "p": "We read the notice, match it against your return and records, and tell you in writing what is being asked and what we need from you. One person prepares the reply and another checks it before it goes in. You can see our [income tax notice handling](/services/income-tax-notice-handling) process, and the [income tax pricing](/pricing/income-tax) page shows plan prices, with notice work from Rs 1,249 + 18% GST, and the final fee is confirmed after a consultation. No one can promise how a notice ends, because that depends on the facts and the officer's view."
+  },
+  {
+    "sources": [
+      {
+        "name": "Income Tax Department: Authenticate Notice or Order issued by ITD",
+        "url": "https://www.incometax.gov.in/iec/foportal/help/how-to-authenticate-notice"
+      },
+      {
+        "name": "Income Tax Department: Respond to e-Proceedings",
+        "url": "https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings"
+      },
+      {
+        "name": "Income Tax Department: Response to defective return notice",
+        "url": "https://www.incometaxindia.gov.in/tax-services/response-defective-notice"
+      },
+      {
+        "name": "Income Tax Department: Section 280, Income-tax Act, 2025",
+        "url": "https://www.incometaxindia.gov.in/w/section-280-74"
+      }
+    ]
+  },
+  {
+    "faq": [
+      {
+        "q": "Is every income tax notice a sign of trouble?",
+        "a": "No. A section 143(1) intimation is a routine outcome of processing your return. Read it, compare it with your return, and respond only if something is wrong."
+      },
+      {
+        "q": "Can I reply to a notice without visiting an office?",
+        "a": "Yes. Most replies go in online through Pending Actions and then e-Proceedings on the e-filing portal, and you get a transaction ID after submitting."
+      },
+      {
+        "q": "What if I cannot find the notice on my portal account?",
+        "a": "Try the Authenticate Notice option with the DIN printed on it. If the portal finds no record for that number, do not reply or pay until you have checked it further."
+      },
+      {
+        "q": "Can someone reply on my behalf?",
+        "a": "Yes. The portal lets you add an authorised representative, who then responds to the notice from their own login."
+      },
+      {
+        "q": "What happens if I miss the date?",
+        "a": "That depends on the section, but an assessment can be completed without your explanation. If you are close to the date, request an adjournment on the portal at once."
+      }
+    ]
+  },
+  {
+    "h2": "Your next steps"
+  },
+  {
+    "ul": [
+      "Today: read the notice, note the section, year and date, and verify it on the portal.",
+      "This week: collect the records listed above and compare the notice with your return.",
+      "Before the date in the notice: submit your response online, or ask for more time on the portal.",
+      "If you want help, [book a call or send us the notice](/services/income-tax-notice-handling) and we will tell you in writing what is being asked."
+    ]
+  }
+],
+
 },
 {
   slug: "missed-itr-deadline-belated-return-31-december-2026",
