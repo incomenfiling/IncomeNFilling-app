@@ -9,6 +9,7 @@ import { ServicePageView } from "@/components/services/ServicePageView";
 import { SITE_URL, ORG_ID, jsonLd } from "@/lib/site";
 import { SERVICE_PAGE_SLUGS } from "@/data/servicePageIndex";
 import { OG_SLUGS } from "@/data/ogImages";
+import { officialSourcesFor } from "@/data/officialSources";
 
 const clip = (t, n = 158) => {
   if (t.length <= n) return t;
@@ -84,6 +85,8 @@ function build(slug) {
       ...(svc.guides || []),
     ],
     related: [{ name: `All ${parent.title} services`, href: `/services/${parent.slug}` }, ...related],
+    sources: officialSourcesFor(slug),
+    updated: svc.updated || null,
   };
 }
 

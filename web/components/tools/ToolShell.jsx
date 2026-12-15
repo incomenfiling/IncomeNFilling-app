@@ -5,6 +5,7 @@ import { BOOKING_URL, whatsappWith } from "@/data/content";
 // Shared wrapper for every tool page: breadcrumb schema, content, a short next step and the verification note.
 export function ToolShell({ slug, name, eyebrow = "Free tool", h1, lead, updated, sources = [], children, faqs = [] }) {
   const ld = [
+    { "@context": "https://schema.org", "@type": "WebPage", "@id": `https://incomenfiling.com/tools/${slug}#webpage`, url: `https://incomenfiling.com/tools/${slug}`, name: h1 || name, description: lead, inLanguage: "en-IN", isPartOf: { "@id": "https://incomenfiling.com/#website" } },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: "https://incomenfiling.com/" },
       { "@type": "ListItem", position: 2, name: "Tools", item: "https://incomenfiling.com/tools" },

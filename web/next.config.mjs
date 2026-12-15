@@ -6,6 +6,7 @@ const securityHeaders = [
   { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
   { key: "Content-Security-Policy", value: "object-src 'none'; base-uri 'self'; frame-ancestors 'self'" },
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+  { key: "Cross-Origin-Opener-Policy", value: "same-origin-allow-popups" },
   // The enforced policy above has no script-src, so it does not limit script
   // sources. This report-only policy names every script host the site really
   // uses. Violations now reach /api/csp-report, so before promoting this to the
@@ -45,6 +46,8 @@ const securityHeaders = [
 ];
 
 const nextConfig = {
+  // Do not tell visitors (or attackers) which framework runs the site.
+  poweredByHeader: false,
   // Images are already small WebP files in /public; serving them directly skips a slow image-resize hop on Workers.
   images: { unoptimized: true },
   async headers() {

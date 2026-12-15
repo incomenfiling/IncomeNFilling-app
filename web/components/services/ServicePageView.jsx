@@ -8,6 +8,7 @@ import { BOOKING_URL, whatsappFor } from "@/data/content";
 import { PricingBlock } from "@/components/services/PricingBlock";
 import { CallbackForm } from "@/components/forms/CallbackForm";
 import { ReviewStrip } from "@/components/shared/ReviewStrip";
+import { formatDate } from "@/lib/formatDate";
 
 const H2 = { fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: "40px 0 16px" };
 const P = { fontFamily: "var(--font-body)", color: "var(--ink-500)", fontSize: "var(--text-base)", lineHeight: "var(--leading-base)", margin: 0 };
@@ -98,6 +99,19 @@ export function ServicePageView({ data }) {
             {data.docs && (<><h2 style={H2}>Documents usually needed</h2><List items={data.docs} /></>)}
             {data.deliverables && (<><h2 style={H2}>What you receive</h2><List items={data.deliverables} /></>)}
             {data.turnaround && (<><h2 style={H2}>Typical timeline</h2><p style={P}>{data.turnaround}. The exact time depends on how quickly documents are ready and on the authority concerned.</p></>)}
+
+            {data.sources && data.sources.length > 0 && (
+              <>
+                <h2 style={H2}>Official sources</h2>
+                <p style={{ ...P, marginBottom: 10 }}>Rules, forms and due dates on this page come from the authority that runs them. Check the latest position here:</p>
+                <ul style={{ margin: 0, paddingLeft: 22 }}>
+                  {data.sources.map((s) => (
+                    <li key={s.href} style={LI}><a href={s.href} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-700, var(--navy-900))", textDecoration: "underline" }}>{s.name}</a></li>
+                  ))}
+                </ul>
+                {data.updated && <p style={{ ...P, marginTop: 10, fontSize: "var(--text-sm)" }}>Page last updated: {formatDate(data.updated)}</p>}
+              </>
+            )}
 
             {data.faqs && data.faqs.length > 0 && (
               <>

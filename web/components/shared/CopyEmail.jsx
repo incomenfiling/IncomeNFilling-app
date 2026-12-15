@@ -22,7 +22,7 @@ export function CopyEmail({ email, linkStyle, buttonStyle }) {
   };
   return (
     <span style={{ display: "inline-flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
-      <a href={`mailto:${email}`} style={linkStyle}>✉ {email}</a>
+      <a href={`mailto:${email}`} style={{ ...linkStyle, display: "inline-flex", alignItems: "center", minHeight: 24 }}>✉ {email}</a>
       <button
         type="button"
         onClick={copy}

@@ -65,7 +65,7 @@ export default async function PostPage({ params }) {
       <NavBar />
       <article style={{ padding: "40px 20px 80px", maxWidth: 760, margin: "0 auto" }}>
         <nav aria-label="Breadcrumb" style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginBottom: 16 }}>
-          <Link href="/">Home</Link> / <Link href="/blog">Blog</Link>
+          <Link href="/" style={{ display: "inline-block", padding: "6px 0" }}>Home</Link> / <Link href="/blog" style={{ display: "inline-block", padding: "6px 0" }}>Blog</Link>
         </nav>
         <h1 style={{ fontFamily: "var(--font-display)", fontSize: "var(--text-3xl)", color: "var(--navy-900)", margin: "0 0 12px", lineHeight: 1.2 }}>{p.title}</h1>
         <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 28 }}>

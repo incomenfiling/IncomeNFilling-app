@@ -1279,8 +1279,8 @@ export const SERVICE_PAGES = [
         "Long-term gain on listed equity and equity funds where STT was paid: 12.5% on the amount above one lakh twenty-five thousand rupees in the year, under section 198",
         "Long-term gain on everything else, including property and unlisted shares: 12.5% under section 197",
       ], note: "The one lakh twenty-five thousand rupee threshold is for the whole year, not for each share or each sale." },
-      { h: "Indexation, and who still gets it", text: "Indexation was removed for transfers on or after 23 July 2024. One group kept it. A resident individual or HUF selling land or a building that was acquired before 23 July 2024 may pay whichever is lower: 12.5% without indexation, or 20% with it. That choice is in section 197(3). It is not available on shares, on gold, or to companies and firms." },
-      { h: "Putting the gain into another house", text: "If you sold a residential house, the exemption is section 82. If you sold any other long-term asset, it is section 86. The old numbers were 54 and 54F.", items: [
+      { h: "Indexation, and who still gets it", text: "Indexation was removed for transfers on or after 23 July 2024. One group kept it. A resident individual or HUF selling land or a building that was acquired before 23 July 2024 may pay whichever is lower: 12.5% without indexation, or 20% with it. That choice is in section 197(3) of the Income-tax Act, 2025, which governs sales made on or after 1 April 2026. It is not available on shares, on gold, or to companies and firms." },
+      { h: "Putting the gain into another house", text: "If you sold a residential house, the exemption is section 82 of the Income-tax Act, 2025. If you sold any other long-term asset, it is section 86 of the same Act. The old numbers were 54 and 54F.", items: [
         "Buy the new house within one year before or two years after the sale, or build within three years after",
         "Money you have not used by the time your return is due goes into the notified deposit scheme",
         "The cost of the new house counts up to ten crore rupees",
@@ -2089,7 +2089,7 @@ export const SERVICE_PAGES = [
         "The response window on a proposed adjustment is thirty days",
         "The intimation itself is to be issued within nine months from the end of the financial year in which the return was made",
         "Most adjustments are arithmetical or a mismatch against what the department already holds, and are answerable with documents rather than argument",
-      ], note: "This is the cheapest stage to fix anything. An adjustment answered in thirty days is a correction; the same point left alone becomes a demand you then have to appeal." },
+      ], note: "This is the least costly stage to fix anything. An adjustment answered in thirty days is a correction; the same point left alone becomes a demand you then have to appeal." },
       { h: "Scrutiny, and the deadline that protects you", text: "Scrutiny begins with a notice, and that notice itself has a time limit.", items: [
         "The notice is to be served within three months from the end of the financial year in which the return was furnished",
         "The assessment is then to be completed within one year from the end of the financial year following the tax year",
@@ -2110,7 +2110,7 @@ export const SERVICE_PAGES = [
     ],
     faqs: [
       { q: "My notice is for an old year. Which law applies?", a: "Proceedings for years before 1 April 2026 continue under the Income-tax Act, 1961, with its section numbers and its time limits, even though the 2025 Act is now in force. Most notices arriving today are old-Act matters. We establish this first because the deadline depends on it." },
-      { q: "I got an adjustment on processing. Do I have to accept it?", a: "No. Where an adjustment is proposed you are given thirty days to respond before it is made final. This is the cheapest stage to fix anything, and most adjustments are answerable with documents rather than argument." },
+      { q: "I got an adjustment on processing. Do I have to accept it?", a: "No. Where an adjustment is proposed you are given thirty days to respond before it is made final. This is the least costly stage to fix anything, and most adjustments are answerable with documents rather than argument." },
       { q: "Is there a deadline on the scrutiny notice itself?", a: "Yes. It is to be served within three months from the end of the financial year in which the return was furnished, and the assessment completed within one year from the end of the financial year following the tax year. We check the date before drafting anything." },
       { q: "Can the department reopen a ten year old year?", a: "No, and this is widely misstated. Under the current Act the limit is generally four years from the end of the tax year, extending to six where the escaped income is fifty lakh or more. For earlier years under the 1961 Act it is three years and three months, extending to five years and three months." },
       { q: "What is best judgement assessment?", a: "Where no return was filed or a notice was not complied with, the officer assesses on his own estimate. A show-cause naming a date has to come first in most cases, and answering that show-cause is where these are stopped. Almost every one we see was avoidable." },
@@ -3304,7 +3304,7 @@ export const SERVICE_PAGES = [
         "An importer exporter code, or a practice certificate from a professional body",
         "Utility bills in the business name, such as electricity, water or a landline",
       ], note: "This is the list to work backwards from. Pick two that you would want anyway for the business, not two bought only to satisfy a bank." },
-      { h: "Udyam, which is the cheapest useful one", text: "Udyam registration is free on the government portal and fully online. It gives you a certificate a bank accepts, and it brings the MSME benefits with it.", items: [
+      { h: "Udyam, the lowest-cost useful one", text: "Udyam registration is free on the government portal and fully online. It gives you a certificate a bank accepts, and it brings the MSME benefits with it.", items: [
         "No government fee at all",
         "PAN and GSTIN are required for Udyam registration",
         "Self-declared, so the turnover and investment figures you give should match your returns",
@@ -3325,7 +3325,7 @@ export const SERVICE_PAGES = [
         "ITR-3 if you keep regular books, or your income is above \u20b950 lakh, or the presumptive conditions are not met",
         "You cannot use ITR-4 if you have short-term capital gains, more than two house properties, unlisted shares, or are a company director",
       ], note: "The presumptive turnover limits are \u20b93 crore for a business and \u20b975 lakh for a profession where cash receipts are five per cent or less, and \u20b92 crore and \u20b950 lakh respectively where they are not. The Income-tax Act, 2025 applies from 1 April 2026 and renumbered the presumptive provisions, so we confirm the current section before filing." },
-      { h: "What you are accepting by staying a proprietor", text: "A proprietorship is the cheapest and fastest way to start, and these are the trade-offs, stated once so you can decide with your eyes open.", items: [
+      { h: "What you are accepting by staying a proprietor", text: "A proprietorship is the lowest-cost and fastest way to start, and these are the trade-offs, stated once so you can decide with your eyes open.", items: [
         "Your personal assets stand behind the business debts, without limit",
         "The business has no PAN of its own, because it is you",
         "It ends with you; there is no succession",
@@ -3686,7 +3686,7 @@ export const SERVICE_PAGES = [
         "Nil when filed within the due date",
         "\u20b95,000 when filed late, and the same \u20b95,000 to reactivate a deactivated DIN",
         "\u20b9500 for a mid-cycle update of mobile number, email or address, which is due within 30 days of the change",
-      ], note: "These are government fees, not ours. There is no fee at all if you file on time, which makes this the cheapest compliance item on your list and the most annoying one to pay for." },
+      ], note: "These are government fees, not ours. There is no fee at all if you file on time, which makes this the lowest-cost compliance item on your list and the most annoying one to pay for." },
       { h: "If your DIN is already deactivated", text: "A DIN not KYC-compliant is marked deactivated. While it is in that state you cannot be shown as a director in filings, which can block an unrelated, time-bound filing at the worst moment.", items: [
         "Reactivation is by completing the KYC filing with the \u20b95,000 fee",
         "It is worth doing before it holds up something else, not after",
