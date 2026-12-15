@@ -1,7 +1,6 @@
 import { ldScript, webPage, breadcrumb } from "@/lib/schema";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 
 export const T = { fontFamily: "var(--font-body)", fontSize: "var(--text-base)", lineHeight: 1.7, color: "var(--ink-500)", margin: 0 };
 export function Sec({ h, children }) {
@@ -31,7 +30,6 @@ export function InfoPage({ eyebrow, h1, lead, ctas, path, children }) {
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       {path && <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage(path, h1, lead), breadcrumb([[eyebrow || h1, path]])])} />}
-      <WhatsAppButton />
       <NavBar active="" />
       <section style={{ background: "var(--navy-900)", padding: "clamp(40px,7vw,68px) 20px" }}>
         <div style={{ maxWidth: 960, margin: "0 auto" }}>

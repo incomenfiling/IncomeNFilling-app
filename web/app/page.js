@@ -3,7 +3,6 @@ import { ldScript, webPage } from "@/lib/schema";
 import { useRouter } from "next/navigation";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { Hero } from "@/components/home/Hero";
 import { About } from "@/components/home/About";
 import { CategoryExplorer } from "@/components/home/CategoryExplorer";
@@ -29,7 +28,6 @@ export default function HomePage() {
 
   return (
     <div style={{ background: "var(--paper)" }}>
-      <WhatsAppButton />
       <NavBar active="home" />
 
       <Hero />

@@ -2,7 +2,6 @@ import Link from "next/link";
 import Image from "next/image";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { REVIEWS, GOOGLE_REVIEWS } from "@/data/reviews";
 import { BRAND_CLIENTS } from "@/data/clients";
 import { ldScript, webPage, breadcrumb } from "@/lib/schema";
@@ -28,7 +27,6 @@ export default function ReviewsPage() {
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/reviews", "Client Reviews", description), breadcrumb([["Reviews", "/reviews"]])])} />
-      <WhatsAppButton />
       <NavBar />
       <main className="ct-hero" style={{ background: "var(--navy-950)", color: "var(--white)" }}>
         <div style={{ maxWidth: 820, margin: "0 auto" }}>

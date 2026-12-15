@@ -2,7 +2,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { PRICE_GROUPS } from "@/components/pricing/PriceGroupPage";
 import { PriceDetails } from "@/components/pricing/PriceDetails";
 import { PRICE_LIST } from "@/data/pricing";
@@ -52,7 +51,6 @@ export default async function Page({ params }) {
   const faqs = priceFaqs(s, g.group);
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
-      <WhatsAppButton />
       <NavBar active="pricing" />
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage(url, `${s.name} price and inclusions`, `${s.name} plans, inclusions and terms.`), priceCatalog(url, s.name, [s]), faqLd(faqs)])} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [

@@ -3,6 +3,7 @@ import "./globals.css";
 import { siteGraph, jsonLd } from "@/lib/site";
 import Analytics from "@/components/shared/Analytics";
 import { MobileActionBar } from "@/components/layout/MobileActionBar";
+import { GlobalWhatsApp } from "@/components/layout/GlobalWhatsApp";
 
 const display = Space_Grotesk({
   variable: "--font-display-face",
@@ -67,6 +68,7 @@ export default function RootLayout({ children }) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(siteGraph()) }} />
         <main>{children}</main>
         <MobileActionBar />
+        <GlobalWhatsApp />
         <Analytics />
       </body>
     </html>

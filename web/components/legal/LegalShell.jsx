@@ -1,7 +1,6 @@
 import { ldScript, webPage, breadcrumb } from "@/lib/schema";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 
 export const CONSENT =
   "When you share your name, phone number, email address or other details, you allow Income N Filing to contact you by phone, SMS, WhatsApp or email about your enquiry and the services you ask for. You can withdraw this consent at any time by writing to us.";
@@ -30,7 +29,6 @@ export function LegalShell({ title, path, children }) {
     <>
       {path && <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage(path, title, `${title} for Income N Filing.`), breadcrumb([[title, path]])])} />}
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
-      <WhatsAppButton />
       <NavBar active="" />
       <section style={{ background: "linear-gradient(150deg,var(--navy-950) 0%,var(--navy-900) 55%,var(--navy-800) 100%)", padding: "clamp(44px,8vw,64px) 20px" }}>
         <div style={{ maxWidth: 820, margin: "0 auto" }}>

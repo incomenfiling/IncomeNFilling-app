@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ldScript, webPage, breadcrumb } from "@/lib/schema";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { BOOKING_URL, PHONE_DISPLAY, ADDRESS_LINE, MAPS_URL, whatsappFor } from "@/data/content";
 import { SERVICE_PAGES } from "@/data/servicePages";
 import { CITIES } from "@/data/cities";
@@ -27,7 +26,6 @@ export default function KolkataPage() {
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
-      <WhatsAppButton />
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/kolkata", "Tax and compliance services in Kolkata", "Income tax, GST, ROC and accounting services for businesses and individuals in Kolkata."), breadcrumb([["Kolkata", "/kolkata"]])])} />
       <NavBar />
       <section style={{ background: "linear-gradient(150deg,var(--navy-950) 0%,var(--navy-900) 55%,var(--navy-800) 100%)", padding: "clamp(48px,8vw,80px) 20px" }}>

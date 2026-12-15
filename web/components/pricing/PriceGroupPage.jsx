@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { BOOKING_URL, whatsappFor } from "@/data/content";
 import { PRICE_LIST } from "@/data/pricing";
 import { ldScript, webPage, priceCatalog } from "@/lib/schema";
@@ -39,7 +38,6 @@ export function PriceGroupPage({ groupKey }) {
   const faqs = groupFaqs(items);
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
-      <WhatsAppButton />
       <NavBar active="pricing" />
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage(`/pricing/${groupKey}`, g.h1, g.description), priceCatalog(`/pricing/${groupKey}`, g.tab, items), ...(faqs.length ? [faqLd(faqs)] : [])])} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://incomenfiling.com/" }, { "@type": "ListItem", position: 2, name: "Pricing", item: "https://incomenfiling.com/pricing" }, { "@type": "ListItem", position: 3, name: g.tab, item: `https://incomenfiling.com/pricing/${groupKey}` }] }) }} />

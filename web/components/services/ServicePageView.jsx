@@ -3,7 +3,6 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { Button } from "@/components/ui/Button";
 import { BOOKING_URL, whatsappFor } from "@/data/content";
 import { PricingBlock } from "@/components/services/PricingBlock";
@@ -34,7 +33,6 @@ export function ServicePageView({ data }) {
   ];
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
-      <WhatsAppButton />
       <NavBar active="services" />
       <section className="svc-shell" style={{ maxWidth: "var(--container-max)", margin: "0 auto" }}>
         <nav aria-label="Breadcrumb" style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-xs)", color: "var(--ink-500)", marginBottom: 16 }}>

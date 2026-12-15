@@ -2,7 +2,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { PRICE_GROUPS } from "@/components/pricing/PriceGroupPage";
 import { PriceDetails } from "@/components/pricing/PriceDetails";
 import { PlanCheckout } from "@/components/pricing/PlanCheckout";
@@ -25,7 +24,6 @@ export default async function Page({ params, searchParams }) {
   const { s } = p;
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
-      <WhatsAppButton />
       <NavBar active="pricing" />
       <section style={{ background: "var(--navy-900)", padding: "clamp(28px,5vw,48px) 20px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>

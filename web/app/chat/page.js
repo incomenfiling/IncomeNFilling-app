@@ -4,7 +4,6 @@ import Image from "next/image";
 import { useBP } from "@/lib/useBP";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { WhatsAppIcon } from "@/components/shared/icons";
 import { Bubble } from "@/components/chat/Bubble";
 import { WHATSAPP_URL } from "@/data/content";
@@ -47,7 +46,6 @@ export default function LiveChatPage() {
 
   return (
     <div style={{ background: "var(--navy-050)", minHeight: "100vh", display: "flex", flexDirection: "column" }}>
-      <WhatsAppButton />
       <NavBar active="chat" />
       <section style={{ flex: 1, padding: "44px 24px 64px" }}>
         <div style={{ maxWidth: 680, margin: "0 auto" }}>

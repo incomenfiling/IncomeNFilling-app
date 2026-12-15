@@ -6,7 +6,6 @@ import { useBP } from "@/lib/useBP";
 import { NavBar } from "@/components/layout/NavBar";
 import { ldScript, webPage } from "@/lib/schema";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { OfficeMap } from "@/components/shared/OfficeMap";
 import { GoogleMapEmbed } from "@/components/shared/GoogleMapEmbed";
 import { CallIcon, WhatsAppIcon, EmailIcon, CheckCircleIcon } from "@/components/shared/icons";
@@ -104,7 +103,6 @@ export default function ContactPage() {
 
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
-      <WhatsAppButton />
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([
         webPage("/contact", "Contact Income N Filing", "Call, WhatsApp or email Income N Filing, or visit one of our offices in Kolkata, Ahmedabad or Bhagalpur.", "ContactPage"),
         { "@type": "BreadcrumbList", itemListElement: [

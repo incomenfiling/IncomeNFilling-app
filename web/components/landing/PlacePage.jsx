@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ldScript, webPage, breadcrumb } from "@/lib/schema";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { BOOKING_URL, PHONE_DISPLAY, PHONE_HREF, whatsappFor } from "@/data/content";
 import { SITE_URL } from "@/lib/site";
 
@@ -45,7 +44,6 @@ export function PlacePage({ place: pl }) {
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript(graph)} />
-      <WhatsAppButton />
       <NavBar />
       <section style={{ background: "linear-gradient(150deg,var(--navy-950) 0%,var(--navy-900) 55%,var(--navy-800) 100%)", padding: "clamp(48px,8vw,80px) 20px" }}>
         <div style={{ maxWidth: 820, margin: "0 auto" }}>

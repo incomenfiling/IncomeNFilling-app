@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { Accordion } from "@/components/ui/Accordion";
 import { FAQ } from "@/data/faq";
 import { SERVICE_PAGES } from "@/data/servicePages";
@@ -30,7 +29,6 @@ export default function FaqPage() {
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/faq", "Frequently Asked Questions", description), breadcrumb([["FAQ", "/faq"]])])} />
-      <WhatsAppButton />
       <NavBar />
       <main className="ct-hero" style={{ background: "var(--navy-950)", color: "var(--white)" }}>
         <div style={{ maxWidth: 760, margin: "0 auto" }}>

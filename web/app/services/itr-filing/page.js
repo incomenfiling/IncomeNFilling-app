@@ -3,7 +3,6 @@ import { useRouter } from "next/navigation";
 import { useBP } from "@/lib/useBP";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { Button } from "@/components/ui/Button";
 
 import Link from "next/link";
@@ -74,7 +73,6 @@ export default function ITRFilingPage() {
 
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
-      <WhatsAppButton />
       <NavBar active="itr" />
       <section className="svc-shell" style={{ maxWidth: "var(--container-max)", margin: "0 auto" }}>
         <div style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-xs)", color: "var(--ink-500)", marginBottom: 16 }}>

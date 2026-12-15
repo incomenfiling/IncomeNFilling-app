@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ldScript, webPage, itemList, breadcrumb } from "@/lib/schema";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
-import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { BOOKING_URL, whatsappWith } from "@/data/content";
 import { PRICE_LIST } from "@/data/pricing";
 
@@ -28,7 +27,6 @@ export default function PricingPage() {
   const count = (k) => PRICE_LIST.filter((x) => (x.group || "GST") === k).length;
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
-      <WhatsAppButton />
       <NavBar active="pricing" />
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/pricing", "Income N Filing prices", "Fixed, written prices for tax, GST, DSC, company and compliance services from Income N Filing, Kolkata.", "CollectionPage"), itemList("Price lists", CARDS.map((c) => ({ name: `${c.label || c.key} prices`, url: `/pricing/${c.slug}` }))), breadcrumb([["Pricing", "/pricing"]])])} />
       <section style={{ background: "var(--navy-900)", padding: "clamp(40px,7vw,72px) 20px" }}>
