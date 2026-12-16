@@ -24,7 +24,7 @@ function servicePriceUrls(now) {
 
 // Path -> date (YYYY-MM-DD) of the page's last real content change. Overrides every
 // other date in this file. Example: "/services/gst-registration": "2027-01-04".
-const CHANGED = {};
+const CHANGED = { "/bangalore": "2026-12-16" };
 
 export default async function sitemap() {
   const jobs = (await getOpenings()).map((o) => ({ url: `${SITE}/careers/${o.slug}`, lastModified: new Date("2026-12-03"), changeFrequency: "weekly", priority: 0.5 }));
@@ -55,6 +55,7 @@ export default async function sitemap() {
     { url: `${SITE}/kolkata`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/tax-consultant-kolkata`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/ahmedabad`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE}/bangalore`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/bhagalpur`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/gst-registration-tripura`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/contact`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },

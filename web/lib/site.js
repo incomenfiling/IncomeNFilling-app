@@ -59,6 +59,7 @@ export function siteGraph() {
           { "@type": "AdministrativeArea", name: "West Bengal" },
           { "@type": "AdministrativeArea", name: "Gujarat" },
           { "@type": "AdministrativeArea", name: "Bihar" },
+          { "@type": "AdministrativeArea", name: "Karnataka" },
           { "@type": "Country", name: "India" },
         ],
         openingHoursSpecification: [

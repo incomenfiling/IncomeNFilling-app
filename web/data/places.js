@@ -71,6 +71,81 @@ export const PLACES = {
     ],
   },
 
+  bangalore: {
+    path: "/bangalore",
+    crumb: "Bangalore",
+    metaTitle: "Tax Consultant in Bangalore: ITR, GST and Accounting | Income N Filing",
+    description: "Income N Filing's Bangalore office at Bhoganahalli Road: ITR, RSU and ESOP returns, GST, startup filings and Tally accounting, with Karnataka's own rules.",
+    eyebrow: "Bhoganahalli Road, Bengaluru · Karnataka",
+    h1: "Tax consultant in Bangalore",
+    waText: "tax and compliance work in Bangalore",
+    checked: "16 December 2026",
+    intro: [
+      "Income N Filing has a branch office at J402A, Rohan Iksha, on Bhoganahalli Road in Bengaluru. We take up income tax returns, GST registration and returns, company and LLP filings, TDS, payroll and accounting in Tally for salaried people, startups and businesses in Bangalore.",
+      "The fee is fixed in writing before we start, government charges are shown separately, and every file is prepared by one person and checked by another.",
+    ],
+    sections: [
+      {
+        h: "What we see most often in Bangalore",
+        paras: ["Bangalore's work looks different from our other offices, because so many clients work in technology or run young companies:"],
+        items: [
+          "Salaried employees of foreign-owned companies who hold RSUs or ESOPs. Shares listed abroad are a foreign asset: they go in Schedule FA of the return even if they were never sold, foreign tax credit needs its own form, and ITR-1 cannot be used at all once you hold a foreign asset.",
+          "People who changed jobs during the year, so two Form 16s and the old and new regime choice have to be reconciled before filing.",
+          "Founders setting up a private limited company or LLP, then keeping up the yearly filings and, where it applies, Startup India (DPIIT) recognition.",
+          "Small companies that need GST returns, TDS, payroll and books handled together, so that the numbers in each filing agree.",
+        ],
+      },
+      {
+        h: "What is different in Bangalore and Karnataka",
+        paras: ["Income tax, GST and company law are central. These points are specific to Karnataka:"],
+        items: [
+          "Professional tax: an employee whose salary or wage is ₹25,000 a month or more pays ₹200 a month and ₹300 in February, which is ₹2,500 for the year. Below ₹25,000 a month there is no professional tax. These rates apply from 1 April 2025 under the Karnataka Tax on Profession, Trades, Callings and Employments (Amendment) Act, 2025, and the employer deducts and pays it.",
+          "Shops and offices, including small offices, come under the Karnataka Shops and Commercial Establishments Act, 1961, which the state Labour Department administers. Registration is done online, and we confirm the current requirement for your premises before filing.",
+          "GST registration follows the general limits in Karnataka: ₹40 lakh a year for a business that only sells goods within the state, and ₹20 lakh for services. Some businesses must register whatever their turnover.",
+          "A company or LLP with its registered office in Karnataka comes under the Registrar of Companies, Bangalore.",
+        ],
+      },
+      {
+        h: "Work we take up from Bangalore",
+        paras: ["The detail, documents and prices for each service are on its own page:"],
+        links: [
+          ["Income tax return (ITR) filing: plans and prices", "/services/itr-filing"],
+          ["Foreign income, RSU and ESOP returns", "/services/foreign-income-rsu-filing"],
+          ["GST registration", "/services/gst-registration"],
+          ["GST return filing", "/services/gst-return-filing"],
+          ["Private limited company registration", "/services/private-limited-company-registration"],
+          ["LLP registration", "/services/llp-registration"],
+          ["Startup India (DPIIT) recognition", "/services/startup-india-registration"],
+          ["Payroll processing", "/services/payroll-processing"],
+          ["Monthly bookkeeping in Tally", "/services/monthly-bookkeeping"],
+          ["All published prices", "/pricing"],
+        ],
+      },
+      {
+        h: "Areas we work with in Bangalore",
+        paras: [
+          "Clients come to us from Bhoganhalli, Bellandur, Marathahalli, Varthur, Kundalahalli, Brookefield, Whitefield, Mahadevapura, Kasavanahalli, Haralur, Carmelaram, Sarjapura, HSR Layout, Koramangala, BTM Layout, Jayanagar, Indiranagar, Domlur and Electronic City, and from across the rest of the city. Most work is done by phone, WhatsApp and shared folders, so nobody has to cross Bangalore traffic for a routine return.",
+        ],
+      },
+    ],
+    office: { city: "Bengaluru", state: "Karnataka", pin: "560103", street: "J402A, Rohan Iksha, Bhoganahalli Road, Bhoganhalli", maps: "https://www.google.com/maps/search/?api=1&query=Income+N+Filing+J402A+Rohan+Iksha+Bhoganahalli+Road+Bengaluru+560103" },
+    faqTitle: "Questions about our Bangalore office",
+    faqs: [
+      { q: "Where is the Income N Filing office in Bangalore?", a: "At J402A, Rohan Iksha, Bhoganahalli Road, Bhoganhalli, Bengaluru, Karnataka 560103. Please call or message before you visit." },
+      { q: "How much professional tax is deducted from a salary in Karnataka?", a: "If your salary is ₹25,000 a month or more, ₹200 a month and ₹300 in February, ₹2,500 for the year. Below ₹25,000 a month there is none. These rates apply from 1 April 2025." },
+      { q: "I hold RSUs from my employer's foreign parent. Can I file ITR-1?", a: "No. Holding a foreign asset, including shares listed abroad, rules out ITR-1. The shares go in Schedule FA even if you have not sold them, and any foreign tax credit needs its own form." },
+      { q: "Which Registrar of Companies covers a company in Bangalore?", a: "The Registrar of Companies, Bangalore, which covers the whole of Karnataka." },
+      { q: "Do I have to come to the office?", a: "No. Most clients send documents by WhatsApp, email or a shared folder. You are welcome to visit if you prefer to meet." },
+      { q: "How is the fee decided?", a: "The fee is fixed in writing before we start, and government charges are shown separately. Prices for standard services are published on our pricing pages." },
+    ],
+    sources: [
+      ["Karnataka Professional Tax portal, Commercial Taxes Department", "https://pt.kar.nic.in/"],
+      ["Labour Department, Government of Karnataka", "https://labour.karnataka.gov.in/"],
+      ["Ministry of Corporate Affairs: Registrars of Companies", "https://www.mca.gov.in/MinistryV2/registrarofcompanies.html"],
+      ["GST Council: Notification No. 10/2019-Central Tax (registration limit for goods)", "https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-10-central-tax-english-2019.pdf"],
+    ],
+  },
+
   bhagalpur: {
     path: "/bhagalpur",
     crumb: "Bhagalpur",

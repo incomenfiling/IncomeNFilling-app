@@ -89,6 +89,7 @@ ${servicePriceLines()}
 - [Kolkata office and services](${SITE}/kolkata)
 - [Tax consultant in Kolkata](${SITE}/tax-consultant-kolkata)
 - [Ahmedabad office: services and Gujarat rules](${SITE}/ahmedabad)
+- [Bangalore office: services and Karnataka rules](${SITE}/bangalore)
 - [Bhagalpur office: services and Bihar rules](${SITE}/bhagalpur)
 - [GST registration in Tripura: the Rs 10 lakh turnover limit](${SITE}/gst-registration-tripura)
 - [Contact](${SITE}/contact)

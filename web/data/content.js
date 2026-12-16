@@ -28,6 +28,7 @@ export const ABOUT_STATS = [
 export const OFFICES = [
   { city: "Kolkata", region: "West Bengal 700039", addr: "38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment", phone: "+91 78905 94600", head: true, page: "/kolkata", lnglat: [88.3794836, 22.5234814], maps: "https://maps.google.com/maps?cid=14165944841428699660" },
   { city: "Ahmedabad", region: "Gujarat 380061", addr: "6, Shri Nath Nagar Society, Near Karmachari Char Rasta, Karmachari Nagar, Near Panchdev Mahadev Mandir, Ghatlodia", phone: "+91 78905 94600", page: "/ahmedabad", lnglat: [72.542292, 23.065305], maps: "https://maps.google.com/maps?cid=7106912742210531539" },
+  { city: "Bengaluru", region: "Karnataka 560103", addr: "J402A, Rohan Iksha, Bhoganahalli Road, Bhoganhalli", phone: "+91 78905 94600", page: "/bangalore", maps: "https://www.google.com/maps/search/?api=1&query=Income+N+Filing+J402A+Rohan+Iksha+Bhoganahalli+Road+Bengaluru+560103" },
   { city: "Bhagalpur", region: "Bihar 812001", addr: "Opposite Dr R N Jha Clinic, Near Head Post Office", phone: "+91 78905 94600", page: "/bhagalpur", lnglat: [86.941155, 25.2429452], maps: "https://maps.google.com/maps?cid=13444683956699863702" },
 ];
 

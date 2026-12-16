@@ -57,7 +57,7 @@ export function OfficeMap({ contactChannels }) {
             </span>
           </div>
           <Head style={{ position: "relative", margin: 0, fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--white)", lineHeight: 1.1 }}>Visit or reach us</Head>
-          <p style={{ position: "relative", margin: "3px 0 0", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)" }}>Offices in Kolkata, Ahmedabad and Bhagalpur · branch teams in Bengaluru and Hyderabad</p>
+          <p style={{ position: "relative", margin: "3px 0 0", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)" }}>Offices in Kolkata, Bengaluru, Ahmedabad and Bhagalpur · branch team in Hyderabad</p>
         </div>
 
         <div className="off-cards">
