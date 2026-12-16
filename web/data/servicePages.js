@@ -54,8 +54,8 @@ export const SERVICE_PAGES = [
       { h: "Documents to keep ready", items: [
         "PAN and Aadhaar of the owner, partners or directors",
         "Passport-size photographs",
-        "Proof of business address (electricity bill, rent agreement or property papers)",
-        "Bank account proof (cancelled cheque or statement)",
+        "Proof of business address (electricity bill, property tax receipt, rent agreement or property papers, or a consent letter with the owner's proof)",
+        "Bank account proof (cancelled cheque or statement). If it is not given in the application, the bank account must be added within 30 days of the grant of registration, or before you first file GSTR-1 or use IFF, whichever is earlier (Rule 10A).",
         "Constitution proof: partnership deed, or incorporation certificate for a company or LLP",
         "Authorisation letter and ID of the authorised signatory, where it applies",
         "A mobile number and email you control, because the OTPs go there",
@@ -71,6 +71,7 @@ export const SERVICE_PAGES = [
         "Rule 14A cases: registration is granted electronically within three working days, after Aadhaar authentication.",
         "Regular route with successful Aadhaar authentication: the officer must act within seven working days.",
         "Where Aadhaar authentication is not done, or the officer orders a physical verification of the premises: up to thirty days.",
+        "If you do not opt for Aadhaar authentication, or the portal flags the application, you must visit a GST Suvidha Kendra for photo capture, biometric and document verification. The ARN is generated only after that visit, which must be booked and completed within 15 days.",
         "If the officer raises a query in FORM GST REG-03, the reply in REG-04 is due within seven working days, and the officer then has seven working days to decide.",
         "We give you the expected date when we confirm the scope.",
       ] },
@@ -832,6 +833,7 @@ export const SERVICE_PAGES = [
         "MGT-7 or MGT-7A: annual return, within 60 days of the AGM. MGT-7A is the shorter form for small companies and one person companies.",
         "DIR-3 KYC: filed in Form DIR-3 KYC Web once every three financial years, by 30 June of the year it falls due. This changed on 31 March 2026; before that it was a yearly filing due 30 September.",
         "Event filings, such as director changes or share allotment, are due within 30 days of the event.",
+        "FY 2025-26 relief: under MCA General Circular 05/2026 of 24 October 2026, AOC-4 can be filed until 31 December 2026 and MGT-7 or MGT-7A until 31 January 2027 without additional fees. It does not extend the AGM date, and filings after these dates are charged additional fees from the original due date.",
       ], note: "The AGM is due by 30 September for a year ending 31 March. The dates run from the actual AGM date. Dates and any relief come from MCA notifications, so we check before filing." },
       { h: "Filings for an LLP", items: [
         "Form 11: annual return, by 30 May.",
@@ -1088,8 +1090,9 @@ export const SERVICE_PAGES = [
       ] },
       { h: "Revised return", items: [
         "If you filed on time or late and found a mistake, you can file a revised return under Section 139(5).",
+        "For AY 2026-27, the Finance Act 2026 lets you revise until 31 March 2027, or until your assessment is completed if that comes earlier.",
+        "Revising on or before 31 December 2026 carries no fee. A revision filed from 1 January 2027 to 31 March 2027 attracts a fee under the new Section 234-I: ₹1,000 if your total income is ₹5 lakh or less, ₹5,000 otherwise.",
         "We compare your return with Form 26AS and AIS and tell you what changes.",
-        "We confirm the last date for revision on the portal before we rely on it.",
       ] },
       { h: "How it works", ordered: true, items: [
         "You send your documents: PAN, Aadhaar, Form 16, Form 26AS, AIS, bank and investment details.",
@@ -1117,6 +1120,7 @@ export const SERVICE_PAGES = [
       { q: "Is there a penalty for filing late?", a: "Yes. A fee under Section 234F of ₹5,000, or ₹1,000 if your total income is ₹5 lakh or less, plus 1% monthly interest on unpaid tax." },
       { q: "Can I still get a refund if I file late?", a: "Yes, if you have a refund due. It can take longer, and the interest on it can be affected." },
       { q: "What is the difference between a belated and a revised return?", a: "A belated return is the first return filed after the due date. A revised return corrects a return that you have already filed." },
+      { q: "What is the last date to revise my return for AY 2026-27?", a: "31 March 2027, or before your assessment is completed, whichever is earlier. Revising on or before 31 December 2026 is free; from 1 January 2027 a fee under Section 234-I applies: ₹1,000 if total income is up to ₹5 lakh, ₹5,000 otherwise. A belated return, for someone who never filed, still closes on 31 December 2026." },
       { q: "Can I file after 31 December 2026?", a: "Not as a belated return. After that date only an updated return (ITR-U) is possible, within 48 months of the end of the assessment year, with additional tax of 25% to 70% of the tax and interest. It cannot be used to claim a refund." },
       { q: "I am owed a refund. What happens if I miss 31 December?", a: "An updated return cannot be used to claim or increase a refund, so a refund for the year is effectively lost once the belated window closes. File the belated return before 31 December." },
       { q: "Can I carry forward my losses if I file late?", a: "Some losses cannot be carried forward when the return is late. We tell you what applies to you." },
