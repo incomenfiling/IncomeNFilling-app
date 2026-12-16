@@ -21,16 +21,16 @@ const securityHeaders = [
       // Cloudflare injects automatically. The report-only policy caught it being
       // blocked on 5 Dec 2026: enforcing the old list would have killed the only
       // cookie-free reader count the blog reporting relies on.
-      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://www.clarity.ms https://*.clarity.ms https://maps.googleapis.com https://maps.gstatic.com https://static.cloudflareinsights.com",
+      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://www.clarity.ms https://*.clarity.ms https://maps.googleapis.com https://maps.gstatic.com https://static.cloudflareinsights.com https://embed.tawk.to https://*.tawk.to",
       "style-src 'self' 'unsafe-inline'",
       "img-src 'self' data: blob: https:",
-      "font-src 'self' data:",
-      "frame-src https://maps.google.com https://www.google.com",
+      "font-src 'self' data: https://*.tawk.to",
+      "frame-src https://maps.google.com https://www.google.com https://*.tawk.to",
       // GA4 posts hits to a regional host (region1.google-analytics.com and
       // friends), not to www.google-analytics.com. The report-only policy
       // caught this on the live site: enforcing the old list would have
       // silently stopped analytics.
-      "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://connect.facebook.net https://maps.googleapis.com https://cloudflareinsights.com https://*.cloudflareinsights.com",
+      "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.clarity.ms https://connect.facebook.net https://maps.googleapis.com https://cloudflareinsights.com https://*.cloudflareinsights.com https://*.tawk.to wss://*.tawk.to",
       "object-src 'none'",
       "base-uri 'self'",
       "frame-ancestors 'self'",

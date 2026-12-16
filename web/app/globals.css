@@ -298,6 +298,8 @@ html{scroll-padding-top:100px}
 .mab{display:none}
 @media(max-width:1023px){.wa-fab{bottom:16px;right:16px;width:48px;height:48px}}
 @media(max-width:639px){.wa-fab{display:none}.mab{display:flex}}
+/* Tawk chat replaces the WhatsApp corner button on desktop and tablet once it has loaded (TawkChat.jsx). */
+@media(min-width:768px){html.tawk-on .wa-fab{display:none}}
 
 /* The lazy office map reserves space so the sections below it do not jump when the
    IntersectionObserver fires. 1145px was never measured against the real thing: at 360px

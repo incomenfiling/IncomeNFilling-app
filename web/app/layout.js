@@ -4,6 +4,7 @@ import { siteGraph, jsonLd } from "@/lib/site";
 import Analytics from "@/components/shared/Analytics";
 import { MobileActionBar } from "@/components/layout/MobileActionBar";
 import { GlobalWhatsApp } from "@/components/layout/GlobalWhatsApp";
+import { TawkChat } from "@/components/layout/TawkChat";
 
 const display = Space_Grotesk({
   variable: "--font-display-face",
@@ -69,6 +70,7 @@ export default function RootLayout({ children }) {
         <main>{children}</main>
         <MobileActionBar />
         <GlobalWhatsApp />
+        <TawkChat />
         <Analytics />
       </body>
     </html>
