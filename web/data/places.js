@@ -74,7 +74,7 @@ export const PLACES = {
   bangalore: {
     path: "/bangalore",
     crumb: "Bangalore",
-    metaTitle: "Tax Consultant in Bangalore: ITR, GST and Accounting | Income N Filing",
+    metaTitle: "Tax Consultant in Bangalore | ITR, GST and Accounting",
     description: "Income N Filing's Bangalore office at Bhoganahalli Road: ITR, RSU and ESOP returns, GST, startup filings and Tally accounting, with Karnataka's own rules.",
     eyebrow: "Bhoganahalli Road, Bengaluru · Karnataka",
     h1: "Tax consultant in Bangalore",

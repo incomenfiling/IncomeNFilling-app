@@ -284,7 +284,7 @@ export const SERVICE_PAGES = [
     h1: "Private Limited Company Registration",
     module: "Company Registration",
     listed: "Private Limited Company",
-    metaTitle: "Pvt Ltd Company Registration | Income N Filing",
+    metaTitle: "Private Limited Company Registration Online in India",
     metaDescription:
       "Pvt Ltd company registration in Kolkata: name approval, SPICe+, DIN, PAN and TAN. One person prepares, another checks, and we file with the Registrar.",
     intro:
@@ -459,7 +459,7 @@ export const SERVICE_PAGES = [
     h1: "LLP Registration",
     module: "Company Registration",
     listed: "LLP Registration",
-    metaTitle: "LLP Registration | Income N Filing",
+    metaTitle: "LLP Registration Online in India: Process and Documents",
     metaDescription:
       "LLP registration in Kolkata: name reservation, FiLLiP, DPIN, LLP agreement, PAN and TAN. One person prepares and another checks before we file.",
     intro:
@@ -544,6 +544,7 @@ export const SERVICE_PAGES = [
   {
     slug: "income-tax-notice-handling",
     guides: [
+      { name: "Scrutiny assessment: fee from ₹12,499", href: "/pricing/income-tax/income-tax-scrutiny-assessment" },
       { name: "Notice and scrutiny prices", href: "/pricing/income-tax/income-tax-notice-reply" },
       { name: "ITR filing: plans and prices", href: "/services/itr-filing" },
       { name: "TDS rate chart: every section, rate and threshold", href: "/tools/tds-rate-chart" },
@@ -599,7 +600,7 @@ export const SERVICE_PAGES = [
     h1: "Monthly Bookkeeping",
     module: "Accounting",
     listed: "Monthly Bookkeeping",
-    metaTitle: "Monthly Bookkeeping | Income N Filing",
+    metaTitle: "Monthly Bookkeeping in Tally | Online Accounting Services",
     metaDescription:
       "Monthly bookkeeping in Kolkata: entries, bank reconciliation, GST matching and monthly reports in Tally or Excel. One person prepares, another checks.",
     intro:
@@ -636,6 +637,9 @@ export const SERVICE_PAGES = [
   {
     slug: "professional-tax",
     guides: [
+      { name: "PTRC yearly plan: monthly payment and Form III", href: "/pricing/professional-tax/ptrc-yearly-plan-monthly-payment-and-form-iii" },
+      { name: "PTEC yearly payment", href: "/pricing/professional-tax/ptec-yearly-payment" },
+      { name: "Other professional tax services", href: "/pricing/professional-tax/professional-tax-other-services" },
       { name: "Professional tax prices", href: "/pricing/professional-tax" },
       { name: "Monthly bookkeeping and payroll", href: "/services/monthly-bookkeeping" },
       { name: "Due dates for every return", href: "/tools/due-date-calendar" },
@@ -1294,6 +1298,7 @@ export const SERVICE_PAGES = [
     slug: "capital-gains-advisory",
     updated: "2026-12-16",
     guides: [
+      { name: "Complex case ITR filing: fee and scope", href: "/pricing/income-tax/complex-case-filing" },
       { name: "Capital gains ITR prices", href: "/pricing/income-tax/itr-2-capital-gains-and-investors" },
       { name: "ITR-2 and the other ITR plans", href: "/services/itr-filing" },
       { name: "Due dates for every return", href: "/tools/due-date-calendar" },
@@ -2747,6 +2752,7 @@ export const SERVICE_PAGES = [
     slug: "nri-income-tax-filing",
     updated: "2026-12-16",
     guides: [
+      { name: "Complex case ITR filing: fee and scope", href: "/pricing/income-tax/complex-case-filing" },
       { name: "ITR plans and prices", href: "/pricing/income-tax" },
       { name: "Living in the USA: India tax filing and treaty papers", href: "/services/nri-income-tax-filing-usa" },
       { name: "Foreign income, RSU and Schedule FA filing", href: "/services/foreign-income-rsu-filing" },
@@ -2912,7 +2918,7 @@ export const SERVICE_PAGES = [
     h1: "Startup India Registration in Kolkata",
     module: "Company Registration",
     listed: "Startup India Registration",
-    metaTitle: "Startup India Registration in Kolkata | Income N Filing",
+    metaTitle: "Startup India (DPIIT) Registration Online | Income N Filing",
     metaDescription:
       "Startup India has two steps: a profile on the hub, and DPIIT recognition. Only the second one carries benefits. The tax holiday needs a third application.",
     intro:
