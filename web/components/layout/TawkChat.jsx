@@ -2,6 +2,7 @@
 import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { useConsent } from "@/lib/consent";
+import { postLead } from "@/lib/postLead";
 
 // Tawk live chat (owner, 16 Dec 2026): desktop and tablet only (768px and up).
 // Phones keep the bottom Call / WhatsApp / Book bar, because WhatsApp opens the
@@ -25,12 +26,53 @@ function allowed() {
   }
 }
 
+// Chat leads go into the same pipeline as every website form (owner, 16 Dec 2026):
+// /api/leads -> Apps Script -> Website Leads sheet -> INF | Meta Leads - MASTER,
+// plus the email to sales@, Payel and Shubham. tawk.to's own webhooks carry no phone
+// number, so the details are taken here, from the pre-chat and offline forms.
+// tawk.to passes the answers as [{label, answer}] (pre-chat) or as
+// {name, email, message, questions:[{label, answer}]} (offline); both are read.
+function answers(data) {
+  const out = [];
+  const add = (label, answer) => {
+    if (answer == null || answer === "") return;
+    out.push([String(label || "").toLowerCase(), String(answer).trim()]);
+  };
+  const walk = (d) => {
+    if (!d) return;
+    if (Array.isArray(d)) {
+      d.forEach((q) => q && typeof q === "object" && add(q.label || q.name || q.question, q.answer ?? q.value));
+      return;
+    }
+    if (typeof d === "object") {
+      Object.entries(d).forEach(([k, v]) => (k === "questions" ? walk(v) : typeof v !== "object" && add(k, v)));
+    }
+  };
+  walk(data);
+  return out;
+}
+
+function chatLead(data, kind) {
+  const list = answers(data);
+  const pick = (re) => (list.find(([l]) => re.test(l)) || [])[1] || "";
+  const name = pick(/name/);
+  const email = pick(/e-?mail/) || (list.find(([, a]) => /^\S+@\S+\.\S+$/.test(a)) || [])[1] || "";
+  const phone = pick(/phone|mobile|whatsapp|number/) || (list.find(([, a]) => /^\+?[\d\s-]{8,}$/.test(a)) || [])[1] || "";
+  const service = pick(/service|need|help/);
+  const message = pick(/message/);
+  if (!name || (!phone && !email)) return;
+  const notes = [kind === "offline" ? "Live chat, offline form (nobody was online)" : "Live chat, pre-chat form", message].filter(Boolean).join(": ");
+  postLead({ name, phone, email, property: service, notes, source: kind === "offline" ? "live_chat_offline" : "live_chat" }).catch(() => {});
+}
+
 function loadTawk() {
   if (document.getElementById("tawk-script")) return;
   if (!window.matchMedia("(min-width: 768px)").matches) return;
   window.Tawk_API = window.Tawk_API || {};
   window.Tawk_LoadStart = new Date();
   window.Tawk_API.onLoad = () => document.documentElement.classList.add("tawk-on");
+  window.Tawk_API.onPrechatSubmit = (data) => chatLead(data, "prechat");
+  window.Tawk_API.onOfflineSubmit = (data) => chatLead(data, "offline");
   const s = document.createElement("script");
   s.id = "tawk-script";
   s.async = true;
