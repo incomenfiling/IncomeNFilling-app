@@ -323,6 +323,8 @@ export const PRICE_DETAILS = {
     terms: [
       "Fees are professional fees only. No government fee applies to LUT.",
       "An LUT is valid for one financial year and must be filed again each year.",
+      "File it at the start of each financial year, before your first export. The most common problem we see is not that the form goes wrong, but that it is never filed: the business remembers only when an export is already made. Once the documents are ready, filing takes about 30 minutes.",
+      "Missed it? CBIC has said a delay in filing the LUT may be condoned and the LUT allowed after the export, depending on the facts of each case (Circular No. 37/11/2018-GST, later replaced by Circular No. 125/44/2019-GST with similar wording). File it as soon as you notice, with a short letter explaining the delay. Acceptance is the officer's decision.",
       "A service counts as an export only when you are paid in foreign currency, or in rupees where the RBI allows it.",
       "100% advance. Not refundable once Form RFD-11 is filed and the ARN is generated.",
       "The checklist and guide are general information, not legal advice, and do not promise any result.",

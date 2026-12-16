@@ -973,6 +973,7 @@ export const SERVICE_PAGES = [
     metaTitle: "FSSAI Licence or Registration: Basic, State or Central?",
     metaDescription:
       "Which FSSAI licence does your food business need: basic registration, state licence or central licence? Government fees, documents and how we apply on FoSCoS.",
+    updated: "2026-12-16",
     intro:
       "We pick the right FSSAI category for your food business, prepare the application on the FoSCoS portal and follow it up until you receive your registration or licence. One person prepares the application and another checks it. The fee is fixed in writing, and the government fee is paid at actuals.",
     whoNeeds: [
@@ -990,9 +991,23 @@ export const SERVICE_PAGES = [
         "Some activities need a particular category whatever the turnover, so we check your activity as well as your turnover.",
       ], note: "These limits come from an FSSAI order dated 13 March 2026, in force from 1 April 2026. Earlier limits were lower. We confirm the current rules on FoSCoS before we file." },
       { h: "What you pay the government", items: [
-        "The government fee depends on the category and on your activity.",
-        "It is paid on the FoSCoS portal at actuals, and we show it to you before you pay.",
+        "Basic registration: ₹100 a year.",
+        "State licence: ₹5,000 a year.",
+        "Central licence: ₹7,500 a year.",
+        "These are the general rates on FSSAI's eligibility list updated on 1 April 2026. A few activities have their own rate or category, so we confirm yours first.",
+        "You can pay the fee for one year or several years at once. It is paid on the FoSCoS portal at actuals, and we show it to you before you pay.",
         "Our fee is for professional work, and it is quoted in writing before we start.",
+      ], note: "Many guides still quote the old limits of ₹12 lakh and ₹20 crore. Those were replaced from 1 April 2026." },
+      { h: "How long it takes", items: [
+        "Basic registration: the authority must grant it, reject it or order an inspection within 7 days of a complete application. If it does nothing, FSSAI's own order says the registration is issued on the 8th day.",
+        "If an inspection is ordered for a registration, a decision is due within 30 days.",
+        "State or central licence: due within 60 days of the application ID for a complete application. If the authority takes no action, FSSAI's order says the licence is issued on the 61st day.",
+        "In a recent month we handled about 50 to 70 FSSAI applications. Basic registrations usually go through quickly. Licences are where files get held up, so we track each one and reply to every query until a decision is made.",
+      ], note: "The clock runs only on a complete application, which is why we check the category and documents before filing." },
+      { h: "Licences issued from 1 April 2026 do not need renewal", items: [
+        "FSSAI says a licence or registration issued on or after 1 April 2026 stays valid unless it is suspended, cancelled or surrendered.",
+        "The fee is still paid. You choose how many years to pay for at a time.",
+        "For a licence issued before that date, the move to the new system is still being rolled out on FoSCoS, so we check your licence's position for you.",
       ] },
       { h: "How it works", ordered: true, items: [
         "You tell us what food you make, sell or serve, and your turnover.",
@@ -1012,6 +1027,7 @@ export const SERVICE_PAGES = [
         "Applying in the wrong category, which gets the application rejected",
         "Taking only a basic registration when your activity needs a licence",
         "Premises details that do not match the address proof",
+        "Not answering the authority's query in time, which can get the file rejected",
         "Forgetting to change your details or category when your business grows",
         "Selling or running without any registration",
       ] },
@@ -1021,11 +1037,11 @@ export const SERVICE_PAGES = [
       { q: "Do I need FSSAI to sell food?", a: "Food businesses need a registration or a licence. Which one depends on your turnover and your activity. We tell you what applies." },
       { q: "What are the turnover limits?", a: "From 1 April 2026: registration up to ₹1.5 crore, state licence above ₹1.5 crore and up to ₹50 crore, and central licence above ₹50 crore." },
       { q: "I am a home-based food seller. What do I need?", a: "Most small sellers fall under basic registration. Some activities need a licence whatever the turnover, so we check your activity first." },
-      { q: "What is the government fee?", a: "It depends on the category and your activity. It is paid on FoSCoS at actuals, and we show it to you before you pay." },
-      { q: "Does my licence need renewal?", a: "It depends on your category and the date it was issued. We tell you the validity and any date to remember once your registration or licence is issued." },
+      { q: "What is the government fee?", a: "Generally ₹100 a year for basic registration, ₹5,000 a year for a state licence and ₹7,500 a year for a central licence. A few activities differ, so we confirm yours. It is paid on FoSCoS at actuals." },
+      { q: "Does my licence need renewal?", a: "A licence or registration issued on or after 1 April 2026 does not need renewal; it stays valid unless suspended, cancelled or surrendered. The fee is still paid, for one or more years at a time. For older licences we check the position on FoSCoS." },
       { q: "Can I change my category or details later?", a: "Yes. We help you change the details or move to the right category on FoSCoS." },
       { q: "What if my application is rejected?", a: "We read the reason, correct the application and file again, and tell you what is needed." },
-      { q: "How long does it take?", a: "It depends on the category, the authority and your documents being complete. We tell you the steps and where your file stands." },
+      { q: "How long does it take?", a: "A basic registration is due within 7 days of a complete application, or 30 days if an inspection is ordered. A state or central licence is due within 60 days. We tell you where your file stands at each step." },
       { q: "What if you make a mistake in my application?", a: "We tell you, fix it, and cover any extra government fee that arises from our error, provided you gave accurate details on time. Terms apply." },
     ],
   },
