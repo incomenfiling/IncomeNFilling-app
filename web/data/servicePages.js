@@ -1025,11 +1025,11 @@ export const SERVICE_PAGES = [
     h1: "Belated and Revised ITR Filing",
     module: "Income Tax",
     listed: "Belated & Revised ITR",
-    metaTitle: "Belated and Revised ITR Filing | Income N Filing",
+    metaTitle: "Belated ITR Filing by 31 December 2026: Late Fee and Steps",
     metaDescription:
-      "File a belated or revised return in Kolkata for AY 2026-27 before 31 December 2026. We calculate the late fee and interest before you commit.",
+      "Missed the ITR due date? File a belated return for AY 2026-27 by 31 December 2026, from anywhere in India. We work out the late fee and interest first.",
     intro:
-      "If you missed the due date, or filed a return with a mistake, you can still file a belated or revised return. We tell you the late fee and interest first, prepare the return, and file it with the right documents. One person prepares the return and another checks it before filing. The fee is fixed in writing.",
+      "If you missed the due date for your income tax return for the financial year 2025-26, you can still file a belated return until 31 December 2026, with a late fee of ₹5,000, or ₹1,000 if your total income is ₹5 lakh or less. After that date the belated route closes and only an updated return with additional tax remains. We file belated and revised returns online for clients anywhere in India: we tell you the late fee and interest first, one person prepares the return and another checks it, and the fee is fixed in writing.",
     whoNeeds: [
       "Taxpayers who did not file their return for AY 2026-27 by the due date",
       "Taxpayers who filed on time but found a mistake or a missed income",
@@ -1071,7 +1071,12 @@ export const SERVICE_PAGES = [
         "Forgetting to e-verify the return after filing",
         "Ignoring a defective return notice",
       ] },
-      { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and file belated and revised returns for clients across India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
+      { h: "After 31 December: the updated return (ITR-U)", items: [
+        "Once the belated window closes, a return for the year can only be filed as an updated return, within 48 months from the end of the assessment year.",
+        "It costs more: additional tax of 25% of the tax and interest if filed within 12 months of the end of the assessment year, 50% within 24 months, 60% within 36 months and 70% within 48 months.",
+        "It cannot be used to claim or increase a refund, to lower your tax, or to file a NIL or loss return. If you are owed a refund, 31 December is effectively your last chance to claim it.",
+      ], note: "This is why filing the belated return before 31 December is almost always cheaper. We check whether an updated return is allowed in your case before advising it." },
+      { h: "Filed from anywhere in India", text: "Returns are filed online, so we file belated and revised returns for clients in every state. Our head office is at New Ballygunge Palace, Kolkata, with offices in Bengaluru, Ahmedabad and Bhagalpur. Message us on WhatsApp or book a 20-min call, Monday to Saturday, 10:00 to 19:00. Send your documents early in the week: the portal is slowest in the last days of December." },
       {"h": "Documents we need", "text": "Keep these ready before we prepare a belated or revised return.", "items": ["PAN and Aadhaar, with the mobile number and email linked to your e-filing account", "Form 16 from each employer, if you had salary income", "Form 26AS and the Annual Information Statement (AIS) from the e-filing portal", "Bank statements for every account, including savings interest", "Details and proofs of deductions you wish to claim, such as insurance premium, home loan interest and donation receipts", "Capital gains statements from your broker or mutual fund, if you sold anything", "For a revised return, the acknowledgement of the return you filed earlier"]},
     ],
     faqs: [
@@ -1079,7 +1084,8 @@ export const SERVICE_PAGES = [
       { q: "Is there a penalty for filing late?", a: "Yes. A fee under Section 234F of ₹5,000, or ₹1,000 if your total income is ₹5 lakh or less, plus 1% monthly interest on unpaid tax." },
       { q: "Can I still get a refund if I file late?", a: "Yes, if you have a refund due. It can take longer, and the interest on it can be affected." },
       { q: "What is the difference between a belated and a revised return?", a: "A belated return is the first return filed after the due date. A revised return corrects a return that you have already filed." },
-      { q: "Can I file after 31 December 2026?", a: "The belated window closes then. An updated return (ITR-U) may be possible in some cases, under its own conditions. Talk to us before you decide." },
+      { q: "Can I file after 31 December 2026?", a: "Not as a belated return. After that date only an updated return (ITR-U) is possible, within 48 months of the end of the assessment year, with additional tax of 25% to 70% of the tax and interest. It cannot be used to claim a refund." },
+      { q: "I am owed a refund. What happens if I miss 31 December?", a: "An updated return cannot be used to claim or increase a refund, so a refund for the year is effectively lost once the belated window closes. File the belated return before 31 December." },
       { q: "Can I carry forward my losses if I file late?", a: "Some losses cannot be carried forward when the return is late. We tell you what applies to you." },
       { q: "I have several years pending. Can you help?", a: "Yes. We check which years can still be filed, give you the fee and interest for each, and file them in order." },
       { q: "Do I need to e-verify?", a: "Yes. A return is not complete until it is e-verified. We do this with you and send the acknowledgement." },
