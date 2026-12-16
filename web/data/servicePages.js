@@ -32,6 +32,7 @@ export const SERVICE_PAGES = [
     sections: [
       { h: "Simplified registration under Rule 14A", text: "Rule 14A is an optional scheme for small taxpayers, in force since 1 November 2025.", items: [
         "It is for businesses whose monthly output tax liability on supplies to registered persons will not exceed ₹2.5 lakh.",
+        "Only tax on sales to GST-registered buyers is counted. Tax on sales to customers who are not registered (B2C) is left out, so a shop or other business that sells mainly to the public can usually qualify.",
         "If you qualify, registration is granted electronically within three working days of the application reference number (ARN), after successful Aadhaar authentication.",
         "Aadhaar authentication is needed for the primary authorised signatory and at least one promoter or partner.",
         "If you do not qualify, your application goes through the regular route. That can take longer and can involve queries from the officer.",
@@ -73,6 +74,14 @@ export const SERVICE_PAGES = [
         "If the officer raises a query in FORM GST REG-03, the reply in REG-04 is due within seven working days, and the officer then has seven working days to decide.",
         "We give you the expected date when we confirm the scope.",
       ] },
+      { h: "What we see in practice", text: "In one recent month we filed 166 GST registrations: 18 under Rule 14A and 148 by the regular route. This is what those files showed.", items: [
+        "Rule 14A: most were granted within 30 minutes to one working day. The longest took three days.",
+        "Regular route: usually 7 to 21 working days, depending on whether the officer raised a query.",
+        "The queries we see most often ask for photos of the premises from inside and outside with the GPS location showing, a trade licence, or a notarised rent agreement.",
+        "We advise against Rule 14A when tax on sales to registered buyers will cross ₹2.5 lakh a month. A business that sells mainly to the public usually stays well inside the limit.",
+        "Rule 14A is granted automatically, so there is usually no query stage. The premises and documents must still be genuine: the officer can verify the place of business after registration.",
+        "Many older Kolkata premises are held without a written rent agreement. The application form now lists the documents accepted for each type of premises, including consent-based premises, and we tell you which fits yours before we file.",
+      ], note: "These are our own figures, not a promise for your case. Your timeline depends on your documents and the officer." },
       { h: "What affects the fee", items: [
         "The type of entity: proprietor, partnership, company or LLP",
         "The number of places of business",
@@ -723,6 +732,7 @@ export const SERVICE_PAGES = [
     metaTitle: "MSME (Udyam) Registration | Income N Filing",
     metaDescription:
       "Udyam registration in Kolkata: category check, NIC activity code, Udyam number and certificate, plus updates and reprints. The government fee is zero.",
+    updated: "2026-12-16",
     intro:
       "We check whether Udyam helps your business, choose the right NIC activity code, file the application and send you the Udyam number and certificate. One person prepares the application and another checks it before it is filed. The government charges nothing for Udyam registration or update. Our fee is only for our work, and it is fixed in writing.",
     whoNeeds: [
@@ -765,6 +775,12 @@ export const SERVICE_PAGES = [
         "Closing or cancelling an Udyam.",
         "Help with schemes after registration, such as NSIC, CGTMSE or an MSME loan. We first tell you if you qualify.",
       ] },
+      { h: "When your consultant's mobile number is on your Udyam", text: "This is a problem we see often. Someone files the Udyam for you and gives their own mobile number or email. Every OTP for login, update or a lost number then goes to them, not to you. The registration still belongs to your business.", items: [
+        "First ask the person who filed it to change the contact details to yours.",
+        "If that is not possible, raise a grievance through the option on the official Udyam portal.",
+        "With the grievance, submit your own documents showing that the enterprise is yours, and a mobile number linked to your Aadhaar.",
+        "Once the contact details are corrected, you can log in, update details and print the certificate yourself.",
+      ], note: "We have fixed this for clients through the grievance route. To avoid it, always give your own mobile number and email when anyone files for you." },
       { h: "Common mistakes to avoid", items: [
         "Wrong NIC activity code, which can block scheme benefits later",
         "Details that do not match Aadhaar or PAN, which can get the application rejected",
@@ -781,6 +797,7 @@ export const SERVICE_PAGES = [
       { q: "Does Udyam need renewal?", a: "No. Udyam registration does not need renewal. You should update the details when they change." },
       { q: "Can I register under someone else's PAN?", a: "No. Udyam is registered in the name of the PAN holder and cannot be moved to another person." },
       { q: "I lost my Udyam number. What now?", a: "We recover your number and reprint your certificate. We can also fix wrong details on it." },
+      { q: "My Udyam has my consultant's mobile number. How do I change it?", a: "Ask them to change it first. If they cannot, raise a grievance on the official Udyam portal with your own documents and a mobile number linked to your Aadhaar. We have done this for clients." },
       { q: "Does Udyam give me a loan?", a: "No. Udyam is a registration. It can help you apply for loan schemes, but approval is the bank's decision." },
       { q: "Can my application be rejected?", a: "Yes, if your details do not match your Aadhaar and PAN. We check this first and tell you how to fix it before we file." },
       { q: "What if you make a mistake in my application?", a: "We tell you, fix it, and cover any extra cost that arises from our error, provided you gave accurate details on time. Terms apply." },
