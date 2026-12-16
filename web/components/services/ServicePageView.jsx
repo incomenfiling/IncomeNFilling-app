@@ -109,9 +109,10 @@ export function ServicePageView({ data }) {
                     <li key={s.href} style={LI}><a href={s.href} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-700, var(--navy-900))", textDecoration: "underline" }}>{s.name}</a></li>
                   ))}
                 </ul>
-                {data.updated && <p style={{ ...P, marginTop: 10, fontSize: "var(--text-sm)" }}>Page last updated: {formatDate(data.updated)}</p>}
               </>
             )}
+
+            {data.updated && <p style={{ ...P, marginTop: 16, fontSize: "var(--text-sm)" }}>Page last updated: {formatDate(data.updated)}</p>}
 
             {data.faqs && data.faqs.length > 0 && (
               <>
