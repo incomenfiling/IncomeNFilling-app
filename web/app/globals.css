@@ -299,7 +299,16 @@ html{scroll-padding-top:100px}
 @media(max-width:1023px){.wa-fab{bottom:16px;right:16px;width:48px;height:48px}}
 @media(max-width:639px){.wa-fab{display:none}.mab{display:flex}}
 /* Tawk chat replaces the WhatsApp corner button on desktop and tablet once it has loaded (TawkChat.jsx). */
-@media(min-width:768px){html.tawk-on .wa-fab{display:none}}
+/* Chat button (TawkChat.jsx): stacked above the WhatsApp button, above the phone bar.
+   Hidden once tawk has loaded, because tawk then draws its own bubble in the same place. */
+.chat-fab{display:flex;right:26px;bottom:96px;width:56px;height:56px}
+@media(max-width:639px){.chat-fab{right:16px;width:48px;height:48px;bottom:calc(62px + env(safe-area-inset-bottom))}}
+html.tawk-on .chat-fab{display:none}
+/* While the cookie banner is open it covers this corner on phones; keep the chat button clickable on top (the banner buttons sit on the left). */
+body:has(.cc-bar) .chat-fab{z-index:151!important}
+.chat-fab:focus-visible{outline:3px solid var(--gold-500);outline-offset:3px}
+.chat-fab-spin{width:22px;height:22px;border-radius:50%;border:3px solid rgba(255,255,255,.35);border-top-color:var(--white);animation:chat-spin .8s linear infinite}
+@keyframes chat-spin{to{transform:rotate(360deg)}}
 
 /* The lazy office map reserves space so the sections below it do not jump when the
    IntersectionObserver fires. 1145px was never measured against the real thing: at 360px
