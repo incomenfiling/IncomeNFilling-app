@@ -52,6 +52,8 @@ const nextConfig = {
   images: { unoptimized: true },
   async headers() {
     return [
+      // Brand images (LinkedIn and listing banners) may be fetched by other sites.
+      { source: "/brand/:path*", headers: [{ key: "Access-Control-Allow-Origin", value: "*" }, { key: "X-Robots-Tag", value: "noindex" }] },
       { source: "/:path*", headers: securityHeaders },
       // Google Business Profile post images live in public/gbp so GBP can fetch
       // them by URL. They are not part of the site, so keep them out of the
