@@ -5,7 +5,7 @@
 // a row to "INF Website Lead BACKUP (failed enquiries)" and emails sales@ with the lead.
 // The key below only stops random posts filling the backup sheet; it guards nothing else.
 // This runs on the server only (app/api/leads/route.js); never import it in browser code.
-const BACKUP_URL = "";
+const BACKUP_URL = "https://script.google.com/macros/s/AKfycbwgLPPpbXMdEp_xtWAHnFsg803EjFM_ugIjT1oC5xwSb-Zynxjn0-uIuaSAuDBX7jOCrQ/exec";
 const BACKUP_KEY = "infbk-7k2q9x";
 
 export async function sendLeadToBackup({ name, phone, email, property, notes, source }) {
