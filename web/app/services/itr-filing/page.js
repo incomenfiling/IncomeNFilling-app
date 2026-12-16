@@ -57,6 +57,27 @@ const FEE = [
   "Whether your records are ready",
   "Any notice involved",
 ];
+const OFFICES_LIST = [
+  ["Kolkata (head office)", "/kolkata"],
+  ["Bengaluru", "/bangalore"],
+  ["Ahmedabad", "/ahmedabad"],
+  ["Bhagalpur", "/bhagalpur"],
+];
+const RELATED = [
+  ["NRI income tax return", "/services/nri-income-tax-filing"],
+  ["Foreign income, RSU and ESOP returns", "/services/foreign-income-rsu-filing"],
+  ["Capital gains on shares, mutual funds and property", "/services/capital-gains-advisory"],
+  ["Belated or revised return", "/services/belated-revised-itr-filing"],
+  ["Income tax notice reply", "/services/income-tax-notice-handling"],
+  ["Advance tax", "/services/advance-tax"],
+  ["Tax planning", "/services/tax-planning"],
+  ["TDS return filing for employers and businesses", "/services/tds-return-filing"],
+  ["Income tax due dates calendar", "/tools/due-date-calendar"],
+  ["Document checklists to download", "/tools/document-checklists"],
+];
+const LinkList = ({ items }) => (
+  <ul style={{ margin: 0, paddingLeft: 22 }}>{items.map(([t, h]) => <li key={h} style={LI}><Link prefetch={false} href={h} style={{ color: "var(--navy-800)", fontWeight: 600, display: "inline-block", padding: "4px 0" }}>{t}</Link></li>)}</ul>
+);
 const MISTAKES = [
   "Not matching your AIS and Form 26AS with the return",
   "Leaving out small interest income",
@@ -82,7 +103,7 @@ export default function ITRFilingPage() {
           <div>
             <h1 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-4xl)", color: "var(--navy-900)", margin: "0 0 16px" }}>Income Tax Return (ITR) Filing</h1>
             <p style={{ ...P, maxWidth: 640 }}>
-              We prepare and file income tax returns for salaried people, professionals, traders and businesses. Every return is prepared by one person and checked by another, before and after filing.
+              We prepare and file income tax returns online for salaried people, investors, professionals, traders, NRIs and firms, anywhere in India. You send documents by WhatsApp, email or a shared folder; one person prepares the return and a second person checks it before it is filed, and the fee is fixed in writing before we start.
             </p>
             <div className="itr-topcta">
               <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", color: "var(--navy-900)" }}>
@@ -107,6 +128,17 @@ export default function ITRFilingPage() {
             <ol style={{ margin: 0, paddingLeft: 22 }}>{STEPS.map((t) => <li key={t} style={LI}>{t}</li>)}</ol>
             <h2 style={H2}>Timeline</h2>
             <p style={P}>It depends on when your documents arrive and how complex the return is. We give you the expected date when we confirm the scope. Do not leave it to the last week, because portal problems or missing documents can push you past the due date.</p>
+            <h2 style={H2}>Old or new tax regime</h2>
+            <p style={P}>The new regime is the default. For the financial year 2025-26, a resident individual with taxable income up to ₹12 lakh pays no tax under it because of the rebate, and a salaried person also gets a standard deduction of ₹75,000. The old regime can still work out cheaper if you have large deductions such as home loan interest, HRA and 80C investments. We work out your tax under both on your own numbers before filing, and file under the lower one where you are allowed to choose.</p>
+            <h2 style={H2}>Refunds and e-verification</h2>
+            <List items={[
+              "A return is complete only after it is e-verified, within 30 days of filing. We help you do it with Aadhaar OTP or net banking.",
+              "A refund is paid only into a bank account that is pre-validated on the income tax portal. We check this before filing.",
+              "You can track the refund on the income tax e-filing portal. If it is held up or adjusted against an old demand, we look into it.",
+              "Match your return with your AIS and Form 26AS before filing. A mismatch is the most common reason for a notice or a delayed refund.",
+            ]} />
+            <h2 style={H2}>The Income-tax Act, 2025</h2>
+            <p style={P}>A new Income-tax Act came into force on 1 April 2026 and renumbers most sections and forms. Returns for the financial year 2025-26 are still filed under the Income-tax Act, 1961, even when filed after 1 April 2026. Forms, certificates and payments made from 1 April 2026 follow the new Act. We use the law that applies to your year.</p>
             <h2 style={H2}>What affects the fee</h2>
             <List items={FEE} />
             <p style={{ ...P, marginTop: 12 }}>The fee is fixed and quoted in writing before we start. Government charges, such as a late fee, are separate.</p>
@@ -114,8 +146,11 @@ export default function ITRFilingPage() {
             <List items={MISTAKES} />
             <h2 style={H2}>If your case is not a plain return</h2>
             <p style={P}>Missed the due date? A <Link href="/services/belated-revised-itr-filing" style={{ color: "var(--navy-800)", fontWeight: 600 }}>belated or revised return</Link> is priced the same as a normal one. Sold shares, property or crypto? See <Link href="/services/capital-gains-advisory" style={{ color: "var(--navy-800)", fontWeight: 600 }}>capital gains</Link>. Living abroad? See <Link href="/services/nri-income-tax-filing" style={{ color: "var(--navy-800)", fontWeight: 600 }}>NRI income tax filing</Link>. Already received something from the department? See <Link href="/services/income-tax-notice-handling" style={{ color: "var(--navy-800)", fontWeight: 600 }}>income tax notice reply</Link>. Deducting tax on payments you make? That is <Link href="/services/tds-return-filing" style={{ color: "var(--navy-800)", fontWeight: 600 }}>TDS return filing</Link>.</p>
-            <h2 style={H2}>In Kolkata</h2>
-            <p style={P}>We are based at New Ballygunge Palace, Kolkata and file returns for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00. Missed the due date? Read our guide to the <Link href="/blog/missed-itr-deadline-belated-return-31-december-2026" style={{ color: "var(--navy-800)", fontWeight: 600 }}>belated return</Link>.</p>
+            <h2 style={H2}>Other income tax services</h2>
+            <LinkList items={RELATED} />
+            <h2 style={H2}>Filed for you from anywhere in India</h2>
+            <p style={P}>Income tax returns are filed online, so where you live does not matter. Our head office is at New Ballygunge Palace, Kolkata, and we have offices in Bengaluru, Ahmedabad and Bhagalpur if you prefer to meet. Message us on WhatsApp or book a 20-min call, Monday to Saturday, 10:00 to 19:00.</p>
+            <LinkList items={OFFICES_LIST} />
             <h2 style={H2}>Questions and answers</h2>
             <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
               {ITR_FAQ.map((f) => (

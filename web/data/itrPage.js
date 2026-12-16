@@ -6,6 +6,12 @@ export const ITR_FAQ = [
   { q: "Should I choose the old or the new tax regime?", a: "The new regime is the default for most people, and the old one is available where you are eligible. We compare both on your numbers before filing." },
   { q: "I made a mistake in a filed return. What now?", a: "A revised return can be filed within the time allowed under the Income-tax Act. Check the last date on the income tax portal, and contact us early so we can correct it." },
   { q: "I received an income tax notice. Can you help?", a: "Yes. We help you read the notice and prepare a reply. See our income tax notice reply service for details." },
+  { q: "Can you file my return if I live in another city or state?", a: "Yes. Returns are filed online, so we file for clients in every state. You send documents by WhatsApp, email or a shared folder, and we have offices in Kolkata, Bengaluru, Ahmedabad and Bhagalpur if you prefer to meet." },
+  { q: "Is there tax on income up to ₹12 lakh?", a: "Under the new regime, for the financial year 2025-26, a resident individual with taxable income up to ₹12 lakh pays no tax because of the rebate, and a salaried person gets a standard deduction of ₹75,000 on top. You may still have to file a return. We check both regimes on your numbers." },
+  { q: "How long does a refund take?", a: "It depends on the department's processing. A refund is paid only into a bank account pre-validated on the portal, and only after the return is e-verified. We check both before filing and follow up if it is delayed." },
+  { q: "What is AIS and why does it matter?", a: "The Annual Information Statement shows the income and transactions the department already knows about: salary, interest, dividends, share sales and more. Your return should match it, or you may get a notice." },
+  { q: "Can I file ITR-1 if I hold foreign shares or RSUs?", a: "No. Holding any foreign asset, including shares listed abroad, rules out ITR-1. The asset must be reported in Schedule FA even if nothing was sold." },
+  { q: "How much do you charge?", a: "Prices for each type of return are published on our income tax price page, starting with salaried returns. The fee is fixed in writing before we start, and government charges such as a late fee are separate." },
   { q: "What if you make a mistake in my return?", a: "We tell you, fix it, and cover any penalty or late fee that arises from our error, provided you gave accurate documents before the due date. Terms apply." },
 ];
 

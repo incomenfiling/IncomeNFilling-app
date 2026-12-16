@@ -1370,6 +1370,7 @@ export const SERVICE_PAGES = [
     slug: "foreign-income-rsu-filing",
     updated: "2026-12-16",
     guides: [
+      { name: "Income tax return (ITR) filing: forms, documents and prices", href: "/services/itr-filing" },
       { name: "ITR plans and prices", href: "/pricing/income-tax" },
       { name: "If you never disclosed a foreign asset", href: "/services/fast-ds-foreign-asset-disclosure" },
       { name: "NRI income tax filing", href: "/services/nri-income-tax-filing" },
@@ -1447,6 +1448,7 @@ export const SERVICE_PAGES = [
   {
     slug: "fast-ds-foreign-asset-disclosure",
     guides: [
+      { name: "Income tax return (ITR) filing: forms, documents and prices", href: "/services/itr-filing" },
       { name: "Foreign income, RSU and Schedule FA filing", href: "/services/foreign-income-rsu-filing" },
       { name: "ITR plans and prices", href: "/pricing/income-tax" },
       { name: "Income tax notice handling", href: "/services/income-tax-notice-handling" },
@@ -2067,6 +2069,7 @@ export const SERVICE_PAGES = [
     slug: "form-145-146-foreign-remittance",
     updated: "2026-12-16",
     guides: [
+      { name: "Income tax return (ITR) filing: forms, documents and prices", href: "/services/itr-filing" },
       { name: "Foreign income and RSU filing", href: "/services/foreign-income-rsu-filing" },
       { name: "NRI income tax filing", href: "/services/nri-income-tax-filing" },
       { name: "Income tax prices", href: "/pricing/income-tax" },
@@ -2135,6 +2138,7 @@ export const SERVICE_PAGES = [
     slug: "tax-assessment-support",
     updated: "2026-12-16",
     guides: [
+      { name: "Income tax return (ITR) filing: forms, documents and prices", href: "/services/itr-filing" },
       { name: "Income tax notice handling", href: "/services/income-tax-notice-handling" },
       { name: "Income tax prices", href: "/pricing/income-tax" },
       { name: "Belated and revised ITR", href: "/services/belated-revised-itr-filing" },
@@ -2826,6 +2830,7 @@ export const SERVICE_PAGES = [
     slug: "nri-income-tax-filing-usa",
     updated: "2026-12-16",
     guides: [
+      { name: "Income tax return (ITR) filing: forms, documents and prices", href: "/services/itr-filing" },
       { name: "NRI income tax filing: status, forms and refunds", href: "/services/nri-income-tax-filing" },
       { name: "ITR plans and prices", href: "/pricing/income-tax" },
       { name: "Moving back to India: foreign income, RSU and Schedule FA", href: "/services/foreign-income-rsu-filing" },
