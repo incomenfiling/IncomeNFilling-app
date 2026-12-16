@@ -24,7 +24,19 @@ function servicePriceUrls(now) {
 
 // Path -> date (YYYY-MM-DD) of the page's last real content change. Overrides every
 // other date in this file. Example: "/services/gst-registration": "2027-01-04".
-const CHANGED = { "/bangalore": "2026-12-16" };
+const CHANGED = {
+  "/bangalore": "2026-12-16",
+  "/services/income-tax": "2026-12-16",
+  "/services/gst-compliance": "2026-12-16",
+  "/services/incorporation-registrations": "2026-12-16",
+  "/services/corporate-compliance": "2026-12-16",
+  "/services/accounting-bookkeeping": "2026-12-16",
+  "/services/licenses-registrations": "2026-12-16",
+  "/services/advisory-notices": "2026-12-16",
+  "/services/foreign-trade-dgft": "2026-12-16",
+  "/services/trademark-certifications": "2026-12-16",
+  "/services/ecommerce-marketplaces": "2026-12-16",
+};
 
 export default async function sitemap() {
   const jobs = (await getOpenings()).map((o) => ({ url: `${SITE}/careers/${o.slug}`, lastModified: new Date("2026-12-03"), changeFrequency: "weekly", priority: 0.5 }));

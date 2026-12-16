@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { MODULE_EXTRAS } from "@/data/moduleExtras";
 import { HUB_CATEGORIES } from "@/data/categories";
 import { MODULE_SLUGS } from "@/data/serviceSlugs";
 import { POSTS } from "@/data/posts";
@@ -52,6 +53,7 @@ function build(slug) {
       docs: mod.docs,
       deliverables: mod.deliverables,
       turnaround: mod.turnaround,
+      ...(MODULE_EXTRAS[slug] || {}),
     };
   }
   const svc = SERVICE_BY_SLUG[slug];
