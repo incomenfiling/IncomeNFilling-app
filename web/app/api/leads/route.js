@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { TURNSTILE_SITE_KEY } from "@/lib/turnstile";
 import { sendLeadToCRM } from "@/lib/crm";
+import { sendLeadToBackup } from "@/lib/leadBackup";
 import { sendMetaLead } from "@/lib/capi";
 
 const clip = (v, n) => String(v ?? "").trim().slice(0, n);
@@ -129,6 +130,12 @@ export async function POST(request) {
         // own log, where it can be read back and entered by hand. One line, one marker
         // to search for. The form also offers the customer a ready-written WhatsApp.
         console.error("LEAD_BACKUP " + JSON.stringify({ at: new Date().toISOString(), name, phone, email, service: property, message: notes, source }));
+        // Second copy, through a separate receiver on a different Google account. If it
+        // lands, the enquiry is safe and sales@ has been emailed, so the customer sees the
+        // normal success message instead of an error.
+        if (await sendLeadToBackup({ name, phone, email, property, notes, source })) {
+          return NextResponse.json({ ok: true });
+        }
       }
     }
   }

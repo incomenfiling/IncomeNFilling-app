@@ -79,6 +79,7 @@ export function siteGraph() {
           "https://www.linkedin.com/company/incomenfiling/",
           "https://www.youtube.com/channel/UCEOCg1sR6gl1nGg5XkytcPg",
           "https://x.com/incomenfiling",
+          "https://www.justdial.com/Kolkata/Income-N-Filing-Tiljala/033PXX33-XX33-211206161941-X7W4_BZDET",
           MAPS_URL,
         ],
         contactPoint: [
