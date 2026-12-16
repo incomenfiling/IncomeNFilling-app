@@ -153,16 +153,6 @@ export function ServicePageView({ data }) {
                 </ul>
               </>
             )}
-            <h2 style={H2}>In Kolkata</h2>
-            <ul style={{ margin: 0, paddingLeft: 22 }}>
-              {[
-                ["GST registration in Kolkata", "/gst-registration-kolkata"],
-                ["Income tax return filing in Kolkata", "/income-tax-return-filing-kolkata"],
-                ["Tax consultant in Kolkata", "/tax-consultant-kolkata"],
-              ].map(([name, href]) => (
-                <li key={href} style={LI}><Link prefetch={false} href={href} style={{ color: "var(--navy-800)", fontWeight: 600, display: "inline-block", padding: "7px 0" }}>{name}</Link></li>
-              ))}
-            </ul>
           </article>
           <aside className="svc-aside" style={{ background: "var(--navy-900)", borderRadius: "var(--radius-xl)", padding: 20, color: "var(--white)" }}>
               <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-lg)", marginBottom: 12 }}>Talk to an advisor</div>

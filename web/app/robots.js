@@ -11,7 +11,12 @@ const AI_BOTS = [
 export default function robots() {
   const rule = { allow: "/", disallow: ["/api/"] };
   return {
-    rules: [{ userAgent: "*", ...rule }, ...AI_BOTS.map((userAgent) => ({ userAgent, ...rule }))],
+    rules: [
+      { userAgent: "*", ...rule },
+      ...AI_BOTS.map((userAgent) => ({ userAgent, ...rule })),
+      // Blocked at Cloudflare too (owner decision 13 Dec 2026); say so here so robots.txt and the edge agree.
+      { userAgent: "Bytespider", disallow: "/" },
+    ],
     sitemap: "https://incomenfiling.com/sitemap.xml",
     host: "https://incomenfiling.com",
   };
