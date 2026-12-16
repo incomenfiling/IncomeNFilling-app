@@ -6,7 +6,11 @@ import { OFFICES, METROS, MAPS_URL } from "@/data/content";
 // "we also work with clients in" put the same city on screen twice and read as
 // if we had no office there.
 const OFFICE_CITIES = new Set(OFFICES.map((o) => o.city));
-const CLIENT_CITIES = METROS.filter((m) => !OFFICE_CITIES.has(m.city));
+// Bengaluru and Hyderabad have staffed branch teams (owner, 6 Dec 2026), so they are
+// named as branches, not as "clients in". Their addresses stay off the site until
+// Google approves those profiles. Keep this in step with /about and lib/site.js.
+const BRANCH_TEAMS = ["Bengaluru", "Hyderabad"];
+const CLIENT_CITIES = METROS.filter((m) => !OFFICE_CITIES.has(m.city) && !BRANCH_TEAMS.includes(m.city));
 
 // 7 Dec 2026: the India outline was removed, owner's decision.
 //
@@ -30,7 +34,7 @@ const CARD = {
   background: "var(--white)", padding: "15px 16px", display: "flex", flexDirection: "column", gap: 10,
 };
 const BTN = {
-  display: "inline-flex", alignItems: "center", gap: 6, fontFamily: "var(--font-body)",
+  display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 6, fontFamily: "var(--font-body)",
   fontWeight: "var(--weight-semibold)", fontSize: 13, padding: "0 14px", minHeight: 44,
   borderRadius: "var(--radius-pill)", textDecoration: "none",
 };
@@ -43,10 +47,6 @@ export function OfficeMap({ contactChannels }) {
       <div style={{ boxSizing: "border-box", borderRadius: "var(--radius-xl)", background: "var(--white)", border: "1px solid var(--ink-100)", display: "flex", flexDirection: "column", boxShadow: "var(--shadow-md)", position: "relative", overflow: "hidden" }}>
 
         <div style={{ position: "relative", padding: "20px 22px 18px", background: "var(--navy-900)", overflow: "hidden" }}>
-          <div aria-hidden="true" style={{ position: "absolute", top: -30, right: -20, width: 120, height: 120, borderRadius: "50%", border: "18px solid rgba(255,255,255,.07)" }} />
-          <span aria-hidden="true" style={{ position: "absolute", right: 20, bottom: 16, opacity: 0.25 }}>
-            <PinIcon size={22} color="var(--gold-400)" />
-          </span>
           <div style={{ position: "relative", display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", marginBottom: 8 }}>
             <span style={{ display: "inline-flex", alignItems: "center", gap: 6, background: "rgba(255,255,255,.14)", borderRadius: "var(--radius-pill)", padding: "3px 10px", fontFamily: "var(--font-body)", fontSize: 14, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--white)", fontWeight: "var(--weight-semibold)" }}>
               Mon–Sat · 10:00–19:00 IST
@@ -57,7 +57,7 @@ export function OfficeMap({ contactChannels }) {
             </span>
           </div>
           <Head style={{ position: "relative", margin: 0, fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--white)", lineHeight: 1.1 }}>Visit or reach us</Head>
-          <p style={{ position: "relative", margin: "3px 0 0", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)" }}>All three offices · clients across India</p>
+          <p style={{ position: "relative", margin: "3px 0 0", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)" }}>Offices in Kolkata, Ahmedabad and Bhagalpur · branch teams in Bengaluru and Hyderabad</p>
         </div>
 
         <div className="off-cards">
@@ -73,14 +73,14 @@ export function OfficeMap({ contactChannels }) {
                 </div>
               </div>
               <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", lineHeight: 1.5 }}>{o.addr}</div>
-              <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginTop: "auto" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginTop: "auto" }}>
                 {o.phone && (
-                  <a href={`tel:${String(o.phone).replace(/[^+0-9]/g, "")}`} style={{ ...BTN, color: "var(--navy-800)", background: "var(--paper-alt)" }}>
-                    <span aria-hidden="true">☎</span>Call {o.city}
+                  <a href={`tel:${String(o.phone).replace(/[^+0-9]/g, "")}`} aria-label={`Call ${o.city} office`} style={{ ...BTN, color: "var(--navy-800)", background: "var(--paper-alt)" }}>
+                    <span aria-hidden="true">☎</span>Call
                   </a>
                 )}
-                <a href={o.maps || MAPS_URL} target="_blank" rel="noreferrer" style={{ ...BTN, color: "var(--white)", background: "var(--navy-900)" }}>Directions →</a>
-                {o.page && <a href={o.page} style={{ ...BTN, color: "var(--navy-800)", background: "var(--paper-alt)" }}>{o.city} office page</a>}
+                <a href={o.maps || MAPS_URL} target="_blank" rel="noreferrer" style={{ ...BTN, color: "var(--white)", background: "var(--navy-900)" }} aria-label={`Directions to ${o.city} office`}>Directions →</a>
+                {o.page && <a href={o.page} style={{ ...BTN, gridColumn: "1 / -1", color: "var(--navy-800)", background: "var(--paper-alt)", border: "1px solid var(--ink-100)" }}>{o.city} office page</a>}
               </div>
             </div>
           ))}
