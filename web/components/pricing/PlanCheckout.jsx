@@ -15,7 +15,7 @@ const btn = { background: "var(--gold-500)", color: "var(--navy-900)", border: "
 const T = { fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.6, color: "var(--ink-500)", margin: 0 };
 const inr = (n) => "₹" + n.toLocaleString("en-IN");
 
-export function PlanCheckout({ group, service, plan, total, quoted, online = false }) {
+export function PlanCheckout({ group, service, plan, total, quoted, online = false, payLink = null }) {
   // Asking an ITR buyer for a GSTIN confused people: a salaried filer has none, and the
   // return is filed against PAN. ITR-3 and ITR-5 filers may hold a GSTIN, but PAN is the
   // identifier that always applies, so income tax asks for PAN and GST asks for GSTIN.
@@ -26,7 +26,10 @@ export function PlanCheckout({ group, service, plan, total, quoted, online = fal
   // configured. Showing "Pay online" without the keys is the trap every competitor site
   // falls into: a Buy Now that leads to a page asking the customer to type the amount in
   // themselves. Until the keys exist this page takes the enquiry and says so plainly.
-  const payable = !quoted && total > 0 && online;
+  // payLink: this service's own Razorpay Payment Page (data/payLinks.js), same plans and
+  // totals as the price list. Used when the API keys are not set, so the customer still
+  // pays online without typing an amount in by hand.
+  const payable = !quoted && total > 0 && (online || Boolean(payLink));
   const priced = !quoted && total > 0;
 
   async function submit(e) {
@@ -46,6 +49,10 @@ export function PlanCheckout({ group, service, plan, total, quoted, online = fal
       track("generate_lead", { source: "plan" });
       if (mode !== "pay" || !payable) return setState("done");
       track("begin_checkout", { value: total, currency: "INR", items: [{ item_name: `${service} - ${plan}` }] });
+      if (!online && payLink) {
+        window.location.href = payLink;
+        return;
+      }
       const pr = await fetch("/api/pay", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ group, service, plan, name: get("name"), phone: get("phone"), email: get("email") }) });
       const j = await pr.json().catch(() => ({}));
       if (j.url) {
@@ -64,8 +71,12 @@ export function PlanCheckout({ group, service, plan, total, quoted, online = fal
     return (
       <div role="status" aria-live="polite" style={{ ...box, display: "grid", gap: 12 }}>
         <strong style={{ fontFamily: "var(--font-display)", fontSize: 18, color: "var(--navy-900)" }}>Pay {inr(total)} securely</strong>
-        <p style={T}>We have your details and the team has been told. Payment could not be set up automatically just now, so please pay on the Razorpay page below: enter <strong>{inr(total)}</strong> and write &quot;{service} - {plan}&quot; in the note.</p>
-        <a href={PAY_URL} target="_blank" rel="noopener noreferrer" style={btn}>Open Razorpay and pay {inr(total)}</a>
+        {payLink ? (
+          <p style={T}>We have your details and the team has been told. Please pay on the Razorpay page below and select the <strong>{plan}</strong> plan ({inr(total)} incl. GST).</p>
+        ) : (
+          <p style={T}>We have your details and the team has been told. Payment could not be set up automatically just now, so please pay on the Razorpay page below: enter <strong>{inr(total)}</strong> and write &quot;{service} - {plan}&quot; in the note.</p>
+        )}
+        <a href={payLink || PAY_URL} target="_blank" rel="noopener noreferrer" style={btn}>Open Razorpay and pay {inr(total)}</a>
         <p style={T}>After paying, send the payment screenshot on <a href={whatsappWith(`Hi, I have paid for ${service}${plan ? " (" + plan + ")" : ""}. Sending the screenshot.`)} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp</a> so we can start.</p>
       </div>
     );
@@ -91,7 +102,7 @@ export function PlanCheckout({ group, service, plan, total, quoted, online = fal
         <>
           <button type="submit" name="mode" value="pay" disabled={state === "sending"} style={btn}>{state === "sending" ? "Please wait..." : `Pay ${inr(total)} online`}</button>
           <button type="submit" name="mode" value="talk" disabled={state === "sending"} style={{ ...btn, background: "var(--white)", border: "1px solid var(--navy-800)" }}>Talk to us first</button>
-          <p style={{ ...T, fontSize: 13 }}>Secure payment by Razorpay (UPI, cards, net banking). Total includes 18% GST. Government fees, if any, are separate.</p>
+          <p style={{ ...T, fontSize: 13 }}>Secure payment by Razorpay (UPI, cards, net banking). Total includes 18% GST. Government fees, if any, are separate.{!online && payLink ? <> On the Razorpay page, select the <strong>{plan}</strong> plan.</> : null}</p>
         </>
       ) : (
         <>

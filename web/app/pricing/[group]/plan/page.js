@@ -5,6 +5,7 @@ import { Footer } from "@/components/layout/Footer";
 import { PRICE_GROUPS } from "@/components/pricing/PriceGroupPage";
 import { PriceDetails } from "@/components/pricing/PriceDetails";
 import { PlanCheckout } from "@/components/pricing/PlanCheckout";
+import { payLinkFor } from "@/data/payLinks";
 import { BOOKING_URL, WHATSAPP_URL } from "@/data/content";
 import { findPlan, planLabel, planHref } from "@/lib/plans";
 
@@ -57,7 +58,7 @@ export default async function Page({ params, searchParams }) {
               Razorpay secrets are missing. The moment RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET
               are set as Worker secrets the pay button returns on its own - no code change,
               no deploy needed beyond the next build. */}
-          <PlanCheckout group={group} service={s.name} plan={p.label} total={p.total} quoted={p.quoted} online={Boolean(process.env.RAZORPAY_KEY_ID && process.env.RAZORPAY_KEY_SECRET)} />
+          <PlanCheckout group={group} service={s.name} plan={p.label} total={p.total} quoted={p.quoted} online={Boolean(process.env.RAZORPAY_KEY_ID && process.env.RAZORPAY_KEY_SECRET)} payLink={payLinkFor(s.name, p.label)} />
         </div>
         <section style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", padding: 20, minWidth: 0 }}>
           <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: 0 }}>What this plan includes, what it does not, and terms</h2>
