@@ -38,6 +38,8 @@ export function PlacePage({ place: pl }) {
       url: `${SITE_URL}${pl.path}`,
       telephone: "+917890594600",
       parentOrganization: { "@id": `${SITE_URL}/#organization` },
+      // hasMap only for a real Google profile link (cid); a search URL is not a profile.
+      ...(pl.office.maps && pl.office.maps.includes("cid=") ? { hasMap: pl.office.maps } : {}),
       address: { "@type": "PostalAddress", streetAddress: pl.office.street, addressLocality: pl.office.city, addressRegion: pl.office.state, postalCode: pl.office.pin, addressCountry: "IN" },
     });
   }

@@ -8,7 +8,7 @@ import { PostBody, plain } from "@/components/blog/PostBody";
 import { WHATSAPP_URL, BOOKING_URL, PHONE_HREF, PHONE_DISPLAY } from "@/data/content";
 import { POSTS, POST_BY_SLUG } from "@/data/posts";
 import { SERVICE_BY_SLUG } from "@/data/servicePages";
-import { SITE_URL, ORG_ID, jsonLd } from "@/lib/site";
+import { SITE_URL, ORG_ID, FOUNDER, jsonLd } from "@/lib/site";
 import { formatDate } from "@/lib/formatDate";
 
 export const dynamicParams = false;
@@ -48,12 +48,12 @@ export default async function PostPage({ params }) {
       dateModified: p.updated || p.date,
       mainEntityOfPage: url,
       inLanguage: "en-IN",
-      author: { "@type": "Person", name: "Anish Jhunjhunwala", jobTitle: "Founder, Income N Filing" },
+      author: FOUNDER,
       publisher: { "@id": ORG_ID },
-      image: `${SITE_URL}/logo.jpg`,
+      image: p.image ? (p.image.startsWith("http") ? p.image : `${SITE_URL}${p.image}`) : `${SITE_URL}/logo.jpg`,
     },
     { "@type": "BreadcrumbList", itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
       { "@type": "ListItem", position: 2, name: "Blog", item: `${SITE_URL}/blog` },
       { "@type": "ListItem", position: 3, name: p.title, item: url },
     ] },

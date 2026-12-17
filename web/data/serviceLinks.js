@@ -52,6 +52,8 @@ function priceInfo(priceName) {
   const min = p.group === "Incorporation" ? nums[0] : Math.min(...nums);
   return {
     name: p.name,
+    min,
+    final: !!p.final,
     // fromNote carries the "final fee confirmed after a consultation" line for
     // services priced from a starting figure. It must travel WITH the price to
     // the service page, which is where people land from Google: a bare

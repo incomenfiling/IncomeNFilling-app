@@ -11,7 +11,7 @@ export function CityLanding({ path, name, description, eyebrow, h1, lead, proble
   const graph = [
     webPage(path, name, description),
     { "@type": "BreadcrumbList", itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+      { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
       { "@type": "ListItem", position: 2, name: "Kolkata", item: `${SITE_URL}/kolkata` },
       { "@type": "ListItem", position: 3, name, item: `${SITE_URL}${path}` },
     ] },

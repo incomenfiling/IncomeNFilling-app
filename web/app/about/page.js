@@ -19,7 +19,7 @@ const btn = { display: "inline-block", fontFamily: "var(--font-body)", fontWeigh
 export default function AboutPage() {
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
-      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/about", "About Income N Filing", "Who we are, who works on your file and how we keep your documents safe. Income N Filing, Kolkata, since 2017."), breadcrumb([["About", "/about"]])])} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/about", "About Income N Filing", "Who we are, who works on your file and how we keep your documents safe. Income N Filing, Kolkata, since 2017.", "AboutPage"), breadcrumb([["About", "/about"]])])} />
       <NavBar active="about" />
       <section style={{ background: "linear-gradient(150deg,var(--navy-950) 0%,var(--navy-900) 55%,var(--navy-800) 100%)", padding: "clamp(48px,8vw,80px) 20px" }}>
         <div style={{ maxWidth: 820, margin: "0 auto" }}>

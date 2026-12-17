@@ -16,6 +16,9 @@ const GEO = { "@type": "GeoCoordinates", latitude: 22.5234814, longitude: 88.379
 const MAPS_URL = "https://www.google.com/maps?cid=14165944841428699660";
 
 export const ORG_ID = `${SITE_URL}/#organization`;
+export const FOUNDER_ID = `${SITE_URL}/#founder`;
+// Founder as one node, reused as blog author. Never add a credential or "CA" here (owner rule).
+export const FOUNDER = { "@type": "Person", "@id": FOUNDER_ID, name: "Anish Jhunjhunwala", jobTitle: "Founder", url: `${SITE_URL}/about` };
 
 export function siteGraph() {
   return {
@@ -41,10 +44,9 @@ export function siteGraph() {
         email: EMAIL_ADDR,
         foundingDate: "2017",
         taxID: "19ASWPJ9651J1ZQ",
+        numberOfEmployees: { "@type": "QuantitativeValue", minValue: 50 },
         founder: {
-          "@type": "Person",
-          name: "Anish Jhunjhunwala",
-          jobTitle: "Founder",
+          ...FOUNDER,
           sameAs: [
             "https://www.linkedin.com/in/anish-jhunjhunwala",
             "https://www.youtube.com/@anisjhunjhunwala22",
@@ -79,7 +81,6 @@ export function siteGraph() {
           "https://www.linkedin.com/company/incomenfiling/",
           "https://www.youtube.com/channel/UCEOCg1sR6gl1nGg5XkytcPg",
           "https://x.com/incomenfiling",
-          "https://www.justdial.com/Kolkata/Income-N-Filing-Tiljala/033PXX33-XX33-211206161941-X7W4_BZDET",
           MAPS_URL,
         ],
         contactPoint: [
@@ -98,6 +99,7 @@ export function siteGraph() {
         "@id": `${SITE_URL}/#website`,
         url: SITE_URL,
         name: SITE_NAME,
+        alternateName: "IncomeNFiling",
         inLanguage: "en-IN",
         publisher: { "@id": ORG_ID },
       },

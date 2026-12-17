@@ -125,6 +125,15 @@ export default async function Page({ params }) {
       url: `${SITE_URL}${d.path}`,
       provider: { "@id": ORG_ID },
       areaServed: { "@type": "Country", name: "India" },
+      // Same floor the page shows ("From Rs X + GST"): minPrice, never price.
+      ...(d.priceFrom && d.priceFrom.min && {
+        offers: {
+          "@type": "Offer",
+          url: `${SITE_URL}${d.priceFrom.href.split("#")[0]}`,
+          priceCurrency: "INR",
+          priceSpecification: { "@type": "PriceSpecification", minPrice: d.priceFrom.min, priceCurrency: "INR", valueAddedTaxIncluded: d.priceFrom.final },
+        },
+      }),
       ...(d.kind === "module" && {
         hasOfferCatalog: {
           "@type": "OfferCatalog",

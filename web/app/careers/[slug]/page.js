@@ -24,7 +24,7 @@ export default async function Page({ params }) {
     "@context": "https://schema.org", "@type": "JobPosting", title: o.role,
     description: `<p>${o.summary}</p><ul>${o.responsibilities.map((r) => `<li>${r}</li>`).join("")}</ul>`,
     datePosted: o.posted || "2026-11-21", employmentType: "FULL_TIME", directApply: true,
-    hiringOrganization: { "@type": "Organization", name: "Income N Filing", sameAs: "https://incomenfiling.com", logo: "https://incomenfiling.com/og/default.png" },
+    hiringOrganization: { "@type": "Organization", "@id": "https://incomenfiling.com/#organization", name: "Income N Filing", sameAs: "https://incomenfiling.com", logo: "https://incomenfiling.com/logo.jpg" },
     ...(wfh
       ? { jobLocationType: "TELECOMMUTE", applicantLocationRequirements: { "@type": "Country", name: "India" } }
       : { jobLocation: { "@type": "Place", address: { "@type": "PostalAddress", addressLocality: o.city, addressCountry: "IN" } } }),
