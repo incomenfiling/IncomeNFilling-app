@@ -1,28 +1,44 @@
 /** @type {import('next').NextConfig} */
+// Every script host the site really uses. Shared by the enforced policy and the
+// report-only one below so the two can never drift apart.
+// static.cloudflareinsights.com is the Cloudflare Web Analytics beacon, which
+// Cloudflare injects automatically. The report-only policy caught it being
+// blocked on 5 Dec 2026: enforcing the old list would have killed the only
+// cookie-free reader count the blog reporting relies on.
+const SCRIPT_SRC = "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://www.clarity.ms https://*.clarity.ms https://maps.googleapis.com https://maps.gstatic.com https://static.cloudflareinsights.com https://embed.tawk.to https://*.tawk.to";
+
 const securityHeaders = [
-  { key: "Strict-Transport-Security", value: "max-age=31536000" },
+  // includeSubDomains added 18 Dec 2026 after checking every subdomain with a
+  // certificate (www, app, msme) answers over https. NOT on the browser preload
+  // list: preloading is hard to undo, so it stays an owner decision.
+  { key: "Strict-Transport-Security", value: "max-age=31536000; includeSubDomains" },
   { key: "X-Content-Type-Options", value: "nosniff" },
   { key: "X-Frame-Options", value: "SAMEORIGIN" },
   { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
-  { key: "Content-Security-Policy", value: "object-src 'none'; base-uri 'self'; frame-ancestors 'self'" },
+  // ENFORCED since 18 Dec 2026: scripts from any host not in SCRIPT_SRC are now
+  // blocked. Before promoting, the live site was loaded in a real browser with
+  // consent granted and the chat opened (/, /contact, /pricing/income-tax,
+  // /services/gst-registration, /blog, /tools/dsc-class-guide): zero script
+  // violations, with GTM, GA4, Meta pixel, Clarity, Cloudflare beacon and tawk
+  // all loading. Only the script rules are enforced; style, font, frame and
+  // connect rules stay report-only below, because a wrong entry there breaks a
+  // widget without adding protection. Adding a new third-party script? Add its
+  // host to SCRIPT_SRC in the same commit, or it will not run.
+  { key: "Content-Security-Policy", value: [SCRIPT_SRC, "object-src 'none'", "base-uri 'self'", "frame-ancestors 'self'", "report-uri /api/csp-report", "report-to csp"].join("; ") },
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
   { key: "Cross-Origin-Opener-Policy", value: "same-origin-allow-popups" },
-  // The enforced policy above has no script-src, so it does not limit script
-  // sources. This report-only policy names every script host the site really
-  // uses. Violations now reach /api/csp-report, so before promoting this to the
-  // enforced policy, run `npx wrangler tail` (or read the Worker logs) for a few
-  // days and add any legitimate host that shows up. Promote only when the log is
-  // quiet: enforcing it with a host missing would silently break that script.
+  // The full policy, still report-only for the non-script directives. Violations
+  // reach /api/csp-report (Worker logs). Promote a directive only when its log
+  // is quiet: enforcing it with a host missing would silently break that widget.
   {
     key: "Content-Security-Policy-Report-Only",
     value: [
       "default-src 'self'",
-      // static.cloudflareinsights.com is the Cloudflare Web Analytics beacon, which
-      // Cloudflare injects automatically. The report-only policy caught it being
-      // blocked on 5 Dec 2026: enforcing the old list would have killed the only
-      // cookie-free reader count the blog reporting relies on.
-      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://connect.facebook.net https://www.clarity.ms https://*.clarity.ms https://maps.googleapis.com https://maps.gstatic.com https://static.cloudflareinsights.com https://embed.tawk.to https://*.tawk.to",
-      "style-src 'self' 'unsafe-inline'",
+      SCRIPT_SRC,
+      // tawk.to loads its widget stylesheets from embed.tawk.to. A live check on
+      // 18 Dec 2026 caught them being reported here: enforcing style-src without
+      // this host would have left the chat widget unstyled.
+      "style-src 'self' 'unsafe-inline' https://*.tawk.to",
       "img-src 'self' data: blob: https:",
       "font-src 'self' data: https://*.tawk.to",
       "frame-src https://maps.google.com https://www.google.com https://*.tawk.to",
