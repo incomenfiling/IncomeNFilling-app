@@ -8,6 +8,7 @@ import { SERVICE_COUNT } from "@/data/categories";
 import { ACCENTS } from "@/data/theme";
 import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
 import { track } from "@/lib/track";
+import { GOOGLE_REVIEWS } from "@/data/reviews";
 
 const FLOATS_M = [
   { icon: "GST", left: "30%", top: "1%" },
@@ -51,12 +52,13 @@ export function Hero() {
     <section style={{ position: "relative", background: "var(--white)" }}>
       <div className="hero-grid">
         <div className="hero-text">
-          <Eyebrow>Tax and compliance · Kolkata · Since 2017</Eyebrow>
+          <Eyebrow>Since 2017 · Kolkata · Bengaluru · Ahmedabad · Bhagalpur</Eyebrow>
           <h1 className="hero-h1" style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", color: "var(--navy-900)", margin: "20px 0 20px", letterSpacing: "var(--tracking-tight)", lineHeight: 1.06 }}>
-            ITR and GST filing in Kolkata
+            ITR and GST filing, every file checked twice
           </h1>
           <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-lg)", color: "var(--ink-500)", maxWidth: 460, lineHeight: "var(--leading-lg)", marginBottom: 32 }} className="hero-p">
-            One person prepares your return. A second person checks it. Then we file. We also handle TDS, company registration and accounts, and you see progress at each step.</p>
+            One person prepares it, a second person checks it, then we file. Salary, business, RSU and ESOP, NRI and foreign income.</p>
+          <a href="/reviews" style={{ display: "inline-flex", alignItems: "center", minHeight: 24, fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-900)", marginTop: -16, marginBottom: 28, textDecoration: "underline" }}>{GOOGLE_REVIEWS.rating} on Google · {GOOGLE_REVIEWS.count} reviews</a>
           <div className="hero-cta" style={{ display: "flex", gap: 14, marginBottom: 40, flexWrap: "wrap" }}>
             <HeroCTAButton variant="primary" onClick={wa}>Talk on WhatsApp</HeroCTAButton>
             <HeroCTAButton variant="ghost" onClick={book}>Book a 20-min call</HeroCTAButton>
