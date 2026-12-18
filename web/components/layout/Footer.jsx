@@ -16,6 +16,7 @@ const QUICK_LINKS = [
   ["Pricing", "/pricing"],
   ["Blog", "/blog"],
   ["Client reviews", "/reviews"],
+  ["Client cases", "/case-studies"],
   ["FAQ", "/faq"],
   ["Kolkata office", "/kolkata"],
   ["Ahmedabad office", "/ahmedabad"],
