@@ -47,6 +47,7 @@ export default function AboutPage() {
           <li>The owner spot-checks files at random.</li>
           <li>You see progress as it happens.</li>
         </ol>
+        <p style={p}>See how this works on real files in our <Link prefetch={false} href="/case-studies" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>client cases</Link>.</p>
 
         <h2 style={h2}>Who works on your file</h2>
         <ul style={{ ...p, paddingLeft: 22 }}>

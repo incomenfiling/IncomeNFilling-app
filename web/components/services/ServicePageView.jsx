@@ -8,6 +8,7 @@ import { BOOKING_URL, whatsappFor } from "@/data/content";
 import { PricingBlock } from "@/components/services/PricingBlock";
 import { CallbackForm } from "@/components/forms/CallbackForm";
 import { ReviewStrip } from "@/components/shared/ReviewStrip";
+import { CaseStrip } from "@/components/shared/CaseCard";
 import { formatDate } from "@/lib/formatDate";
 
 const H2 = { fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: "40px 0 16px" };
@@ -141,6 +142,12 @@ export function ServicePageView({ data }) {
 
             {data.checklist && <p style={{ ...P, marginTop: 24 }}><a href={`/downloads/${data.checklist}.pdf`} download style={{ color: "var(--navy-800)", fontWeight: 600 }}>Download the one-page document checklist (PDF) →</a></p>}
             {data.kind === "service" && <CallbackForm service={data.name} source="service_callback" title="Want a call back about this?" />}
+            {data.cases && data.cases.length > 0 && (
+              <>
+                <h2 style={H2}>{data.cases.length > 1 ? "Cases we have handled" : "A case we have handled"}</h2>
+                <CaseStrip cases={data.cases} />
+              </>
+            )}
             <ReviewStrip />
 
             {data.related && data.related.length > 0 && (

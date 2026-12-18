@@ -20,6 +20,8 @@ import { OfficeMap } from "@/components/shared/OfficeMap";
 import { HOME_CATEGORIES } from "@/data/categories";
 import { FAQ } from "@/data/faq";
 import { SERVICE_COUNT } from "@/data/categories";
+import { CaseStrip } from "@/components/shared/CaseCard";
+import { CASES } from "@/data/caseStudies";
 import { CallbackForm } from "@/components/forms/CallbackForm";
 
 export default function HomePage() {
@@ -55,6 +57,13 @@ export default function HomePage() {
       </section>
 
       <WhyChooseUs />
+
+      <section className="home-sec" style={{ padding: "80px 32px 40px" }}>
+        <div style={{ maxWidth: "var(--container-max)", margin: "0 auto" }}>
+          <SectionHead eyebrow="Real work" title="Client Cases" sub="What we found and what changed. Client names withheld, figures rounded down." />
+          <CaseStrip cases={CASES.filter((c) => ["gst-scrutiny-reporting-error", "foreign-shares-updated-return", "monthly-accounts-first-month"].includes(c.id))} />
+        </div>
+      </section>
 
       <section className="home-sec" style={{ padding: "80px 32px 90px" }}>
         <div style={{ maxWidth: "var(--container-max)", margin: "0 auto" }}>

@@ -6,6 +6,7 @@ import { POSTS } from "@/data/posts";
 import { PRICING } from "@/data/pricing";
 import { serviceLink, priceForSlug } from "@/data/serviceLinks";
 import { SERVICE_PAGES, SERVICE_BY_SLUG } from "@/data/servicePages";
+import { CASES } from "@/data/caseStudies";
 import { ServicePageView } from "@/components/services/ServicePageView";
 import { SITE_URL, ORG_ID, jsonLd } from "@/lib/site";
 import { SERVICE_PAGE_SLUGS } from "@/data/servicePageIndex";
@@ -88,6 +89,7 @@ function build(slug) {
     ],
     related: [{ name: `All ${parent.title} services`, href: `/services/${parent.slug}` }, ...related],
     sources: officialSourcesFor(slug),
+    cases: CASES.filter((c) => c.services.includes(slug)),
     updated: svc.updated || null,
   };
 }
