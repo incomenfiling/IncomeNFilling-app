@@ -113,7 +113,7 @@ export function PriceDetails({ name, open = false, variant = "collapsed", skipTa
       <summary style={{ cursor: "pointer", padding: "14px 16px", fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 15, color: "var(--navy-900)", listStyle: "revert" }}>
         View inclusions, exclusions, what we need and terms
       </summary>
-      <div style={{ padding: "4px 16px 18px", display: "grid", gap: 18 }}>
+      <div style={{ padding: "4px 16px 18px", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: 18 }}>
         {body}
       </div>
     </details>
