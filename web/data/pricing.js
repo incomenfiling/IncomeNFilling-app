@@ -197,7 +197,7 @@ export const PRICE_LIST = [
   // Owner decision 7 Dec 2026: scrutiny is split by whether we filed that year's return.
   // A case built on our own file starts from our computation, proofs and reconciliation,
   // so it is genuinely less work than reading someone else's record from scratch.
-  { group: "Income Tax", name: "Income Tax Scrutiny Assessment", sub: "A full examination of one year's return, over several rounds.", href: "/services/income-tax-notice-handling", fromPrice: true, per: "one case, one assessment year", rows: [
+  { group: "Income Tax", name: "Income Tax Scrutiny Assessment", sub: "A full examination of one year's return, over several rounds.", href: "/services/tax-assessment-support", fromPrice: true, per: "one case, one assessment year", rows: [
     ["Scrutiny where we filed that year's return, from", "₹12,499", "₹14,749"],
     ["Scrutiny where the return was filed elsewhere, from", "₹16,000", "₹18,880"] ],
     fromNote: "Starting price. The final fee is confirmed after a consultation, once we see the scope of the case.",
