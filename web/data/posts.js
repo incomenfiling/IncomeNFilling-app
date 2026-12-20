@@ -194,9 +194,9 @@ export const POSTS = [
   "image": "/images/blog/gstr-9-9c-fy-2025-26-due-date-31-december-2026.webp",
   "title": "GSTR-9 and GSTR-9C for FY 2025-26: Who Must File by 31 December 2026",
   "metaTitle": "GSTR-9 Due Date FY 2025-26: 31 Dec 2026, Who Must File",
-  "description": "GSTR-9 for FY 2025-26 is due 31 December 2026. See who must file, when GSTR-9C applies, the late fee, and the four mistakes we see most.",
+  "description": "GSTR-9 for FY 2025-26 is due 31 December 2026. See who must file, when GSTR-9C applies, the late fee, and five common mistakes to avoid.",
   "date": "2026-12-13",
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "service": "gst-return-filing",
   "body": [
     {
@@ -296,17 +296,18 @@ export const POSTS = [
       "p": "Where GSTR-9C also applies, there is one late fee for the pair, not two. It keeps running until the later of the two forms is filed, as CBIC clarified in Circular 246/03/2025-GST. Filing GSTR-9 on time and GSTR-9C three weeks later still means three weeks of late fee. No waiver had been notified for FY 2025-26 as on 13 December 2026."
     },
     {
-      "h2": "The four mistakes we see most"
+      "h2": "Five common GSTR-9 mistakes"
     },
     {
-      "p": "These come from our own files, year after year."
+      "p": "These are the errors that most often lead to extra tax or a notice once the annual return is filed. Check each one before you submit."
     },
     {
       "ul": [
         "Input credit not matched with GSTR-2B. The credit claimed in GSTR-3B is higher or lower than what suppliers reported, and nobody checked month by month.",
         "Last year's corrections entered in the wrong table. Amendments made after March belong in their own tables. Put elsewhere, they distort the year's figures.",
         "Trying to claim missed credit through GSTR-9. It can't be done. The annual return reports credit. It doesn't allow a new claim.",
-        "Books that don't agree with the returns. Sales in the accounts and sales in GSTR-1 and GSTR-3B are three different numbers, and the difference has no explanation."
+        "Books that don't agree with the returns. Sales in the accounts and sales in GSTR-1 and GSTR-3B are three different numbers, and the difference has no explanation.",
+        "Reverse charge credit higher than the reverse charge tax paid. Credit on reverse charge is allowed only after that tax has been paid in cash, so the tax paid and the credit taken should line up in the return."
       ]
     },
     {
