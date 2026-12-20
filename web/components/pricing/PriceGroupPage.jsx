@@ -10,6 +10,7 @@ import { PRICE_DETAILS } from "@/data/pricingDetails";
 import { planLabel, planHref } from "@/lib/plans";
 import { ReviewStrip } from "@/components/shared/ReviewStrip";
 import { PriceFocus } from "@/components/pricing/PriceFocus";
+import { ItrFinder } from "@/components/pricing/ItrFinder";
 
 // One entry per price page. group = the PRICE_LIST group name. Add a new group here, in app/pricing/page.js, sitemap and llms.txt.
 export const PRICE_GROUPS = {
@@ -18,9 +19,9 @@ export const PRICE_GROUPS = {
     ["Returns", ["GST Return Filing (GSTR-1 and 3B)", "GST NIL Return Filing", "GST Annual Return (GSTR-9 and GSTR-9C)", "GST Composition Scheme", "E-commerce GST Filing", "GST Export Compliance", "GST LUT Filing"]],
     ["Credit, reconciliation and refunds", ["GST Reconciliation only", "Input Tax Credit Sweep", "GST Refund", "GST Job Work ITC-04"]],
     ["E-invoice and e-way bills", ["E-invoice and E-way Bill Desk"]],
-  ], h1: "GST service prices in Kolkata", lead: "Fee + 18% GST. Totals shown include GST. Fixed in writing before we start. Government charges, if any, are separate.",
+  ], h1: "GST service prices", lead: "Fee + 18% GST. Totals shown include GST. Fixed in writing before we start. Government charges, if any, are separate.",
     title: "GST Service Prices in Kolkata | Income N Filing", description: "Prices for GST registration, monthly filing, NIL returns, LUT, refund, amendment, cancellation and more from Income N Filing, Kolkata. Fixed in writing." },
-  "income-tax": { tab: "Income Tax", group: "Income Tax", entryTop: true, boxes: true, boxTitle: "Pick your return", h1: "Income tax return filing prices", lead: "Fee + 18% GST, with the total shown. Pick your ITR package by income and form. Notice and scrutiny are starting prices, confirmed after a consultation.", detailsName: "Income Tax Return Filing",
+  "income-tax": { tab: "Income Tax", group: "Income Tax", entryTop: true, boxes: true, boxTitle: "Or pick by return type", h1: "Income tax return filing prices", lead: "Fee + 18% GST, with the total shown. Pick your ITR package by income and form. Notice and scrutiny are starting prices, confirmed after a consultation.", detailsName: "Income Tax Return Filing",
     title: "Income Tax Return Filing Prices in Kolkata | Income N Filing", description: "ITR-1 to ITR-5 filing packages for salaried people, investors, traders, professionals and firms, with fee and GST shown. Income N Filing, Kolkata." },
   dsc: { tab: "DSC", group: "DSC", h1: "Digital Signature Certificate (DSC) prices", lead: "Final price: certificate, Hyp USB token, key ring (new DSC) and our fee. Courier and porter at actual cost.",
     title: "DSC Price in Kolkata, Class 3 Certificate | Income N Filing", description: "Class 3 digital signature certificate prices with a Hyp USB token, by certificate type and validity. Assisted and Basic service, Income N Filing, Kolkata." },
@@ -122,6 +123,7 @@ export function PriceGroupPage({ groupKey }) {
       </nav>
       <main style={{ maxWidth: 1000, margin: "0 auto", padding: "24px 20px 96px" }}>
         <PriceFocus ids={Object.fromEntries(items.map((s) => [slug(s.name), s.name]))} total={items.length} label={g.tab} />
+        {groupKey === "income-tax" && <div className="price-chips"><ItrFinder /></div>}
         {g.boxes && (
           <div className="price-chips" style={{ marginBottom: 24 }}>
             <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: "0 0 12px" }}>{g.boxTitle || "Pick your service"}</h2>

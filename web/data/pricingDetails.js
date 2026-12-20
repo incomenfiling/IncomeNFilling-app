@@ -987,7 +987,7 @@ export const PRICE_DETAILS = {
       ["Capital gains, F&O, crypto or no books at all?", "Investor and trader packages cover the schedules. The rebuild packs make your accounts from bank statements."],
     ),
     extras: [
-      { h: "Which package is yours?", table: { head: ["If this is you", "Start with", "Fee"], rows: [
+      { h: "All packages in one table", fold: true, table: { head: ["If this is you", "Start with", "Fee"], rows: [
         ["Salary or pension, one Form 16 or several, one house property, up to ₹50 lakh", "ITR-1 · Starter Salary", "₹799 + GST"],
         ["The same, and you want old versus new regime worked out and deductions checked", "ITR-1 · Tax Optimization Pack", "₹1,199 + GST"],
         ["Salary and more than one house property, no share sales", "ITR-2 · Salary and More Than One House Property", "₹1,150 + GST"],

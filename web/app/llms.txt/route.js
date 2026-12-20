@@ -15,7 +15,7 @@ function servicePriceLines() {
   const out = [];
   for (const [key, g] of Object.entries(PRICE_GROUPS)) {
     for (const s of PRICE_LIST.filter((x) => (x.group || "GST") === g.group)) {
-      if (PRICE_DETAILS[s.name]) out.push(`- [${s.name}: price, inclusions and terms](${SITE}/pricing/${key}/${priceSlug(s.name)})`);
+      if (PRICE_DETAILS[s.name]) out.push(`- [${s.display || s.name}: price, inclusions and terms](${SITE}/pricing/${key}/${priceSlug(s.name)})`);
     }
   }
   return out.join("\n");
@@ -25,12 +25,12 @@ export const dynamic = "force-static";
 const SITE = "https://incomenfiling.com";
 
 export function GET() {
-  const services = SERVICE_PAGES.map((s) => `- [${s.name}](${SITE}/services/${s.slug}): ${s.metaDescription}`).join("\n");
+  const services = SERVICE_PAGES.map((s) => `- [${s.h1 || s.name}](${SITE}/services/${s.slug}): ${s.metaDescription}`).join("\n");
   const posts = POSTS.map((p) => `- [${p.title}](${SITE}/blog/${p.slug}): ${p.description}`).join("\n");
   const categories = HUB_CATEGORIES.filter((c) => MODULE_SLUGS[c.title]).map((c) => `- [${c.title}](${SITE}/services/${MODULE_SLUGS[c.title]}): ${c.description}`).join("\n");
   const offices = OFFICES.map((o) => `- ${o.city}${o.head ? " (head office)" : ""}: ${o.addr}, ${o.city}, ${o.region}, India`).join("\n");
   const clean = (l) => l.replace(/\s*\(?recommended\)?/i, "").trim();
-  const prices = PRICE_LIST.map((p) => `- ${p.name} (${p.per}): ` + p.rows.slice(0, 6).map((r) => `${clean(r[0])} ${r[1]}${r[2] === "Final price" ? " (final price)" : ""}`).join("; ")).join("\n");
+  const prices = PRICE_LIST.map((p) => `- ${p.display || p.name} (${p.per}): ` + p.rows.slice(0, 6).map((r) => `${clean(r[0])} ${r[1]}${r[2] === "Final price" ? " (final price)" : ""}`).join("; ")).join("\n");
   const body = `# Income N Filing
 
 > Income N Filing is a tax and compliance firm at New Ballygunge Palace, Kolkata, West Bengal, India, serving individuals and businesses across India. Founded by Anish Jhunjhunwala. Services: income tax return (ITR) filing, income tax notice reply support, GST registration and filing, TDS, company/LLP registration, ROC filing, bookkeeping and related compliance. Rated ${GOOGLE_REVIEWS.rating} from ${GOOGLE_REVIEWS.count} Google reviews.

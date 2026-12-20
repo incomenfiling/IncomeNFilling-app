@@ -1,5 +1,6 @@
 "use client";
 import { useRouter } from "next/navigation";
+import { ItrFinder } from "@/components/pricing/ItrFinder";
 import { useBP } from "@/lib/useBP";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
@@ -114,6 +115,7 @@ export default function ITRFilingPage() {
                 <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ ...PILL, background: "var(--gold-500)", color: "var(--navy-900)" }}>Book a 20-min call</a>
               </div>
             </div>
+            <div style={{ marginTop: 28 }}><ItrFinder /></div>
             <h2 style={H2}>Who needs this</h2>
             <List items={WHO} />
             <p style={{ ...P, marginTop: 12 }}>Whether you must file depends on your income and other conditions. If you are unsure, send us your documents and we will tell you.</p>

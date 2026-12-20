@@ -190,7 +190,7 @@ export const PRICE_LIST = [
     ["Complex case, all sources together, from", "₹7,000", "₹8,260"] ],
     fromNote: "Starting price. The final fee is confirmed after a consultation, once we see the statements and the sources involved.",
     note: "For a return where several of our packages would each apply in part: three or more brokers with crypto, foreign assets and business income in the same year, a custom computation sheet, or Forms 67, 10E and 10-IEA together. We read your statements first and tell you the fee in writing before we start." },
-  { group: "Income Tax", name: "Income Tax Notice Reply", sub: "A letter or intimation from the department on a return already filed.", href: "/services/income-tax-notice-handling", fromPrice: true, per: "one notice, one assessment year", rows: [
+  { group: "Income Tax", name: "Income Tax Notice Reply", sub: "A letter or intimation from the department on a return already filed. If we filed that return, routine notices on it are replied to at no extra fee; this price is for returns filed elsewhere.", href: "/services/income-tax-notice-handling", fromPrice: true, per: "one notice, one assessment year", rows: [
     ["Notice reply, from", "₹1,249", "₹1,474"] ],
     fromNote: "Starting price. The final fee is confirmed after a consultation, once we see the notice, the section it is under and the years it covers.",
     note: "Covers reading the notice, checking it against your filed return, AIS and 26AS, drafting the reply and filing it on the portal, for one round of submission. A notice that turns out to need a revised return, that covers more than one year, or that needs a second round after the department replies, is quoted separately before we start. Government fees, if any, are extra." },
