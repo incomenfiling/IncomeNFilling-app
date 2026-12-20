@@ -368,3 +368,6 @@ body:has(.cc-bar) .chat-fab{z-index:151!important}
 @media(max-width:639px){.off-compact{grid-template-columns:1fr 1fr!important;gap:8px!important;padding:12px!important}.off-compact .off-addr,.off-compact .off-call{display:none!important}.off-compact .off-page{grid-column:auto!important}.off-compact>div>div:last-child{grid-template-columns:1fr!important}}
 /* Phones: on a price page that opens with boxes, a service section shows only after its box is tapped (PriceFocus). GST was 28 phone screens. The sections stay in the HTML. */
 @media(max-width:639px){.price-boxed .price-svc{display:none}}
+/* Fold (components/ui/Fold.jsx): long blocks are cut on phones with a button to open them (21 Dec 2026). */
+.fold-btn{display:none}
+@media(max-width:639px){.fold:not(.open){max-height:var(--fold-h);overflow:hidden;position:relative}.fold:not(.open) .fold-btn{display:flex;position:absolute;left:0;right:0;bottom:0;height:104px;padding:0 0 8px;align-items:flex-end;justify-content:center;background:linear-gradient(rgba(250,251,252,0),var(--paper) 58%);border:0;font-family:var(--font-body);font-size:15px;font-weight:700;color:var(--navy-800);text-decoration:underline;cursor:pointer}}

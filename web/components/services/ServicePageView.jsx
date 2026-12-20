@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/Button";
 import { BOOKING_URL, whatsappFor } from "@/data/content";
 import { PricingBlock } from "@/components/services/PricingBlock";
 import { CallbackForm } from "@/components/forms/CallbackForm";
+import { Fold } from "@/components/ui/Fold";
 import { ReviewStrip } from "@/components/shared/ReviewStrip";
 import { CaseStrip } from "@/components/shared/CaseCard";
 import { formatDate } from "@/lib/formatDate";
@@ -79,7 +80,8 @@ export function ServicePageView({ data }) {
             {data.whoNeeds && (<><h2 style={H2}>Who needs this</h2><List items={data.whoNeeds} /></>)}
             {data.included && (<><h2 style={H2}>What we do</h2><List items={data.included} /></>)}
 
-            {data.sections && data.sections.map((sec) => (
+            {data.sections && (() => {
+              const one = (sec) => (
               <div key={sec.h}>
                 <h2 style={H2}>{sec.h}</h2>
                 {sec.text && <p style={{ ...P, marginBottom: sec.items ? 12 : 0 }}>{sec.text}</p>}
@@ -88,7 +90,12 @@ export function ServicePageView({ data }) {
                   : <List items={sec.items} />)}
                 {sec.note && <p style={{ ...P, marginTop: 12 }}>{sec.note}</p>}
               </div>
-            ))}
+              );
+              // Phones: the first two sections show in full, the rest open with one tap.
+              const head = data.sections.length > 3 ? data.sections.slice(0, 2) : data.sections;
+              const rest = data.sections.length > 3 ? data.sections.slice(2) : [];
+              return (<>{head.map(one)}{rest.length > 0 && <Fold label={`Read ${rest.length} more sections`}>{rest.map(one)}</Fold>}</>);
+            })()}
 
             {data.services && (
               <>
