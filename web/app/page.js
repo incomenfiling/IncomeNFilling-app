@@ -44,7 +44,7 @@ export default function HomePage() {
         <div style={{ maxWidth: 1200, margin: "0 auto" }}>
           <SectionHead eyebrow="Real work" title="Client Cases" sub="What we found and what changed. Client names withheld, figures rounded down." />
           <CaseStrip cases={CASES.filter((c) => ["monthly-accounts-first-month", "gst-scrutiny-reporting-error", "foreign-shares-updated-return"].includes(c.id))} />
-          <p style={{ margin: "20px 0 0", fontSize: 15 }}><Link prefetch={false} href="/case-studies" style={{ color: "var(--link)" }}>All case studies</Link> · <Link prefetch={false} href="/blog" style={{ color: "var(--link)" }}>Latest guides</Link></p>
+          <p style={{ margin: "20px 0 0", fontSize: 15 }}><Link prefetch={false} href="/case-studies" style={{ color: "var(--link)", textDecoration: "underline" }}>All case studies</Link> · <Link prefetch={false} href="/blog" style={{ color: "var(--link)", textDecoration: "underline" }}>Latest guides</Link></p>
           <div style={{ marginTop: 40 }}><ClientLogoGrid /></div>
         </div>
       </section>

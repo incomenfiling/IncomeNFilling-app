@@ -84,7 +84,7 @@ export function ContactCTA() {
             Let&apos;s start a conversation
           </h2>
           <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)", margin: "10px auto 0", maxWidth: 480 }}>
-            Tell us what you need — a real advisor replies within working hours (Mon–Sat, 10:00–19:00).
+            Tell us what you need. We are open Mon–Sat, 10:00–19:00 IST.
           </p>
         </div>
         <div className="cta-grid" style={{ background: "var(--white)", borderRadius: "var(--radius-xl)", overflow: "hidden", border: "1px solid var(--ink-100)", boxShadow: "0 30px 60px rgba(15,42,66,.16)" }}>
@@ -93,7 +93,7 @@ export function ContactCTA() {
             <div style={{ position: "absolute", bottom: -80, left: -60, width: 190, height: 190, borderRadius: "50%", background: "rgba(255,255,255,.16)" }} />
             <div style={{ position: "relative", display: "inline-flex", alignSelf: "flex-start", alignItems: "center", gap: 7, background: "rgba(15,42,66,.14)", borderRadius: "var(--radius-pill)", padding: "6px 13px" }}>
               <span style={{ width: 6, height: 6, borderRadius: "50%", background: "var(--navy-950)", animation: "pulse-dot 2s infinite" }} />
-              <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".05em", textTransform: "uppercase", color: "var(--navy-950)", fontWeight: "var(--weight-semibold)" }}>Replies within working hours</span>
+              <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".05em", textTransform: "uppercase", color: "var(--navy-950)", fontWeight: "var(--weight-semibold)" }}>Mon–Sat, 10:00–19:00 IST</span>
             </div>
             <div style={{ position: "relative" }}>
               <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-950)", lineHeight: 1.15 }}>
@@ -137,7 +137,7 @@ export function ContactCTA() {
               <div style={{ height: "100%", minHeight: 300, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center", gap: 14 }}>
                 <div style={{ width: 66, height: 66, borderRadius: "50%", background: "var(--status-positive)", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--white)", fontSize: 32, fontWeight: 700, animation: "pop-in .5s var(--ease-emphasized) both" }}>✓</div>
                 <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>Thanks — we&apos;ll be in touch!</div>
-                <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", maxWidth: 340 }}>Our team replies within working hours (Mon–Sat, 10:00–19:00). For anything urgent, message us on WhatsApp.</div>
+                <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", maxWidth: 340 }}>Office hours are Mon–Sat, 10:00–19:00 IST. For anything urgent, message us on WhatsApp.</div>
                 <button onClick={() => setSent(false)} style={{ fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 14, padding: "10px 20px", borderRadius: "var(--radius-pill)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-800)", cursor: "pointer" }}>
                   Send another →
                 </button>

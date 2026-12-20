@@ -4,6 +4,7 @@ import Link from "next/link";
 import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
 import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
+import { GOOGLE_REVIEWS } from "@/data/reviews";
 
 export const metadata = {
   title: "About Us: Tax and Compliance in Kolkata",
@@ -70,19 +71,28 @@ export default function AboutPage() {
           <p style={{ ...p, margin: 0, color: "var(--navy-900)" }}>If our mistake costs you a penalty, we pay it. This applies when you gave us accurate documents before the due date. Full terms are in our <Link prefetch={false} href="/#faq" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>FAQ</Link>.</p>
         </div>
 
-        <h2 style={h2}>What we do</h2>
+        <h2 style={h2}>The firm in numbers</h2>
         <ul style={{ ...p, paddingLeft: 22 }}>
-          <li><Link prefetch={false} href="/services/income-tax" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Income tax</Link>: ITR filing, notices and planning</li>
-          <li><Link prefetch={false} href="/services/gst-compliance" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>GST</Link>: registration, returns and notices</li>
-          <li><Link prefetch={false} href="/services/incorporation-registrations" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Company registration</Link>: Pvt Ltd, LLP, OPC and more</li>
-          <li><Link prefetch={false} href="/services/accounting-bookkeeping" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Accounting and bookkeeping</Link>, plus TDS, ROC and other compliance</li>
+          <li>Working since 2017, head office in Kolkata</li>
+          <li>500+ clients across India</li>
+          <li>A team of 50+ people</li>
+          <li>{GOOGLE_REVIEWS.rating} on Google from {GOOGLE_REVIEWS.count} reviews (<Link prefetch={false} href="/reviews" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>read them</Link>)</li>
         </ul>
 
-        <h2 style={h2}>Where we work</h2>
-        <p style={p}>Our head office is at New Ballygunge Palace, Kolkata. We also have branch teams in Bengaluru, Hyderabad, Ahmedabad and Bhagalpur. We serve clients across India.</p>
+        <h2 style={h2}>What we do</h2>
+        <ul style={{ ...p, paddingLeft: 22 }}>
+          <li><Link prefetch={false} href="/services/income-tax" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Income tax</Link>: ITR filing for salaried, business and NRI clients, capital gains, foreign income and notices</li>
+          <li><Link prefetch={false} href="/services/gst-compliance" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>GST</Link>: registration, monthly and annual returns, refunds and notices</li>
+          <li><Link prefetch={false} href="/services/accounting-bookkeeping" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Accounting</Link>: monthly books in Tally, payroll, PF and ESI</li>
+          <li><Link prefetch={false} href="/services/corporate-compliance" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Company annual filings</Link>: AOC-4, MGT-7A, LLP Form 8 and 11, DIR-3 KYC</li>
+          <li><Link prefetch={false} href="/services/incorporation-registrations" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Company registration</Link>: Pvt Ltd, LLP, OPC and more</li>
+          <li><Link prefetch={false} href="/services/licenses-registrations" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Licences and registrations</Link>: FSSAI, trademark, ISO, IEC, GeM, Udyam and professional tax</li>
+          <li><Link prefetch={false} href="/tools/dsc-class-guide" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Digital signatures (DSC)</Link>, delivered across India</li>
+        </ul>
+        <p style={p}>Prices for most of these are published on our <Link prefetch={false} href="/pricing" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>pricing page</Link>.</p>
 
-        <h2 style={h2}>Your data</h2>
-        <p style={p}>Documents you share are stored in Google Drive. Access is limited to authorised people working on your file. Read our <Link prefetch={false} href="/privacy" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Privacy Policy</Link>.</p>
+        <h2 style={h2}>Where we work</h2>
+        <p style={p}>Our head office is at New Ballygunge Palace, Kolkata. We also have branch teams in Bengaluru, Hyderabad, Ahmedabad and Bhagalpur, and we serve clients across India. Addresses and directions are on the <Link prefetch={false} href="/kolkata" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Kolkata</Link>, <Link prefetch={false} href="/bangalore" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Bengaluru</Link>, <Link prefetch={false} href="/ahmedabad" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Ahmedabad</Link> and <Link prefetch={false} href="/bhagalpur" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Bhagalpur</Link> office pages.</p>
 
         <h2 style={h2}>Talk to us</h2>
         <p style={p}>Tell us your service and we will explain the process, documents and fees. We reply Monday to Saturday, 10:00 to 19:00.</p>

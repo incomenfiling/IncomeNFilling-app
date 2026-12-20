@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { useSyncExternalStore } from "react";
 
 // The belated-return window, on the busiest page. Two deliberate choices:
 //
@@ -12,10 +13,18 @@ import Link from "next/link";
 //    home page is worse than no deadline at all.
 const UNTIL = new Date("2026-12-31T23:59:59+05:30").getTime();
 const LEFT = UNTIL - Date.now();
-const DAYS = Math.ceil(LEFT / 86400000);
+
+const noop = () => () => {};
 
 export function DeadlineStrip() {
-  if (LEFT <= 0) return null;
+  // The page is built once and served as static HTML, so a day count baked in at build time
+  // goes stale and clashed with the browser's count (hydration mismatch). Count in the browser.
+  // useSyncExternalStore: the server snapshot (null) is used for the static HTML and for
+  // hydration, then React swaps in the browser's own count without a mismatch.
+  // The snapshot is a whole number of days, so it stays stable between calls.
+  const days = useSyncExternalStore(noop, () => Math.ceil((UNTIL - Date.now()) / 86400000), () => null);
+  const gone = days !== null && days <= 0;
+  if (LEFT <= 0 || gone) return null;
   return (
     <div style={{ background: "var(--navy-900)", padding: "0 20px" }}>
       <Link
@@ -30,7 +39,7 @@ export function DeadlineStrip() {
         <span>
           Missed the ITR deadline? Belated return by{" "}
           <strong style={{ color: "var(--gold-400)" }}>31 December</strong>
-          {DAYS <= 31 ? `, ${DAYS} ${DAYS === 1 ? "day" : "days"} left` : ""} &mdash;{" "}
+          {days && days <= 31 ? `, ${days} ${days === 1 ? "day" : "days"} left` : ""} &mdash;{" "}
           <strong style={{ color: "var(--gold-400)", whiteSpace: "nowrap" }}>from &#8377;799 + GST &rarr;</strong>
         </span>
       </Link>

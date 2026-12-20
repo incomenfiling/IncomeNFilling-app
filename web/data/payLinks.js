@@ -36,6 +36,8 @@ const BY_SERVICE = {
   "PTRC Yearly Plan: Monthly Payment and Form III": P("ptrc-yearly"),
   "PTEC Yearly Payment": P("ptax-other"),
   "Professional Tax Other Services": P("ptax-other"),
+  // DSC page inf-dsc checked 20 Dec 2026: Basic Rs 1,590 and Assisted Rs 1,890, final prices, same as data/pricing.js.
+  "Digital Signature Certificate (DSC)": P("dsc"),
 };
 
 // GST registration has two Razorpay pages: proprietor plans and company/firm plans.

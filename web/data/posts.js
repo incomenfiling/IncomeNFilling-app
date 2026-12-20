@@ -134,7 +134,7 @@ export const POSTS = [
       ]
     },
     {
-      "p": "If you'd rather not track these triggers every month, we prepare your notes and returns, and a second person checks them before filing. See our [GST return filing](/services/gst-return-filing) service, or read how the [GSTR-9 and GSTR-9C for FY 2025-26](/blog/gstr-9-9c-fy-2025-26-due-date-31-december-2026) annual return picks up credit notes that were never reported. You can also [book a 20-minute call](https://calendly.com/incomenfiling_/20min). Everything else we handle for GST, from registration to notices, is listed under [GST services](/services/gst-compliance)."
+      "p": "If you'd rather not track these triggers every month, we prepare your notes and returns, and a second person checks them before filing. See our [GST return filing](/services/gst-return-filing) service, or read how the [GSTR-9 and GSTR-9C for FY 2025-26](/blog/gstr-9-9c-fy-2025-26-due-date-31-december-2026) annual return picks up credit notes that were never reported. Everything else we handle for GST, from registration to notices, is listed under [GST services](/services/gst-compliance)."
     },
     {
       "h2": "How we checked this"

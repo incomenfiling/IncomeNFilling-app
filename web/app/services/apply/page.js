@@ -17,7 +17,7 @@ const APPLY_ACCENTS = ["var(--gold-500)", "var(--navy-700)", "var(--status-posit
 const APPLY_TINTS = ["var(--gold-050)", "var(--navy-050)", "var(--paper-alt)", "var(--navy-050)", "var(--gold-050)"];
 
 const NEXT_STEPS = [
-  { t: "Advisor calls you", d: "Within working hours (Mon–Sat, 10:00–19:00), to confirm scope and answer questions." },
+  { t: "Advisor calls you", d: "During office hours (Mon–Sat, 10:00–19:00), to confirm scope and answer questions." },
   { t: "Documents verified", d: "We check what you've shared against your checklist below." },
   { t: "Filed with authorities", d: "Prepared, submitted, and tracked until it's through." },
   { t: "Confirmation shared", d: "Certificate or acknowledgement sent to you — status: deployed." },
@@ -193,7 +193,7 @@ export default function ServicesApplyPage() {
 
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
-      <a href={waHref} target="_blank" rel="noreferrer" style={{ position: "fixed", bottom: bp.ltDesktop ? 16 : 26, right: bp.ltDesktop ? 16 : 26, width: bp.ltDesktop ? 52 : 58, height: bp.ltDesktop ? 52 : 58, borderRadius: "50%", background: "var(--whatsapp-green)", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "var(--shadow-lg)", zIndex: 80, textDecoration: "none" }}>
+      <a href={waHref} target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp" style={{ position: "fixed", bottom: bp.ltDesktop ? 16 : 26, right: bp.ltDesktop ? 16 : 26, width: bp.ltDesktop ? 52 : 58, height: bp.ltDesktop ? 52 : 58, borderRadius: "50%", background: "var(--whatsapp-green)", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "var(--shadow-lg)", zIndex: 80, textDecoration: "none" }}>
         <span style={{ position: "absolute", inset: 0, borderRadius: "50%", border: "2px solid var(--whatsapp-green)", animation: "pulse-ring 2s infinite" }} />
         <WhatsAppIcon size={30} color="var(--white)" />
       </a>
@@ -752,7 +752,7 @@ export default function ServicesApplyPage() {
                   </svg>
                 </span>
                 <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", lineHeight: 1.4 }}>
-                  Advisor calls back within working hours (<b style={{ color: "var(--navy-900)" }}>Mon–Sat, 10:00–19:00</b>).
+                  Advisor calls back during office hours (<b style={{ color: "var(--navy-900)" }}>Mon–Sat, 10:00–19:00</b>).
                 </div>
               </div>
             </aside>
