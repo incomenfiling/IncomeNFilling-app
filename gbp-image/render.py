@@ -8,7 +8,8 @@ Usage:
 Rules (from the gbp-post-studio skill): headline 8 words or fewer, one short sub line,
 no prices, phone numbers, links, CA/audit/best/free/guarantee wording.
 The script checks length and banned words, then reads the image back with OCR
-and fails if the headline or sub line cannot be read.
+and fails if the headline cannot be read (sub line and city footer: warning only).
+Nothing is cut off silently: a sub line longer than 2 lines or a word wider than the image fails.
 """
 import argparse
 import os
@@ -29,6 +30,11 @@ BANNED = (r"(?<![\w-])(CA|chartered accountant|GST practitioner|audit|best|top|n
           r"guarantee\w*|free|cheapest|affordable|fastest|instant|fast-track|hassle-free|100%|trusted|trust us|government approved)(?![\w-])")
 CREAM, NAVY2, GOLD2 = (250, 246, 238), (24, 52, 82), (252, 228, 180)
 VARIANTS = ("classic", "navy", "split", "date")
+# never in image text: links, phone numbers (any spacing, with or without the leading 0 or +91),
+# emails, hashtags, and any money amount (no price or amount is ever shown in an image)
+BLOCKED = (r"https?://|www\.|\S+@\S+\.\w+|#\w|\+91|(?<!\d)0?\d{5}[\s-]?\d{5}(?!\d)|"
+           r"₹|\bINR\b|\bRs\.?\s?\d")
+LOCALITY = r"\bkasba\b"  # wording is city only; this locality word is never published
 DATE_RE = r"\b(\d{1,2})\s(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\b"
 
 
@@ -57,11 +63,15 @@ def wrap(draw, text, fnt, width):
 
 
 def render(headline, sub, tag, out, variant="auto", city="Kolkata"):
-    for label, txt in (("headline", headline), ("sub", sub), ("tag", tag)):
+    for label, txt in (("headline", headline), ("sub", sub), ("tag", tag), ("city", city)):
         if txt and re.search(BANNED, txt, re.I):
             sys.exit(f"FAIL: banned word in {label}: {txt}")
-        if txt and re.search(r"https?://|www\.|\+?\d{10}|\b\d{5}\s?\d{5}\b|₹", txt):
-            sys.exit(f"FAIL: link, phone number or price in {label}: {txt}")
+        if txt and re.search(BLOCKED, txt, re.I):
+            sys.exit(f"FAIL: link, phone number, email, hashtag or amount in {label}: {txt}")
+        if txt and re.search(LOCALITY, txt, re.I):
+            sys.exit(f"FAIL: locality word in {label} (city name only): {txt}")
+    if not city.strip() or len(city.split()) > 3:
+        sys.exit("FAIL: --city must be a city name (1-3 words)")
     if len(headline.split()) > 8:
         sys.exit("FAIL: headline has more than 8 words")
 
@@ -88,7 +98,7 @@ def render(headline, sub, tag, out, variant="auto", city="Kolkata"):
         d.rectangle([0, 0, W, 16], fill=GOLD)
     elif variant == "navy":
         d.rectangle([0, H - 16, W, H], fill=GOLD)
-        d.ellipse([W - 330, -170, W + 170, 330], outline=GOLD, width=6)
+        d.ellipse([W - 300, -200, W + 160, 215], outline=GOLD, width=6)  # ends above the headline (y 230)
     elif variant == "split":
         d.rectangle([0, 0, 300, H], fill=NAVY)
         d.rectangle([300, 0, 312, H], fill=GOLD)
@@ -114,8 +124,14 @@ def render(headline, sub, tag, out, variant="auto", city="Kolkata"):
             sys.exit("FAIL: tag too long (keep it to 1-3 words)")
         if variant == "split":
             # tag written large and vertical-feel in the navy panel
-            bf = font("Inter-Bold.otf", 44)
-            for i, wd in enumerate(tag.upper().split()[:3]):
+            words = tag.upper().split()[:3]
+            for bsize in range(44, 23, -4):  # shrink until every word fits inside the 300 px panel
+                bf = font("Inter-Bold.otf", bsize)
+                if max(d.textlength(wd, font=bf) for wd in words) <= 220:
+                    break
+            else:
+                sys.exit("FAIL: tag word too long for the split design (use a shorter tag or another --variant)")
+            for i, wd in enumerate(words):
                 d.text((50, 300 + i * 60), wd, font=bf, fill=GOLD)
         else:
             x1 = W - M
@@ -144,6 +160,8 @@ def render(headline, sub, tag, out, variant="auto", city="Kolkata"):
             break
     if len(lines) > 3:
         sys.exit("FAIL: headline too long for 3 lines")
+    if any(d.textlength(ln, font=hf) > width for ln in lines):
+        sys.exit("FAIL: a headline word is too wide for the image")
     lh = int(size * 1.22)
     y = 230 if len(lines) == 3 else 270
     for ln in lines:
@@ -154,7 +172,10 @@ def render(headline, sub, tag, out, variant="auto", city="Kolkata"):
     y += 40
     if sub:
         sf = font("Inter-Regular.otf", 38)
-        for ln in wrap(d, sub, sf, width)[:2]:
+        sub_lines = wrap(d, sub, sf, width)
+        if len(sub_lines) > 2 or any(d.textlength(ln, font=sf) > width for ln in sub_lines):
+            sys.exit("FAIL: sub line too long (it must fit in 2 lines; nothing is ever cut off silently)")
+        for ln in sub_lines:
             d.text((left, y), ln, font=sf, fill=sub_c)
             y += 50
 
@@ -169,9 +190,13 @@ def render(headline, sub, tag, out, variant="auto", city="Kolkata"):
         missing = [w for w in headline.split() if norm(w) and norm(w) not in norm(txt)]
         if missing:
             sys.exit(f"FAIL: OCR could not read: {missing}")
+        # small text (sub line, city footer) is often misread by OCR by one letter, so it only warns
+        soft = [w for w in (sub + " " + city).split() if norm(w) and norm(w) not in norm(txt)]
+        if soft:
+            print(f"WARN: OCR did not read these small words exactly, look at the image: {soft}")
         print("OCR OK")
     except FileNotFoundError:
-        print("OCR skipped (tesseract not installed); check the image by eye")
+        print("WARN: OCR SKIPPED (tesseract not installed). The image is NOT verified: open it and read it by eye before use")
     print(f"OK {out} variant={variant} {os.path.getsize(out)//1024} KB")
 
 
