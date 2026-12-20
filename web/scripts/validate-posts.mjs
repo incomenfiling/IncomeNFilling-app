@@ -16,7 +16,9 @@ const warn = (slug, msg) => warnings.push(`${slug}: ${msg}`);
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const BLOCKS = new Set(["h2", "p", "ul", "faq", "takeaways", "table", "sources"]);
 const BANNED = /\b(chartered accountant|CA firm|guarantee[ds]?|no\.?\s?1|number one|100%|hassle[- ]free|cheapest)\b/i;
-const serviceSlugs = new Set(SERVICE_PAGES.map((s) => s.slug));
+const { MODULE_EXTRAS } = await import(join(root, "data/moduleExtras.js"));
+// Service pages plus the module hub pages (/services/gst-compliance, /services/income-tax, ...).
+const serviceSlugs = new Set([...SERVICE_PAGES.map((s) => s.slug), ...Object.keys(MODULE_EXTRAS || {})]);
 const postSlugs = new Set();
 
 // Internal paths that exist as routes (top-level app folders) plus dynamic ones checked below.

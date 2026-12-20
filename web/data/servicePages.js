@@ -2419,6 +2419,7 @@ export const SERVICE_PAGES = [
     slug: "accounts-payable-receivable",
     updated: "2026-12-16",
     guides: [
+      { name: "Credit or debit note: do you need an e-invoice and an e-way bill?", href: "/blog/credit-note-debit-note-e-invoice-e-way-bill" },
       { name: "Accounting prices", href: "/pricing/accounting" },
       { name: "Monthly bookkeeping", href: "/services/monthly-bookkeeping" },
       { name: "MIS reports", href: "/services/mis-reports" },
@@ -2585,6 +2586,7 @@ export const SERVICE_PAGES = [
   {
     slug: "payroll-processing",
     guides: [
+      { name: "West Bengal professional tax: new slabs from 1 October 2026", href: "/blog/west-bengal-professional-tax-new-slabs-october-2026" },
       { name: "Accounting prices", href: "/pricing/accounting" },
       { name: "Professional tax prices", href: "/pricing/professional-tax" },
       { name: "TDS rate chart", href: "/tools/tds-rate-chart" },
@@ -4436,6 +4438,8 @@ export const SERVICE_PAGES = [
     slug: "ecommerce-seller-gst",
     updated: "2026-12-16",
     guides: [
+      { name: "Sales returns and credit notes: e-invoice and e-way bill rules", href: "/blog/credit-note-debit-note-e-invoice-e-way-bill" },
+      { name: "GST Rule 14A: simplified registration explained", href: "/blog/gst-rule-14a-simplified-registration-explained" },
       { name: "Marketplace seller onboarding", href: "/services/marketplace-seller-onboarding" },
       { name: "GST registration", href: "/services/gst-registration" },
       { name: "GST prices", href: "/pricing/gst" },

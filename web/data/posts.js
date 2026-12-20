@@ -134,7 +134,7 @@ export const POSTS = [
       ]
     },
     {
-      "p": "If you'd rather not track these triggers every month, we prepare your notes and returns, and a second person checks them before filing. See our [GST return filing](/services/gst-return-filing) service, or read how the [GSTR-9 and GSTR-9C for FY 2025-26](/blog/gstr-9-9c-fy-2025-26-due-date-31-december-2026) annual return picks up credit notes that were never reported. You can also [book a 20-minute call](https://calendly.com/incomenfiling_/20min)."
+      "p": "If you'd rather not track these triggers every month, we prepare your notes and returns, and a second person checks them before filing. See our [GST return filing](/services/gst-return-filing) service, or read how the [GSTR-9 and GSTR-9C for FY 2025-26](/blog/gstr-9-9c-fy-2025-26-due-date-31-december-2026) annual return picks up credit notes that were never reported. You can also [book a 20-minute call](https://calendly.com/incomenfiling_/20min). Everything else we handle for GST, from registration to notices, is listed under [GST services](/services/gst-compliance)."
     },
     {
       "h2": "How we checked this"
@@ -334,7 +334,7 @@ export const POSTS = [
       ]
     },
     {
-      "p": "If you'd like us to prepare it, our [GST annual return fee](/pricing/gst) is from ₹2,500 + 18% GST, and it is lower where we already handle your [GST return filing](/services/gst-return-filing) each month. One person prepares the return and a second person checks it before it is filed."
+      "p": "If you'd like us to prepare it, our [GST annual return fee](/pricing/gst) is from ₹2,500 + 18% GST, and it is lower where we already handle your [GST return filing](/services/gst-return-filing) each month. One person prepares the return and a second person checks it before it is filed. Credit notes issued during the year feed into this return, so check [whether your credit and debit notes needed an e-invoice](/blog/credit-note-debit-note-e-invoice-e-way-bill). All our GST work is listed under [GST services](/services/gst-compliance)."
     },
     {
       "h2": "How we checked this"
@@ -431,7 +431,7 @@ export const POSTS = [
     { p: "An illustration, using our own arithmetic: a software developer in Kolkata bills ₹18,00,000 in a year, all through the bank. Presumptive income is ₹9,00,000. No books of account are needed, and tax is then worked out on that figure at the applicable slab." },
     { p: "If you declare less than 50% and your income is above the basic exemption limit, books and a tax audit come into play. If your work is not on the list, for example some writers, designers and content creators, the 50% relief may not apply to you. The tax department has not settled this for content creation, so check before you choose a route." },
     { h2: "When do I pay advance tax?" },
-    { p: "On the 50% route, you pay the whole advance tax once, by 15 March. Under the normal books route you pay in four instalments. We can work out each [advance tax instalment](/services/advance-tax) from your invoices." },
+    { p: "On the 50% route, you pay the whole advance tax once, by 15 March. Under the normal books route you pay in four instalments. We can work out each [advance tax instalment](/services/advance-tax) from your invoices. Every income tax service we offer is listed under [income tax services](/services/income-tax)." },
     { table: { caption: "Advance tax due dates for a freelancer", head: ["Route", "Due dates"], rows: [
       ["50% presumptive route", "100% by 15 March (payment made by 31 March is also treated as advance tax)"],
       ["Normal books route", "15% by 15 June, 45% by 15 September, 75% by 15 December, 100% by 15 March"]
@@ -568,7 +568,7 @@ export const POSTS = [
       "Keep every GRIPS challan with the month it belongs to."
     ] },
     { h2: "How we help at Income N Filing" },
-    { p: "We check whether your business needs [registration, enrolment or both](/services/professional-tax), set up the payments, and flag where your payroll table is out of date. One person prepares the work and another checks it before submission. We confirm the scope and fee in writing first, and government charges are separate. Our office is at New Ballygunge Palace, Kolkata. Our fees are on the [professional tax price page](/pricing/professional-tax)." },
+    { p: "We check whether your business needs [registration, enrolment or both](/services/professional-tax), set up the payments, and flag where your payroll table is out of date. One person prepares the work and another checks it before submission. We confirm the scope and fee in writing first, and government charges are separate. Our office is at New Ballygunge Palace, Kolkata. Our fees are on the [professional tax price page](/pricing/professional-tax). If you work for yourself, our guide on [which taxes a freelancer in Kolkata pays](/blog/freelancer-in-kolkata-which-taxes-apply-2026-27) covers income tax and GST alongside it. Other state registrations are listed under [licences and registrations](/services/licenses-registrations)." },
     { h2: "How we checked this" },
     { p: "Rates come from the West Bengal notifications: the draft schedule (No. 1407-F.T., 18 August 2026) and the final one (No. 1607-F.T., 16 September 2026). On 16 December 2026 we checked the final Gazette copy: its note brings the salary slabs and Part B into force from 1 October 2026, and the professional and trader bands and the flat ₹2,500 list (Part C) from the financial year starting 1 April 2027. Due dates, interest and registration rules come from the Act and the department's FAQ. This is general information, so confirm the current position on the portal before you act." },
     { sources: [
@@ -605,7 +605,7 @@ export const POSTS = [
       "One PAN can hold only one Rule 14A registration in a State or Union Territory.",
       "You can leave the scheme later, but only after filing the returns that are due and with no amendment, cancellation or Section 29 proceeding pending."
     ] },
-    { p: "Small taxpayers can choose a simplified [GST registration](/services/gst-registration) route under Rule 14A of the CGST Rules, 2017. If you qualify, registration is granted electronically within three working days of the application reference number (ARN), after successful Aadhaar authentication. It is optional, and not every business should choose it." },
+    { p: "Small taxpayers can choose a simplified [GST registration](/services/gst-registration) route under Rule 14A of the CGST Rules, 2017. If you qualify, registration is granted electronically within three working days of the application reference number (ARN), after successful Aadhaar authentication. It is optional, and not every business should choose it. Returns, notices and refunds after registration are listed under [GST services](/services/gst-compliance)." },
     { h2: "Who can use Rule 14A?" },
     { p: "Any applicant whose monthly output tax on B2B supplies stays within ₹2.5 lakh and who can complete Aadhaar authentication. You choose it yourself, by answering Yes to the Rule 14A option in the registration application, Form GST REG-01." },
     { ul: [
@@ -790,7 +790,7 @@ export const POSTS = [
     "h2": "Where we come in"
   },
   {
-    "p": "We read the notice, match it against your return and records, and tell you in writing what is being asked and what we need from you. One person prepares the reply and another checks it before it goes in. You can see our [income tax notice handling](/services/income-tax-notice-handling) process, and the [income tax pricing](/pricing/income-tax) page shows plan prices, with notice work from Rs 1,249 + 18% GST, and the final fee is confirmed after a consultation. No one can promise how a notice ends, because that depends on the facts and the officer's view."
+    "p": "We read the notice, match it against your return and records, and tell you in writing what is being asked and what we need from you. One person prepares the reply and another checks it before it goes in. You can see our [income tax notice handling](/services/income-tax-notice-handling) process, and the [income tax pricing](/pricing/income-tax) page shows plan prices, with notice work from Rs 1,249 + 18% GST, and the final fee is confirmed after a consultation. No one can promise how a notice ends, because that depends on the facts and the officer's view. If the notice is about a return you never filed, read [what to do after missing the ITR deadline](/blog/missed-itr-deadline-belated-return-31-december-2026). All our income tax work is listed under [income tax services](/services/income-tax)."
   },
   {
     "sources": [
@@ -912,7 +912,7 @@ export const POSTS = [
     { h2: "If you miss 31 December too" },
     { p: "The belated window does not reopen. What remains is the updated return (ITR-U) under Section 139(8A), which for AY 2026-27 can be filed until 31 March 2031. It carries additional tax that rises the later you file, and it can't be used to claim a refund or increase one. It's a way to report income and pay tax, not a second chance at a normal return." },
     { h2: "How we handle it at Income N Filing" },
-    { p: "Every file is prepared by one person and verified by another, before and after filing. We confirm the scope and fee in writing before we start, and you can see progress as it happens. If the department has already written to you about the missing return, read our guide on [what to do first with an income tax notice](/blog/income-tax-notice-received-what-to-do-first). Our office is at New Ballygunge Palace, Kolkata, and we file for clients across India." },
+    { p: "Every file is prepared by one person and verified by another, before and after filing. We confirm the scope and fee in writing before we start, and you can see progress as it happens. If the department has already written to you about the missing return, read our guide on [what to do first with an income tax notice](/blog/income-tax-notice-received-what-to-do-first). Our office is at New Ballygunge Palace, Kolkata, and we file for clients across India. All our income tax work is listed under [income tax services](/services/income-tax)." },
     { sources: [
       { name: "Income Tax Department: income tax returns help page (belated and revised returns)", url: "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns" },
       { name: "Income Tax Department: interest and fees (Sections 234A and 234F)", url: "https://www.incometaxindia.gov.in/w/interest-and-fees" },
