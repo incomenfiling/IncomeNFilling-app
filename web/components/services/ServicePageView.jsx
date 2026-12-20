@@ -63,6 +63,18 @@ export function ServicePageView({ data }) {
                 )}
               </Link>
             )}
+            {data.plans && data.priceFrom && (
+              <section aria-label="Plans and prices" style={{ margin: "16px 0 0", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", overflow: "hidden" }}>
+                <h2 style={{ margin: 0, padding: "10px 14px", background: "var(--navy-900)", color: "var(--white)", fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 700 }}>Plans and prices{data.plans.per ? ` · ${data.plans.per}` : ""}</h2>
+                {data.plans.rows.map((r) => (
+                  <div key={r.label} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, padding: "10px 14px", borderTop: "1px solid var(--ink-100)", fontFamily: "var(--font-body)" }}>
+                    <span style={{ fontSize: 15, lineHeight: 1.35, color: "var(--navy-900)", minWidth: 0 }}>{r.label}</span>
+                    <span style={{ fontSize: 15, fontWeight: 700, color: "var(--navy-900)", whiteSpace: "nowrap", textAlign: "right" }}>{r.fee}{r.fee !== "Quoted" && !data.plans.final ? " + GST" : ""}{r.total && <span style={{ display: "block", fontSize: 13, fontWeight: 400, color: "var(--ink-500)" }}>{r.total} with GST</span>}</span>
+                  </div>
+                ))}
+                <Link prefetch={false} href={data.priceFrom.href} style={{ display: "flex", alignItems: "center", minHeight: 44, padding: "0 14px", borderTop: "1px solid var(--ink-100)", fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline" }}>What each plan includes, and how to start →</Link>
+              </section>
+            )}
 
             {data.whoNeeds && (<><h2 style={H2}>Who needs this</h2><List items={data.whoNeeds} /></>)}
             {data.included && (<><h2 style={H2}>What we do</h2><List items={data.included} /></>)}

@@ -3,7 +3,8 @@ import { MODULE_EXTRAS } from "@/data/moduleExtras";
 import { HUB_CATEGORIES } from "@/data/categories";
 import { MODULE_SLUGS } from "@/data/serviceSlugs";
 import { POSTS } from "@/data/posts";
-import { PRICING } from "@/data/pricing";
+import { PRICING, PRICE_LIST } from "@/data/pricing";
+import { planLabel } from "@/lib/plans";
 import { serviceLink, priceForSlug } from "@/data/serviceLinks";
 import { SERVICE_PAGES, SERVICE_BY_SLUG } from "@/data/servicePages";
 import { CASES } from "@/data/caseStudies";
@@ -38,6 +39,19 @@ const MODULE_BY_TITLE = Object.fromEntries(MODULES.map((m) => [m.title, m]));
 
 export function generateStaticParams() {
   return [...MODULES.map((m) => ({ slug: m.slug })), ...SERVICE_PAGES.map((s) => ({ slug: s.slug }))];
+}
+
+// Rows of the priced service behind this page: label, fee and total, read from data/pricing.js.
+function servicePlans(info) {
+  if (!info) return null;
+  const p = PRICE_LIST.find((x) => x.name === info.name);
+  if (!p) return null;
+  const quoted = (c) => /^(quoted|custom)/i.test(c || "");
+  return {
+    final: !!p.final,
+    per: p.per || "",
+    rows: p.rows.map((r) => ({ label: planLabel(r[0]).replace(/,?\s*from$/i, ""), fee: quoted(r[1]) ? "Quoted" : r[1], total: p.final || r[2] === "Final price" || quoted(r[2]) ? "" : (String(r[2]).match(/₹\s?[\d,]+/) || [""])[0] })),
+  };
 }
 
 function build(slug) {
@@ -77,6 +91,8 @@ function build(slug) {
     parent: { name: parent.title, href: `/services/${parent.slug}` },
     pricing: PRICING[slug] || null,
     priceFrom: PRICING[slug] ? null : priceForSlug(slug),
+    // Every plan of this service, so the price is on the page people land on (20 Dec 2026).
+    plans: PRICING[slug] ? null : servicePlans(priceForSlug(slug)),
     // The name of the PDF in public/downloads, or null. The link is a real download,
     // so this must stay in step with the files there and with data/checklists.js.
     checklist: { "gst-registration": "gst-registration-documents", "private-limited-company-registration": "company-llp-registration-documents", "llp-registration": "company-llp-registration-documents" }[slug] || null,

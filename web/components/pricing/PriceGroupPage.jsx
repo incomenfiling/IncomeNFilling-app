@@ -11,10 +11,21 @@ import { planLabel, planHref } from "@/lib/plans";
 import { ReviewStrip } from "@/components/shared/ReviewStrip";
 import { PriceFocus } from "@/components/pricing/PriceFocus";
 import { ItrFinder } from "@/components/pricing/ItrFinder";
+import { PriceFinder } from "@/components/pricing/PriceFinder";
 
 // One entry per price page. group = the PRICE_LIST group name. Add a new group here, in app/pricing/page.js, sitemap and llms.txt.
 export const PRICE_GROUPS = {
-  gst: { tab: "GST", group: "GST", boxes: true, boxTitle: "Pick your GST service", boxGroups: [
+  gst: { tab: "GST", group: "GST", boxes: true, boxTitle: "Or see all GST services", finder: { heading: "What do you need for GST?", sub: "Tap one. You see its plans and prices straight away.", options: [
+    ["New GST number", "GST Registration"],
+    ["Monthly returns", "GST Return Filing (GSTR-1 and 3B)"],
+    ["NIL returns", "GST NIL Return Filing"],
+    ["Annual return (GSTR-9)", "GST Annual Return (GSTR-9 and GSTR-9C)"],
+    ["I sell online", "E-commerce GST Filing"],
+    ["Small business (composition)", "GST Composition Scheme"],
+    ["Refund", "GST Refund"],
+    ["Close my GST", "GST Cancellation"],
+    ["Restart a cancelled GST", "GST Revocation"],
+  ] }, boxGroups: [
     ["Registration and changes", ["GST Registration", "GST Amendment and Profile Update", "GST Cancellation", "GST Revocation"]],
     ["Returns", ["GST Return Filing (GSTR-1 and 3B)", "GST NIL Return Filing", "GST Annual Return (GSTR-9 and GSTR-9C)", "GST Composition Scheme", "E-commerce GST Filing", "GST Export Compliance", "GST LUT Filing"]],
     ["Credit, reconciliation and refunds", ["GST Reconciliation only", "Input Tax Credit Sweep", "GST Refund", "GST Job Work ITC-04"]],
@@ -124,6 +135,7 @@ export function PriceGroupPage({ groupKey }) {
       <main style={{ maxWidth: 1000, margin: "0 auto", padding: "24px 20px 96px" }}>
         <PriceFocus ids={Object.fromEntries(items.map((s) => [slug(s.name), s.name]))} total={items.length} label={g.tab} />
         {groupKey === "income-tax" && <div className="price-chips"><ItrFinder /></div>}
+        {g.finder && <div className="price-chips"><PriceFinder groupKey={groupKey} heading={g.finder.heading} sub={g.finder.sub} options={g.finder.options} source={`${groupKey}_finder`} /></div>}
         {g.boxes && (
           <div className="price-chips" style={{ marginBottom: 24 }}>
             <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: "0 0 12px" }}>{g.boxTitle || "Pick your service"}</h2>

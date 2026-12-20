@@ -59,7 +59,7 @@ export function ItrFinder({ heading = "What your return costs", as: H = "h2" }) 
     <section aria-label="Find your ITR plan" style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: 16, margin: "0 0 28px" }}>
       <div>
         <H style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: "0 0 6px" }}>{heading}</H>
-        <p style={{ ...T, fontSize: 15, lineHeight: 1.5, color: "var(--ink-500)" }}>Tick what you had this year. We show the one plan that fits you.</p>
+        <p style={{ ...T, fontSize: 15, lineHeight: 1.5, color: "var(--ink-500)" }}>Tick what you had this year. We show the one plan that fits you. Our fees start below the expert-assisted prices on the large national filing platforms (compared in December 2026), and a second person checks every return.</p>
       </div>
       <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
         {CHIPS.map(([k, l]) => (
