@@ -17,7 +17,6 @@ import { OfficeMap } from "@/components/shared/OfficeMap";
 import { FAQ } from "@/data/faq";
 import { CaseStrip } from "@/components/shared/CaseCard";
 import { CASES } from "@/data/caseStudies";
-import { Fold } from "@/components/ui/Fold";
 
 export default function HomePage() {
   // 8 sections (owner-approved dummy, 20 Dec 2026): hero, service pillars, how it works with
@@ -44,7 +43,7 @@ export default function HomePage() {
       <section className="home-sec" style={{ padding: "64px 20px 40px" }}>
         <div style={{ maxWidth: 1200, margin: "0 auto" }}>
           <SectionHead eyebrow="Real work" title="Client Cases" sub="What we found and what changed. Client names withheld, figures rounded down." />
-          <Fold h={520} label="Show all 3 cases"><CaseStrip cases={CASES.filter((c) => ["monthly-accounts-first-month", "gst-scrutiny-reporting-error", "foreign-shares-updated-return"].includes(c.id))} /></Fold>
+          <CaseStrip cases={CASES.filter((c) => ["monthly-accounts-first-month", "gst-scrutiny-reporting-error", "foreign-shares-updated-return"].includes(c.id))} />
           <p style={{ margin: "20px 0 0", fontSize: 15 }}><Link prefetch={false} href="/case-studies" style={{ color: "var(--link)", textDecoration: "underline" }}>All case studies</Link> · <Link prefetch={false} href="/blog" style={{ color: "var(--link)", textDecoration: "underline" }}>Latest guides</Link></p>
           <div style={{ marginTop: 40 }}><ClientLogoGrid /></div>
         </div>

@@ -7,7 +7,6 @@ import { Button } from "@/components/ui/Button";
 import { BOOKING_URL, whatsappFor } from "@/data/content";
 import { PricingBlock } from "@/components/services/PricingBlock";
 import { CallbackForm } from "@/components/forms/CallbackForm";
-import { Fold } from "@/components/ui/Fold";
 import { ReviewStrip } from "@/components/shared/ReviewStrip";
 import { CaseStrip } from "@/components/shared/CaseCard";
 import { formatDate } from "@/lib/formatDate";
@@ -91,10 +90,10 @@ export function ServicePageView({ data }) {
                 {sec.note && <p style={{ ...P, marginTop: 12 }}>{sec.note}</p>}
               </div>
               );
-              // Phones: the first two sections show in full, the rest open with one tap.
+              // No folding (owner, 21 Dec 2026): every section shows in full on every screen.
               const head = data.sections.length > 3 ? data.sections.slice(0, 2) : data.sections;
               const rest = data.sections.length > 3 ? data.sections.slice(2) : [];
-              return (<>{head.map(one)}{rest.length > 0 && <Fold label={`Read ${rest.length} more sections`}>{rest.map(one)}</Fold>}</>);
+              return (<>{head.map(one)}{rest.map(one)}</>);
             })()}
 
             {data.services && (
