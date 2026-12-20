@@ -364,3 +364,7 @@ body:has(.cc-bar) .chat-fab{z-index:151!important}
 @media(max-width:639px){.acc-row{gap:6px}}
 /* Sticky price tabs sit right under the header: 92px on computers, 72px on phones (a 27px gap showed text through on phones). */
 @media(max-width:1023px){.price-tabs{top:72px!important}}
+/* Phone home page: office cards show city, Directions and the office page; the full address is on the office page and in the footer (21 Dec 2026). */
+@media(max-width:639px){.off-compact{grid-template-columns:1fr 1fr!important;gap:8px!important;padding:12px!important}.off-compact .off-addr,.off-compact .off-call{display:none!important}.off-compact .off-page{grid-column:auto!important}.off-compact>div>div:last-child{grid-template-columns:1fr!important}}
+/* Phones: on a price page that opens with boxes, a service section shows only after its box is tapped (PriceFocus). GST was 28 phone screens. The sections stay in the HTML. */
+@media(max-width:639px){.price-boxed .price-svc{display:none}}

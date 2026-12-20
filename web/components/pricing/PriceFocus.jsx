@@ -22,7 +22,7 @@ export function PriceFocus({ ids, total, label }) {
   };
   return (
     <>
-      <style>{`.price-svc:not([id="${id}"]),.price-chips{display:none}`}</style>
+      <style>{`.price-svc:not([id="${id}"]),.price-chips{display:none}.price-boxed .price-svc[id="${id}"]{display:block!important}`}</style>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap", background: "var(--gold-050)", border: "1px solid var(--gold-200)", borderRadius: "var(--radius-lg)", padding: "12px 16px", marginBottom: 20, fontFamily: "var(--font-body)" }}>
         <span style={{ fontSize: 14, color: "var(--navy-900)" }}>Showing prices for <strong>{ids[id]}</strong> only.</span>
         <button onClick={showAll} style={{ minHeight: 44, padding: "0 18px", borderRadius: 999, border: "1px solid var(--navy-800)", background: "var(--white)", color: "var(--navy-900)", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, cursor: "pointer" }}>Show all {total} {label} prices</button>

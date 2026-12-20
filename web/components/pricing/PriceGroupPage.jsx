@@ -132,7 +132,7 @@ export function PriceGroupPage({ groupKey }) {
           ))}
         </div>
       </nav>
-      <main style={{ maxWidth: 1000, margin: "0 auto", padding: "24px 20px 96px" }}>
+      <main className={g.boxes ? "price-boxed" : undefined} style={{ maxWidth: 1000, margin: "0 auto", padding: "24px 20px 96px" }}>
         <PriceFocus ids={Object.fromEntries(items.map((s) => [slug(s.name), s.name]))} total={items.length} label={g.tab} />
         {groupKey === "income-tax" && <div className="price-chips"><ItrFinder /></div>}
         {g.finder && <div className="price-chips"><PriceFinder groupKey={groupKey} heading={g.finder.heading} sub={g.finder.sub} options={g.finder.options} source={`${groupKey}_finder`} /></div>}

@@ -60,7 +60,7 @@ export function OfficeMap({ contactChannels }) {
           <p style={{ position: "relative", margin: "3px 0 0", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)" }}>Offices in Kolkata, Bengaluru, Ahmedabad and Bhagalpur · branch team in Hyderabad</p>
         </div>
 
-        <div className="off-cards">
+        <div className={contactChannels ? "off-cards" : "off-cards off-compact"}>
           {OFFICES.map((o) => (
             <div key={o.city} style={CARD}>
               <div style={{ display: "flex", alignItems: "center", gap: 11 }}>
@@ -72,15 +72,15 @@ export function OfficeMap({ contactChannels }) {
                   <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)" }}>{o.region}{o.head ? " · Head office" : ""}</div>
                 </div>
               </div>
-              <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", lineHeight: 1.5 }}>{o.addr}</div>
+              <div className="off-addr" style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", lineHeight: 1.5 }}>{o.addr}</div>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginTop: "auto" }}>
                 {o.phone && (
-                  <a href={`tel:${String(o.phone).replace(/[^+0-9]/g, "")}`} aria-label={`Call ${o.city} office`} style={{ ...BTN, color: "var(--navy-800)", background: "var(--paper-alt)" }}>
+                  <a href={`tel:${String(o.phone).replace(/[^+0-9]/g, "")}`} aria-label={`Call ${o.city} office`} className="off-call" style={{ ...BTN, color: "var(--navy-800)", background: "var(--paper-alt)" }}>
                     <span aria-hidden="true">☎</span>Call
                   </a>
                 )}
                 <a href={o.maps || MAPS_URL} target="_blank" rel="noreferrer" style={{ ...BTN, color: "var(--white)", background: "var(--navy-900)" }} aria-label={`Directions to ${o.city} office`}>Directions →</a>
-                {o.page && <a href={o.page} style={{ ...BTN, gridColumn: "1 / -1", color: "var(--navy-800)", background: "var(--paper-alt)", border: "1px solid var(--ink-100)" }}>{o.city} office page</a>}
+                {o.page && <a href={o.page} className="off-page" style={{ ...BTN, gridColumn: "1 / -1", color: "var(--navy-800)", background: "var(--paper-alt)", border: "1px solid var(--ink-100)" }}>{o.city} office page</a>}
               </div>
             </div>
           ))}

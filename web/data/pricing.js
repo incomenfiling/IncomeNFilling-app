@@ -76,10 +76,10 @@ export const PRICING = {
 
 // Full price list shown on /pricing. Source: the 14 branded quotations. Fee is before 18% GST; total includes it.
 export const PRICE_LIST = [
-  { name: "GST Registration", href: "/services/gst-registration", per: "one application", rows: [
+  { name: "GST Registration", sub: "A new GST number for a proprietor, firm, LLP or company.", href: "/services/gst-registration", per: "one application", rows: [
     ["Essential (individual / proprietor)", "₹999", "₹1,179"], ["Launchpad Complete (individual / proprietor) (recommended)", "₹2,499", "₹2,949"],
     ["Corporate Essential (partnership, LLP, Pvt Ltd)", "₹1,499", "₹1,769"], ["Corporate Launchpad Complete (recommended)", "₹3,499", "₹4,129"] ] },
-  { name: "GST Return Filing (GSTR-1 and 3B)", per: "per month, up to 300 documents", rows: [
+  { name: "GST Return Filing (GSTR-1 and 3B)", sub: "Your regular sales and tax returns, prepared and filed for you.", per: "per month, up to 300 documents", rows: [
     ["A · Ready Excel", "₹1,200", "₹1,416", "₹14,400 a year. GSTR-1 and GSTR-3B filed from a ready Excel you send. Up to 300 documents a month. Purchase reconciliation is not included"],
     ["B · Reconciliation (recommended)", "₹5,000", "₹5,900", "₹60,000 a year. Everything in A, plus every purchase invoice matched against GSTR-2B and the suppliers who have not filed followed up. Up to 300 documents a month"],
     ["C · Tally and Control", "₹9,999", "₹11,799", "₹1,19,988 a year. Everything in B, plus your books kept in Tally with monthly control reports. Up to 300 documents a month"] ],
@@ -90,7 +90,7 @@ export const PRICE_LIST = [
   // higher: pulling a full year off the portal and rebuilding the purchase register is most
   // of the work. Thresholds verified 7 Dec 2026 against Notification 15/2025-Central Tax
   // (GSTR-9 exempt up to Rs 2 crore from FY 2024-25 onwards) and Rule 80 CGST Rules (9C above Rs 5 crore).
-  { name: "GST Annual Return (GSTR-9 and GSTR-9C)", per: "per financial year, by turnover", rows: [
+  { name: "GST Annual Return (GSTR-9 and GSTR-9C)", sub: "The yearly return, and the reconciliation statement where turnover is above ₹5 crore.", per: "per financial year, by turnover", rows: [
     ["Up to ₹2 crore · you file monthly with us", "₹2,500", "₹2,950", "GSTR-9 is not compulsory at this turnover. We file it where it helps close the year cleanly"],
     ["Up to ₹2 crore · returns filed elsewhere", "₹5,200", "₹6,136", "We pull your twelve months off the portal and reconcile them before filing"],
     ["₹2 crore to ₹5 crore · you file monthly with us", "₹3,400", "₹4,012", "GSTR-9 only. GSTR-9C does not apply below ₹5 crore"],
@@ -99,39 +99,39 @@ export const PRICE_LIST = [
     ["₹5 crore to ₹20 crore · returns filed elsewhere", "₹16,000", "₹18,880", "GSTR-9 and GSTR-9C, with the full year reconciled from scratch"],
     ["Above ₹20 crore", "Quoted", "Quoted", "Settled after we see the turnover, the number of GSTINs and the state of the books"] ],
     note: "GSTR-9 is not compulsory where your aggregate turnover for the year is ₹2 crore or less, from FY 2024-25 onwards (Notification 15/2025-Central Tax). You may still file it, and we do where it helps close the year cleanly. GSTR-9C, the self-certified reconciliation statement, is due where aggregate turnover crosses ₹5 crore, under Rule 80 of the CGST Rules. Both are due by 31 December following the financial year. The lower fee applies where we filed your GSTR-1 and GSTR-3B for all twelve months of that year, because the reconciliation already sits in our own working papers. Where the monthly returns were filed elsewhere we pull the full year off the portal, rebuild the purchase register and reconcile it before anything is filed, and that is most of the work. One GSTIN per fee. Each additional GSTIN is quoted before we start." },
-  { name: "GST NIL Return Filing", per: "pay in advance for the lowest rate", rows: [
+  { name: "GST NIL Return Filing", sub: "Returns for periods with no sales and no purchases.", per: "pay in advance for the lowest rate", rows: [
     ["Monthly NIL return, annual", "₹3,600 / year", "₹4,248 (₹300 / month)"], ["Monthly NIL return, quarterly", "₹1,200 / quarter", "₹1,416"],
     ["Monthly NIL return, month to month", "₹500 / month", "₹590"], ["Quarterly (QRMP) NIL return, annual", "₹2,000 / year", "₹2,360"],
     ["Quarterly (QRMP) NIL return, quarter by quarter", "₹600 / quarter", "₹708"] ] },
-  { name: "GST Reconciliation only", per: "per month, without filing", rows: [
+  { name: "GST Reconciliation only", sub: "We match your purchase records with the GST portal data. Filing is not included.", per: "per month, without filing", rows: [
     ["Reconciliation-only", "₹4,300", "₹5,074"], ["Extra documents", "₹800", "₹944"] ],
     note: "Your own filer files the returns; we check the data. If you would rather we did both, Plan B of GST Return Filing (GSTR-1 and 3B) is ₹5,000 a month and carries these same checks plus the filing — less than buying reconciliation and filing separately." },
-  { name: "Input Tax Credit Sweep", per: "once a financial year, before the 30 November cut-off", rows: [
+  { name: "Input Tax Credit Sweep", sub: "A once-a-year check for input tax credit you have not yet claimed.", per: "once a financial year, before the 30 November cut-off", rows: [
     ["One GSTIN, one financial year", "\u20b97,000", "\u20b98,260"], ["Each additional GSTIN", "\u20b92,500", "\u20b92,950"] ],
     note: "Section 16(4) closes credit for a financial year on 30 November of the next year, or the day the annual return for that year is filed, whichever is earlier. This is one pass over the whole year's credit before that date. Credit missed after the cut-off cannot be claimed at any fee, which is why this is a dated job and not an open-ended one. Month-by-month matching through the year is in GST Reconciliation only, or in Plan B of GST Return Filing (GSTR-1 and 3B)." },
-  { name: "E-commerce GST Filing", per: "per month, for marketplace sellers", rows: [
+  { name: "E-commerce GST Filing", sub: "Monthly GST returns for sellers on online marketplaces.", per: "per month, for marketplace sellers", rows: [
     ["Marketplace Standard (3 platforms, 500 orders)", "₹799", "₹943"], ["Marketplace Pro (8 platforms, 1,000 orders)", "₹999", "₹1,179"],
     ["Marketplace + B2C Sales (3 platforms, 1,000 orders)", "₹1,199", "₹1,415"], ["Marketplace Pro + B2C Sales (8 platforms, 2,000 orders)", "₹1,399", "₹1,651"],
     ["Growth (5 platforms + 1 website, 4,000 orders)", "₹3,499", "₹4,129"], ["Enterprise (more than 5 platforms or 4,000 orders)", "From ₹4,999", "Custom quote"] ] },
-  { name: "GST Export Compliance", per: "per month, up to 300 documents", rows: [
+  { name: "GST Export Compliance", sub: "Monthly GST returns for exporters.", per: "per month, up to 300 documents", rows: [
     ["A · Export GST Core", "₹3,500", "₹4,130"], ["B · Export GST Pro and Recon (recommended)", "₹5,000", "₹5,900"] ] },
-  { name: "GST LUT Filing", per: "once a year", rows: [
+  { name: "GST LUT Filing", sub: "The yearly Letter of Undertaking, so you can export without paying IGST first.", per: "once a year", rows: [
     ["1 · LUT Filing", "₹1,499", "₹1,769"], ["2 · LUT + Export Invoice Pack (recommended)", "₹2,999", "₹3,539"] ] },
-  { name: "E-invoice and E-way Bill Desk", per: "per plan", rows: [
+  { name: "E-invoice and E-way Bill Desk", sub: "We generate your e-invoices and e-way bills.", per: "per plan", rows: [
     ["A · Micro Wallet (12 documents, 6 months)", "₹999", "₹1,179"], ["B · Standard Wallet (30 documents, 6 months)", "₹1,499", "₹1,769"],
     ["C · Monthly Desk (100 documents every month, recommended)", "₹2,999", "₹3,539"] ] },
-  { name: "GST Amendment and Profile Update", per: "one amendment application", rows: [
+  { name: "GST Amendment and Profile Update", sub: "Change the address, partners, bank or other details on your GST registration.", per: "one amendment application", rows: [
     ["A · Basic", "₹499", "₹589"], ["B · Filing", "₹1,499", "₹1,769"], ["C · Filing + Drafting (recommended)", "₹2,500", "₹2,950"] ] },
-  { name: "GST Cancellation", per: "one case", rows: [
+  { name: "GST Cancellation", sub: "Close a GST registration you no longer need.", per: "one case", rows: [
     ["A · Clean Closure", "₹1,999", "₹2,359"], ["B · With Stock", "₹3,999", "₹4,719"], ["C · Bigger case", "Quoted separately", "We tell you before we start"] ] },
-  { name: "GST Revocation", per: "one case", rows: [
+  { name: "GST Revocation", sub: "Get a cancelled GST registration restored.", per: "one case", rows: [
     ["A · Revocation", "₹3,999", "₹4,719"], ["B · Bigger case", "Quoted separately", "We tell you before we start"] ] },
-  { name: "GST Refund", per: "per refund application", rows: [
+  { name: "GST Refund", sub: "Claim back GST lying in your cash ledger, or paid on exports or inverted duty.", per: "per refund application", rows: [
     ["A · Cash ledger", "₹2,999", "₹3,539"], ["B · Export or inverted duty (plus a success fee of 2% of the refund, + GST)", "₹4,999", "₹5,899"],
     ["C · Notice reply (plus a success fee of 2% of the refund, + GST)", "₹7,999", "₹9,439"] ], note: "The success fee is 2% of the refund amount actually received, plus GST, and is charged only when the refund reaches your bank. No result is promised." },
-  { name: "GST Job Work ITC-04", per: "per ITC-04 filed", rows: [
+  { name: "GST Job Work ITC-04", sub: "The return for goods sent to and received back from a job worker.", per: "per ITC-04 filed", rows: [
     ["A · Small (up to 50 challan entries)", "₹1,499", "₹1,769"], ["B · Regular (51 to 200 entries)", "₹2,999", "₹3,539"], ["C · High volume (201 to 500 entries)", "₹5,999", "₹7,079"] ] },
-  { name: "GST Composition Scheme", per: "per year (four CMP-08 filings and one GSTR-4)", rows: [
+  { name: "GST Composition Scheme", sub: "The year's CMP-08 payments and GSTR-4 for composition dealers.", per: "per year (four CMP-08 filings and one GSTR-4)", rows: [
     ["Composition Summary (you give a ready Excel)", "₹6,000", "₹7,080 (or ₹1,770 per quarter)"], ["Composition Bank-Led (you give bank statements)", "₹10,000", "₹11,800 (or ₹2,950 per quarter)"] ] },
   // fromPrice: this one row stands in for 15 real prices (3 certificate types x 3
   // validities x 2 service levels, plus foreign individuals), so Rs 1,590 and
