@@ -15,7 +15,7 @@ import { PriceFocus } from "@/components/pricing/PriceFocus";
 export const PRICE_GROUPS = {
   gst: { tab: "GST", group: "GST", h1: "GST service prices in Kolkata", lead: "Fee + 18% GST. Totals shown include GST. Fixed in writing before we start. Government charges, if any, are separate.",
     title: "GST Service Prices in Kolkata | Income N Filing", description: "Prices for GST registration, monthly filing, NIL returns, LUT, refund, amendment, cancellation and more from Income N Filing, Kolkata. Fixed in writing." },
-  "income-tax": { tab: "Income Tax", group: "Income Tax", entryTop: true, h1: "Income tax return filing prices", lead: "Fee + 18% GST, with the total shown. Pick your ITR package by income and form. Notice and scrutiny are starting prices, confirmed after a consultation.", detailsName: "Income Tax Return Filing",
+  "income-tax": { tab: "Income Tax", group: "Income Tax", entryTop: true, boxes: true, h1: "Income tax return filing prices", lead: "Fee + 18% GST, with the total shown. Pick your ITR package by income and form. Notice and scrutiny are starting prices, confirmed after a consultation.", detailsName: "Income Tax Return Filing",
     title: "Income Tax Return Filing Prices in Kolkata | Income N Filing", description: "ITR-1 to ITR-5 filing packages for salaried people, investors, traders, professionals and firms, with fee and GST shown. Income N Filing, Kolkata." },
   dsc: { tab: "DSC", group: "DSC", h1: "Digital Signature Certificate (DSC) prices", lead: "Final price: certificate, Hyp USB token, key ring (new DSC) and our fee. Courier and porter at actual cost.",
     title: "DSC Price in Kolkata, Class 3 Certificate | Income N Filing", description: "Class 3 digital signature certificate prices with a Hyp USB token, by certificate type and validity. Assisted and Basic service, Income N Filing, Kolkata." },
@@ -25,12 +25,55 @@ export const PRICE_GROUPS = {
     title: "Professional Tax Prices in Kolkata | Income N Filing", description: "PTRC and PTEC registration, monthly payment and annual Form III for West Bengal employers, with the salary slabs from October 2026." },
   udyam: { tab: "Udyam (MSME)", group: "Udyam (MSME)", h1: "Udyam (MSME) registration prices", lead: "Our fee + 18% GST, with the total shown. The government fee for Udyam is ₹0.", detailsName: "Udyam (MSME) Registration",
     title: "Udyam (MSME) Registration Price in Kolkata | Income N Filing", description: "Udyam registration, update, reprint and cancellation prices with our fee and GST shown. The Udyam portal charges nothing. Income N Filing, Kolkata." },
-  accounting: { tab: "Accounting", group: "Accounting", h1: "Accounting and cash-flow desk prices", lead: "Monthly fee + 18% GST, plus a one-time setup fee. All work is done in Tally by our backend team.",
+  accounting: { tab: "Accounting", group: "Accounting", h1: "Accounting prices", lead: "Monthly fee + 18% GST, plus a one-time setup fee. All work is done in Tally by our backend team.",
     title: "Tally Accounting in Kolkata: From ₹10,600 + GST a Month", description: "Accounting in Tally with GST and TDS filing and cash-flow reports. Monthly fee set by how your bills reach us, from ₹10,600 + GST. Kolkata, serving India." },
 };
 
 import { priceSlug as slug } from "@/lib/slug";
 const T = { fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", lineHeight: 1.6, color: "var(--ink-500)", margin: 0 };
+
+// Lowest fee in a service and its total, read from the rows (first rupee figure in each cell).
+const rupees = (c) => { const m = /₹\s?([\d,]+)/.exec(c || ""); return m ? Number(m[1].replace(/,/g, "")) : null; };
+function lowest(s) {
+  let best = null;
+  for (const r of s.rows) { const f = rupees(r[1]); if (f != null && (!best || f < best.n)) best = { n: f, fee: r[1].match(/₹\s?[\d,]+/)[0], total: (r[2].match(/₹\s?[\d,]+/) || [""])[0] }; }
+  return best;
+}
+
+// Accounting: rows are "Business type, up to N entries · you send X". Shown as one block per
+// business type with its three prices side by side, so a phone reader compares 3 numbers,
+// not 12 stacked cards (20 Dec 2026). Names and plan links are unchanged.
+function MatrixPlans({ s, groupKey }) {
+  const trades = [];
+  for (const r of s.rows) {
+    const [trade, how = ""] = planLabel(r[0]).split(" · ");
+    let t = trades.find((x) => x.trade === trade);
+    if (!t) trades.push((t = { trade, cells: [] }));
+    t.cells.push({ r, how: how.replace(/^you send /i, ""), label: planLabel(r[0]) });
+  }
+  return (
+    <div style={{ display: "grid", gap: 14 }}>
+      {trades.map((t) => (
+        <div key={t.trade} style={{ border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", background: "var(--paper)", padding: 14 }}>
+          <h3 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 16, color: "var(--navy-900)", margin: "0 0 10px" }}>{t.trade}</h3>
+          <div className="acc-row">
+            {t.cells.map((c) => {
+              const quoted = /^(quoted|custom)/i.test(c.r[1]);
+              return (
+                <div key={c.label} style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-md)", padding: 10, display: "flex", flexDirection: "column", gap: 4, minWidth: 0 }}>
+                  <span style={{ ...T, fontSize: 13, color: "var(--ink-700)" }}>You send {c.how}</span>
+                  <span style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 20, color: "var(--navy-900)" }}>{quoted ? "Quoted" : c.r[1]}</span>
+                  <span style={{ ...T, fontSize: 13 }}>{quoted ? "after a short call" : `+ GST · ${c.r[2]} with GST`}</span>
+                  {!quoted && <Link prefetch={false} href={planHref(groupKey, s.name, c.label)} style={{ fontSize: 14, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline", minHeight: 44, display: "inline-flex", alignItems: "center" }}>Choose →</Link>}
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
 
 export function PriceGroupPage({ groupKey }) {
   const g = PRICE_GROUPS[groupKey];
@@ -51,7 +94,7 @@ export function PriceGroupPage({ groupKey }) {
           </div>
         </div>
       </section>
-      <nav aria-label="Price groups" style={{ background: "var(--white)", borderBottom: "1px solid var(--ink-100)", position: "sticky", top: 100, zIndex: 5 }}>
+      <nav aria-label="Price groups" className="price-tabs" style={{ background: "var(--white)", borderBottom: "1px solid var(--ink-100)", position: "sticky", top: 92, zIndex: 5 }}>
         <div style={{ maxWidth: 1000, margin: "0 auto", padding: "10px 20px", display: "flex", gap: 8, overflowX: "auto" }}>
           <Link prefetch={false} href="/pricing" style={{ whiteSpace: "nowrap", padding: "8px 14px", borderRadius: 999, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 600, color: "var(--navy-800)", textDecoration: "none" }}>All prices</Link>
           {Object.entries(PRICE_GROUPS).map(([k, v]) => (
@@ -61,7 +104,26 @@ export function PriceGroupPage({ groupKey }) {
       </nav>
       <main style={{ maxWidth: 1000, margin: "0 auto", padding: "24px 20px 96px" }}>
         <PriceFocus ids={Object.fromEntries(items.map((s) => [slug(s.name), s.name]))} total={items.length} label={g.tab} />
-        {items.length > 1 && (
+        {g.boxes && (
+          <div className="price-chips" style={{ marginBottom: 24 }}>
+            <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: "0 0 12px" }}>Pick your return</h2>
+            <div className="price-boxes">
+              {items.map((s) => {
+                const low = lowest(s);
+                return (
+                  <a key={s.name} href={`#${slug(s.name)}`} className="price-box">
+                    <span style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 17, color: "var(--navy-900)" }}>{s.boxName || s.name}</span>
+                    {s.sub && <span style={{ ...T, fontSize: 14 }}>{s.sub}</span>}
+                    {low && <span style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 20, color: "var(--navy-900)", marginTop: "auto" }}>from {low.fee} + GST</span>}
+                    {low && <span style={{ ...T, fontSize: 13 }}>{low.total} with GST{s.fromPrice ? ", final fee after a consultation" : ""}</span>}
+                    <span style={{ fontSize: 14, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline" }}>See {s.rows.length > 1 ? `${s.rows.length} plans` : "the plan"} →</span>
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+        )}
+        {!g.boxes && items.length > 1 && (
           <div className="price-chips" style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", padding: "14px 16px", marginBottom: 24 }}>
             <div style={{ ...T, fontSize: 13, fontWeight: 700, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-800)", marginBottom: 8 }}>{items.length} services on this page</div>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
@@ -72,7 +134,7 @@ export function PriceGroupPage({ groupKey }) {
           </div>
         )}
         {g.entryTop && g.detailsName && (
-          <div style={{ marginBottom: 24 }}>
+          <div className="price-chips" style={{ marginBottom: 24 }}>
             <PriceDetails name={g.detailsName} variant="rates" />
           </div>
         )}
@@ -80,13 +142,14 @@ export function PriceGroupPage({ groupKey }) {
           <section key={s.name} id={slug(s.name)} className="price-svc" style={{ marginBottom: 28, scrollMarginTop: 120, contentVisibility: "auto", containIntrinsicSize: "0 900px", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", overflow: "hidden" }}>
             <div style={{ background: "var(--navy-900)", padding: "16px 20px", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap" }}>
               <div>
-                <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--white)", margin: 0 }}>{s.name}</h2>
+                <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--white)", margin: 0 }}>{s.display || s.name}</h2>
                 {s.sub && <p style={{ ...T, fontSize: 14, color: "var(--white)", marginTop: 3 }}>{s.sub}</p>}
                 <p style={{ ...T, fontSize: 13, color: "var(--navy-300)", marginTop: 2 }}>{s.per}</p>
               </div>
               <Link prefetch={false} href={`/contact?group=${groupKey}&service=${encodeURIComponent(s.name)}#contact-form`} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, fontSize: 14, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 18px", borderRadius: 999, textDecoration: "none" }}>Get this quote</Link>
             </div>
             <div style={{ padding: 20 }}>
+              {s.matrix ? <MatrixPlans s={s} groupKey={groupKey} /> : (
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))", gap: 12 }}>
                 {s.rows.map((r) => {
                   const rec = /recommended/i.test(r[0]);
@@ -98,12 +161,13 @@ export function PriceGroupPage({ groupKey }) {
                       <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: 15, lineHeight: 1.35, color: "var(--navy-900)" }}>{label}</div>
                       {r[3] && <div style={{ ...T, fontSize: 13 }}>{r[3]}</div>}
                       <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 26, color: "var(--navy-900)", marginTop: "auto", paddingTop: 4 }}>{r[1]}</div>
-                      <div style={{ ...T, fontSize: 13 }}>{final ? "Final price" : /^(quoted|custom)/i.test(r[2]) ? "Quoted in writing" : `+ 18% GST · total ${r[2]}`}</div>
+                      <div style={{ ...T, fontSize: 13 }}>{final ? "Final price" : /^(quoted|custom)/i.test(r[2]) ? "Quoted in writing" : `+ 18% GST · ${r[2].replace(/^(₹[\d,]+)/, "$1 with GST")}`}</div>
                       <Link prefetch={false} href={planHref(groupKey, s.name, label)} style={{ fontSize: 14, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline", minHeight: 44, display: "inline-flex", alignItems: "center" }}>Choose this plan →</Link>
                     </div>
                   );
                 })}
               </div>
+              )}
               {s.note && <p style={{ ...T, fontSize: 14, marginTop: 12 }}>{s.note}</p>}
               <PriceDetails name={s.name} variant="rates" />
               <PriceDetails name={s.name} variant="solve" />

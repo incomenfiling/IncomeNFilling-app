@@ -354,3 +354,13 @@ body:has(.cc-bar) .chat-fab{z-index:151!important}
 .hero-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 @media(max-width:1023px){.hero-tiles{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:639px){.hero-tiles{gap:10px}.hero-tile{padding:12px 14px!important}.hero-tile-d{font-size:14px!important}.hero-cta .hero-btn{flex:1 1 100%}}
+
+/* Price "boxes" (income tax, 20 Dec 2026): one box per return type, then the plans. */
+.price-boxes{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.price-box{display:flex;flex-direction:column;gap:6px;background:var(--white);border:1px solid var(--ink-100);border-top:4px solid var(--gold-500);border-radius:var(--radius-lg);padding:16px;text-decoration:none;min-height:44px}
+.price-box:hover{border-color:var(--navy-300)}
+@media(max-width:639px){.price-boxes{grid-template-columns:1fr 1fr;gap:10px}.price-box{padding:12px}}
+.acc-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:639px){.acc-row{gap:6px}}
+/* Sticky price tabs sit right under the header: 92px on computers, 72px on phones (a 27px gap showed text through on phones). */
+@media(max-width:1023px){.price-tabs{top:72px!important}}

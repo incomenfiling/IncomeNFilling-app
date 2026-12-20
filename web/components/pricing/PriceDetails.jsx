@@ -73,18 +73,36 @@ export function PriceDetails({ name, open = false, variant = "collapsed", skipTa
     const tables = (d.extras || []).filter((e) => e.table);
     if (!tables.length) return null;
     return (
-      <div style={{ display: "grid", gap: 12, marginTop: 14 }}>
-        {tables.map((e) => (
-          <div key={e.h} style={{ border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", background: "var(--paper)", padding: "14px 16px" }}>
-            <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 15, color: "var(--navy-900)", margin: "0 0 10px" }}>{e.h}</h2>
+      <div style={{ display: "grid", gap: 12, marginTop: 14, minWidth: 0 }}>
+        {tables.map((e) => {
+          // minWidth 0: a grid child otherwise grows to its table's min width and was
+          // cut off at the right edge of a phone screen (found 20 Dec 2026).
+          const table = (
             <div tabIndex={0} role="region" aria-label="Table, scroll sideways" style={{ overflowX: "auto" }}>
-              <table style={{ width: "100%", minWidth: 360, borderCollapse: "collapse", fontFamily: "var(--font-body)", fontSize: 14 }}>
+              <table style={{ width: "100%", minWidth: 0, borderCollapse: "collapse", fontFamily: "var(--font-body)", fontSize: 14 }}>
                 <thead><tr>{e.table.head.map((h) => <th key={h} style={{ textAlign: "left", padding: "8px 10px", background: "var(--white)", color: "var(--navy-900)" }}>{h}</th>)}</tr></thead>
-                <tbody>{e.table.rows.map((r, i) => <tr key={i} style={{ borderTop: "1px solid var(--ink-100)" }}>{r.map((c, j) => <td key={j} style={{ padding: "8px 10px", color: "var(--ink-700)", fontWeight: j ? 600 : 400 }}>{c}</td>)}</tr>)}</tbody>
+                <tbody>{e.table.rows.map((r, i) => <tr key={i} style={{ borderTop: "1px solid var(--ink-100)" }}>{r.map((c, j) => <td key={j} style={{ padding: "8px 10px", color: "var(--ink-700)", fontWeight: j ? 600 : 400, whiteSpace: j === r.length - 1 && String(c).length < 16 ? "nowrap" : undefined }}>{c}</td>)}</tr>)}</tbody>
               </table>
             </div>
-          </div>
-        ))}
+          );
+          const box = { minWidth: 0, border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", background: "var(--paper)", padding: "14px 16px" };
+          if (e.fold) {
+            return (
+              <details key={e.h} style={box}>
+                <summary style={{ cursor: "pointer", minHeight: 44, display: "flex", alignItems: "center", fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 15, color: "var(--navy-900)", listStyle: "revert" }}>{e.h}</summary>
+                {table}
+                {(e.p || []).map((t) => <p key={t} style={{ ...T, fontSize: 14, marginTop: 8 }}>{t}</p>)}
+              </details>
+            );
+          }
+          return (
+            <div key={e.h} style={box}>
+              <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 15, color: "var(--navy-900)", margin: "0 0 10px" }}>{e.h}</h2>
+              {table}
+              {(e.p || []).map((t) => <p key={t} style={{ ...T, fontSize: 14, marginTop: 8 }}>{t}</p>)}
+            </div>
+          );
+        })}
       </div>
     );
   }
@@ -140,9 +158,9 @@ function Body({ d }) {
             <h3 style={H}>{e.h}</h3>
             {e.table && (
               <div tabIndex={0} role="region" aria-label="Table, scroll sideways" style={{ overflowX: "auto", marginBottom: 10 }}>
-                <table style={{ width: "100%", minWidth: 360, borderCollapse: "collapse", fontFamily: "var(--font-body)", fontSize: 14 }}>
+                <table style={{ width: "100%", minWidth: 0, borderCollapse: "collapse", fontFamily: "var(--font-body)", fontSize: 14 }}>
                   <thead><tr>{e.table.head.map((h) => <th key={h} style={{ textAlign: "left", padding: "8px 10px", background: "var(--paper)", color: "var(--navy-900)" }}>{h}</th>)}</tr></thead>
-                  <tbody>{e.table.rows.map((r, i) => <tr key={i} style={{ borderTop: "1px solid var(--ink-100)" }}>{r.map((c, j) => <td key={j} style={{ padding: "8px 10px", color: "var(--ink-700)", fontWeight: j ? 600 : 400 }}>{c}</td>)}</tr>)}</tbody>
+                  <tbody>{e.table.rows.map((r, i) => <tr key={i} style={{ borderTop: "1px solid var(--ink-100)" }}>{r.map((c, j) => <td key={j} style={{ padding: "8px 10px", color: "var(--ink-700)", fontWeight: j ? 600 : 400, whiteSpace: j === r.length - 1 && String(c).length < 16 ? "nowrap" : undefined }}>{c}</td>)}</tr>)}</tbody>
                 </table>
               </div>
             )}

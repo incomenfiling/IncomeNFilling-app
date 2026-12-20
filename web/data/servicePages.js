@@ -610,7 +610,7 @@ export const SERVICE_PAGES = [
       { name: "Year-end review support", href: "/services/year-end-review-support" },
     ],
     name: "Monthly Bookkeeping",
-    h1: "Monthly Bookkeeping",
+    h1: "Accounting and Bookkeeping in Tally",
     module: "Accounting",
     listed: "Monthly Bookkeeping",
     metaTitle: "Monthly Bookkeeping in Tally | Online Accounting Services",

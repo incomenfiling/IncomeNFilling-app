@@ -143,7 +143,7 @@ export const PRICE_LIST = [
     ["Assisted service (recommended): we handle the steps with you, from", "₹1,890", "Final price"],
     ["Basic service: you complete the steps yourself, from", "₹1,590", "Final price"] ],
     note: "Full prices by certificate type and validity (1, 2 and 3 years) are on the DSC details page linked above. Already hold a Hyp token? Deduct ₹390 from any Assisted price." },
-  { group: "Accounting", name: "Accounting and Cash-Flow Desk", href: "/services/monthly-bookkeeping", per: "per month in Tally, plus a one-time setup fee", rows: [
+  { group: "Accounting", name: "Accounting and Cash-Flow Desk", display: "Accounting", matrix: true, href: "/services/monthly-bookkeeping", per: "per month in Tally, plus a one-time setup fee", rows: [
     ["Freelancer, professional or single shop, up to 200 entries · you send Excel", "₹10,600", "₹12,508"], ["Freelancer, professional or single shop, up to 200 entries · you send photos or PDFs", "₹15,100", "₹17,818"], ["Freelancer, professional or single shop, up to 200 entries · you send physical bills", "₹20,500", "₹24,190"],
     ["Retail shop or small trader, up to 400 entries · you send Excel", "₹12,400", "₹14,632"], ["Retail shop or small trader, up to 400 entries · you send photos or PDFs", "₹20,500", "₹24,190"], ["Retail shop or small trader, up to 400 entries · you send physical bills", "₹30,400", "₹35,872"],
     ["Wholesaler or distributor, up to 700 entries · you send Excel", "₹16,000", "₹18,880"], ["Wholesaler or distributor, up to 700 entries · you send photos or PDFs", "₹30,400", "₹35,872"], ["Wholesaler or distributor, up to 700 entries · you send physical bills", "₹43,000", "₹50,740"],

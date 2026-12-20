@@ -6,7 +6,7 @@ import { SERVICE_COUNT } from "@/data/categories";
 const PILLARS = [
   { t: "Income Tax", d: "Salary, capital gains, RSUs, business or NRI income. We pick the right ITR form, match AIS and 26AS, and file.", p: ["ITR-1 from ₹799 + GST"], n: "Each return prepared by one person, checked by a second.", href: "/pricing/income-tax", cta: "See income tax plans", hub: "/services/income-tax" },
   { t: "GST", d: "Registration, monthly returns, annual return, notices, refunds, cancellation.", p: ["Registration from ₹999 + GST"], href: "/pricing/gst", cta: "See GST plans", hub: "/services/gst-compliance" },
-  { t: "Accounting and Payroll", d: "Your books in Tally every month, and GST returns filed from those same books. Payroll, PF and ESI on request.", p: ["From ₹10,600 a month + GST"], n: "Up to 200 entries a month, you send Excel. One-time setup extra. Not sure of your count? Send one bank statement and we tell you your band.", href: "/pricing/accounting", cta: "See monthly plans", hub: "/services/accounting-bookkeeping" },
+  { t: "Accounting", d: "Your books in Tally every month, and GST returns filed from those same books. Payroll, PF and ESI on request.", p: ["From ₹10,600 a month + GST"], n: "Up to 200 entries a month, you send Excel. One-time setup extra. Not sure of your count? Send one bank statement and we tell you your band.", href: "/pricing/accounting", cta: "See monthly plans", hub: "/services/accounting-bookkeeping" },
   { t: "ROC and Company", d: "AOC-4, MGT-7A, LLP Form 8 and 11, DIR-3 KYC, company and LLP registration.", p: ["Pvt Ltd annual from ₹11,999 + GST", "LLP annual from ₹5,999 + GST"], href: "/pricing/roc", cta: "See ROC plans", hub: "/services/corporate-compliance" },
 ];
 

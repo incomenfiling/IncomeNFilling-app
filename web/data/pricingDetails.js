@@ -769,7 +769,7 @@ export const PRICE_DETAILS = {
       ] }, p: ["For AOC-4 and MGT-7A we need your audited financial statements. We file within the due date once you give them to us. If they come late, the late fee is on the company. We tell you which of the \"only if it applies\" filings apply to you."] },
     ],
     exclude: [
-      "Writing your books and finalising accounts (see Accounting and Cash-Flow Desk).",
+      "Writing your books and finalising accounts (see Accounting).",
       "Statutory audit and tax audit under section 44AB: done by an independent professional who sets their own fee.",
       "Company income tax return (ITR-6).",
       "GST registration and returns, TDS and payroll.",
@@ -811,7 +811,7 @@ export const PRICE_DETAILS = {
       ] }, p: ["The LLP agreement filing (Form 3) is part of your incorporation, not this plan. For Form 8 we need your finalised accounts. If your turnover is above ₹40 lakh or contribution above ₹25 lakh, the accounts must be audited first by an independent professional. We file within the due date once you give them to us. If they come late, the late fee is on the LLP."] },
     ],
     exclude: [
-      "Writing your books and finalising accounts (see Accounting and Cash-Flow Desk).",
+      "Writing your books and finalising accounts (see Accounting).",
       "LLP audit and tax audit under section 44AB: done by an independent professional who sets their own fee. LLP audit is needed if turnover is above ₹40 lakh or contribution above ₹25 lakh.",
       "LLP income tax return (ITR-5): from ₹4,999 + GST when your accounts are ready.",
       "GST registration and returns, TDS and payroll.",
@@ -987,21 +987,21 @@ export const PRICE_DETAILS = {
       ["Capital gains, F&O, crypto or no books at all?", "Investor and trader packages cover the schedules. The rebuild packs make your accounts from bank statements."],
     ),
     extras: [
-      { h: "Which package is yours?", table: { head: ["If this is you", "Start with", "You pay (incl. GST)"], rows: [
-        ["Salary or pension, one Form 16 or several, one house property, up to ₹50 lakh", "ITR-1 Starter Salary", "₹943"],
-        ["The same, and you want old versus new regime worked out and deductions checked", "ITR-1 Tax Optimization Pack", "₹1,415"],
-        ["Salary and more than one house property, no share sales", "ITR-2 Salary and More Than One House Property", "₹1,357"],
-        ["Salary plus shares or mutual funds", "ITR-2 Standard Capital Gains", "₹1,769"],
-        ["Active trading, crypto, more than one broker", "ITR-2 Active Investor and Crypto (VDA)", "₹2,949"],
-        ["Foreign shares, ESOP, RSU, a foreign bank account or foreign salary", "ITR-2 Foreign Assets, ESOP or RSU", "₹5,074"],
-        ["NRI with income in India", "ITR-2 NRI with Indian Income", "₹4,012"],
-        ["Own business or profession, books are ready", "ITR-3 Business: Ready Books", "₹2,949"],
-        ["F&O or intraday trading", "ITR-3 Derivative Trader (F&O, intraday)", "₹4,129"],
-        ["Business with no books, only bank statements", "ITR-3 Full Book Rebuild and Filing Pack", "₹5,899"],
-        ["Small business or professional on presumptive income", "ITR-4 Standard Sugam", "₹1,179"],
-        ["Partnership firm or LLP, accounts are ready", "ITR-5 Standard Firm Filing", "₹5,899"],
+      { h: "Which package is yours?", table: { head: ["If this is you", "Start with", "Fee"], rows: [
+        ["Salary or pension, one Form 16 or several, one house property, up to ₹50 lakh", "ITR-1 · Starter Salary", "₹799 + GST"],
+        ["The same, and you want old versus new regime worked out and deductions checked", "ITR-1 · Tax Optimization Pack", "₹1,199 + GST"],
+        ["Salary and more than one house property, no share sales", "ITR-2 · Salary and More Than One House Property", "₹1,150 + GST"],
+        ["Salary plus shares or mutual funds", "ITR-2 · Standard Capital Gains", "₹1,499 + GST"],
+        ["Active trading, crypto, more than one broker", "ITR-2 · Active Investor and Crypto (VDA)", "₹2,499 + GST"],
+        ["Foreign shares, ESOP, RSU, a foreign bank account or foreign salary", "ITR-2 · Foreign Assets, ESOP or RSU", "₹4,300 + GST"],
+        ["NRI with income in India", "ITR-2 · NRI with Indian Income", "₹3,400 + GST"],
+        ["Own business or profession, books are ready", "ITR-3 · Business: Ready Books", "₹2,499 + GST"],
+        ["F&O or intraday trading", "ITR-3 · Derivative Trader (F&O, intraday)", "₹3,499 + GST"],
+        ["Business with no books, only bank statements", "ITR-3 · Full Book Rebuild and Filing Pack", "₹4,999 + GST"],
+        ["Small business or professional on presumptive income", "ITR-4 · Standard Sugam", "₹999 + GST"],
+        ["Partnership firm or LLP, accounts are ready", "ITR-5 · Standard Firm Filing", "₹4,999 + GST"],
       ] }, p: ["Not sure? Send your last year's return and Form 16. We tell you the package before you pay."] },
-      { h: "If your papers go past the plan", table: { head: ["Over the plan", "Our fee", "You pay (incl. GST)"], rows: [
+      { h: "If your papers go past the plan", fold: true, table: { head: ["Over the plan", "Our fee", "You pay (incl. GST)"], rows: [
         ["Each extra broker report", "₹340", "₹401"],
         ["Each extra 100 bank entries in a rebuild pack", "₹700", "₹826"],
         ["Each extra bank account beyond three", "₹250", "₹295"],

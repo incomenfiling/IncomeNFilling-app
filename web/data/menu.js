@@ -34,7 +34,7 @@ export const SERVICE_MENU = [
   // module page would compete with it for the same queries (owner decision, 6 Dec 2026).
   { title: "Digital Signature (DSC)", all: ["Class 3 DSC: types and prices", "/tools/dsc-class-guide"], items: [] },
   { title: "Accounting", all: ["All accounting services", "/services/accounting-bookkeeping"], items: [
-    ["Monthly Bookkeeping", "/services/monthly-bookkeeping"],
+    ["Monthly Accounting in Tally", "/services/monthly-bookkeeping"],
   ] },
   { title: "Licences & Registrations", all: ["All licences", "/services/licenses-registrations"], items: [
     ["MSME / Udyam", "/services/msme-udyam-registration"],
