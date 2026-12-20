@@ -107,7 +107,7 @@ export function PriceDetails({ name, open = false, variant = "collapsed", skipTa
     );
   }
   const body = <Body d={d} />;
-  if (variant === "full") return <div style={{ display: "grid", gap: 18 }}>{body}</div>;
+  if (variant === "full") return <div style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: 18 }}>{body}</div>;
   return (
     <details className="price-details" open={open} style={{ minWidth: 0, maxWidth: "100%", marginTop: 16, border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", background: "var(--paper)" }}>
       <summary style={{ cursor: "pointer", padding: "14px 16px", fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 15, color: "var(--navy-900)", listStyle: "revert" }}>

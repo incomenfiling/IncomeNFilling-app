@@ -29,11 +29,11 @@ export default async function Page({ params, searchParams }) {
       <section style={{ background: "var(--navy-900)", padding: "clamp(28px,5vw,48px) 20px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
           <Link href={`/pricing/${group}#${s.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`} style={{ ...T, color: "var(--navy-300)", textDecoration: "none", fontSize: 14, display: "inline-flex", alignItems: "center", minHeight: 32, padding: "4px 0" }}>← All {s.name} plans</Link>
-          <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(24px,4vw,36px)", color: "var(--white)", margin: "10px 0 6px" }}>{s.name}: {p.label}</h1>
+          <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(24px,4vw,36px)", color: "var(--white)", margin: "10px 0 6px" }}>{s.display || s.name}: {p.label}</h1>
           <p style={{ ...T, color: "var(--navy-300)" }}>{s.per}{p.r[3] ? ` · ${p.r[3]}` : ""}</p>
         </div>
       </section>
-      <main style={{ maxWidth: 1000, margin: "0 auto", padding: "24px 20px 96px", display: "grid", gap: 24 }}>
+      <main style={{ maxWidth: 1000, margin: "0 auto", padding: "24px 20px 96px", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: 24 }}>
         <div className="plan-grid" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 20, alignItems: "start" }}>
           <div style={{ background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-xl)", padding: 22, minWidth: 0 }}>
             {p.recommended && <span style={{ background: "var(--navy-900)", color: "var(--gold-400)", fontSize: 13, fontWeight: 700, padding: "2px 9px", borderRadius: 999 }}>Recommended</span>}
@@ -64,7 +64,7 @@ export default async function Page({ params, searchParams }) {
           <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: 0 }}>What this plan includes, what it does not, and terms</h2>
           <PriceDetails name={s.name} open />
           {g.detailsName && <PriceDetails name={g.detailsName} open />}
-          {s.href && <p style={{ ...T, marginTop: 12 }}><Link href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700 }}>Read the full {s.name} guide →</Link></p>}
+          {s.href && <p style={{ ...T, marginTop: 12 }}><Link href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700 }}>Read the full {s.display || s.name} guide →</Link></p>}
         </section>
         <div style={{ background: "var(--gold-050)", border: "1px solid var(--gold-200)", borderRadius: "var(--radius-lg)", padding: 18 }}>
           <p style={T}>Fees are professional fees only. Government fees, if any, are separate. Not sure this plan fits? <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>Book a 20-min call</a> or <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp us</a>. Refunds follow our <Link href="/refund-policy" style={{ color: "var(--navy-800)", fontWeight: 700 }}>refund policy</Link>.</p>

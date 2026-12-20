@@ -65,7 +65,7 @@ export default async function Page({ params }) {
       <section style={{ background: "var(--navy-900)", padding: "clamp(28px,5vw,56px) 20px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
           <Link prefetch={false} href={`/pricing/${group}`} style={{ ...T, color: "var(--navy-300)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: 32, padding: "4px 0" }}>← All {g.tab} prices</Link>
-          <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(24px,4.4vw,38px)", color: "var(--white)", margin: "10px 0 8px" }}>{s.name}</h1>
+          <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(24px,4.4vw,38px)", color: "var(--white)", margin: "10px 0 8px" }}>{s.display || s.name}</h1>
           <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680 }}>{s.per}</p>
           <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680, marginTop: 4 }}>{s.final ? "Final price." : "Our fee + 18% GST, fixed in writing before we start."}</p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 18 }}>
@@ -76,7 +76,7 @@ export default async function Page({ params }) {
         </div>
       </section>
 
-      <main style={{ maxWidth: 1000, margin: "0 auto", padding: "28px 20px 96px", display: "grid", gap: 24 }}>
+      <main style={{ maxWidth: 1000, margin: "0 auto", padding: "28px 20px 96px", display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: 24 }}>
         <section>
           <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: "0 0 12px" }}>Plans and prices</h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))", gap: 12 }}>
@@ -90,8 +90,8 @@ export default async function Page({ params }) {
                   <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: 15, lineHeight: 1.35, color: "var(--navy-900)" }}>{label}</div>
                   {row[3] && <div style={{ ...T, fontSize: 13 }}>{row[3]}</div>}
                   <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 26, color: "var(--navy-900)", marginTop: "auto", paddingTop: 4 }}>{row[1]}</div>
-                  <div style={{ ...T, fontSize: 13 }}>{final ? "Final price" : /^(quoted|custom)/i.test(row[2]) ? "Quoted in writing" : `+ 18% GST · total ${row[2]}`}</div>
-                  <Link prefetch={false} href={planHref(group, s.name, label)} style={{ fontSize: 14, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline", minHeight: 44, display: "inline-flex", alignItems: "center" }}>Choose this plan →</Link>
+                  <div style={{ ...T, fontSize: 13 }}>{final ? "Final price" : /^(quoted|custom)/i.test(row[2]) ? "Quoted in writing" : `+ 18% GST · ${row[2].replace(/^(₹[\d,]+)/, "$1 with GST")}`}</div>
+                  <Link prefetch={false} href={planHref(group, s.name, label)} style={{ fontSize: 14, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline", minHeight: 44, display: "inline-flex", alignItems: "center" }}>{/^(quoted|custom)/i.test(row[1]) ? "Ask for this quote →" : "Choose this plan →"}</Link>
                 </div>
               );
             })}
