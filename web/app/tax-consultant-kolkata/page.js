@@ -1,7 +1,7 @@
 import { CityLanding } from "@/components/landing/CityLanding";
 
 const path = "/tax-consultant-kolkata";
-const title = "Tax Consultant in Kolkata | Income N Filing";
+const title = "Tax Consultant in Kolkata: ITR, GST, TDS, ROC Filing";
 const description = "Tax consultant in Kolkata for income tax, GST, TDS, company and LLP filings. Office at New Ballygunge Palace, Kolkata, fixed fee in writing. Since 2017.";
 
 export const metadata = {

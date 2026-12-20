@@ -35,6 +35,8 @@ export async function generateMetadata({ params }) {
   let title = `${r.s.name} Price${brand}`;
   if (title.length > 62) title = `${r.s.name} Price`;
   if (title.length > 62) title = `${r.s.name.slice(0, 55).trim()} Price`;
+  // seoTitle on a price row: {from} is filled from that row's own first price.
+  if (r.s.seoTitle && from) title = r.s.seoTitle.replace("{from}", from);
   return {
     title: { absolute: title },
     description: desc.slice(0, 158),

@@ -69,6 +69,7 @@ function build(slug) {
     sections: svc.sections,
     metaTitle: svc.metaTitle,
     metaDescription: svc.metaDescription,
+    metaPrice: !!svc.metaPrice,
     intro: svc.intro,
     whoNeeds: svc.whoNeeds,
     included: svc.included,
@@ -98,11 +99,14 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const d = build(slug);
   if (!d) return {};
+  // metaPrice: the "From" figure is read from the price list, so the snippet can
+  // never show a price different from the one on the page.
+  const desc = clip(d.metaPrice && d.priceFrom && d.priceFrom.from ? `${d.metaDescription} ${d.priceFrom.from}.` : d.metaDescription);
   return {
     title: { absolute: d.metaTitle },
-    description: clip(d.metaDescription),
+    description: desc,
     alternates: { canonical: d.path },
-    openGraph: { url: d.path, title: d.metaTitle, description: clip(d.metaDescription), images: [{ url: ogFor(slug), width: 1200, height: 630, alt: d.name }] },
+    openGraph: { url: d.path, title: d.metaTitle, description: desc, images: [{ url: ogFor(slug), width: 1200, height: 630, alt: d.name }] },
     twitter: { card: "summary_large_image", images: [ogFor(slug)] },
   };
 }
