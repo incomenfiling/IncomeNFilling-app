@@ -96,9 +96,9 @@ export default function ITRFilingPage() {
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <NavBar active="itr" />
       <section className="svc-shell" style={{ maxWidth: "var(--container-max)", margin: "0 auto" }}>
-        <div style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-xs)", color: "var(--ink-500)", marginBottom: 16 }}>
-          services / income-tax / <span style={{ color: "var(--navy-900)" }}>itr-filing</span>
-        </div>
+        <nav aria-label="Breadcrumb" style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-xs)", color: "var(--ink-500)", marginBottom: 16 }}>
+          <Link prefetch={false} href="/" style={{ color: "inherit", display: "inline-block", padding: "6px 0" }}>Home</Link> / <Link prefetch={false} href="/services" style={{ color: "inherit", display: "inline-block", padding: "6px 0" }}>Services</Link> / <Link prefetch={false} href="/services/income-tax" style={{ color: "inherit", display: "inline-block", padding: "6px 0" }}>Income Tax</Link> / <span style={{ color: "var(--navy-900)" }}>ITR Filing</span>
+        </nav>
         <div className="itr-grid">
           <div>
             <h1 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-4xl)", color: "var(--navy-900)", margin: "0 0 16px" }}>Income Tax Return (ITR) Filing</h1>

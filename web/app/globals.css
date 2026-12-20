@@ -302,7 +302,7 @@ html{scroll-padding-top:100px}
 /* Chat button (TawkChat.jsx): stacked above the WhatsApp button, above the phone bar.
    Hidden once tawk has loaded, because tawk then draws its own bubble in the same place. */
 .chat-fab{display:flex;right:26px;bottom:96px;width:56px;height:56px}
-@media(max-width:639px){.chat-fab{right:16px;width:48px;height:48px;bottom:calc(62px + env(safe-area-inset-bottom))}}
+@media(max-width:639px){.chat-fab{display:none}}
 html.tawk-on .chat-fab{display:none}
 /* While the cookie banner is open it covers this corner on phones; keep the chat button clickable on top (the banner buttons sit on the left). */
 body:has(.cc-bar) .chat-fab{z-index:151!important}
