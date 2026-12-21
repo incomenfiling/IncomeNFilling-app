@@ -67,7 +67,7 @@ export default async function Page({ params, searchParams }) {
           {s.href && <p style={{ ...T, marginTop: 12 }}><Link href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700 }}>Read the full {s.display || s.name} guide →</Link></p>}
         </section>
         <div style={{ background: "var(--gold-050)", border: "1px solid var(--gold-200)", borderRadius: "var(--radius-lg)", padding: 18 }}>
-          <p style={T}>Fees are professional fees only. Government fees, if any, are separate. Not sure this plan fits? <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>Book a 20-min call</a> or <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp us</a>. Refunds follow our <Link href="/refund-policy" style={{ color: "var(--navy-800)", fontWeight: 700 }}>refund policy</Link>.</p>
+          <p style={T}>{p.final ? "This is a total price, with nothing added on top." : "Fees are professional fees only. Government fees, if any, are separate."} Not sure this plan fits? <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>Book a 20-min call</a> or <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>WhatsApp us</a>. Refunds follow our <Link href="/refund-policy" style={{ color: "var(--navy-800)", fontWeight: 700 }}>refund policy</Link>.</p>
         </div>
       </main>
       <Footer />

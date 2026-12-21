@@ -228,7 +228,7 @@ export function PriceGroupPage({ groupKey }) {
           </section>
         )}
         <div style={{ background: "var(--gold-050)", border: "1px solid var(--gold-200)", borderRadius: "var(--radius-lg)", padding: 18 }}>
-          <p style={T}>Fees are professional fees only. Government fees, if any, are not included. These are the rates on the day you read this page. If a rate changes before we start work, we will update you. Our working hours are 10:00 to 19:00 IST, Monday to Saturday.</p>
+          <p style={T}>{items.every((x) => x.final) ? "These are total prices: certificate, token and our fee, with nothing added on top." : "Fees are professional fees only. Government fees, if any, are not included."} These are the rates on the day you read this page. If a rate changes before we start work, we will update you. Our working hours are 10:00 to 19:00 IST, Monday to Saturday.</p>
           <p style={{ ...T, marginTop: 8 }}>Notices, appeals and other services depend on your papers. We quote them after we see your details, in writing, before we start.</p>
         </div>
         <ReviewStrip />

@@ -636,14 +636,14 @@ export const PRICE_DETAILS = {
     ] }] }],
     notes: ["* Same day if your documents are verified by 3 PM and our delivery partner is available. About 30 minutes counts once documents are verified and the certifying authority responds, within working hours."],
     extras: [
-      { h: "Assisted service prices (final)", table: { head: ["Certificate type", "1 year", "2 years", "3 years"], rows: [
+      { h: "Assisted service prices (total)", table: { head: ["Certificate type", "1 year", "2 years", "3 years"], rows: [
         ["Signature (individual or organisation)", "₹1,890", "₹2,070", "₹2,660"],
         ["Combo: signature and encryption (individual or organisation)", "₹2,900", "₹3,250", "₹4,430"],
         ["DGFT signature", "₹3,130", "₹3,490", "₹4,670"],
         ["Foreign individual, signature", "₹5,900", "₹7,030", "₹9,680"],
         ["Foreign individual, combo", "₹10,090", "₹12,340", "₹17,650"],
       ] }, p: ["Already hold a Hyp token (for example, renewing)? Deduct ₹390 from any Assisted price. We do not sell tokens separately; a token comes only with a new certificate."] },
-      { h: "Basic service prices (final)", table: { head: ["Certificate type", "1 year", "2 years", "3 years"], rows: [
+      { h: "Basic service prices (total)", table: { head: ["Certificate type", "1 year", "2 years", "3 years"], rows: [
         ["Signature (individual or organisation)", "₹1,590", "₹1,790", "₹2,390"],
         ["Combo: signature and encryption", "₹2,590", "₹2,990", "₹4,190"],
         ["DGFT signature", "₹2,890", "₹3,190", "₹4,390"],
