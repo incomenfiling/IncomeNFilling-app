@@ -32,7 +32,7 @@ export default function Page() {
         ]} />
       </Sec>
       <Sec h="What a DSC costs">
-        <p style={T}>These are final prices. A new DSC includes the Pantasign Class 3 certificate, a Hyp USB token and a key ring. There is no government fee on a digital signature.</p>
+        <p style={T}>These are total prices, with nothing added on top. A new DSC includes the Pantasign Class 3 certificate, a Hyp USB token and a key ring. There is no government fee on a digital signature.</p>
         <div tabIndex={0} role="region" aria-label="Table, scroll sideways" style={tableWrap}>
           <table style={{ width: "100%", borderCollapse: "collapse", minWidth: 520 }}>
             <thead><tr><th style={th}>Certificate type (1 year)</th><th style={th}>Basic: you complete the steps</th><th style={th}>Assisted: we do them with you</th></tr></thead>

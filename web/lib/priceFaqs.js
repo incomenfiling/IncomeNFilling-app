@@ -26,9 +26,9 @@ export function costAnswer(s) {
   if (!priced.length) return null;
   // A final-price service (DSC) lists the dearer assisted plan first; quote its lowest price.
   const m = s.final ? priced.reduce((a, b) => (b.fee < a.fee ? b : a)) : priced[0];
-  const unit = s.final ? "final price" : "+ 18% GST";
+  const unit = s.final ? "total price" : "+ 18% GST";
   let a = s.final
-    ? `${s.name}: ${m.label} is ${inr(m.fee)}, final price.`
+    ? `${s.name}: ${m.label} is ${inr(m.fee)}, total price with nothing added on top.`
     : `${s.name}: ${m.label} is ${inr(m.fee)} + 18% GST${m.total ? ` (${inr(m.total)} in total)` : ""}.`;
   if (s.fromPrice && !s.final) a += " This is a starting price: the final fee is confirmed after a consultation, in writing, before work starts.";
   if (priced.length > 1) {
@@ -45,8 +45,8 @@ export function priceFaqs(s, group) {
   if (cost) out.push({ q: `How much does ${s.name} cost?`, a: cost });
   out.push(s.final
     ? { q: "Is GST extra on this price?", a: group === "DSC"
-      ? "No. The price shown is the final price and includes GST. Courier outside Kolkata is charged at actual cost."
-      : "No. The price shown is the final price and includes GST." }
+      ? "No. The price shown is the total you pay for the certificate, token and our fee. Courier outside Kolkata is charged at actual cost."
+      : "No. The price shown is the total you pay. Nothing is added on top." }
     : { q: "Is GST extra on this price?", a: "Yes. Our fee is shown before 18% GST, and each plan also shows the total including GST. The fee is fixed in writing before work starts." });
   out.push({ q: "Is there a government fee as well?", a: GOV_FEE[s.name] || "Where a filing carries a government fee, it is separate from our fee and charged at actual cost. We tell you the amount before we file." });
   out.push({ q: `How do I start ${s.name} with Income N Filing?`, a: "Choose a plan on this page, book a 20-minute call, or message us on WhatsApp. One person prepares your file and a second person checks it before it is filed." });
