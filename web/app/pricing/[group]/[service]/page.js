@@ -67,7 +67,7 @@ export default async function Page({ params }) {
           <Link prefetch={false} href={`/pricing/${group}`} style={{ ...T, color: "var(--navy-300)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: 32, padding: "4px 0" }}>← All {g.tab} prices</Link>
           <h1 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "clamp(24px,4.4vw,38px)", color: "var(--white)", margin: "10px 0 8px" }}>{s.display || s.name}</h1>
           <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680 }}>{s.per}</p>
-          <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680, marginTop: 4 }}>{s.final ? "Final price." : "Our fee + 18% GST, fixed in writing before we start."}</p>
+          <p style={{ ...T, color: "var(--navy-300)", maxWidth: 680, marginTop: 4 }}>{s.final ? "Total price: certificate, token and our fee included." : "Our fee + 18% GST, fixed in writing before we start."}</p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 18 }}>
             <Link prefetch={false} href={`/contact?group=${group}&service=${encodeURIComponent(s.name)}#contact-form`} style={{ background: "var(--gold-500)", color: "var(--navy-900)", fontWeight: 700, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 22px", borderRadius: 999, textDecoration: "none" }}>Get this quote</Link>
             <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" style={{ border: "1px solid var(--navy-300)", color: "var(--white)", fontWeight: 600, minHeight: 44, display: "inline-flex", alignItems: "center", padding: "0 22px", borderRadius: 999, textDecoration: "none" }}>Book a 20-min call</a>
@@ -90,7 +90,7 @@ export default async function Page({ params }) {
                   <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: 15, lineHeight: 1.35, color: "var(--navy-900)" }}>{label}</div>
                   {row[3] && <div style={{ ...T, fontSize: 13 }}>{row[3]}</div>}
                   <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 26, color: "var(--navy-900)", marginTop: "auto", paddingTop: 4 }}>{row[1]}</div>
-                  <div style={{ ...T, fontSize: 13 }}>{final ? "Final price" : /^(quoted|custom)/i.test(row[2]) ? "Quoted in writing" : `+ 18% GST · ${row[2].replace(/^(₹[\d,]+)/, "$1 with GST")}`}</div>
+                  <div style={{ ...T, fontSize: 13 }}>{final ? "Total price, nothing added" : /^(quoted|custom)/i.test(row[2]) ? "Quoted in writing" : `+ 18% GST · ${row[2].replace(/^(₹[\d,]+)/, "$1 with GST")}`}</div>
                   <Link prefetch={false} href={planHref(group, s.name, label)} style={{ fontSize: 14, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline", minHeight: 44, display: "inline-flex", alignItems: "center" }}>{/^(quoted|custom)/i.test(row[1]) ? "Ask for this quote →" : "Choose this plan →"}</Link>
                 </div>
               );

@@ -117,7 +117,7 @@ export default function ServicesPage() {
         <div className="svc-filter" style={{ background: "var(--white)", borderRadius: "var(--radius-xl)", boxShadow: "var(--shadow-md)", border: "1px solid var(--ink-100)", padding: "14px 18px", marginBottom: 30 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap", flex: 1, minWidth: 0 }}>
             {chips.map((ch) => {
-              const n = ch === "All" ? HUB_CATEGORIES.length : HUB_CATEGORIES.filter((c) => c.group === ch).length;
+              const n = HUB_CATEGORIES.filter((c) => ch === "All" || c.group === ch).reduce((sum, c) => sum + c.services.length, 0);
               const on = grp === ch;
               const ac = ch === "All" ? "var(--navy-900)" : GROUP_ACCENT[ch] || "var(--gold-500)";
               return (

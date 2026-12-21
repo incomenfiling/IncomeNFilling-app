@@ -104,7 +104,7 @@ export default function ContactPage() {
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([
-        webPage("/contact", "Contact Income N Filing", "Call, WhatsApp or email Income N Filing, or visit one of our offices in Kolkata, Ahmedabad or Bhagalpur.", "ContactPage"),
+        webPage("/contact", "Contact Income N Filing", "Call, WhatsApp or email Income N Filing, or visit one of our offices in Kolkata, Bengaluru, Ahmedabad or Bhagalpur.", "ContactPage"),
         { "@type": "BreadcrumbList", itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: "https://incomenfiling.com/" },
           { "@type": "ListItem", position: 2, name: "Contact", item: "https://incomenfiling.com/contact" },
@@ -163,13 +163,7 @@ export default function ContactPage() {
         </div>
       </section>
       <section style={{ padding: "0 32px 90px", maxWidth: "var(--container-max)", margin: "0 auto", marginTop: -80, position: "relative" }}>
-        <div style={{ marginBottom: 26 }}>
-          <OfficeMap contactChannels={CHANNELS} />
-        </div>
-        <div style={{ maxWidth: 820, margin: "0 auto 26px" }}>
-          <GoogleMapEmbed />
-        </div>
-        <div id="contact-form" style={{ maxWidth: 820, margin: "0 auto", scrollMarginTop: 90 }}>
+        <div id="contact-form" style={{ maxWidth: 820, margin: "0 auto 34px", scrollMarginTop: 90 }}>
           <div className="ct-card" style={{ background: "var(--white)", borderRadius: "var(--radius-xl)", boxShadow: "0 24px 55px rgba(11,31,58,.14)", position: "relative", overflow: "hidden", minHeight: 520 }}>
             <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 5, background: "linear-gradient(90deg,var(--gold-400),var(--gold-600))" }} />
             {sent ? (
@@ -267,7 +261,7 @@ export default function ContactPage() {
                   }}
                   style={{ marginTop: 4, display: "flex", alignItems: "center", justifyContent: "center", gap: 9, fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-base)", padding: 15, borderRadius: "var(--radius-pill)", border: "none", background: "linear-gradient(135deg,var(--gold-400),var(--gold-500))", color: "var(--navy-950)", cursor: submitting ? "default" : "pointer", opacity: submitting ? 0.7 : 1, boxShadow: "0 4px 14px rgba(212,167,71,.32)", transition: "transform .18s,box-shadow .18s" }}
                 >
-                  {submitting ? "Sending…" : "Book my consultation"}
+                  {submitting ? "Sending…" : "Send my request"}
                   {!submitting && (
                     <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12h14M13 6l6 6-6 6" />
@@ -275,11 +269,19 @@ export default function ContactPage() {
                   )}
                 </button>
                 <LeadError message={error} style={{ textAlign: "center" }} />
+                <p style={{ margin: 0, textAlign: "center", fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.5, color: "var(--ink-500)" }}>What happens next: we call or WhatsApp you in working hours (Mon–Sat, 10:00–19:00 IST) to understand your case, then send you the fee in writing before any work starts.</p>
                 <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)" }}>🔒 Your details stay private — used only to contact you back.</div>
                 <ConsentNote />
               </form>
             )}
           </div>
+        </div>
+        <p style={{ maxWidth: 820, margin: "0 auto 16px", fontFamily: "var(--font-body)", fontSize: 15, color: "var(--ink-500)", textAlign: "center" }}>Planning to visit an office? Please call or WhatsApp first, so the right person is there to meet you.</p>
+        <div style={{ marginBottom: 26 }}>
+          <OfficeMap contactChannels={CHANNELS} />
+        </div>
+        <div style={{ maxWidth: 820, margin: "0 auto 26px" }}>
+          <GoogleMapEmbed />
         </div>
       </section>
       <Footer />

@@ -19,9 +19,10 @@ const MAP = {
   fno: ["ITR-3 Business and Traders", "Derivative Trader (F&O, intraday)", "F&O or intraday trader", "ITR-3"],
   nri: ["ITR-2 Capital Gains and Investors", "NRI with Indian Income", "NRI with income in India", "ITR-2"],
   foreign: ["ITR-2 Capital Gains and Investors", "Foreign Assets, ESOP or RSU", "Foreign shares, RSU or ESOP", "ITR-2"],
+  firm: ["ITR-5 Firms and LLPs", "Standard Firm Filing", "Partnership firm or LLP", "ITR-5"],
 };
-const ORDER = ["foreign", "fno", "nri", "business", "crypto", "shares", "houses", "salary"];
-const CHIPS = [["salary", "Salary or pension"], ["houses", "More than one house"], ["shares", "Shares or mutual funds"], ["fno", "F&O or intraday"], ["crypto", "Crypto"], ["business", "Business or profession"], ["foreign", "Foreign shares, RSU, ESOP"], ["nri", "I live outside India (NRI)"]];
+const ORDER = ["firm", "foreign", "fno", "nri", "business", "crypto", "shares", "houses", "salary"];
+const CHIPS = [["salary", "Salary or pension"], ["houses", "More than one house"], ["shares", "Shares or mutual funds"], ["fno", "F&O or intraday"], ["crypto", "Crypto"], ["business", "Business or profession"], ["foreign", "Foreign shares, RSU, ESOP"], ["nri", "I live outside India (NRI)"], ["firm", "Partnership firm or LLP"]];
 
 function plan(key) {
   const [service, label, name, form] = MAP[key];

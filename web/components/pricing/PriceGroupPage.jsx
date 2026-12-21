@@ -34,7 +34,7 @@ export const PRICE_GROUPS = {
     title: "GST Service Prices in Kolkata | Income N Filing", description: "Prices for GST registration, monthly filing, NIL returns, LUT, refund, amendment, cancellation and more from Income N Filing, Kolkata. Fixed in writing." },
   "income-tax": { tab: "Income Tax", group: "Income Tax", entryTop: true, boxes: true, boxTitle: "Or pick by return type", h1: "Income tax return filing prices", lead: "Fee + 18% GST, with the total shown. Pick your ITR package by income and form. Notice and scrutiny are starting prices, confirmed after a consultation.", detailsName: "Income Tax Return Filing",
     title: "Income Tax Return Filing Prices in Kolkata | Income N Filing", description: "ITR-1 to ITR-5 filing packages for salaried people, investors, traders, professionals and firms, with fee and GST shown. Income N Filing, Kolkata." },
-  dsc: { tab: "DSC", group: "DSC", h1: "Digital Signature Certificate (DSC) prices", lead: "Final price: certificate, Hyp USB token, key ring (new DSC) and our fee. Courier and porter at actual cost.",
+  dsc: { tab: "DSC", group: "DSC", h1: "Digital Signature Certificate (DSC) prices", lead: "Total price: certificate, Hyp USB token, key ring (new DSC) and our fee. Courier and porter at actual cost.",
     title: "DSC Price in Kolkata, Class 3 Certificate | Income N Filing", description: "Class 3 digital signature certificate prices with a Hyp USB token, by certificate type and validity. Assisted and Basic service, Income N Filing, Kolkata." },
   roc: { tab: "ROC", group: "ROC", h1: "ROC annual compliance prices", lead: "One yearly fee. Private limited: AOC-4, MGT-7A, ADT-1 and DIR-3 KYC for 2 directors. LLP: Form 11, Form 8 and DIR-3 KYC for 2 designated partners. Our fee + 18% GST. Government fees at actuals.",
     title: "ROC Annual Compliance Prices | Income N Filing", description: "Yearly ROC compliance plans for private limited companies and LLPs: AOC-4, MGT-7A, Form 11, Form 8, DIR-3 KYC and event filings. Income N Filing, Kolkata." },
@@ -187,7 +187,7 @@ export function PriceGroupPage({ groupKey }) {
                       <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: 15, lineHeight: 1.35, color: "var(--navy-900)" }}>{label}</div>
                       {r[3] && <div style={{ ...T, fontSize: 13 }}>{r[3]}</div>}
                       <div style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 26, color: "var(--navy-900)", marginTop: "auto", paddingTop: 4 }}>{r[1]}</div>
-                      <div style={{ ...T, fontSize: 13 }}>{final ? "Final price" : /^(quoted|custom)/i.test(r[2]) ? "Quoted in writing" : `+ 18% GST · ${r[2].replace(/^(₹[\d,]+)/, "$1 with GST")}`}</div>
+                      <div style={{ ...T, fontSize: 13 }}>{final ? "Total price, nothing added" : /^(quoted|custom)/i.test(r[2]) ? "Quoted in writing" : `+ 18% GST · ${r[2].replace(/^(₹[\d,]+)/, "$1 with GST")}`}</div>
                       <Link prefetch={false} href={planHref(groupKey, s.name, label)} style={{ fontSize: 14, fontWeight: 700, color: "var(--navy-800)", textDecoration: "underline", minHeight: 44, display: "inline-flex", alignItems: "center" }}>Choose this plan →</Link>
                     </div>
                   );

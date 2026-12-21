@@ -33,6 +33,7 @@ const FORMS = [
   ["ITR-2", "capital gains, more than one house property, or foreign assets"],
   ["ITR-3", "business or professional income"],
   ["ITR-4", "presumptive taxation"],
+  ["ITR-5", "partnership firms and LLPs"],
 ];
 const DOCS = [
   "PAN and Aadhaar, and your bank account details",

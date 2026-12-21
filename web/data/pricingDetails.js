@@ -686,7 +686,7 @@ export const PRICE_DETAILS = {
     ],
     need: ["PAN, Aadhaar, photo, email and mobile number of the applicant, plus the documents for your organisation type above."],
     terms: [
-      "Final price. Government fees, if any, are not included.",
+      "Total price: certificate, token and our fee. There is no government fee on a digital signature.",
       "Payment is made in advance for every order.",
       "The certificate is issued on your own documents, after video KYC by the certificate holder. The time taken depends on the provider and on complete documents.",
       "A lost token or a forgotten password needs a new DSC. That is a new application.",
