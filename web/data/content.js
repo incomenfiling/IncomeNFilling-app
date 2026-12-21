@@ -23,7 +23,9 @@ export const ABOUT_STATS = [
   { n: "4.9★", l: "Google rating" },
 ];
 
-// Only offices with a verified Google Business Profile are listed here.
+// Offices with a verified Google Business Profile, plus Bengaluru: the owner confirmed on
+// 21 Dec 2026 that it is a staffed office and chose to keep its address published while
+// Google verification is pending. Hyderabad and Mumbai are teams with no published address.
 // Addresses and phone must match the GBP exactly (NAP consistency).
 export const OFFICES = [
   { city: "Kolkata", region: "West Bengal 700039", addr: "38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment", phone: "+91 78905 94600", head: true, page: "/kolkata", lnglat: [88.3794836, 22.5234814], maps: "https://maps.google.com/maps?cid=14165944841428699660" },

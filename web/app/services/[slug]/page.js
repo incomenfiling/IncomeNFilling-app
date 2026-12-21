@@ -33,7 +33,6 @@ const MODULES = HUB_CATEGORIES.filter((m) => MODULE_SLUGS[m.title]).map((m) => (
 for (const sp of SERVICE_PAGES) if (SERVICE_PAGE_SLUGS[sp.listed] !== sp.slug) throw new Error(`data/servicePageIndex.js is out of date for "${sp.listed}"`);
 
 // Registrations where the category's typical time applies to the service itself.
-const TIME_SLUGS = new Set(["gst-registration", "private-limited-company-registration", "llp-registration", "msme-udyam-registration", "import-export-code", "fssai-license", "professional-tax"]);
 const MODULE_BY_SLUG = Object.fromEntries(MODULES.map((m) => [m.slug, m]));
 const MODULE_BY_TITLE = Object.fromEntries(MODULES.map((m) => [m.title, m]));
 
@@ -67,7 +66,8 @@ function build(slug) {
       services: mod.services.map((n) => serviceLink(n)),
       docs: mod.docs,
       deliverables: mod.deliverables,
-      turnaround: mod.turnaround,
+      // No turnaround time is published (owner, 20 Dec 2026; removed 21 Dec 2026): how long
+      // work takes varies by case. Statutory dates written inside a page stay.
       ...(MODULE_EXTRAS[slug] || {}),
     };
   }
@@ -96,7 +96,7 @@ function build(slug) {
     // The name of the PDF in public/downloads, or null. The link is a real download,
     // so this must stay in step with the files there and with data/checklists.js.
     checklist: { "gst-registration": "gst-registration-documents", "private-limited-company-registration": "company-llp-registration-documents", "llp-registration": "company-llp-registration-documents" }[slug] || null,
-    typicalTime: TIME_SLUGS.has(slug) && /day/i.test(parent.turnaround || "") ? parent.turnaround : null,
+    typicalTime: null,
     // Blog posts for this service, plus any tool or price page named on the
     // service entry itself. Those hand-picked links are how /tools/tds-rate-chart
     // and /pricing/dsc get reached from pages that already rank.

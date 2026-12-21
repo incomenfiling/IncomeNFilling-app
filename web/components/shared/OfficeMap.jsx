@@ -9,7 +9,8 @@ const OFFICE_CITIES = new Set(OFFICES.map((o) => o.city));
 // Bengaluru and Hyderabad have staffed branch teams (owner, 6 Dec 2026), so they are
 // named as branches, not as "clients in". Their addresses stay off the site until
 // Google approves those profiles. Keep this in step with /about and lib/site.js.
-const BRANCH_TEAMS = ["Bengaluru", "Hyderabad"];
+// Mumbai added 21 Dec 2026: the owner confirmed a team works there. No address published.
+const BRANCH_TEAMS = ["Bengaluru", "Hyderabad", "Mumbai"];
 const CLIENT_CITIES = METROS.filter((m) => !OFFICE_CITIES.has(m.city) && !BRANCH_TEAMS.includes(m.city));
 
 // 7 Dec 2026: the India outline was removed, owner's decision.
@@ -57,7 +58,7 @@ export function OfficeMap({ contactChannels }) {
             </span>
           </div>
           <Head style={{ position: "relative", margin: 0, fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--white)", lineHeight: 1.1 }}>Visit or reach us</Head>
-          <p style={{ position: "relative", margin: "3px 0 0", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)" }}>Offices in Kolkata, Bengaluru, Ahmedabad and Bhagalpur · branch team in Hyderabad</p>
+          <p style={{ position: "relative", margin: "3px 0 0", fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)" }}>Offices in Kolkata, Bengaluru, Ahmedabad and Bhagalpur · branch teams in Hyderabad and Mumbai</p>
         </div>
 
         <div className={contactChannels ? "off-cards" : "off-cards off-compact"}>

@@ -438,7 +438,7 @@ export default function ServicesApplyPage() {
                                 <span>Module No. {String(gi + 1).padStart(2, "0")}</span>
                                 <span style={{ display: "inline-flex", alignItems: "center", gap: 5, color: "var(--navy-800)", fontWeight: "var(--weight-semibold)" }}>
                                   <span style={{ width: 5, height: 5, borderRadius: "50%", background: ac }} />
-                                  {cat.turnaround}
+                                  {cat.services.length} services
                                 </span>
                               </div>
                               <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 14, paddingRight: 20 }}>

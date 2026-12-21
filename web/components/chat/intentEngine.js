@@ -111,7 +111,7 @@ function docsReply(text) {
   if (!hit) return { text: "Documents depend on the service. Which one do you need?", chips: ["Documents for GST registration", "Documents for ITR filing", "Documents for company registration"] };
   const c = HUB_CATEGORIES.find((x) => x.title === hit[0]);
   return {
-    text: `For ${c.title.toLowerCase()} we usually need:\n${c.docs.map((d) => `• ${d}`).join("\n")}\n\nTypical time: ${c.turnaround}. The exact list depends on your case.`,
+    text: `For ${c.title.toLowerCase()} we usually need:\n${c.docs.map((d) => `• ${d}`).join("\n")}\n\nThe exact list depends on your case.`,
     link: { label: `${c.title}: services and prices`, href: categoryHref(c) },
     chips: [`${c.title.split(" ")[0]} price`, "Talk to an advisor"],
   };
