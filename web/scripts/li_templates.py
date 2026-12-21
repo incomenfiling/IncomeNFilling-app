@@ -116,7 +116,7 @@ def carousel(prefix,tag,cover,who,stake,points,ask,source=None):
     d.rounded_rectangle((70,y+50,W-70,y+190),28,fill=GOLD)
     d.text((W//2,y+120),'WhatsApp '+PHONE,font=F('ExtraBold',50),fill=NAVY,anchor='mm')
     para(d,(70,y+230),'One person prepares your file. A second checks it before it is filed.',F('Medium',38),PALE,940,1.34)
-    d.text((70,1110),'20-minute call: link in the first comment',font=F('SemiBold',34),fill=GOLD)
+    d.text((70,1110),'20-minute call: link at the end of the post',font=F('SemiBold',34),fill=GOLD)
     footer(im,d,None,f'{n} / {n}'); p=f'{prefix}-{n}.png'; im.save(p); paths.append(p)
     return paths
 
