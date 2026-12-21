@@ -665,7 +665,7 @@ export const POSTS = [
   metaTitle: "Income Tax Notice Received? First Steps | Income N Filing",
   description: "Got a notice from the Income Tax Department? How to verify it, find the section it is under, and reply on the e-filing portal before the date.",
   date: "2026-11-20",
-  updated: "2026-12-16",
+  updated: "2026-12-21",
   service: "income-tax-notice-handling",
   body: [
   {
@@ -752,6 +752,15 @@ export const POSTS = [
   {
     "p": "The Income-tax Act, 2025 has new section numbers and applies from 1 April 2026. Its section 280, headed as the notice where income has escaped assessment, and section 281 are the places where the 148 and 148A subjects now sit, according to the Income Tax Department's own section pages and two concordance tables. Always check which Act and which section your notice names, and reply to that section."
   },
+  {"h2": "Notice names shown under e-Proceedings"},
+  {"p": "The income tax help page for e-Proceedings lists five kinds of notice and communication, shown here as the page prints them. The section numbers are those of the Income-tax Act, 1961. Match the name on your screen before you start a reply."},
+  {"ul": ["Defective Notice u/s 139(9)", "Prima Facie Adjustment u/s 143(1)(a)", "Suo-moto Rectification u/s 154", "Notices issued by Income Tax Authorities", "Seek for Clarification communication"]},
+  {"h2": "Where your reply goes"},
+  {"p": "You view the notice and submit your response, with attachments, by uploading it on the e-Filing portal under e-Proceedings. A defective return notice is also sent by email, and you can view it by logging in to the portal."},
+  {"p": "You can have the reply prepared for you. See our [income tax notice handling](/services/income-tax-notice-handling) service, or all our [notice and advisory services](/services/advisory-notices)."},
+  {"h2": "If you don't reply to an income tax notice"},
+  {"p": "The result depends on what you received. The e-Proceedings help page states it for the two cases below. Don't read either one across to a different notice."},
+  {"ul": ["Defective notice under section 139(9): if you fail to respond within the stipulated period, your return may be treated as invalid.", "Seek for Clarification communication: after the due date, CPC will process the return with the information available with them."]},
   {
     "h2": "How much time do I have to respond?"
   },
@@ -810,7 +819,8 @@ export const POSTS = [
       {
         "name": "Income Tax Department: Section 280, Income-tax Act, 2025",
         "url": "https://www.incometaxindia.gov.in/w/section-280-74"
-      }
+      },
+      {"name": "Income Tax Department: e-Proceedings FAQs", "url": "https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings-faq"}
     ]
   },
   {
@@ -834,7 +844,8 @@ export const POSTS = [
       {
         "q": "What happens if I miss the date?",
         "a": "That depends on the section, but an assessment can be completed without your explanation. If you are close to the date, request an adjournment on the portal at once."
-      }
+      },
+      {"q": "How do I reply to an income tax notice online?", "a": "Log in to the e-Filing portal, open e-Proceedings, view the notice and submit your response with attachments. If the reply date is near, you may Seek Adjournment and request an extension."}
     ]
   },
   {
