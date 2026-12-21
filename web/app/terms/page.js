@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function Page() {
   return (
-    <LegalShell title='Terms & Conditions' path="/terms">
+    <LegalShell updated="December 2026" title='Terms & Conditions' path="/terms">
       <P>These Terms &amp; Conditions apply to your use of the Income N Filing website and to the services we provide. By using the website, submitting your details or engaging us, you agree to them.</P>
       <H>Communication consent</H>
             <ConsentBox />
@@ -26,7 +26,7 @@ export default function Page() {
       <H>Confidentiality</H>
       <P>We keep your information and documents confidential and use them only for your work, except where the law requires us to disclose them.</P>
       <H>Our liability</H>
-      <P>We are not liable for delays or outcomes caused by incomplete, inaccurate or late information from you, by changes in law, or by the action or delay of any government department, portal or third party. To the extent the law allows, our total liability for any claim is limited to the fee you paid us for the service concerned.</P>
+      <P>We are not liable for delays or outcomes caused by incomplete, inaccurate or late information from you, by changes in law, or by the action or delay of any government department, portal or third party. To the extent the law allows, our total liability for any claim is limited to the fee you paid us for the service concerned. This limit does not reduce our commitment to cover a penalty or late fee caused by our own error, as described in our FAQ.</P>
       <H>Website use</H>
       <P>Information on this website is general and is not advice for your particular case. Please speak to us before you act on it. We may change the website or these terms at any time.</P>
       <H>Governing law</H>

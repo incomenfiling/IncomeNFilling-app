@@ -93,7 +93,7 @@ export default async function sitemap() {
     { url: `${SITE}/ecommerce-sellers`, lastModified: new Date("2026-12-06"), changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/partners`, lastModified: new Date("2026-11-20"), changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/careers`, lastModified: new Date("2026-11-20"), changeFrequency: "monthly", priority: 0.4 },
-    { url: `${SITE}/terms`, lastModified: new Date("2026-11-20"), changeFrequency: "yearly", priority: 0.2 },
+    { url: `${SITE}/terms`, lastModified: new Date("2026-12-21"), changeFrequency: "yearly", priority: 0.2 },
     { url: `${SITE}/refund-policy`, lastModified: new Date("2026-12-21"), changeFrequency: "yearly", priority: 0.2 },
     { url: `${SITE}/disclaimer`, lastModified: new Date("2026-11-20"), changeFrequency: "yearly", priority: 0.2 },
     { url: `${SITE}/cookies`, lastModified: new Date("2026-11-20"), changeFrequency: "yearly", priority: 0.2 },
