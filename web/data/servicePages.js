@@ -19,7 +19,7 @@ export const SERVICE_PAGES = [
     metaTitle: "GST Registration Online in India | From ₹999 + 18% GST",
     metaDescription:
       "Online GST registration anywhere in India for traders, service providers, online sellers and companies. From ₹999 + 18% GST. One prepares, another checks.",
-    updated: "2026-12-16",
+    updated: "2026-12-21",
     intro:
       "You must register for GST once your turnover in a financial year crosses ₹40 lakh if you only sell goods, or ₹20 lakh if you provide services, and in some cases from your first sale whatever the turnover. The government charges no fee for registration. We handle it from application to GSTIN for businesses anywhere in India: one person prepares the application and another checks it before it is submitted, and where you qualify we use the simplified Rule 14A route, which targets registration within three working days.",
     whoNeeds: [
@@ -98,7 +98,7 @@ export const SERVICE_PAGES = [
         "Ignoring an officer's query within the reply time",
         "Not registering in time after crossing the limit",
       ] },
-      { h: "What changed in GST registration in November and December 2026", text: "The registration rules were rewritten by Notification No. 05/2026-Central Tax with effect from 1 November 2026, and adjusted again from 1 December 2026 by Notification No. 08/2026-Central Tax.", items: [
+      { h: "What changed in GST registration in November and December 2026", text: "The registration rules were amended by Notification No. 05/2026-Central Tax with effect from 1 November 2026. Notification No. 08/2026-Central Tax then changed the rule on cancelling a registration on the taxpayer's own application, from 1 December 2026.", items: [
         "The application form REG-01 now lists the documents needed by type of business and type of premises: owned, rented, inherited, consent-based or co-working.",
         "A post office box is not accepted as an address, and an Udyam certificate is not accepted as address proof.",
         "Most changes to registration details are now accepted automatically once the portal validates them. A change of principal place of business still goes to the officer.",
@@ -2049,7 +2049,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "advance-tax",
-    updated: "2026-12-16",
+    updated: "2026-12-21",
     guides: [
       { name: "Income tax prices", href: "/pricing/income-tax" },
       { name: "ITR filing", href: "/services/itr-filing" },
@@ -2094,7 +2094,7 @@ export const SERVICE_PAGES = [
         "The other charges interest on the shortfall at each of the four dates, at the percentages set out in the Act for each instalment",
         "A part of a month counts as a whole month, so a single day late carries a full month of interest",
       ], note: "There is a tolerance at the first two dates: pay at least twelve per cent by 15 June, or at least thirty-six per cent by 15 September, and no interest is charged for those instalments even though the headline figures are fifteen and forty-five." },
-      { h: "The relief for income you could not have predicted", text: "No interest is charged for a shortfall caused by underestimating capital gains, winnings of a lottery type, income from a business or profession in its first year, or dividend income, as long as the full tax on it is paid in the remaining instalment or by 31 March. This matters to anyone who sold property or shares late in the year, and it is routinely missed." },
+      { h: "The relief for income you could not have predicted", text: "No interest is charged for a shortfall caused by underestimating capital gains, winnings of a lottery type, income from a business or profession in its first year, or dividend income other than deemed dividend, as long as the full tax on it is paid in the remaining instalment or by 31 March. This matters to anyone who sold property or shares late in the year, and it is routinely missed." },
       { h: "Which law applies to which year", text: "The Income-tax Act, 2025 governs from 1 April 2026. Income of the earlier year is still governed by the 1961 Act, so interest on it is computed under the old sections. For most people in this filing season that means the previous Act still applies to the year they are dealing with, even though the new one is in force. We tell you which year you are in before we compute anything." },
       { h: "How we work on it", text: "", ordered: true, items: [
         "We estimate your income for the year from your actual books, not last year's return",
@@ -4436,7 +4436,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "ecommerce-seller-gst",
-    updated: "2026-12-16",
+    updated: "2026-12-21",
     guides: [
       { name: "Sales returns and credit notes: e-invoice and e-way bill rules", href: "/blog/credit-note-debit-note-e-invoice-e-way-bill" },
       { name: "GST Rule 14A: simplified registration explained", href: "/blog/gst-rule-14a-simplified-registration-explained" },
@@ -4466,7 +4466,7 @@ export const SERVICE_PAGES = [
         "Those conditions: no inter-state supply at all, selling through operators in one state or union territory only, holding a PAN, declaring the PAN, address and state on the portal before supplying, and obtaining an enrolment number for that state",
         "The enrolment number is not a GSTIN. It stops being valid from the date any registration under section 25 takes effect",
       ], note: "Notification 37/2023 then tells the operator not to allow inter-state supply by such a person and not to collect TCS on those supplies, though it still reports them in GSTR-8. So the exemption only works for a genuinely local seller on one platform's state operation. The moment you ship across a state line, it is gone." },
-      { h: "Rule 14B: registering where you have no office, from 1 November 2026", text: "This is five weeks old and it solves the problem that has cost marketplace sellers the most. Until now a registration in another state needed a principal place of business in that state, which a small seller using a fulfilment centre simply did not have.", items: [
+      { h: "Rule 14B: registering where you have no office, from 1 November 2026", text: "This rule has been in force since 1 November 2026 and it solves the problem that has cost marketplace sellers the most. Until now a registration in another state needed a principal place of business in that state, which a small seller using a fulfilment centre simply did not have.", items: [
         "Inserted by Notification 05/2026-Central Tax, G.S.R. 919(E), dated 26 October 2026, in force from 1 November 2026",
         "A person already registered in one state can take a registration in another state on the same PAN, with no physical presence there",
         "An approved warehouse of the e-commerce operator is declared as the principal place of business, or as an additional place of business",
