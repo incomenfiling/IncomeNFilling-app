@@ -283,6 +283,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "private-limited-company-registration",
+    updated: "2026-12-21",
     guides: [
       { name: "Owner abroad: company registration for foreigners and NRIs", href: "/services/company-registration-in-india-for-foreigners" },
       { name: "All our published prices", href: "/pricing" },
@@ -310,7 +311,7 @@ export const SERVICE_PAGES = [
     sections: [
       { h: "What you need to start", items: [
         "At least two directors and two shareholders. The same people can hold both roles.",
-        "At least one director who is resident in India, meaning someone who stayed in India for 182 days or more in the previous financial year.",
+        "At least one director who is resident in India, meaning someone who stayed in India for 182 days or more during the financial year.",
         "A registered office address in India",
         "A name that is unique and allowed under the rules",
         "No minimum capital is required by law. The authorised capital you choose affects the government fee.",
@@ -368,7 +369,7 @@ export const SERVICE_PAGES = [
     ],
     faqs: [
       { q: "How many directors and shareholders do I need?", a: "A private limited company needs at least two directors and two shareholders, and the same persons can hold both roles. At least one director must be resident in India." },
-      { q: "What does resident in India mean for a director?", a: "A person who stayed in India for 182 days or more in the previous financial year. If you are an NRI or foreign national, you can be a director, but the company needs at least one resident director." },
+      { q: "What does resident in India mean for a director?", a: "A person who stayed in India for 182 days or more during the financial year. If you are an NRI or foreign national, you can be a director, but the company needs at least one resident director." },
       { q: "Is there a minimum capital?", a: "No. The law sets no minimum paid-up capital. You choose the authorised capital, which affects the government fee." },
       { q: "What is SPICe+?", a: "It is the MCA web form used to incorporate a company. It covers name reservation, incorporation, DIN for up to three directors, and PAN and TAN, with a linked form for EPFO, ESIC, the bank account and optional GST." },
       { q: "How long does registration take?", a: "It depends on your documents, the signatures and the Registrar's processing and queries. We give you an expected date when we confirm the scope." },
@@ -460,6 +461,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "llp-registration",
+    updated: "2026-12-21",
     guides: [
       { name: "LLP annual compliance prices", href: "/pricing/roc/llp-roc-annual-compliance" },
       { name: "Which DSC class do you need? Prices, validity and delivery", href: "/tools/dsc-class-guide" },
@@ -489,7 +491,7 @@ export const SERVICE_PAGES = [
       { h: "How it works", ordered: true, items: ["You share the partners' details and your name choices.", "We confirm the scope in writing and check the name.", "We arrange the digital signatures and file the name reservation.", "One person prepares the FiLLiP set and a second person checks it. You approve it.", "We file it with the Registrar, answer any query, and send you the Certificate of Incorporation, PAN and TAN.", "We draft the LLP agreement with you, get it stamped as your state requires, and file Form 3 within 30 days."] },
       { h: "Timeline", text: "It depends on how quickly documents and signatures are ready, and on the Registrar's processing and any queries. We give you the expected date when we confirm the scope." },
       { h: "What affects the fee", items: ["The number of partners and designated partners", "Whether partners are NRIs or foreign nationals", "How detailed the LLP agreement needs to be", "Stamp duty on the LLP agreement, which differs by state", "Whether you want GST, MSME or other registrations at the same time"], note: "Our fee is fixed and quoted in writing before we start. Government fees and stamp duty are separate." },
-      { h: "Annual filings after registration", items: ["Form 11, the annual return, is due by 30 May each year.", "Form 8, the statement of account and solvency, is due by 30 October each year.", "Both must be filed even if the LLP did no business.", "The LLP's income tax return and, if registered, GST returns are separate filings.", "Late filing of the MCA forms carries a late fee of ₹100 per day."], note: "We can handle these through our corporate compliance and bookkeeping services." },
+      { h: "Annual filings after registration", items: ["Form 11, the annual return, is due by 30 May each year.", "Form 8, the statement of account and solvency, is due by 30 October each year.", "Both must be filed even if the LLP did no business.", "The LLP's income tax return and, if registered, GST returns are separate filings.", "Late filing of the MCA forms carries an additional fee. Since 1 April 2022 it is a multiple of the normal filing fee that rises with the length of the delay, not a flat amount per day."], note: "We can handle these through our corporate compliance and bookkeeping services." },
       { h: "Common mistakes to avoid", items: ["Filing Form 3 late, because the LLP agreement must be filed within 30 days", "Stamping the LLP agreement after filing instead of before", "Choosing a name close to an existing company or trademark", "Registered office proof without the owner's consent", "Not having a resident Indian designated partner", "Missing the annual Form 8 and Form 11 in a year with no business", "Not updating the Registrar when a partner joins or leaves"] },
       { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and register LLPs for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
@@ -811,6 +813,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "annual-roc-filing",
+    updated: "2026-12-21",
     guides: [
       { name: "ROC annual compliance prices", href: "/pricing/roc/private-limited-roc-annual-compliance" },
       { name: "Which digital signature (DSC) do I need? Prices and validity", href: "/tools/dsc-class-guide" },
@@ -849,7 +852,8 @@ export const SERVICE_PAGES = [
         "Changes in partners or registered office are filed within 30 days.",
       ] },
       { h: "What late filing costs", items: [
-        "An additional fee of ₹100 per day, per form, applies on late filing.",
+        "For a company, an additional fee of ₹100 per day, per form, applies on late filing of AOC-4 and MGT-7 or MGT-7A.",
+        "For an LLP, the additional fee on Form 8 and Form 11 has, since 1 April 2022, been a multiple of the normal filing fee that rises with the length of the delay.",
         "Repeated default can lead to the company being struck off, or to directors being disqualified.",
         "A missed DIR-3 KYC deactivates the DIN, and \u20b95,000 is payable to switch it back on.",
       ], note: "The additional fee follows the MCA rules and any relief notified. We tell you the exact amount before you pay." },
@@ -881,7 +885,7 @@ export const SERVICE_PAGES = [
       { q: "What is the difference between MGT-7 and MGT-7A?", a: "MGT-7A is the shorter annual return for one person companies and small companies. Larger companies file MGT-7. We tell you which applies." },
       { q: "When do LLPs file?", a: "Form 11 by 30 May and Form 8 by 30 October each year." },
       { q: "What is DIR-3 KYC, and is it still yearly?", a: "It is the KYC every holder of a DIN files with the MCA, and it is no longer yearly. From 31 March 2026 it is filed in Form DIR-3 KYC Web once every three financial years, by 30 June of the due year, instead of every 30 September. There is no government fee when it is filed on time. Miss it and the DIN is deactivated until you file with a \u20b95,000 fee. A change of mobile number, email or address is filed within 30 days for \u20b9500." },
-      { q: "What is the late fee?", a: "An additional fee of ₹100 per day, per form, applies on late filing. We tell you the amount for your case before you pay." },
+      { q: "What is the late fee?", a: "For a company, an additional fee of ₹100 per day, per form, applies on late filing. For an LLP, the additional fee is a multiple of the normal filing fee that rises with the delay. We tell you the amount for your case before you pay." },
       { q: "I missed earlier years. Can you help?", a: "Yes. We prepare a catch-up plan, file the pending years in order, and tell you the late fee in advance." },
       { q: "Does your fee include the government fee?", a: "No. Our fee is fixed in writing. Government fees and late fees are separate and paid at actuals." },
       { q: "What if you make a mistake in my filing?", a: "We tell you, fix it, and cover any late fee that arises from our error, provided you gave accurate data on time. Terms apply." },
@@ -1902,7 +1906,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "epcg-scheme",
-    updated: "2026-12-16",
+    updated: "2026-12-21",
     guides: [
       { name: "Advance Authorisation", href: "/services/advance-authorisation" },
       { name: "Import Export Code (IEC)", href: "/services/import-export-code" },
@@ -1945,7 +1949,7 @@ export const SERVICE_PAGES = [
         "File the export obligation report online from the end of the first four-year block onward, certified by a Chartered Accountant, Cost Accountant or Company Secretary",
         "Apply for the EODC in ANF 5B once the obligation is met",
       ] },
-      { h: "Extensions, and the wall at eight years", text: "An extension of the obligation period has to be requested within six months of expiry, on a composition fee set by CIF value: twenty thousand rupees up to two crore, thirty thousand above that to ten crore, and sixty thousand above ten crore.", items: [
+      { h: "Extensions, and the wall at eight years", text: "An extension of the obligation period has to be requested within six months of expiry, on a composition fee set by the duty saved value of the authorisation: twenty thousand rupees up to two crore, thirty thousand above that to ten crore, and sixty thousand above ten crore.", items: [
         "The first block can also be extended, requested within six months of that block expiring",
         "Excess exports in one year can offset a shortfall in another if the average is maintained across the block",
         "Where a whole sector's exports fell by more than five per cent, a reduction in the average obligation can be sought",
@@ -1967,7 +1971,7 @@ export const SERVICE_PAGES = [
       { q: "What is the average export obligation?", a: "It is your existing level of exports, averaged over the three licensing years before the authorisation, which you have to keep up every financial year on top of the six times figure. It is the obligation holders most often miss, because it is not part of the headline number." },
       { q: "Can the obligation be reduced?", a: "Yes, in three cases: 25 per cent less if you source the capital goods indigenously, 75 per cent of the normal figure for green technology products, and 25 per cent of the normal figure for units in the North East, Jammu and Kashmir or Ladakh. Some sectors are also exempt from the average obligation." },
       { q: "When is the installation certificate due?", a: "Within three years of completing the import, from the jurisdictional Customs authority or an independent Chartered Engineer. It can be extended up to the valid obligation period on a composition fee of ten thousand rupees a year, so a late one is fixable but not free." },
-      { q: "Can the six years be extended?", a: "Yes, requested within six months of expiry, on a composition fee of twenty thousand, thirty thousand or sixty thousand rupees depending on CIF value. But no extension is allowed beyond eight years from the date of issue, and that is a hard stop with no discretion behind it." },
+      { q: "Can the six years be extended?", a: "Yes, requested within six months of expiry, on a composition fee of twenty thousand, thirty thousand or sixty thousand rupees depending on the duty saved value. But no extension is allowed beyond eight years from the date of issue, and that is a hard stop with no discretion behind it." },
       { q: "What happens if I fall short?", a: "You pay customs duty, taxes and cess in proportion to the shortfall. It is calculable rather than open-ended, which is why we would rather model it with you before you apply." },
       { q: "Do I need a Chartered Accountant?", a: "For the annual export obligation report, yes: it has to be certified by a Chartered Accountant, Cost Accountant or Company Secretary in practice, from the end of the first four-year block. The nexus and installation certificates need a Chartered Engineer instead. We prepare the underlying statements and arrange the certification." },
       { q: "Can you promise I will meet the obligation?", a: "No. We can hold the calendar, file every piece on time and tell you early if the numbers are drifting, which is what prevents most failures. Whether the exports happen is your business performance, not ours." },
@@ -2965,7 +2969,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "startup-india-registration",
-    updated: "2026-12-16",
+    updated: "2026-12-21",
     guides: [
       { name: "DPIIT recognition", href: "/services/dpiit-recognition" },
       { name: "Private limited company registration", href: "/services/private-limited-company-registration" },
@@ -2994,7 +2998,7 @@ export const SERVICE_PAGES = [
         "An Inter-Ministerial Board certificate, applied for separately in Form-1, for the income tax holiday.",
       ], note: "Only a private limited company or an LLP can apply for the third one. A registered partnership firm or a cooperative society can be DPIIT recognised but cannot get the tax holiday, so if the tax holiday is the goal, the entity type has to be decided before incorporation, not after." },
       { h: "What recognition actually gets you", text: "", items: [
-        "Self-certification under nine labour laws and three environment laws, the environment ones only for white-category activities",
+        "Self-certification under six labour laws and three environment laws, the environment ones only for white-category activities",
         "An 80 per cent rebate on patent filing fees, and startup patent applications are fast-tracked",
         "A 50 per cent rebate on the trademark filing fee",
         "Relaxation from prior-turnover and prior-experience conditions, and from earnest money deposits, in central government and public sector tenders",
@@ -3455,6 +3459,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "sole-proprietorship-registration",
+    updated: "2026-12-21",
     guides: [
       { name: "MSME / Udyam registration", href: "/services/msme-udyam-registration" },
       { name: "GST registration", href: "/services/gst-registration" },
@@ -3486,7 +3491,7 @@ export const SERVICE_PAGES = [
       ], note: "This is the list to work backwards from. Pick two that you would want anyway for the business, not two bought only to satisfy a bank." },
       { h: "Udyam, the lowest-cost useful one", text: "Udyam registration is free on the government portal and fully online. It gives you a certificate a bank accepts, and it brings the MSME benefits with it.", items: [
         "No government fee at all",
-        "PAN and GSTIN are required for Udyam registration",
+        "PAN is required for Udyam registration. GSTIN is needed only if you have one",
         "Self-declared, so the turnover and investment figures you give should match your returns",
       ], note: "Anyone charging you a government fee for Udyam is charging you their own fee. We will tell you what our work costs and that the government side is \u20b90." },
       { h: "When GST registration stops being optional", text: "", items: [
@@ -3523,7 +3528,7 @@ export const SERVICE_PAGES = [
       { q: "Is there a proprietorship registration certificate?", a: "No. No authority registers a proprietorship, because it is not separate from you. Anyone selling you a proprietorship registration certificate is selling you one of the other registrations under a different name, usually Udyam." },
       { q: "What do I need to open a current account?", a: "Two documents showing the business exists, in your name, which is what the Reserve Bank's know your customer rules ask the bank to collect. Udyam plus a GST certificate or a trade licence is the usual pair. Where two cannot be produced the bank may accept one with additional verification, at its own discretion." },
       { q: "Do I need GST registration?", a: "Only if you cross \u20b940 lakh of turnover for goods, or \u20b920 lakh for services, or if you supply interstate or sell through an e-commerce operator, in which case it is required from the first rupee regardless of turnover." },
-      { q: "Is Udyam registration free?", a: "The government charges nothing for it. It is online and self-declared, and PAN and GSTIN are required. Our fee is for doing it and for getting the figures right, not for the registration itself." },
+      { q: "Is Udyam registration free?", a: "The government charges nothing for it. It is online and self-declared. PAN is required, and GSTIN only if you have one. Our fee is for doing it and for getting the figures right, not for the registration itself." },
       { q: "Should I start as a proprietor or form a company?", a: "Start as a proprietor if the business is small, the liability is low and there is no outside money involved. Move when any of those changes. We will tell you which side of that line you are on rather than defaulting to the more expensive answer." },
       { q: "Which income tax return do I file?", a: "ITR-4 if you are resident, your total income is up to \u20b950 lakh and you are on the presumptive basis. Otherwise ITR-3. The business income is part of your personal return either way, because the business is not a separate taxpayer." },
     ],
@@ -4360,6 +4365,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "iso-certification",
+    updated: "2026-12-21",
     guides: [
       { name: "Trademark registration", href: "/services/trademark-registration" },
       { name: "FSSAI licence", href: "/services/fssai-license" },
@@ -4390,7 +4396,7 @@ export const SERVICE_PAGES = [
         "The International Accreditation Forum ceased operations on 1 January 2026 and merged with ILAC into Global Accreditation Cooperation Incorporated, which now runs a single international recognition arrangement",
         "Existing accredited certificates are unaffected, and accreditations granted under the old arrangement continue",
         "The verification database kept its name and is still IAF CertSearch",
-        "ISO 9001:2026 was published on 16 September 2026, and ISO 14001:2026 replaced the 2015 edition, which was withdrawn on 15 April 2026",
+        "ISO 9001:2026 was published on 16 September 2026, and ISO 14001:2026 was published on 15 April 2026 and replaces the 2015 edition",
       ], note: "If a consultant is still telling you about IAF membership and ISO 9001:2015 as the current standard, their material is at least a year old. Transition periods run roughly three years from publication, but the exact end date is set by the accreditation arrangement and your certification body will confirm it." },
       { h: "The standards businesses actually ask us for", text: "", items: [
         "ISO 9001, quality management: the general one, and the one most tenders and buyers mean",
@@ -4428,7 +4434,7 @@ export const SERVICE_PAGES = [
       { q: "Can you give me an ISO certificate?", a: "No, and nor can anyone who is only a consultant. ISO does not issue certificates and does not accredit certification bodies. We build and document your system and take you through the audit; the certificate comes from a certification body. Anyone offering to hand you a certificate directly is selling something else." },
       { q: "Why are some ISO certificates so cheap?", a: "Because there is no law requiring a licence to issue an ISO certificate and no legal bar on setting up a certification body. A certificate that costs very little usually involves no real audit. It may be genuine in the sense that a body issued it, but whether your buyer accepts it is a different question." },
       { q: "How do I check if a certificate is real?", a: "Search the IAF CertSearch database by the organisation's name or the certificate number. It covers accredited management system certificates only. Note that absence is not proof of fraud: a non-accredited certificate simply will not be there." },
-      { q: "Is ISO 9001:2015 still valid?", a: "ISO 9001:2026 was published on 16 September 2026, and there is a transition period of roughly three years. ISO 14001:2015 was withdrawn on 15 April 2026. Your certification body will confirm your exact transition deadline, and we plan the upgrade around your surveillance audit rather than as a separate exercise." },
+      { q: "Is ISO 9001:2015 still valid?", a: "ISO 9001:2026 was published on 16 September 2026, and there is a transition period of roughly three years. ISO 14001:2026 was published on 15 April 2026 and replaces the 2015 edition. Your certification body will confirm your exact transition deadline, and we plan the upgrade around your surveillance audit rather than as a separate exercise." },
       { q: "Is ISO certification compulsory in India?", a: "As a general rule no, it is voluntary or contractual: you get it because a buyer, a tender or a customer requires it. There are narrow places where a standard is written into regulation, and we check that against your specific sector rather than generalising." },
       { q: "How long does it take?", a: "It depends on how much of a system you already have, and the audit is in two stages with a decision after Stage 2. What we will not do is compress it into a week, because a certification body audits a system that is actually running, and a major non-conformity not corrected within six months of Stage 2 means Stage 2 is repeated." },
       { q: "Does ISO 22000 replace my FSSAI licence?", a: "No. The FSSAI licence is a statutory requirement and ISO 22000 is a voluntary management system standard that integrates HACCP principles. You can hold ISO 22000 and still need the licence, and the licence does not give you ISO 22000." },
@@ -4517,7 +4523,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "marketplace-seller-onboarding",
-    updated: "2026-12-16",
+    updated: "2026-12-21",
     guides: [
       { name: "E-commerce seller GST compliance", href: "/services/ecommerce-seller-gst" },
       { name: "Trademark registration", href: "/services/trademark-registration" },
@@ -4531,7 +4537,7 @@ export const SERVICE_PAGES = [
     metaDescription:
       "Account opening, category and brand approval, and catalogue listing for Flipkart and Meesho sellers, with the GST position checked before you start.",
     intro:
-      "Getting listed is the easy half. We open the seller account, get the category and brand approvals through, and build the catalogue, but the first thing we look at is whether your registrations are in order, because a marketplace seller is under compulsory GST registration from the first rupee and a brand approval usually needs a trademark. Those two get discovered late by most sellers, after the account is already open and the orders have started.",
+      "Getting listed is the easy half. We open the seller account, get the category and brand approvals through, and build the catalogue, but the first thing we look at is whether your registrations are in order, because a marketplace seller of goods is under compulsory GST registration whatever the turnover, with one narrow exemption, and a brand approval usually needs a trademark. Those two get discovered late by most sellers, after the account is already open and the orders have started.",
     whoNeeds: [
       "Businesses starting to sell on Flipkart or Meesho",
       "Manufacturers and wholesalers going direct to consumers",
@@ -4547,7 +4553,7 @@ export const SERVICE_PAGES = [
         "Pricing set up, and returns and claims handled as they come",
       ], note: "On images: we prepare and format what you send us to each platform's requirements. We are not a photography studio, so if you need product shots taken, that is someone else's job and we will say so rather than take the work." },
       { h: "The two things to settle before the account is open", text: "", ordered: true, items: [
-        "GST. A goods seller on a marketplace must register regardless of turnover, under section 24(ix). The ordinary \u20b940 lakh threshold does not apply. If your stock will sit in a marketplace warehouse in another state, there is now a route to register there without premises, under Rule 14B from 1 November 2026.",
+        "GST. A goods seller on a marketplace must register regardless of turnover, under section 24(ix). The ordinary \u20b940 lakh threshold does not apply. There is one narrow exemption, under Notification 34/2023-Central Tax, for a seller below the threshold who sells only within one state on an enrolment number. If your stock will sit in a marketplace warehouse in another state, there is now a route to register there without premises, under Rule 14B from 1 November 2026.",
         "Brand. Brand approval generally rests on a trademark. If the mark is not filed, that is the long lead item, because a trademark application has no fixed timeline.",
       ], note: "We raise both at the first call. A seller who opens an account, starts shipping and then discovers the registration position has already created a problem that costs more to fix than to prevent." },
       { h: "Why a catalogue decides what you sell", text: "A listing is a search result. The platform ranks and filters on what is in your catalogue fields, so an incomplete listing simply does not appear for the searches it should.", items: [
@@ -4573,7 +4579,7 @@ export const SERVICE_PAGES = [
     ],
     faqs: [
       { q: "Which platforms do you work on?", a: "Flipkart and Meesho. If you need another marketplace, ask us: we will tell you honestly whether we work on it rather than taking the engagement and learning on your account." },
-      { q: "Do I need GST registration before I start selling?", a: "For goods on a marketplace, yes, from the first rupee, under section 24(ix). The \u20b940 lakh threshold does not apply to marketplace sellers. This is the single most common thing new sellers get wrong." },
+      { q: "Do I need GST registration before I start selling?", a: "For goods on a marketplace, yes, whatever your turnover, under section 24(ix). The \u20b940 lakh threshold does not apply to marketplace sellers. There is one narrow exemption, under Notification 34/2023-Central Tax: a seller below the threshold who sells only within one state can sell on an enrolment number instead of a GSTIN. This is the single most common thing new sellers get wrong." },
       { q: "Do you take product photographs?", a: "No. We prepare and format the images you send us to each platform's specification. If you need the photography itself done, that is a different trade and we will tell you so." },
       { q: "Can you get my brand approved?", a: "We pursue the approval and answer the platform's queries. Brand approval generally rests on a trademark, so if your mark is not filed that becomes the long lead item. We cannot promise an approval or a date, because the platform decides." },
       { q: "Will this increase my sales?", a: "We will not claim that. A complete, correctly built catalogue means your products can appear for the right searches, which is a precondition rather than a guarantee. What sells is your product and your price." },
