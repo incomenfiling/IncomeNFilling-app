@@ -7,9 +7,10 @@ import { BOOKING_URL, PHONE_HREF, PHONE_DISPLAY } from "@/data/content";
 import { track } from "@/lib/track";
 import { SERVICE_MENU } from "@/data/menu";
 
+// No "Home" item: the logo is the home link, and "Who We Serve" needs the room.
 const ITEMS = [
-  { k: "home", label: "Home", href: "/" },
   { k: "services", label: "Services", href: "/services" },
+  { k: "who", label: "Who We Serve", href: "/who-we-serve" },
   { k: "pricing", label: "Pricing", href: "/pricing" },
   { k: "blog", label: "Blog", href: "/blog" },
   { k: "about", label: "About", href: "/about" },
@@ -21,6 +22,15 @@ export function NavBar({ active }) {
   const [bookHover, setBookHover] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [svcOpen, setSvcOpen] = useState(false);
+  // The four-column panel is wider than the gap beside the Services link, so it is
+  // centred on the window, not on the link: measure the link and shift the panel.
+  const [svcShift, setSvcShift] = useState(0);
+  const openSvc = (e) => {
+    const r = e.currentTarget.getBoundingClientRect();
+    const w = Math.min(980, window.innerWidth * 0.94);
+    setSvcShift(Math.round((window.innerWidth - w) / 2 - r.left));
+    setSvcOpen(true);
+  };
   const bp = useBP();
   const compact = bp.ltDesktop;
   const [prevCompact, setPrevCompact] = useState(compact);
@@ -74,21 +84,26 @@ export function NavBar({ active }) {
               fontSize: "var(--text-sm)", fontWeight: "var(--weight-medium)",
               color: active === it.k ? "var(--gold-600)" : "var(--navy-800)",
               textDecoration: "none", borderBottom: active === it.k ? "2px solid var(--gold-600)" : "2px solid transparent",
-              padding: "12px 2px", lineHeight: 1.2,
+              padding: "12px 2px", lineHeight: 1.2, whiteSpace: "nowrap",
             };
             if (it.k !== "services") return <Link key={it.k} href={it.href} style={st}>{it.label}</Link>;
             return (
-              <div key={it.k} style={{ position: "relative" }} onMouseEnter={() => setSvcOpen(true)} onMouseLeave={() => setSvcOpen(false)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setSvcOpen(false); }}>
-                <Link href={it.href} aria-haspopup="true" aria-expanded={svcOpen} onFocus={() => setSvcOpen(true)} onClick={() => setSvcOpen(false)} style={{ ...st, display: "inline-block" }}>{it.label} <span aria-hidden="true" style={{ fontSize: 13 }}>▾</span></Link>
+              <div key={it.k} style={{ position: "relative" }} onMouseEnter={openSvc} onMouseLeave={() => setSvcOpen(false)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setSvcOpen(false); }}>
+                <Link href={it.href} aria-haspopup="true" aria-expanded={svcOpen} onFocus={openSvc} onClick={() => setSvcOpen(false)} style={{ ...st, display: "inline-block" }}>{it.label} <span aria-hidden="true" style={{ fontSize: 13 }}>▾</span></Link>
                 {svcOpen && (
-                  <div style={{ position: "absolute", top: "100%", left: "50%", transform: "translateX(-50%)", zIndex: 70, width: 760, maxWidth: "92vw", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", boxShadow: "0 18px 44px rgba(11,31,58,.16)", padding: "18px 20px", display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 18 }}>
+                  <div style={{ position: "absolute", top: "100%", left: svcShift, zIndex: 70, width: "min(980px, 94vw)", background: "var(--white)", border: "1px solid var(--ink-100)", borderRadius: "var(--radius-lg)", boxShadow: "0 18px 44px rgba(11,31,58,.16)", padding: "20px 22px", display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: 22 }}>
                     {SERVICE_MENU.map((g) => (
-                      <div key={g.title}>
-                        <div style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".08em", textTransform: "uppercase", color: "var(--gold-600)", fontWeight: 600, marginBottom: 6 }}>{g.title}</div>
-                        {g.items.map(([name, href]) => (
-                          <Link prefetch={false} key={href} href={href} onClick={() => setSvcOpen(false)} style={{ display: "block", padding: "7px 0", fontSize: 14, fontWeight: 500, color: "var(--navy-900)", textDecoration: "none" }}>{name}</Link>
+                      <div key={g.id}>
+                        <Link prefetch={false} href={`/services#${g.id}`} onClick={() => setSvcOpen(false)} style={{ display: "block", fontFamily: "var(--font-display)", fontSize: 16, fontWeight: 700, color: "var(--navy-900)", textDecoration: "none", lineHeight: 1.25, paddingBottom: 8, marginBottom: 4, borderBottom: "2px solid var(--gold-500)" }}>{g.title}</Link>
+                        {g.subs.map((sub) => (
+                          <div key={sub.href}>
+                            <Link prefetch={false} href={sub.href} onClick={() => setSvcOpen(false)} style={{ display: "block", fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--gold-600)", fontWeight: 600, textDecoration: "none", padding: "10px 0 2px" }}>{sub.label}</Link>
+                            {sub.items.map(([name, href]) => (
+                              <Link prefetch={false} key={href} href={href} onClick={() => setSvcOpen(false)} style={{ display: "block", padding: "6px 0", fontSize: 14, fontWeight: 500, color: "var(--navy-900)", textDecoration: "none" }}>{name}</Link>
+                            ))}
+                          </div>
                         ))}
-                        <Link prefetch={false} href={g.all[1]} onClick={() => setSvcOpen(false)} style={{ display: "block", padding: "7px 0", fontSize: 14, fontWeight: 600, color: "var(--navy-700)" }}>{g.all[0]} →</Link>
+                        <Link prefetch={false} href={`/services#${g.id}`} onClick={() => setSvcOpen(false)} style={{ display: "block", padding: "10px 0 0", fontSize: 14, fontWeight: 600, color: "var(--navy-700)" }}>All in this division →</Link>
                       </div>
                     ))}
                   </div>
@@ -147,12 +162,11 @@ export function NavBar({ active }) {
                 {it.label}
               </Link>
               {it.k === "services" && (
-                // Categories, not individual services: a visitor knows they have a
-                // GST problem, not whether they need registration or return filing.
-                // Each row opens that category page, which lists its services.
+                // The four divisions, not individual services. Each row opens /services
+                // already filtered to that division's categories.
                 <div style={{ display: "flex", flexDirection: "column", gap: 2, padding: "2px 8px 10px" }}>
                   {SERVICE_MENU.map((g) => (
-                    <Link prefetch={false} key={g.all[1]} href={g.all[1]} onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", minHeight: 44, fontSize: 15, fontWeight: 600, color: "var(--navy-800)", textDecoration: "none", padding: "0 4px" }}>
+                    <Link prefetch={false} key={g.id} href={`/services#${g.id}`} onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", minHeight: 44, fontSize: 15, fontWeight: 600, color: "var(--navy-800)", textDecoration: "none", padding: "0 4px" }}>
                       <span>{g.title}</span>
                       <span aria-hidden="true" style={{ color: "var(--ink-300)" }}>→</span>
                     </Link>

@@ -26,6 +26,7 @@ function servicePriceUrls(now) {
 // other date in this file. Example: "/services/gst-registration": "2027-01-04".
 const CHANGED = {
   "/case-studies": "2026-12-18",
+  "/who-we-serve": "2026-12-21",
   "/bangalore": "2026-12-16",
   "/services/itr-filing": "2026-12-16",
   "/services/income-tax": "2026-12-16",
@@ -58,6 +59,7 @@ export default async function sitemap() {
     { url: `${SITE}/faq`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/reviews`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/case-studies`, lastModified: now, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${SITE}/who-we-serve`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/pricing`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/pricing/gst`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE}/pricing/dsc`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },

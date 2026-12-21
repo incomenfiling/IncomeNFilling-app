@@ -79,6 +79,7 @@ Full tables with what each plan includes: ${SITE}/pricing
 - [Frequently asked questions](${SITE}/faq)
 - [Client reviews](${SITE}/reviews)
 - [Client cases: GST scrutiny, GST appeal, foreign shares, monthly accounts](${SITE}/case-studies)
+- [Who we serve: services by type of client, from salaried individuals to growing companies](${SITE}/who-we-serve)
 - [GST service prices](${SITE}/pricing/gst)
 - [DSC prices](${SITE}/pricing/dsc)
 - [Accounting prices](${SITE}/pricing/accounting)

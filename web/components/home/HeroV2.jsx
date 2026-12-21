@@ -60,6 +60,7 @@ export function HeroV2() {
             </a>
           ))}
         </div>
+        <p style={{ margin: "14px 0 0", fontSize: 15 }}><a href="/who-we-serve" style={{ color: "var(--gold-300)", fontWeight: 600, textDecoration: "underline", display: "inline-flex", alignItems: "center", minHeight: 44 }}>Professional, startup or growing firm? See who we serve →</a></p>
       </div>
     </section>
   );

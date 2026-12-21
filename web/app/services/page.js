@@ -9,7 +9,7 @@ import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { ServiceCard } from "@/components/services/ServiceCard";
 import { ServicePicker } from "@/components/services/ServicePicker";
 import { SearchIcon } from "@/components/shared/icons";
-import { HUB_CATEGORIES, GROUPS, GROUP_ACCENT } from "@/data/categories";
+import { HUB_CATEGORIES, GROUPS, GROUP_ACCENT, GROUP_ID } from "@/data/categories";
 import { saveSelection, loadSelection, clearSelection } from "@/lib/selectionStorage";
 
 export default function ServicesPage() {
@@ -29,6 +29,22 @@ export default function ServicesPage() {
     });
     const id = requestAnimationFrame(() => setSelected(o));
     return () => cancelAnimationFrame(id);
+  }, []);
+
+  // The header menu links here as /services#<division id>: open with that division's
+  // filter already on, and follow the hash if it changes while the page is open.
+  useEffect(() => {
+    const apply = () => {
+      const id = window.location.hash.slice(1);
+      const g = GROUPS.find((x) => GROUP_ID[x] === id);
+      if (g) setGrp(g);
+    };
+    const raf = requestAnimationFrame(apply);
+    window.addEventListener("hashchange", apply);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("hashchange", apply);
+    };
   }, []);
 
   let filtered = HUB_CATEGORIES.filter(
@@ -68,7 +84,7 @@ export default function ServicesPage() {
             in <span style={{ color: "var(--gold-400)" }}>seconds</span>.
           </h1>
           <p style={{ fontFamily: "var(--font-body)", color: "var(--navy-300)", margin: "0 0 30px", maxWidth: 560, fontSize: "var(--text-lg)" }}>
-            All <b style={{ color: "var(--white)" }}>{total} services</b> across <b style={{ color: "var(--white)" }}>{HUB_CATEGORIES.length} categories</b>, Search, filter, and open any one to see what it covers, the documents and the timeline. Prices live on the pricing pages.
+            All <b style={{ color: "var(--white)" }}>{total} services</b> across <b style={{ color: "var(--white)" }}>{GROUPS.length} divisions</b>, Search, filter, and open any one to see what it covers, the documents and the timeline. Prices live on the pricing pages.
           </p>
           <div style={{ maxWidth: 660, position: "relative" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 12, background: "var(--white)", borderRadius: "var(--radius-pill)", padding: "8px 8px 8px 22px", boxShadow: focus ? "0 0 0 4px rgba(239,168,46,.35),var(--shadow-lg)" : "var(--shadow-lg)", transition: "box-shadow .25s" }}>
@@ -108,10 +124,10 @@ export default function ServicesPage() {
                 <button
                   key={ch}
                   onClick={() => setGrp(ch)}
-                  style={{ display: "inline-flex", alignItems: "center", gap: 7, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: "var(--weight-medium)", padding: "0 14px", minHeight: 44, borderRadius: "var(--radius-pill)", border: "1px solid " + (on ? ac : "var(--ink-100)"), background: on ? ac : "var(--white)", color: on ? "var(--white)" : "var(--navy-800)", cursor: "pointer", transition: "all .2s" }}
+                  style={{ display: "inline-flex", alignItems: "center", gap: 7, fontFamily: "var(--font-body)", fontSize: 14, fontWeight: "var(--weight-medium)", padding: "0 14px", minHeight: 44, borderRadius: "var(--radius-pill)", border: "1px solid " + (on ? ac : "var(--ink-100)"), background: on ? ac : "var(--white)", color: on ? (ac === "var(--gold-500)" ? "var(--navy-900)" : "var(--white)") : "var(--navy-800)", cursor: "pointer", transition: "all .2s" }}
                 >
                   {ch}
-                  <span style={{ fontFamily: "var(--font-body)", fontSize: 13, padding: "1px 6px", borderRadius: "var(--radius-pill)", background: on ? "rgba(255,255,255,.2)" : "var(--paper-alt)", color: on ? "var(--white)" : "var(--ink-500)" }}>{n}</span>
+                  <span style={{ fontFamily: "var(--font-body)", fontSize: 13, padding: "1px 6px", borderRadius: "var(--radius-pill)", background: on ? "rgba(255,255,255,.2)" : "var(--paper-alt)", color: on ? "inherit" : "var(--ink-500)" }}>{n}</span>
                 </button>
               );
             })}

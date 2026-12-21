@@ -177,6 +177,9 @@ html{scroll-padding-top:100px}
 .nav-desktop-cta{display:inline-block}
 .nav-desktop-tel{display:inline-flex}
 .nav-burger{display:none}
+/* Six menu items plus the phone number do not fit beside the logo and the booking
+   button under 1200px (measured 21 Dec 2026: the button ran off a 1024px screen). */
+@media(max-width:1199px){.nav-desktop-tel{display:none}}
 @media(max-width:1023px){
   .site-nav{grid-template-columns:1fr auto;gap:12px;padding:12px 18px}
   .nav-logo{width:48px;height:48px}
