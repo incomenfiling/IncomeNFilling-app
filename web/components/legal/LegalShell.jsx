@@ -24,7 +24,7 @@ export function ConsentBox() {
 // `path` turns on the page's own schema. Without it these pages carried only the
 // site-wide Organization block, so Google saw no page entity and no breadcrumb
 // trail for /privacy, /terms and the rest.
-export function LegalShell({ title, path, children }) {
+export function LegalShell({ title, path, children, updated = "November 2026" }) {
   return (
     <>
       {path && <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage(path, title, `${title} for Income N Filing.`), breadcrumb([[title, path]])])} />}
@@ -34,7 +34,7 @@ export function LegalShell({ title, path, children }) {
         <div style={{ maxWidth: 820, margin: "0 auto" }}>
           <div style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--gold-400)", letterSpacing: ".14em", textTransform: "uppercase", marginBottom: 14 }}>Legal</div>
           <h1 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-bold)", fontSize: "clamp(28px,5vw,44px)", color: "var(--white)", margin: 0 }}>{title}</h1>
-          <div style={{ marginTop: 12, fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--navy-300)" }}>Last updated November 2026</div>
+          <div style={{ marginTop: 12, fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", color: "var(--navy-300)" }}>Last updated {updated}</div>
         </div>
       </section>
       <section style={{ padding: "clamp(32px,6vw,48px) 20px 96px", maxWidth: 820, margin: "0 auto" }}>{children}</section>

@@ -15,10 +15,10 @@ export const metadata = {
 const CARDS = [
   { slug: "gst", key: "GST", from: "From ₹499", note: "+ 18% GST", text: "Registration, monthly filing, NIL returns, LUT, refund, amendment, cancellation and more." },
   { slug: "income-tax", key: "Income Tax", from: "From ₹799", note: "+ 18% GST", text: "ITR-1 to ITR-5 packages for salaried people, investors, traders, professionals and firms." },
-  { slug: "dsc", key: "DSC", label: "Digital Signature (DSC)", from: "From ₹1,590", note: "final price", text: "Class 3 certificate with a Hyp USB token. Assisted and Basic service." },
+  { slug: "dsc", key: "DSC", label: "Digital Signature (DSC)", from: "From ₹1,590 total", note: "Certificate, token and our fee included", text: "Class 3 certificate with a Hyp USB token. Assisted and Basic service." },
   { slug: "roc", key: "ROC", label: "Company Annual Filings", from: "From ₹5,999", note: "a year + 18% GST", text: "Yearly ROC compliance for private limited companies and LLPs." },
   { slug: "professional-tax", key: "Professional Tax", from: "From ₹499", note: "+ 18% GST", text: "West Bengal PTRC and PTEC registration, monthly payment and annual Form III." },
-  { slug: "udyam", key: "Udyam (MSME)", label: "Udyam (MSME)", from: "From ₹399", note: "+ 18% GST", text: "New Udyam registration, update, reprint and cancellation. Government fee is ₹0." },
+  { slug: "udyam", key: "Udyam (MSME)", label: "Udyam (MSME)", from: "New registration ₹999", note: "+ 18% GST", text: "New Udyam registration, update, reprint and cancellation. Government fee is ₹0." },
   { slug: "accounting", key: "Accounting", from: "From ₹10,600", note: "a month + 18% GST", text: "Books in Tally, GST and TDS filing, and cash-flow reports. You choose your price by how your bills reach us." },
 ];
 const T = { fontFamily: "var(--font-body)", fontSize: "var(--text-sm)", lineHeight: 1.6, color: "var(--ink-500)", margin: 0 };

@@ -42,7 +42,7 @@ export function ServicePillars() {
         <h3 style={{ margin: 0, fontSize: 20, fontWeight: 800, color: "var(--navy-900)" }}><Link prefetch={false} href="/services#registrations-licences" style={{ color: "inherit", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: 44 }}>Registrations and Licences</Link></h3>
         <p style={{ margin: "0 0 10px", fontSize: 15, lineHeight: 1.5, color: "var(--ink-500)" }}>The registrations a business needs before it can sign, sell, import or bid.</p>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "4px 26px", fontSize: 15, fontWeight: 700, color: "var(--navy-900)" }}>
-          <span>DSC from ₹1,590, final price</span>
+          <span>DSC from ₹1,590 total: certificate, token and our fee included</span>
           <span>Udyam from ₹999 + GST</span>
         </div>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "0 22px", marginTop: 6 }}>

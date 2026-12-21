@@ -9,12 +9,12 @@ export const metadata = {
 
 export default function Page() {
   return (
-    <LegalShell title='Refund and Cancellation Policy' path="/refund-policy">
+    <LegalShell updated="December 2026" title='Refund and Cancellation Policy' path="/refund-policy">
       <P>This policy explains cancellation and refunds for services bought from Income N Filing. If your written quotation or plan says something different (for example monthly plans paid in advance), that applies.</P>
       <H>Before we start work</H>
       <P>If you cancel in writing before we begin work on your file, we refund the fee you paid, less any government or third-party charge already paid on your behalf.</P>
       <H>After work has started</H>
-      <P>Once work has started, the fee for the work already done is kept. We refund any part of the fee that covers work not yet done, less charges already paid to third parties.</P>
+      <P>Work is treated as started once we have reviewed your documents or begun preparing your file or application. Once work has started, the fee for the work already done is kept. We refund any part of the fee that covers work not yet done, less charges already paid to third parties.</P>
       <H>Items that are not refunded</H>
             <P>Government fees and charges paid to a department, portal or authority. A one-time setup fee for accounting, once the books are set up. A digital signature order cancelled after the video KYC link has been sent. Courier and porter charges already incurred.</P>
       <H>Our errors</H>
