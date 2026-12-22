@@ -8,6 +8,14 @@ import { NextResponse } from "next/server";
 const CANONICAL = "incomenfiling.com";
 
 export function middleware(request) {
+  // Certificate-check requests that are not ours. A Firebase project somewhere has this domain
+  // attached and asks for /.well-known/acme-challenge/<token> about 1,800 times a day
+  // (user agent "Google-Firebase", measured 22 Dec 2026). Cloudflare answers its own certificate
+  // checks before this code runs, so anything that reaches here is a token we do not hold:
+  // answer 404 at once instead of rendering the full "page not found" page.
+  if (request.nextUrl.pathname.startsWith("/.well-known/acme-challenge/")) {
+    return new NextResponse(null, { status: 404, headers: { "Cache-Control": "no-store" } });
+  }
   const host = request.headers.get("host") || "";
   if (host.toLowerCase().startsWith("www.")) {
     const url = new URL(request.url);
