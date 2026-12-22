@@ -12,7 +12,7 @@ export const ITR_FAQ = [
   { q: "What is AIS and why does it matter?", a: "The Annual Information Statement shows the income and transactions the department already knows about: salary, interest, dividends, share sales and more. Your return should match it, or you may get a notice." },
   { q: "Can I file ITR-1 if I hold foreign shares or RSUs?", a: "No. Holding any foreign asset, including shares listed abroad, rules out ITR-1. The asset must be reported in Schedule FA even if nothing was sold." },
   { q: "How much do you charge?", a: "Prices for each type of return are published on our income tax price page, starting with salaried returns. The fee is fixed in writing before we start, and government charges such as a late fee are separate." },
-  { q: "What if you make a mistake in my return?", a: "We tell you, fix it, and cover any penalty or late fee that arises from our error, provided you gave accurate documents before the due date. Terms apply." },
+  { q: "What if you make a mistake in my return?", a: "We tell you, fix it, and cover any penalty, late fee or interest that arises from our error, provided you gave accurate documents before the due date. Terms apply." },
 ];
 
 export const ITR_META_TITLE = "Income Tax Return (ITR) Filing Online | Income N Filing";

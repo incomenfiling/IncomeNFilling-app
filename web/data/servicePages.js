@@ -135,7 +135,7 @@ export const SERVICE_PAGES = [
       { q: "Do I need a separate registration for each state?", a: "Yes. A business needs a registration in each state where it operates." },
       { q: "Can I use my home as the business address?", a: "Often yes, with proof of address and the owner's consent. We check your documents." },
       { q: "What if the officer raises a query or rejects my application?", a: "We help you reply within the allowed time." },
-      { q: "What if you make a mistake?", a: "We tell you, fix it, and cover any penalty or late fee that arises from our error, provided you gave accurate documents on time. Terms apply." },
+      { q: "What if you make a mistake?", a: "We tell you, fix it, and cover any penalty, late fee or interest that arises from our error, provided you gave accurate documents on time. Terms apply." },
     ],
   },
   {
@@ -232,7 +232,7 @@ export const SERVICE_PAGES = [
       { q: "I have not filed for several months. Can you help?", a: "Yes. We prepare a catch-up plan, file the pending returns in order, and tell you the late fee and interest in advance." },
       { q: "Do I need to file an annual return?", a: "It depends on your turnover and your registration type. We confirm this each year." },
       { q: "I received a GST notice. Can you help?", a: "Yes. We help you read it and prepare a reply." },
-      { q: "What if you make a mistake in my return?", a: "We tell you, fix it, and cover any penalty or late fee that arises from our error, provided you gave accurate data on time. Terms apply." },
+      { q: "What if you make a mistake in my return?", a: "We tell you, fix it, and cover any penalty, late fee or interest that arises from our error, provided you gave accurate data on time. Terms apply." },
     ],
   },
   {
@@ -551,7 +551,7 @@ export const SERVICE_PAGES = [
       { q: "I received a TDS default notice. Can you help?", a: "Yes. We read the default report, find the cause, and file the correction or reply that applies." },
       { q: "Do you also issue TDS certificates?", a: "Yes. After the statement is processed, we help you issue the certificates to your employees or vendors." },
       { q: "Do I need to file if I deducted no tax in a quarter?", a: "It depends on whether you made payments that need TDS. We check your payments and tell you." },
-      { q: "What if you make a mistake in my TDS return?", a: "We tell you, fix it, and cover any late fee or penalty that arises from our error, provided you gave accurate data on time. Terms apply." },
+      { q: "What if you make a mistake in my TDS return?", a: "We tell you, fix it, and cover any penalty, late fee or interest that arises from our error, provided you gave accurate data on time. Terms apply." },
     ],
   },
   {
@@ -646,7 +646,7 @@ export const SERVICE_PAGES = [
       { q: "What do I need to send you each month?", a: "Sales and purchase invoices, bank statements, expense bills and payment proofs. We tell you exactly what is missing." },
       { q: "Is my data safe?", a: "We store files in Google Drive, and access is limited to the people working on your file. See our privacy page for details." },
       { q: "Can I get reports for my bank or investors?", a: "Yes. We can prepare the monthly reports in a format that a bank, an investor or your partners can read." },
-      { q: "What if you make a mistake in my books?", a: "We tell you, fix it, and cover any penalty or late fee that arises from our error, provided you gave accurate records on time. Terms apply." },
+      { q: "What if you make a mistake in my books?", a: "We tell you, fix it, and cover any penalty, late fee or interest that arises from our error, provided you gave accurate records on time. Terms apply." },
     ],
   },
   {
@@ -888,7 +888,7 @@ export const SERVICE_PAGES = [
       { q: "What is the late fee?", a: "For a company, an additional fee of ₹100 per day, per form, applies on late filing. For an LLP, the additional fee is a multiple of the normal filing fee that rises with the delay. We tell you the amount for your case before you pay." },
       { q: "I missed earlier years. Can you help?", a: "Yes. We prepare a catch-up plan, file the pending years in order, and tell you the late fee in advance." },
       { q: "Does your fee include the government fee?", a: "No. Our fee is fixed in writing. Government fees and late fees are separate and paid at actuals." },
-      { q: "What if you make a mistake in my filing?", a: "We tell you, fix it, and cover any late fee that arises from our error, provided you gave accurate data on time. Terms apply." },
+      { q: "What if you make a mistake in my filing?", a: "We tell you, fix it, and cover any penalty, late fee or interest that arises from our error, provided you gave accurate data on time. Terms apply." },
     ],
   },
   {
@@ -1138,7 +1138,7 @@ export const SERVICE_PAGES = [
       { q: "Can I carry forward my losses if I file late?", a: "Some losses cannot be carried forward when the return is late. We tell you what applies to you." },
       { q: "I have several years pending. Can you help?", a: "Yes. We check which years can still be filed, give you the fee and interest for each, and file them in order." },
       { q: "Do I need to e-verify?", a: "Yes. A return is not complete until it is e-verified. We do this with you and send the acknowledgement." },
-      { q: "What if you make a mistake in my return?", a: "We tell you, fix it, and cover any penalty or interest that arises from our error, provided you gave accurate data on time. Terms apply." },
+      { q: "What if you make a mistake in my return?", a: "We tell you, fix it, and cover any penalty, late fee or interest that arises from our error, provided you gave accurate data on time. Terms apply." },
     ],
   },
   {
@@ -1279,7 +1279,7 @@ export const SERVICE_PAGES = [
       { q: "Can my buyers be affected?", a: "Yes. Buyers cannot claim input tax credit on your sales until your return is filed." },
       { q: "Can I get a waiver of the late fee?", a: "The government sometimes gives relief by notification. We check what applies on the day, and we do not promise any waiver." },
       { q: "Does your fee include the late fee and interest?", a: "No. Our fee is fixed in writing. The late fee, interest and tax go to the government." },
-      { q: "What if you make a mistake in my return?", a: "We tell you, fix it, and cover any penalty or late fee that arises from our error, provided you gave accurate data on time. Terms apply." },
+      { q: "What if you make a mistake in my return?", a: "We tell you, fix it, and cover any penalty, late fee or interest that arises from our error, provided you gave accurate data on time. Terms apply." },
     ],
   },
   {

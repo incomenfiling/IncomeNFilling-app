@@ -68,7 +68,7 @@ export default function AboutPage() {
 
         <h2 style={h2}>Our promise, with its terms</h2>
         <div style={{ background: "var(--navy-050)", border: "1px solid var(--ink-100)", borderLeft: "4px solid var(--gold-500)", borderRadius: "var(--radius-md)", padding: "18px 22px" }}>
-          <p style={{ ...p, margin: 0, color: "var(--navy-900)" }}>If our mistake costs you a penalty, we pay it. This applies when you gave us accurate documents before the due date. Full terms are in our <Link prefetch={false} href="/#faq" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>FAQ</Link>.</p>
+          <p style={{ ...p, margin: 0, color: "var(--navy-900)" }}>If our mistake costs you a penalty, late fee or interest, we pay it. This applies when you gave us accurate documents before the due date. Full terms are in our <Link prefetch={false} href="/#faq" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>FAQ</Link>.</p>
         </div>
 
         <h2 style={h2}>The firm in numbers</h2>
