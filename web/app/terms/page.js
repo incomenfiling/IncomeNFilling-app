@@ -14,7 +14,7 @@ export default function Page() {
       <H>Communication consent</H>
             <ConsentBox />
       <H>Scope of services</H>
-      <P>We provide tax, compliance, registration, accounting and related services as a professional firm. The scope, documents needed and timeline for each job are set out in a written quotation or message before we start. Work outside that scope is quoted separately.</P>
+      <P>Income N Filing is a sole proprietorship of Anish Jhunjhunwala. We provide tax, compliance, registration, accounting and related services. The scope, documents needed and timeline for each job are set out in a written quotation or message before we start. Work outside that scope is quoted separately.</P>
       <H>Fees and payment</H>
       <P>Our fee is fixed in writing before we start. Government fees, stamp duty, courier and similar third-party charges are separate and are paid at actual cost unless the quotation says otherwise. GST is added where it applies. Payment is made in advance unless we agree otherwise in writing. We do not start work until payment is received.</P>
       <H>What we need from you</H>
