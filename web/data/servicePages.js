@@ -19,7 +19,7 @@ export const SERVICE_PAGES = [
     metaTitle: "GST Registration Online in India | From ₹999 + 18% GST",
     metaDescription:
       "Online GST registration anywhere in India for traders, service providers, online sellers and companies. From ₹999 + 18% GST. One prepares, another checks.",
-    updated: "2026-12-21",
+    updated: "2026-12-22",
     intro:
       "You must register for GST once your turnover in a financial year crosses ₹40 lakh if you only sell goods, or ₹20 lakh if you provide services, and in some cases from your first sale whatever the turnover. The government charges no fee for registration. We handle it from application to GSTIN for businesses anywhere in India: one person prepares the application and another checks it before it is submitted, and where you qualify we use the simplified Rule 14A route, which targets registration within three working days.",
     whoNeeds: [
@@ -126,7 +126,7 @@ export const SERVICE_PAGES = [
       { q: "What is Rule 14A and do I qualify?", a: "It is an optional simplified route for businesses whose monthly output tax liability on supplies to registered persons will not exceed ₹2.5 lakh. It needs Aadhaar authentication, and eligible applicants can be registered within three working days. We check this before applying." },
       { q: "How long does registration take?", a: "Up to three working days for eligible Rule 14A applicants after Aadhaar authentication. Other applications depend on documents and officer queries. We give you an expected date at the start." },
       { q: "What is a GSTIN?", a: "It is the 15-character number issued to every registration. The first two digits are the state code and the next ten are your PAN." },
-      { q: "What is the GST registration limit?", a: "₹40 lakh a year in most states if you only sell goods within the state, and ₹20 lakh for services. In Manipur, Mizoram, Nagaland and Tripura it is ₹10 lakh. Some businesses, such as those making inter-state supplies of goods or selling goods on e-commerce platforms, must register whatever their turnover." },
+      { q: "What is the GST registration limit?", a: "₹40 lakh a year in most states if you only sell goods within the state, and ₹20 lakh if you supply services. The goods limit is ₹20 lakh, not ₹40 lakh, in Arunachal Pradesh, Meghalaya, Puducherry, Sikkim, Telangana and Uttarakhand (Notification No. 10/2019-Central Tax leaves these states out). In Manipur, Mizoram, Nagaland and Tripura it is ₹10 lakh. Some businesses, such as those making inter-state supplies of goods or selling goods on e-commerce platforms, must register whatever their turnover." },
       { q: "Is there a government fee for GST registration?", a: "No. The government does not charge for GST registration. Our professional fee starts from ₹999 + 18% GST." },
       { q: "How do I check my GST application status?", a: "Use the application reference number (ARN) on gst.gov.in under Track Application Status. If you apply through us, we track it and tell you." },
       { q: "How do I download my GST certificate?", a: "Log in to gst.gov.in and go to Services, User Services, View or Download Certificates. The certificate is in FORM GST REG-06." },

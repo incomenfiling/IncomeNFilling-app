@@ -33,7 +33,7 @@ const CHANGED = {
   "/bangalore": "2026-12-16",
   "/services/itr-filing": "2026-12-21",
   "/services/income-tax": "2026-12-16",
-  "/services/gst-compliance": "2026-12-16",
+  "/services/gst-compliance": "2026-12-22",
   "/services/incorporation-registrations": "2026-12-16",
   "/services/corporate-compliance": "2026-12-16",
   "/services/accounting-bookkeeping": "2026-12-16",
@@ -80,7 +80,7 @@ export default async function sitemap() {
     { url: `${SITE}/gst-registration-tripura`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/contact`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/about`, lastModified: new Date("2026-11-18"), changeFrequency: "monthly", priority: 0.7 },
-    { url: `${SITE}/privacy`, lastModified: new Date("2026-12-21"), changeFrequency: "yearly", priority: 0.2 },
+    { url: `${SITE}/privacy`, lastModified: new Date("2026-12-22"), changeFrequency: "yearly", priority: 0.2 },
     // These lastModified dates are typed by hand, so they rot silently. Bump one
     // ONLY when the page's content changes for a reader - a new price, new copy, a
     // new section. Do NOT bump for a schema, heading or tap-target sweep: telling

@@ -23,7 +23,7 @@ export default function Page() {
       <H>How we protect it</H>
       <P>Documents are stored in Google Drive. Access is limited to the people who work on your file and the owner, and one person prepares the work while another checks it. No system is perfectly secure, but we take reasonable steps to protect your data.</P>
       <H>Your rights</H>
-      <P>You can ask us to show you the data we hold about you, correct it, delete it, or stop contacting you, and you can withdraw your consent at any time. Withdrawing consent does not affect work already done. We answer within a reasonable time.</P>
+      <P>You can ask us to show you the data we hold about you, correct it, delete it, or stop contacting you, and you can withdraw your consent at any time. To do any of these, write to support@incomenfiling.com from the email address or phone number you gave us, and say what you want done. Withdrawing consent does not affect work already done, and records the law requires us to keep are kept until that period ends. We answer within a reasonable time.</P>
       <H>Children</H>
       <P>Our services are for adults. We do not knowingly collect data from anyone under 18 without a parent or guardian.</P>
       <H>Cookies</H>
