@@ -7,5 +7,5 @@ export const FAQ = [
   { question: "What is the cost of your services?", answer: "Prices are published at incomenfiling.com/pricing. The fee is fixed in writing before we start and government charges are separate. For anything not listed, book a call and we will quote it in writing." },
   { question: "How is my confidential data protected?", answer: "Each client has a separate folder in our Google Drive. Only the team working on your file and the owner can open it, along with the people you ask us to share it with. We use your documents only for your work. Details are in our Privacy Policy." },
   { question: "Can you handle tax notices and scrutiny assessments?", answer: "Yes. Send us the notice. We read it, tell you what it asks for, the last date to reply and the documents needed, and prepare the reply for your approval. The outcome depends on the facts and the department." },
-  { question: "What is the first step to get started?", answer: "Reach us on WhatsApp or the contact form below. We’ll scope your requirement on a call." },
+  { question: "What is the first step to get started?", answer: "Reach us on WhatsApp or the contact form. We’ll scope your requirement on a call." },
 ];

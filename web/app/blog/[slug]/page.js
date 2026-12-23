@@ -8,6 +8,7 @@ import { Footer } from "@/components/layout/Footer";
 import { PostBody, plain } from "@/components/blog/PostBody";
 import { WHATSAPP_URL, BOOKING_URL, PHONE_HREF, PHONE_DISPLAY } from "@/data/content";
 import { POSTS, POST_BY_SLUG } from "@/data/posts";
+import { CASES } from "@/data/caseStudies";
 import { SERVICE_BY_SLUG } from "@/data/servicePages";
 import { SITE_URL, ORG_ID, FOUNDER, jsonLd } from "@/lib/site";
 import { formatDate } from "@/lib/formatDate";
@@ -37,6 +38,7 @@ export default async function PostPage({ params }) {
   const p = POST_BY_SLUG[slug];
   if (!p) notFound();
   const svc = p.service && SERVICE_BY_SLUG[p.service];
+  const cases = CASES.filter((c) => c.services.includes(p.service));
   const url = `${SITE_URL}/blog/${p.slug}`;
   const faqs = p.body.filter((b) => b.faq).flatMap((b) => b.faq);
   const graph = [
@@ -81,6 +83,9 @@ export default async function PostPage({ params }) {
         <div style={{ marginTop: 40, padding: 20, border: "1px solid var(--gold-200)", borderRadius: 14, background: "var(--white)" }}>
           <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "var(--navy-900)", marginBottom: 6 }}>Need help with this?</div>
           {svc && <p style={{ margin: "0 0 12px" }}><Link href={`/services/${svc.slug}`} style={{ fontFamily: "var(--font-body)", color: "var(--gold-600)" }}>See how we handle {svc.name} →</Link></p>}
+          {cases.map((c) => (
+            <p key={c.id} style={{ margin: "0 0 12px", fontFamily: "var(--font-body)", color: "var(--ink-500)" }}>Client case: <Link prefetch={false} href={`/case-studies#${c.id}`} style={{ color: "var(--navy-800)", textDecoration: "underline" }}>{c.title}</Link></p>
+          ))}
           <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
             <a href={`${BOOKING_URL}?utm_source=blog&utm_medium=post&utm_campaign=${p.slug}`} target="_blank" rel="noopener noreferrer" data-source={`blog:${p.slug}`} style={{ fontFamily: "var(--font-body)", fontWeight: 600, padding: "10px 16px", borderRadius: 10, background: "var(--navy-900)", color: "var(--white)", textDecoration: "none" }}>Book a 20-min call</a>
             <a href={`${WHATSAPP_URL}?text=${encodeURIComponent(`Hi, I read your guide "${p.title}" and need help.`)}`} target="_blank" rel="noopener noreferrer" data-source={`blog:${p.slug}`} style={{ fontFamily: "var(--font-body)", fontWeight: 600, padding: "10px 16px", borderRadius: 10, border: "2px solid var(--navy-900)", color: "var(--navy-900)", textDecoration: "none" }}>Chat on WhatsApp</a>

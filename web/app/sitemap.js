@@ -28,6 +28,7 @@ const CHANGED = {
   "/contact": "2026-12-21",
   "/kolkata": "2026-12-23",
   "/about": "2026-12-23",
+  "/faq": "2026-12-23",
   "/privacy": "2026-12-23",
   "/case-studies": "2026-12-18",
   "/who-we-serve": "2026-12-21",

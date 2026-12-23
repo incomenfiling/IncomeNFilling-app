@@ -36,7 +36,7 @@ export default function AboutPage() {
           <div style={{ flex: "1 1 300px" }}>
             <p style={p}>I started Income N Filing in 2017 in Kolkata, after seeing how work was checked, or not checked, in the firms I worked in. The owner rarely looked at the work, nobody checked it independently, and clients never knew where their work stood.</p>
             <p style={p}>So I built this firm differently. Every file has a maker and a separate checker. Since 2017, 500+ clients have trusted us with their tax and compliance.</p>
-            <p style={{ ...p, color: "var(--navy-900)", fontWeight: 600 }}>Anish Jhunjhunwala, Founder</p>
+            <p style={{ ...p, color: "var(--navy-900)", fontWeight: 600 }}>Anish Jhunjhunwala, Founder. <a href="https://www.linkedin.com/in/anish-jhunjhunwala" target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>LinkedIn profile</a></p>
           </div>
         </div>
 

@@ -6,6 +6,8 @@ import { PRICE_GROUPS } from "@/components/pricing/PriceGroupPage";
 import { PriceDetails } from "@/components/pricing/PriceDetails";
 import { PRICE_LIST } from "@/data/pricing";
 import { PRICE_DETAILS } from "@/data/pricingDetails";
+import { CASES } from "@/data/caseStudies";
+import { CaseStrip } from "@/components/shared/CaseCard";
 import { ldScript, webPage, priceCatalog } from "@/lib/schema";
 import { priceFaqs, faqLd } from "@/lib/priceFaqs";
 import { planLabel, planHref } from "@/lib/plans";
@@ -16,6 +18,14 @@ import { BOOKING_URL, whatsappFor } from "@/data/content";
 // carrying all of this for every service at once.
 import { priceSlug as slug } from "@/lib/slug";
 const T = { fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.6, color: "var(--ink-500)", margin: 0 };
+
+// Which service page's cases fit this price page. Only where the case is really about this work.
+function casesFor(s, group) {
+  const slugOf = s.href ? s.href.split("/").pop()
+    : group === "GST" && /return|filing/i.test(s.name) && !/nil|e-commerce|lut/i.test(s.name) ? "gst-return-filing"
+    : group === "Income Tax" && /ITR-2|foreign|complex/i.test(s.name) ? "itr-filing" : null;
+  return slugOf ? CASES.filter((c) => c.services.includes(slugOf)) : [];
+}
 
 function resolve(group, service) {
   const g = PRICE_GROUPS[group];
@@ -51,6 +61,7 @@ export default async function Page({ params }) {
   const { g, s } = r;
   const url = `/pricing/${group}/${service}`;
   const faqs = priceFaqs(s, g.group);
+  const cases = casesFor(s, g.group);
   return (
     <div style={{ background: "var(--paper)", minHeight: "100vh" }}>
       <NavBar active="pricing" />
@@ -112,6 +123,13 @@ export default async function Page({ params }) {
             ))}
           </div>
         </section>
+
+        {cases.length > 0 && (
+          <section>
+            <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: "0 0 12px" }}>{cases.length > 1 ? "Cases we have handled" : "A case we have handled"}</h2>
+            <CaseStrip cases={cases} />
+          </section>
+        )}
 
         {s.href && <p style={{ ...T }}><Link prefetch={false} href={s.href} style={{ color: "var(--navy-800)", fontWeight: 700, display: "inline-flex", alignItems: "center", minHeight: 24 }}>Read the full {s.name} guide →</Link></p>}
         <p style={{ ...T }}><Link prefetch={false} href={`/pricing/${group}`} style={{ color: "var(--navy-800)", fontWeight: 700, display: "inline-flex", alignItems: "center", minHeight: 24 }}>← Back to all {g.tab} prices</Link></p>

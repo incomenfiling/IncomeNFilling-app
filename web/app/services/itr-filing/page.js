@@ -10,6 +10,8 @@ import Link from "next/link";
 import { ITR_FAQ } from "@/data/itrPage";
 import { BOOKING_URL } from "@/data/content";
 import { serviceLink } from "@/data/serviceLinks";
+import { CASES } from "@/data/caseStudies";
+import { CaseStrip } from "@/components/shared/CaseCard";
 
 const ITR_FROM = serviceLink("ITR-1 (Salaried)").price?.from;
 
@@ -66,6 +68,18 @@ const OFFICES_LIST = [
   ["Bhagalpur", "/bhagalpur"],
   ["Hyderabad (team)", "/hyderabad"],
   ["Mumbai (team)", "/mumbai"],
+];
+const ITR_CASES = CASES.filter((c) => c.services.includes("itr-filing"));
+// Titles only: posts.js is too large to import into browser code. Update when a post is renamed.
+const GUIDES = [
+  ["Missed the ITR due date: how a belated return works", "/blog/missed-itr-deadline-belated-return-31-december-2026"],
+  ["Form 44: claiming foreign tax credit on RSUs", "/blog/form-44-foreign-tax-credit-rsu-holders"],
+  ["Income tax notice received: what to do first", "/blog/income-tax-notice-received-what-to-do-first"],
+  ["Freelancers: which taxes apply in 2026-27", "/blog/freelancer-in-kolkata-which-taxes-apply-2026-27"],
+];
+const SOURCES = [
+  ["Income Tax e-filing portal", "https://www.incometax.gov.in/"],
+  ["Income Tax Department: Acts, rules and forms", "https://incometaxindia.gov.in/"],
 ];
 const RELATED = [
   ["NRI income tax return", "/services/nri-income-tax-filing"],
@@ -151,8 +165,12 @@ export default function ITRFilingPage() {
             <List items={MISTAKES} />
             <h2 style={H2}>If your case is not a plain return</h2>
             <p style={P}>Missed the due date? A <Link href="/services/belated-revised-itr-filing" style={{ color: "var(--navy-800)", fontWeight: 600 }}>belated or revised return</Link> is priced the same as a normal one. Sold shares, property or crypto? See <Link href="/services/capital-gains-advisory" style={{ color: "var(--navy-800)", fontWeight: 600 }}>capital gains</Link>. Living abroad? See <Link href="/services/nri-income-tax-filing" style={{ color: "var(--navy-800)", fontWeight: 600 }}>NRI income tax filing</Link>. Already received something from the department? See <Link href="/services/income-tax-notice-handling" style={{ color: "var(--navy-800)", fontWeight: 600 }}>income tax notice reply</Link>. Deducting tax on payments you make? That is <Link href="/services/tds-return-filing" style={{ color: "var(--navy-800)", fontWeight: 600 }}>TDS return filing</Link>.</p>
+            <h2 style={H2}>Cases we have handled</h2>
+            <CaseStrip cases={ITR_CASES} />
             <h2 style={H2}>Other income tax services</h2>
             <LinkList items={RELATED} />
+            <h2 style={H2}>Guides</h2>
+            <LinkList items={GUIDES} />
             <h2 style={H2}>Filed for you from anywhere in India</h2>
             <p style={P}>Income tax returns are filed online, so where you live does not matter. Our head office is at New Ballygunge Palace, Kolkata, and we have offices in Bengaluru, Ahmedabad and Bhagalpur if you prefer to meet. Message us on WhatsApp or book a 20-min call, Monday to Saturday, 10:00 to 19:00.</p>
             <LinkList items={OFFICES_LIST} />
@@ -165,6 +183,10 @@ export default function ITRFilingPage() {
                 </details>
               ))}
             </div>
+            <h2 style={H2}>Official sources</h2>
+            <p style={{ ...P, marginBottom: 12 }}>Check the rules at the source:</p>
+            <ul style={{ margin: 0, paddingLeft: 22 }}>{SOURCES.map(([t, h]) => <li key={h} style={LI}><a href={h} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 600, display: "inline-block", padding: "4px 0" }}>{t}</a></li>)}</ul>
+            <p style={{ ...P, marginTop: 12 }}>Page last updated: 23 Dec 2026</p>
           </div>
           <div className="itr-aside" style={{ background: "var(--navy-900)", borderRadius: "var(--radius-xl)", padding: bp.mobile ? 24 : 32, color: "var(--white)", overflow: "hidden" }}>
             <div style={{ position: "absolute", top: -40, right: -40, width: 150, height: 150, background: "var(--gold-500)", opacity: 0.15, borderRadius: "50%" }} />
