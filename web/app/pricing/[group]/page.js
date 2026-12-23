@@ -1,3 +1,4 @@
+import { priceOg } from "@/data/ogImages";
 import { PriceGroupPage, PRICE_GROUPS } from "@/components/pricing/PriceGroupPage";
 
 export function generateStaticParams() {
@@ -13,7 +14,7 @@ export function generateMetadata({ params }) {
       title: { absolute: g.title },
       description: g.description,
       alternates: { canonical: `/pricing/${group}` },
-      openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: `/pricing/${group}`, title: g.title, description: g.description },
+      openGraph: { images: [{ url: priceOg(group), width: 1200, height: 630 }], url: `/pricing/${group}`, title: g.title, description: g.description },
     };
   });
 }

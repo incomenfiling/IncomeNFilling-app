@@ -1,3 +1,4 @@
+import { priceOg } from "@/data/ogImages";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { NavBar } from "@/components/layout/NavBar";
@@ -47,10 +48,14 @@ export async function generateMetadata({ params }) {
   if (title.length > 62) title = `${r.s.name.slice(0, 55).trim()} Price`;
   // seoTitle on a price row: {from} is filled from that row's own first price.
   if (r.s.seoTitle && from) title = r.s.seoTitle.replace("{from}", from);
+  // Longer than a snippet: drop the last sentence instead of cutting a word in half.
+  const description = desc.length > 158 ? desc.replace(/ Income N Filing, Kolkata\.$/, "").slice(0, 158) : desc;
+  const url = `/pricing/${group}/${service}`;
   return {
     title: { absolute: title },
-    description: desc.slice(0, 158),
-    alternates: { canonical: `/pricing/${group}/${service}` },
+    description,
+    alternates: { canonical: url },
+    openGraph: { type: "website", siteName: "Income N Filing", locale: "en_IN", url, title, description, images: [{ url: priceOg(group), width: 1200, height: 630, alt: `${r.s.name} price` }] },
   };
 }
 

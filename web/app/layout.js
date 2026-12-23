@@ -39,13 +39,9 @@ export const metadata = {
       "ITR and GST filing in Kolkata. Every file made by one, checked by another, with the fee fixed in writing.",
     images: [{ url: "/og/default.png", width: 1200, height: 630, alt: "Income N Filing: ITR and GST filing in Kolkata" }],
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Income N Filing: GST, Income Tax & Compliance",
-    description:
-      "ITR and GST filing in Kolkata. Every file made by one, checked by another, with the fee fixed in writing.",
-    images: ["/og/default.png"],
-  },
+  // Card type only: Next fills the X title, text and image from each page's own openGraph.
+  // A title here would be shown for every page that does not set one.
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }) {

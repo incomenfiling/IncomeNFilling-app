@@ -26,7 +26,7 @@ TPL = """<html><body style="margin:0"><div style="width:1200px;height:630px;box-
 # Cards that are not service pages: the site default and the category hubs.
 EXTRA = {
     "default": "ITR and GST Filing in Kolkata", "accounting-bookkeeping": "Accounting", "advisory-notices": "Notices & Advisory",
-    "corporate-compliance": "Company Annual Filings", "gst-compliance": "GST", "income-tax": "Income Tax",
+    "corporate-compliance": "Company Annual Filings", "gst-compliance": "GST", "income-tax": "Income Tax", "itr-filing": "Income Tax Return (ITR) Filing",
     "incorporation-registrations": "Company Registration", "licenses-registrations": "Licences & Registrations",
 }
 have = lambda slug: os.path.exists(f"{ROOT}/public/og/{slug}.png")

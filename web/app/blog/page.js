@@ -10,6 +10,7 @@ export const metadata = {
   title: "Tax & Compliance Blog",
   description: "Practical guides on income tax, GST and company compliance in India from Income N Filing, Kolkata.",
   alternates: { canonical: "/blog" },
+  openGraph: { type: "website", siteName: "Income N Filing", locale: "en_IN", url: "/blog", title: "Tax & Compliance Blog | Income N Filing", description: "Practical guides on income tax, GST and company compliance in India from Income N Filing, Kolkata.", images: [{ url: "/og/default.png", width: 1200, height: 630 }] },
   robots: POSTS.length ? { index: true, follow: true } : { index: false, follow: true },
 };
 
