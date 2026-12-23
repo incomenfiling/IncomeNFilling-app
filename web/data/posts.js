@@ -8,6 +8,7 @@
 export const POSTS = [
 {
   "slug": "form-44-foreign-tax-credit-rsu-holders",
+  "image": "/images/blog/form-44-foreign-tax-credit-rsu-holders.webp",
   "tag": "Income tax · Foreign tax credit",
   "title": "RSU Holders: Form 67 Is Now Form 44 for Foreign Tax Credit",
   "metaTitle": "Form 44 Replaces Form 67: Foreign Tax Credit for RSU Holders",
