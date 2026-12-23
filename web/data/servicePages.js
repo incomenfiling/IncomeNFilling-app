@@ -382,7 +382,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "company-registration-in-india-for-foreigners",
-    updated: "2026-12-13",
+    updated: "2026-12-24",
     guides: [
       { name: "Private limited company registration: the full process", href: "/services/private-limited-company-registration" },
       { name: "Digital signature: which class and what it costs", href: "/tools/dsc-class-guide" },
@@ -408,7 +408,7 @@ export const SERVICE_PAGES = [
     sections: [
       { h: "Can a foreigner or a foreign company own a company in India?", text: "Yes. India allows foreign direct investment of up to 100 percent in most sectors under the automatic route, which means no prior approval from the government or the Reserve Bank of India. Some sectors have a cap or need government approval first.", items: [
         "Check your sector before anything else: the route and the cap are set sector by sector in the FDI policy",
-        "An investor from a country that shares a land border with India, or whose beneficial owner is in such a country, can invest only with government approval",
+        "An investor that is a citizen of, or a company registered in, a country that shares a land border with India can invest only with government approval. Since the 2026 change (Press Note 2 of 2026 and the FEMA rules amended on 1 May 2026), an investor from another country with up to 10% non-controlling ownership from such a country can use the automatic route, subject to sector limits and reporting",
         "A US, UK, UAE or Singapore owner in an automatic-route sector needs no approval to start",
       ], note: "Tell us the business activity in one line and who the owners are. That decides the route." },
       { h: "Three ways to set up", text: "Most foreign owners choose the first. The other two are for a foreign company that wants a presence in India without a separate Indian company.", items: [
@@ -453,7 +453,7 @@ export const SERVICE_PAGES = [
       { q: "Can a foreigner register a company in India?", a: "Yes. A foreign national or a foreign company can own an Indian private limited company, up to 100 percent in most sectors under the automatic route. The company needs at least two directors, and one of them must stay in India for at least 182 days in the financial year." },
       { q: "Can I register a company in India from the USA without travelling?", a: "The filing is online, so travel is not needed for the filing itself. The papers you sign in the United States have to be notarised and apostilled there, and the company still needs one director who stays in India." },
       { q: "Does the resident director have to be an Indian citizen?", a: "No. Section 149(3) of the Companies Act, 2013 looks at days stayed in India during the financial year, at least 182, and not at citizenship." },
-      { q: "Can a foreign company hold 100 percent of an Indian subsidiary?", a: "In most sectors, yes, under the automatic route. Some sectors have a cap or need government approval, and investors from countries sharing a land border with India need approval in every sector." },
+      { q: "Can a foreign company hold 100 percent of an Indian subsidiary?", a: "In most sectors, yes, under the automatic route. Some sectors have a cap or need government approval, and investors from countries sharing a land border with India need approval, except that up to 10% non-controlling ownership from such a country is allowed under the automatic route since 2026." },
       { q: "What is Form FC-GPR?", a: "It is the report an Indian company files with the Reserve Bank of India when it issues shares to a person resident outside India. It is filed on the FIRMS portal, through the company's bank, within 30 days of the allotment." },
       { q: "What is the difference between a subsidiary and a branch office?", a: "A subsidiary is a separate Indian company registered with the Ministry of Corporate Affairs. A branch or liaison office is the foreign company itself operating in India, which needs an application in Form FNC through an Authorised Dealer bank under Reserve Bank directions." },
       { q: "How long does it take?", a: "We do not promise a number of days. The Indian filing is usually the short part. Notarisation, apostille and courier of the papers signed abroad take the most time, so start those first." },
@@ -651,7 +651,7 @@ export const SERVICE_PAGES = [
     ],
   },
   {
-    slug: "professional-tax",
+    slug: "professional-tax", updated: "2026-12-24",
     guides: [
       { name: "PTRC yearly plan: monthly payment and Form III", href: "/pricing/professional-tax/ptrc-yearly-plan-monthly-payment-and-form-iii" },
       { name: "PTEC yearly payment", href: "/pricing/professional-tax/ptec-yearly-payment" },
@@ -693,7 +693,7 @@ export const SERVICE_PAGES = [
         "Employee tax deposit (PTRC): by the 21st of the next month.",
         "PTEC yearly payment: by 31 July.",
         "Annual Form III (PTRC): by 30 April, once the year's tax is paid. The state sometimes extends this date.",
-        "Interest on late payment is 1% of the tax for each month of delay.",
+        "Interest on late payment is 1% of the tax for each month of delay, and part of a month counts as a full month.",
       ] },
       { h: "What we need from you", items: [
         "PAN, address proof, and the business registration paper (certificate of incorporation, partnership deed or shop licence)",
@@ -718,7 +718,7 @@ export const SERVICE_PAGES = [
       { q: "What is the difference between PTRC and PTEC?", a: "PTRC is the employer's registration for deducting professional tax from salary. PTEC is the enrolment for a company, firm or professional paying in their own name." },
       { q: "What are the professional tax slabs in West Bengal now?", a: "From 1 October 2026, salary up to ₹20,000 a month pays nothing. Above that the tax is ₹100, ₹140, ₹170 and ₹208 a month for the next four slabs, ending above ₹1,00,000." },
       { q: "When is professional tax due?", a: "The employee tax is due by the 21st of the next month. The yearly PTEC payment is due by 31 July. The annual Form III is due by 30 April once the year's tax is paid." },
-      { q: "What happens if I pay late?", a: "Interest of 1% of the tax applies for each month of delay, and penalties apply for a late application or late return." },
+      { q: "What happens if I pay late?", a: "Interest of 1% of the tax applies for each month of delay or part of a month, and penalties apply for a late application or late return." },
       { q: "Is the professional tax part of your fee?", a: "No. Our fee is for the professional work. The tax goes to the government at actuals, and we pay it on the portal only after you send us the money." },
       { q: "Can you clear old months and returns?", a: "Yes. We clear the pending months before filing the annual return, and quote the price per year in writing." },
       { q: "Do you cover professional tax in other states?", a: "No. This service is for West Bengal." },
@@ -1833,7 +1833,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "advance-authorisation",
-    updated: "2026-12-16",
+    updated: "2026-12-24",
     guides: [
       { name: "Import Export Code (IEC)", href: "/services/import-export-code" },
       { name: "EPCG scheme", href: "/services/epcg-scheme" },
@@ -1866,10 +1866,10 @@ export const SERVICE_PAGES = [
         "Import: 12 months from the date the authorisation is issued",
         "Export obligation: 18 months from the date the authorisation is issued, not from the date you finish importing",
         "Closure: the EODC application is due within 6 months of the export obligation period expiring",
-      ], note: "An extension of the export obligation period is possible on payment of a composition fee, which runs by CIF value from five thousand rupees for smaller authorisations to fifteen thousand for the largest band. It has to be asked for in the window, not after it." },
+      ], note: "The export obligation period can be extended by up to six months on a composition fee, which runs by CIF value from five thousand rupees for smaller authorisations to fifteen thousand for the largest band. A second six months is possible at a higher fee, and the Regional Authority gives no extension after that. It has to be asked for in the window, not after it." },
       { h: "Norms: where the real work is", text: "The quantity of input you may import is set by the Standard Input Output Norms where your product has one. Where it does not, a norm has to be fixed for you, and that is the part most consultants avoid.", items: [
         "An application for norms goes to the Norms Committee in ANF 4B, uploaded online",
-        "Where a norm is self-declared, ad-hoc norms are to be fixed within 90 days",
+        "If the technical department consulted gives no comments within 90 days, the Norms Committee can decide on the facts on record",
         "The self-ratification route needs a certificate from a Chartered Engineer, not from an accountant",
         "A representation against a Norms Committee decision has 90 days from the date the decision is put on the DGFT website; after that a composition fee applies, and after twelve months nothing is entertained",
       ], note: "If your input is not on a notified norm, say so when you contact us. It changes the timeline and it is better known at the start than discovered at the EODC stage." },
@@ -1897,7 +1897,7 @@ export const SERVICE_PAGES = [
     faqs: [
       { q: "How long do I get to export?", a: "Eighteen months from the date the authorisation is issued, and that clock starts at issue rather than when your imports finish. Imports themselves have to be done inside twelve months." },
       { q: "Can the export obligation period be extended?", a: "Yes, on payment of a composition fee that runs by CIF value from five thousand rupees for smaller authorisations up to fifteen thousand for the largest band. The request has to be made in the window; once it has passed the option is gone." },
-      { q: "My input has no notified norm. Is the scheme still open to me?", a: "Yes. A norm is fixed for you through an application to the Norms Committee in ANF 4B, and ad-hoc norms are to be fixed within ninety days. Tell us at the start, because it changes the timeline." },
+      { q: "My input has no notified norm. Is the scheme still open to me?", a: "Yes. A norm is fixed for you through an application to the Norms Committee in ANF 4B, and if the technical department consulted does not comment within ninety days, the committee can decide on the facts on record. Tell us at the start, because it changes the timeline." },
       { q: "Do I need a Chartered Accountant for this?", a: "Not for the normal cycle. A certificate from a Chartered Accountant or Cost Accountant is needed to regularise a default through Appendix 4H, and where input tax credit was availed on the exported goods. The norms self-ratification route needs a Chartered Engineer instead." },
       { q: "What happens if I do not meet the export obligation?", a: "The duty saved becomes payable with interest. A bona fide shortfall can be regularised, and scrips may be used for the duty itself, but interest and penalty have to be paid in cash." },
       { q: "I have an old authorisation nobody ever closed. What now?", a: "Send it to us with its dates. An unclosed authorisation stays open against you and the saved duty remains recoverable, so it is worth knowing where you stand even if the answer is uncomfortable." },
@@ -1907,7 +1907,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "epcg-scheme",
-    updated: "2026-12-21",
+    updated: "2026-12-24",
     guides: [
       { name: "Advance Authorisation", href: "/services/advance-authorisation" },
       { name: "Import Export Code (IEC)", href: "/services/import-export-code" },
@@ -1956,7 +1956,7 @@ export const SERVICE_PAGES = [
         "Where a whole sector's exports fell by more than five per cent, a reduction in the average obligation can be sought",
         "No extension is allowed beyond eight years from the date the authorisation was issued. That is a hard stop",
       ], note: "Meeting the obligation early is better than meeting it late: where it is fulfilled ahead of time in the stated proportion, the remaining obligation is condoned and the authorisation is redeemed." },
-      { h: "What a shortfall actually costs", text: "On failure you pay customs duty, taxes and cess in proportion to the shortfall in the export obligation. That is a known, calculable number rather than an open-ended penalty, which is why it is worth modelling before you apply rather than after. We will work it out with you on your own figures." },
+      { h: "What a shortfall actually costs", text: "On failure you pay customs duty, taxes and cess in proportion to the shortfall in the export obligation, along with the applicable interest. That is a known, calculable number rather than an open-ended penalty, which is why it is worth modelling before you apply rather than after. We will work it out with you on your own figures." },
       { h: "The certificate you will need every year", text: "From the end of the first block, the export obligation report has to be certified by a Chartered Accountant, Cost Accountant or Company Secretary in practice. We prepare the statement of shipping bills, invoices and realisations that the certificate rests on, and arrange the certification. It is the one recurring professional cost in the cycle and we tell you about it upfront rather than at the end." },
       { h: "How we work on it", text: "", ordered: true, items: [
         "You tell us the capital goods, their duty value and your last three years of exports",
@@ -1973,7 +1973,7 @@ export const SERVICE_PAGES = [
       { q: "Can the obligation be reduced?", a: "Yes, in three cases: 25 per cent less if you source the capital goods indigenously, 75 per cent of the normal figure for green technology products, and 25 per cent of the normal figure for units in the North East, Jammu and Kashmir or Ladakh. Some sectors are also exempt from the average obligation." },
       { q: "When is the installation certificate due?", a: "Within three years of completing the import, from the jurisdictional Customs authority or an independent Chartered Engineer. It can be extended up to the valid obligation period on a composition fee of ten thousand rupees a year, so a late one is fixable but not free." },
       { q: "Can the six years be extended?", a: "Yes, requested within six months of expiry, on a composition fee of twenty thousand, thirty thousand or sixty thousand rupees depending on the duty saved value. But no extension is allowed beyond eight years from the date of issue, and that is a hard stop with no discretion behind it." },
-      { q: "What happens if I fall short?", a: "You pay customs duty, taxes and cess in proportion to the shortfall. It is calculable rather than open-ended, which is why we would rather model it with you before you apply." },
+      { q: "What happens if I fall short?", a: "You pay customs duty, taxes and cess in proportion to the shortfall, with the applicable interest. It is calculable rather than open-ended, which is why we would rather model it with you before you apply." },
       { q: "Do I need a Chartered Accountant?", a: "For the annual export obligation report, yes: it has to be certified by a Chartered Accountant, Cost Accountant or Company Secretary in practice, from the end of the first four-year block. The nexus and installation certificates need a Chartered Engineer instead. We prepare the underlying statements and arrange the certification." },
       { q: "Can you promise I will meet the obligation?", a: "No. We can hold the calendar, file every piece on time and tell you early if the numbers are drifting, which is what prevents most failures. Whether the exports happen is your business performance, not ours." },
     ],
@@ -3252,7 +3252,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "section-8-company-registration",
-    updated: "2026-12-16",
+    updated: "2026-12-24",
     guides: [
       { name: "Private limited company registration", href: "/services/private-limited-company-registration" },
       { name: "Annual ROC filing", href: "/services/annual-roc-filing" },
@@ -3280,7 +3280,7 @@ export const SERVICE_PAGES = [
         "Form INC-12 is now for an existing limited company applying to be registered under Section 8 and to drop Limited or Private Limited from its name.",
         "The memorandum is in Form INC-13, and for a Section 8 company the memorandum and articles are attached as PDFs rather than filed electronically.",
         "A three-year estimate of income and expenditure goes in with the application.",
-      ], note: "The name has to contain one of Foundation, Forum, Association or Federation. This is an MCA requirement, not a style choice, and a name application that ignores it comes back." },
+      ], note: "The name has to contain a word such as Foundation, Forum, Association, Federation, Chambers, Confederation or Council. This is an MCA requirement, not a style choice, and a name application that ignores it comes back." },
       { h: "Three registrations, not one", text: "Each of these is a separate application to a different authority, and the order matters.", ordered: true, items: [
         "Incorporation with the Registrar, which gives you the company and the Section 8 licence.",
         "Income tax registration of the organisation. Under the Income-tax Act, 2025 this is registration under section 332, applied for in Form 105.",
@@ -3302,7 +3302,7 @@ export const SERVICE_PAGES = [
       { h: "Foreign donations are a different ministry", text: "FCRA registration is with the Ministry of Home Affairs and has nothing to do with company incorporation or with income tax registration. An organisation normally needs at least three years of existence to apply, or it can seek prior permission for a specific project instead.", note: "The FCRA rules were amended in June 2026 and registration is now tied to specified purposes and geographies, with a bill still before Parliament. If foreign funding is part of your plan, treat the current FCRA position as something to confirm with the ministry rather than from any guide, including this page." },
       { h: "How we work on it", text: "", ordered: true, items: [
         "A call on whether a Section 8 company, a trust or a society fits what you are doing, since all three are used for the same work and the right answer depends on your funders",
-        "Name reservation against the Foundation, Forum, Association or Federation requirement",
+        "Name reservation, with a word such as Foundation, Forum, Association, Federation or Council in it",
         "Incorporation through SPICe+ with the INC-13 memorandum and the three-year projection",
         "The income tax registration application in Form 105, and the donor approval application where you want it",
         "A filing calendar for the annual returns and the auditor appointment",
@@ -3600,7 +3600,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "pf-registration",
-    updated: "2026-12-16",
+    updated: "2026-12-24",
     guides: [
       { name: "ESI registration", href: "/services/esi-registration" },
       { name: "Payroll processing", href: "/services/payroll-processing" },
@@ -3631,7 +3631,7 @@ export const SERVICE_PAGES = [
         "An establishment with 20 or more employees is covered",
         "Contribution is due on wages whether the person is employed directly or through a contractor, and where a contractor is not separately registered the principal employer carries both shares",
         "An employer with fewer than 20 employees can be brought in voluntarily where the employer and a majority of the employees agree",
-        "Notified establishments in certain industries contribute at 10 per cent rather than 12 per cent",
+        "Establishments notified by the Central Government contribute at 10 per cent rather than 12 per cent",
       ], note: "The obligation runs from the date you crossed the threshold, not from the date you got around to registering. That is why we would rather hear from you before the headcount crosses than after." },
       { h: "What comes out of the salary, and what the employer adds", text: "", items: [
         "Employee: 12 per cent of wages",
@@ -3647,7 +3647,7 @@ export const SERVICE_PAGES = [
       { h: "Monthly, once you are registered", text: "", items: [
         "The electronic challan-cum-return and the payment are due within 15 days of the end of each month",
         "Late payment carries simple interest at 12 per cent a year on the amount due, from the due date until it is paid",
-        "A late return carries a daily fee",
+        "A late return carries a late fee of ₹500 a day under the 2026 scheme, subject to the cap in the scheme",
         "Damages are charged on top of interest, and we confirm the current rate against the notification rather than quoting a slab, because the rates published in several recent summaries are settlement-scheme rates and not the normal ones",
       ], note: "This is deducted employee money. Of everything a business can be late with, this is the one we push hardest on, because the consequences land on the employer personally rather than on the company alone." },
       { h: "If you are incorporating now", text: "The provident fund code can be applied for as part of company incorporation through the AGILE-PRO-S form filed with SPICe+, along with the employees' state insurance code. If you are forming a company and expect to cross the headcount, it is worth doing it there rather than as a separate exercise later.", note: "Whether you should take the code before you need it is a real question, because the code brings filing obligations with it. We will give you a straight answer for your situation rather than a default yes." },
@@ -3671,7 +3671,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "esi-registration",
-    updated: "2026-12-16",
+    updated: "2026-12-24",
     guides: [
       { name: "PF registration", href: "/services/pf-registration" },
       { name: "Payroll processing", href: "/services/payroll-processing" },
@@ -3707,7 +3707,7 @@ export const SERVICE_PAGES = [
       ], note: "An employee whose average daily wage is \u20b9176 or less is exempt from the employee's own share, but the employer still pays the employer share for that person. Payroll software gets this backwards often enough to be worth checking." },
       { h: "What the employee gets, which is the part worth telling your staff", text: "Unlike provident fund, this is insurance rather than savings, so staff often see it as a deduction with nothing behind it. It is worth explaining.", items: [
         "Medical care for the insured person and the family",
-        "Sickness benefit at 70 per cent of the standard benefit rate, for up to 91 days in a year",
+        "Sickness benefit at 70 per cent of the standard benefit rate, for up to 91 days in two consecutive benefit periods of six months each",
         "Extended sickness benefit at 80 per cent, for up to 730 days, for listed long-term illnesses",
         "Maternity benefit for 26 weeks, of which up to 8 weeks may be taken before the expected date",
         "Temporary disablement at 90 per cent, and permanent disablement as a monthly payment at 90 per cent",
@@ -4071,7 +4071,7 @@ export const SERVICE_PAGES = [
     ],
   },
   {
-    slug: "charge-registration",
+    slug: "charge-registration", updated: "2026-12-24",
     guides: [
       { name: "Annual ROC filing", href: "/services/annual-roc-filing" },
       { name: "ROC compliance prices", href: "/pricing/roc" },
@@ -4104,7 +4104,8 @@ export const SERVICE_PAGES = [
       { h: "Satisfaction: the filing nobody remembers", text: "When the loan is repaid, the charge has to be shown as satisfied in Form CHG-4, within 30 days. Companies almost never do this, and then years later a repaid loan is still showing as a live charge.", items: [
         "It affects your ability to give fresh security on the same asset",
         "It comes up in diligence when you raise money or sell the business",
-        "Where the 30 days have long passed there is a separate route through the Regional Director",
+        "After 30 days, the Registrar can allow the filing up to 300 days from repayment, with an additional fee",
+        "Beyond 300 days there is a separate route through the Regional Director, with condonation of the delay",
       ], note: "Ask your bank for a no dues certificate when you close a facility. It is much easier to get on the day you repay than three years later." },
       { h: "What default costs", text: "Default in registering a charge carries a penalty on the company and on each officer in default. For small companies, one person companies, start-ups and producer companies the penalty is halved, with lower caps.", note: "We give you the figure applicable to your company class rather than the headline number, because the reduced rate for smaller companies is frequently overlooked." },
       { h: "What we need from you", text: "", items: [
@@ -4117,7 +4118,7 @@ export const SERVICE_PAGES = [
     faqs: [
       { q: "How long do we have to register a charge?", a: "Thirty days from creation at the normal fee. There are paid extensions to 60 days and then to 120 days, and past 120 days the charge cannot be registered at all. That last point is the one to plan around." },
       { q: "What happens if we miss 120 days?", a: "The charge cannot be registered. That is a commercial problem as much as a legal one, because facility agreements usually require registration, so you may be in breach of the loan as well. If you are near the edge, send us the documents today rather than tomorrow." },
-      { q: "We repaid a loan years ago but the charge still shows. Can it be removed?", a: "Yes. The satisfaction should have been filed in CHG-4 within 30 days of repayment, and where that has long passed there is a separate route. You will need a no dues confirmation from the lender, which is the part that takes time." },
+      { q: "We repaid a loan years ago but the charge still shows. Can it be removed?", a: "Yes. The satisfaction should have been filed in CHG-4 within 30 days of repayment, the Registrar can allow it up to 300 days with an additional fee, and beyond that the delay has to be condoned through the Regional Director. You will need a no dues confirmation from the lender, which is the part that takes time." },
       { q: "Is the penalty the same for a small company?", a: "No, it is halved for small companies, one person companies, start-ups and producer companies, with lower caps. We work out the figure for your company class rather than quoting the headline amount." },
       { q: "Is charge registration in the annual plan?", a: "No. It is an event filing and is quoted separately. Given the 120-day stop, it is also the one event filing we will chase you about." },
     ],

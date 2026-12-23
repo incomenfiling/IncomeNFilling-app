@@ -1430,7 +1430,7 @@ export const PRICE_DETAILS = {
       { h: "Government tax, paid by you", items: [
         "Employee salary tax: the slabs above, deducted from salary and paid by the employer by the 21st of the next month.",
         "PTEC yearly tax: ₹2,500 for a company. For a firm, LLP, trader or professional, it depends on turnover or income, up to ₹2,500 a year. We tell you the exact amount for your case before you pay.",
-        "Interest: 1% of the tax for each month of delay. Penalties apply for late application or late return.",
+        "Interest: 1% of the tax for each month of delay or part of a month. Penalties apply for late application or late return.",
         "These are government amounts. We pay them through the state portal on your behalf only when you send us the money first.",
       ] },
       { h: "Dates to remember", items: [
