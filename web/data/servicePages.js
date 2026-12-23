@@ -8,6 +8,7 @@ export const SERVICE_PAGES = [
     guides: [
       { name: "GST registration prices", href: "/pricing/gst/gst-registration" },
       { name: "GST registration in Tripura: the ₹10 lakh limit", href: "/gst-registration-tripura" },
+      { name: "GST registration in Telangana: the ₹20 lakh limit for goods", href: "/gst-registration-telangana" },
       { name: "Monthly GST return filing: plans and prices", href: "/services/gst-return-filing" },
       { name: "GST NIL Return Filing", href: "/services/gst-nil-return-filing" },
       { name: "Input Tax Credit Claim", href: "/services/input-tax-credit-claim" },

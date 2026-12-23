@@ -96,6 +96,7 @@ ${servicePriceLines()}
 - [Mumbai team: services and Maharashtra rules](${SITE}/mumbai)
 - [Hyderabad team: services and Telangana rules, including the Rs 20 lakh GST limit for goods](${SITE}/hyderabad)
 - [GST registration in Tripura: the Rs 10 lakh turnover limit](${SITE}/gst-registration-tripura)
+- [GST registration in Telangana: the Rs 20 lakh limit for goods](${SITE}/gst-registration-telangana)
 - [Contact](${SITE}/contact)
 - [About Income N Filing](${SITE}/about)
 - [Partner program for accountants and tax professionals](${SITE}/partners)

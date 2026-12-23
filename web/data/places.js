@@ -311,7 +311,7 @@ export const PLACES = {
       {
         h: "Work we take up from Hyderabad",
         paras: ["These services follow central law, so the detail, documents and prices are on one page each:"],
-        links: CENTRAL_LINKS,
+        links: [["GST registration in Telangana: the ₹20 lakh limit for goods", "/gst-registration-telangana"], ...CENTRAL_LINKS],
       },
     ],
     faqTitle: "Questions about our Hyderabad team",
@@ -466,6 +466,79 @@ export const PLACES = {
       ["GST Council: Notification No. 10/2019-Central Tax", "https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-10-central-tax-english-2019.pdf"],
       ["Press Information Bureau: registration limits, 7 March 2019", "https://pib.gov.in/PressReleasePage.aspx?PRID=1567975"],
       ["Commissionerate of Taxes and Excise, Government of Tripura", "https://taxes.tripura.gov.in/"],
+    ],
+  },
+
+  telanganaGst: {
+    path: "/gst-registration-telangana",
+    crumb: "GST registration in Telangana",
+    metaTitle: "GST Registration in Telangana: ₹20 Lakh Limit for Goods",
+    description: "In Telangana a business must register for GST once turnover crosses ₹20 lakh a year, even if it only sells goods. Why the ₹40 lakh limit does not apply here.",
+    eyebrow: "Telangana · GST",
+    h1: "GST registration in Telangana",
+    waText: "GST registration in Telangana",
+    checked: "23 December 2026",
+    answerFirst: true,
+    intro: [
+      "In Telangana a business must register for GST once its aggregate turnover in a financial year crosses ₹20 lakh. That is the limit even for a business that only sells goods.",
+      "In most states a goods-only business registers at ₹40 lakh, so a trader in Hyderabad, Warangal, Karimnagar or Nizamabad who relies on a national guide can go a long way past the limit without knowing it.",
+    ],
+    sections: [
+      {
+        h: "Why the ₹40 lakh limit does not apply in Telangana",
+        paras: [
+          "Section 22 of the Central Goods and Services Tax Act sets the registration limit at ₹20 lakh. From 1 April 2019, Notification No. 10/2019-Central Tax raised it to ₹40 lakh for a business that only sells goods within its state. The notification names ten states and union territories where that higher limit is not given: Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Puducherry, Sikkim, Telangana, Tripura and Uttarakhand.",
+          "Telangana is not a special category state. It is on that list all the same, so the ₹20 lakh limit in section 22 continues for goods here, exactly as it does for services everywhere.",
+        ],
+      },
+      {
+        h: "The same shop on two sides of the state border",
+        paras: ["Take a business that only sells goods to customers inside its own state and has a turnover of ₹30 lakh in the year:"],
+        items: [
+          "In Hyderabad it is past the ₹20 lakh limit and has to register.",
+          "In Bengaluru it is under Karnataka's ₹40 lakh limit for goods and does not have to register on turnover alone.",
+          "If the same business also provided services, the limit would be ₹20 lakh in both cities.",
+        ],
+      },
+      {
+        h: "What counts towards the ₹20 lakh",
+        items: [
+          "Aggregate turnover is added up for the whole of India under one PAN. Two shops under the same PAN are counted together.",
+          "Taxable sales, exempt sales, exports and supplies sent to other states are all counted. The GST charged is not.",
+          "Some businesses must register whatever their turnover. Those cases are set out on our main GST registration page, with the documents and the steps.",
+        ],
+        links: [["GST registration: who must register, documents and steps", "/services/gst-registration"]],
+      },
+      {
+        h: "Where the application goes",
+        paras: [
+          "The application is filed on the national GST portal, gst.gov.in. Within the state, GST is administered by the Commercial Taxes Department of the Government of Telangana. The government does not charge a fee for GST registration.",
+        ],
+      },
+      {
+        h: "How we work with a business in Telangana",
+        paras: [
+          "We have a team in Hyderabad, and we do not publish its address yet. The application is prepared by one person and checked by another, and you send documents by WhatsApp, email or a shared folder. The fee is fixed in writing before we start.",
+          "After registration the returns have to be filed every month or quarter, and we can take those up as well.",
+        ],
+        links: [
+          ["GST registration prices", "/pricing/gst/gst-registration"],
+          ["GST return filing after registration", "/services/gst-return-filing"],
+          ["Our Hyderabad team and Telangana's other rules", "/hyderabad"],
+        ],
+      },
+    ],
+    faqTitle: "Questions about GST registration in Telangana",
+    faqs: [
+      { q: "What is the GST registration limit in Telangana?", a: "₹20 lakh of aggregate turnover in a financial year, whether the business sells goods, provides services or does both." },
+      { q: "Is the GST limit in Hyderabad ₹20 lakh or ₹40 lakh?", a: "₹20 lakh. Hyderabad is in Telangana, and Notification No. 10/2019-Central Tax, which raised the limit to ₹40 lakh for businesses that only sell goods, leaves out Telangana." },
+      { q: "Is Telangana a special category state for GST?", a: "No. The special category limit of ₹10 lakh applies in Manipur, Mizoram, Nagaland and Tripura. Telangana follows the general ₹20 lakh limit in section 22, and is one of the places where the ₹40 lakh limit for goods was not given." },
+      { q: "Is there a government fee for GST registration?", a: "No. The government does not charge a fee for GST registration. Our own fee is on the GST registration price page." },
+      { q: "Do you have an office in Telangana?", a: "We have a team working in Hyderabad. We do not publish its address yet, so please call or message first." },
+    ],
+    sources: [
+      ["GST Council: Notification No. 10/2019-Central Tax", "https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-10-central-tax-english-2019.pdf"],
+      ["Press Information Bureau: registration limits, 7 March 2019", "https://pib.gov.in/PressReleasePage.aspx?PRID=1567975"],
     ],
   },
 };
