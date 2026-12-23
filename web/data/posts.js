@@ -7,6 +7,181 @@
 // Keep facts general (no fixed prices/deadlines that change by year) and add `updated` when revising.
 export const POSTS = [
 {
+  "slug": "form-44-foreign-tax-credit-rsu-holders",
+  "tag": "Income tax · Foreign tax credit",
+  "title": "RSU Holders: Form 67 Is Now Form 44 for Foreign Tax Credit",
+  "metaTitle": "Form 44 Replaces Form 67: Foreign Tax Credit for RSU Holders",
+  "description": "From tax year 2026-27, credit for tax paid abroad is claimed in Form 44, not Form 67. Who needs an accountant's verification, the due date and the steps.",
+  "date": "2026-12-23",
+  "updated": "2026-12-23",
+  "service": "foreign-income-rsu-filing",
+  "body": [
+    {
+      "takeaways": [
+        "From tax year 2026-27, a resident who wants credit in India for tax paid abroad files Form 44, not Form 67. Form 44 came in with the Income-tax Rules, 2026, notified on 20 March 2026 and in force from 1 April 2026.",
+        "If the foreign tax you paid for the tax year is ₹1 lakh or more, an accountant has to verify the form. Below that, an individual verifies it personally.",
+        "Form 44 is due within twelve months from the end of the tax year, provided the return was filed in time. For tax year 2026-27 that date is 31 March 2028.",
+        "The credit is the lower of the foreign tax and the Indian tax on the same income, worked out separately for each country and each source of income.",
+        "Holding shares of a foreign company rules out ITR-1 and ITR-4, and the shares are reported for the calendar year, not the financial year."
+      ]
+    },
+    {
+      "p": "If you hold RSU or ESPP shares of a foreign parent company, it is easy to believe the tax taken abroad from their dividends is simply lost. It is just as easy to assume it adjusts itself once the dividend is shown in the Indian return. Neither is right. The credit is claimed with a separate statement, and from tax year 2026-27 that statement is Form 44."
+    },
+    {
+      "p": "Applies to: resident taxpayers anywhere in India who have income that was also taxed in another country. Authority: the Central Board of Direct Taxes. This is a central rule, so it is the same in every state."
+    },
+    {
+      "h2": "What changed on 1 April 2026"
+    },
+    {
+      "p": "The form number changed, and rule 76 says when an accountant must verify it. As notified on 20 March 2026 in Notification No. 22/2026 (G.S.R. 198(E)), the Income-tax Rules, 2026 came into force on 1 April 2026. Under rule 76 of those rules, the statement of foreign income and foreign tax credit is Form 44. The department's own guidance note now refers to Form 67 as the earlier form."
+    },
+    {
+      "p": "The idea behind the form is unchanged. You report the income earned abroad, the tax paid on it there, and the credit you are claiming against Indian tax. Check the accountant's verification limit, covered below. If you want the whole return handled, with the foreign schedules and the credit statement together, see our [foreign income, RSU and ESOP return](/services/foreign-income-rsu-filing) page."
+    },
+    {
+      "h2": "Form 67 or Form 44: which year uses which?"
+    },
+    {
+      "p": "For AY 2026-27, which is the financial year 2025-26, the 1961 Act applies, so Form 67 follows; for tax year 2026-27, use Form 44. Form 44 is for income of tax year 2026-27 onward, which for most salaried people is the return due on 31 July 2027, unless the date is extended. The return for the financial year 2025-26 is still governed by the Income-tax Act, 1961, as the department's transition FAQ confirms for returns of that year, including a revised one. It follows that the credit statement for that year stays with the old rules and Form 67. We have not found an official line that says this in so many words, so we check the portal before filing a credit statement for the older year."
+    },
+    {
+      "p": "Why does this matter now? Because a revised return for 2025-26 can still be in progress while the new rules are already in force. Two years, two forms."
+    },
+    {
+      "h2": "When an accountant must verify Form 44"
+    },
+    {
+      "p": "For tax year 2026-27, rule 76(16), as notified on 20 March 2026, sets two cases. Where the taxpayer is a company, the form is always verified by an accountant. For everyone else, including a salaried individual, it must be verified by an accountant when the foreign tax paid for the tax year equals or exceeds ₹1 lakh. The test is the tax paid abroad, not the credit you finally get."
+    },
+    {
+      "p": "One foreign tax an RSU holder can meet is the tax held back abroad on dividends. Under Article 10 of the India-US tax treaty, US tax on a dividend paid to an Indian resident individual is limited to 25% of the gross dividend. At that rate, US tax reaches ₹1 lakh in a year when the dividends reach ₹4 lakh. A holding that pays less than ₹4 lakh of dividends in the year stays under the line at that rate. A larger holding, or tax paid abroad on other income as well, can cross it."
+    },
+    {
+      "table": {
+        "caption": "Illustration only: dividends from US shares, taxed in the US at the 25% treaty rate. Surcharge and cess are ignored.",
+        "head": [
+          "Dividends in the tax year",
+          "US tax paid",
+          "Who verifies Form 44"
+        ],
+        "rows": [
+          [
+            "₹40,000",
+            "₹10,000",
+            "You, personally"
+          ],
+          [
+            "₹2,00,000",
+            "₹50,000",
+            "You, personally"
+          ],
+          [
+            "₹4,00,000",
+            "₹1,00,000",
+            "An accountant"
+          ],
+          [
+            "₹6,00,000",
+            "₹1,50,000",
+            "An accountant"
+          ]
+        ]
+      }
+    },
+    {
+      "h2": "How the credit is worked out"
+    },
+    {
+      "p": "You don't get back whatever was deducted abroad. For tax year 2026-27, rule 76(7) allows, for each source of income from each country, the lower of two figures: the Indian tax payable on that income, and the foreign tax paid on it. Take the first row of the table. If the Indian tax on that ₹40,000 dividend comes to ₹12,000 at your slab, leaving surcharge and cess aside, the credit is ₹10,000 and you pay the remaining ₹2,000 in India. If the Indian tax were only ₹8,000, the credit would stop at ₹8,000 and the other ₹2,000 of US tax would not be adjusted here."
+    },
+    {
+      "p": "Foreign tax is converted into rupees at the telegraphic transfer buying rate on the last day of the month before the month in which the tax was paid or deducted. So a dividend taxed in the US in August is converted at the rate on 31 July, and each dividend date gets its own rate. Keep the broker's dividend statements. They show the dates."
+    },
+    {
+      "h2": "What is the last date for Form 44?"
+    },
+    {
+      "p": "Rule 76(12) gives twelve months from the end of the tax year, so for tax year 2026-27, which ends on 31 March 2027, the form can be filed up to 31 March 2028, provided the return itself was filed within the time the Act allows. For an updated return, the form is due by the date that return is filed. In practice it's simpler to file Form 44 along with the return, because the credit is claimed in the return and the two should carry the same figures."
+    },
+    {
+      "p": "One more form exists for a narrow case. Where foreign tax was in dispute and no credit was claimed for it, Form 45 tells the department once the dispute is settled, within six months from the end of the month of settlement."
+    },
+    {
+      "h2": "The return that goes with it"
+    },
+    {
+      "p": "The income tax portal's guide, as available in December 2026, says a person with any foreign asset or foreign income should not file in ITR-1 or ITR-4, so an employee who would otherwise use the simple salaried form moves to a longer one. The foreign shares are then listed in the foreign asset schedule for the calendar year, even if none were sold, along with the dividend income and the tax relief claimed. If a letter does arrive about foreign assets or income, our guide on [what to do first when an income tax notice arrives](/blog/income-tax-notice-received-what-to-do-first) covers the first steps."
+    },
+    {
+      "h2": "Three things to do by 31 July 2027"
+    },
+    {
+      "ul": [
+        "Download the dividend and tax statements from your share plan broker for January to December 2026, and for January to March 2027 as they become available. They give the dividend dates and the tax held back abroad.",
+        "Add up the foreign tax for April 2026 to March 2027. If it is close to ₹1 lakh, plan for the accountant's verification early.",
+        "File the return by 31 July 2027, unless the date is extended, with Form 44 alongside it."
+      ]
+    },
+    {
+      "p": "We prepare the return and Form 44 together, arrange the accountant's verification where rule 76(16) asks for it, and a second person checks the figures before anything is filed. The plans are on the [foreign income, RSU and ESOP return](/services/foreign-income-rsu-filing) page, the fees on the [income tax price page](/pricing/income-tax), and the rest of our income tax work is listed under [income tax services](/services/income-tax)."
+    },
+    {
+      "sources": [
+        {
+          "name": "Income Tax Department: Income-tax Rules, 2026 (Notification No. 22/2026, G.S.R. 198(E), 20 March 2026)",
+          "url": "https://www.incometaxindia.gov.in/documents/81799/11848482/En-Notified-IT-Rules-2026-20-03-2026.pdf"
+        },
+        {
+          "name": "Income Tax Department: FAQs on Form 44 and Form 45",
+          "url": "https://www.incometaxindia.gov.in/documents/d/guest/form-44-45-faqs"
+        },
+        {
+          "name": "Income Tax Department: guidance note on Form 44",
+          "url": "https://www.incometaxindia.gov.in/documents/d/guest/fn-44"
+        },
+        {
+          "name": "Income Tax Department: India-USA tax treaty, Article 10 (dividends)",
+          "url": "https://incometaxindia.gov.in/w/usa-comprehensive-agreements-1"
+        },
+        {
+          "name": "Income tax e-filing portal: step by step guide to Schedule FA and Schedule FSI",
+          "url": "https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/Step%20by%20Step%20Guide%20FA%20FSI.pdf"
+        }
+      ]
+    },
+    {
+      "faq": [
+        {
+          "q": "Is Form 67 replaced by Form 44?",
+          "a": "Yes, from tax year 2026-27. Form 44 is the foreign tax credit statement under rule 76 of the Income-tax Rules, 2026, in force from 1 April 2026. For AY 2026-27, which is the financial year 2025-26, the Income-tax Act, 1961 still applies, so Form 67 follows."
+        },
+        {
+          "q": "Is an accountant's certificate required for Form 44?",
+          "a": "Only in two cases: where the taxpayer is a company, or where the foreign tax paid for the tax year is ₹1 lakh or more. Below ₹1 lakh an individual verifies the form personally."
+        },
+        {
+          "q": "How do I claim credit for US tax withheld on dividends?",
+          "a": "Show the dividend as income in your Indian return, report the US tax in Form 44, and claim the credit in the return. The credit is the lower of the US tax and the Indian tax on that dividend."
+        },
+        {
+          "q": "Which exchange rate is used for foreign tax credit?",
+          "a": "The telegraphic transfer buying rate on the last day of the month before the month in which the foreign tax was paid or deducted, under rule 76(7)."
+        },
+        {
+          "q": "Which ITR form applies to RSU holders?",
+          "a": "Not ITR-1 or ITR-4. The income tax portal's guide says a person with any foreign asset or foreign income should not use those two forms, and shares of a foreign company are a foreign asset."
+        },
+        {
+          "q": "My RSUs vested but no tax was paid abroad. Do I need Form 44?",
+          "a": "Form 44 is the statement for claiming credit, so where no foreign tax was paid there is nothing to claim in it. The shares still have to be reported in the foreign asset schedule of your return."
+        }
+      ]
+    }
+  ]
+},
+{
   "slug": "credit-note-debit-note-e-invoice-e-way-bill",
   "tag": "GST · Credit notes",
   "image": "/images/blog/credit-note-debit-note-e-invoice-e-way-bill.webp",
