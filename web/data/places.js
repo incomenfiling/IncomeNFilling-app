@@ -54,9 +54,30 @@ export const PLACES = {
         ],
       },
     ],
+    filing: {
+      h: "ITR and GST filing from our Ahmedabad office",
+      paras: [
+        "From Ahmedabad we file income tax returns for salaried people, professionals and business owners, and take up GST registration and the monthly returns for businesses in Ahmedabad and Gandhinagar. A business that also keeps its books with us gets its GST returns and its income tax return prepared from the same figures.",
+      ],
+      send: [
+        { h: "For an income tax return, send these first", items: [
+          "The salary TDS certificate if you are salaried (Form 16; Form 130 from tax year 2026-27), or the year's bank statements and a summary of sales and purchases if you run a business",
+          "Your Annual Information Statement (AIS) and Form 26AS, or access to the income tax portal so that we can download them",
+          "Last year's return and computation, if another person filed it",
+        ] },
+        { h: "For GST registration, send these first", items: [
+          "PAN and Aadhaar of the owner, partners or directors",
+          "Proof of the business address in Gujarat: an electricity bill or property tax receipt, with the rent agreement or the owner's consent letter",
+          "Bank account proof, and the partnership deed or incorporation certificate where there is one",
+        ] },
+      ],
+    },
     office: { city: "Ahmedabad", state: "Gujarat", pin: "380061", street: "6, Shri Nath Nagar Society, Near Karmachari Char Rasta, Karmachari Nagar, Near Panchdev Mahadev Mandir, Ghatlodia", maps: "https://maps.google.com/maps?cid=7106912742210531539" },
     faqTitle: "Questions about our Ahmedabad office",
     faqs: [
+      { q: "Does Ahmedabad count as a metro city for house rent allowance?", a: "From tax year 2026-27, which began on 1 April 2026, yes. Rule 279 of the Income-tax Rules, 2026 puts Ahmedabad among the eight cities where the exemption limit is 50% of salary: Mumbai, Kolkata, Delhi, Chennai, Bengaluru, Hyderabad, Pune and Ahmedabad. For the financial year 2025-26 and earlier years the limit here was 40%. The exemption is available only under the old tax regime." },
+      { q: "Is the fee different at the Ahmedabad office?", a: "No. The fee is the same in every city and is published on our price pages. You can choose a plan and pay online from the ITR filing page, or we confirm the fee in writing first and send a payment link." },
+      { q: "My business is in Gandhinagar. Can you handle its GST returns from Ahmedabad?", a: "Yes. GST returns are filed online, so the work is the same wherever in Gujarat the business is registered. You send the sales and purchase data each month by WhatsApp, email or a shared folder." },
       { q: "Where is the Income N Filing office in Ahmedabad?", a: "At 6, Shri Nath Nagar Society, Near Karmachari Char Rasta, Karmachari Nagar, Near Panchdev Mahadev Mandir, Ghatlodia, Ahmedabad, Gujarat 380061. Please call or message before you visit." },
       { q: "Who collects professional tax in Ahmedabad?", a: "Inside city limits the Amdavad Municipal Corporation collects it, under the Gujarat State Tax on Professions, Trades, Callings and Employments Act, 1976. It is not paid to the state GST office." },
       { q: "Which Registrar of Companies covers a company in Ahmedabad?", a: "The Registrar of Companies, Ahmedabad, which covers the whole of Gujarat." },
@@ -65,6 +86,7 @@ export const PLACES = {
       { q: "Is the head office in Ahmedabad?", a: "No. The head office is at New Ballygunge Palace, Kolkata. Ahmedabad is a branch office, and the firm has worked since 2017." },
     ],
     sources: [
+      ["Income Tax Department: rule 279, Income-tax Rules, 2026 (house rent allowance)", "https://www.incometaxindia.gov.in/w/rule-279-1"],
       ["Amdavad Municipal Corporation: profession tax department", "https://ahmedabadcity.gov.in/StaticPage/professional_tax"],
       ["Gujarat State Tax on Professions, Trades, Callings and Employments Act, 1976 (India Code)", "https://www.indiacode.nic.in/bitstream/123456789/4450/1/the_gujarat_state_tax_on_professionstrades_callings_and_emp_act_1976.pdf"],
       ["Ministry of Corporate Affairs: Registrars of Companies", "https://www.mca.gov.in/MinistryV2/registrarofcompanies.html"],
@@ -128,9 +150,31 @@ export const PLACES = {
         ],
       },
     ],
+    filing: {
+      h: "ITR and GST filing from our Bangalore office",
+      paras: [
+        "Most returns we file from Bangalore are for salaried people in technology companies. The work usually starts with the salary TDS certificate and the Annual Information Statement, and for many clients a share account held abroad as well. For young companies here it starts with GST registration and then the monthly returns.",
+      ],
+      send: [
+        { h: "For an income tax return, send these first", items: [
+          "The salary TDS certificate from every employer you worked for in the year, including the one you left (Form 16; it is Form 130 from tax year 2026-27)",
+          "Your Annual Information Statement (AIS) and Form 26AS, or access to the income tax portal so that we can download them",
+          "Statements from the broker abroad for any RSU, ESOP or ESPP shares: vesting dates, sale dates and tax withheld",
+          "Rent receipts and the rent agreement, if you claim house rent allowance under the old regime",
+        ] },
+        { h: "For GST registration, send these first", items: [
+          "PAN and Aadhaar of the owner, partners or directors",
+          "Proof of the business address in Karnataka: an electricity bill or property tax receipt, with the rent agreement or the owner's consent letter",
+          "Bank account proof, and the incorporation certificate or partnership deed where there is one",
+        ] },
+      ],
+    },
     office: { city: "Bengaluru", state: "Karnataka", pin: "560103", street: "J402A, Rohan Iksha, Bhoganahalli Road, Bhoganhalli", maps: "https://www.google.com/maps/search/?api=1&query=Income+N+Filing+J402A+Rohan+Iksha+Bhoganahalli+Road+Bengaluru+560103" },
     faqTitle: "Questions about our Bangalore office",
     faqs: [
+      { q: "I changed jobs this year and have two Form 16s. What do you need?", a: "Both salary TDS certificates (Form 16, or Form 130 from tax year 2026-27) and your Annual Information Statement. Each employer works out tax only on the salary it paid, so across the year too little tax may have been deducted and a balance can fall due with the return. We add the two together, check them against the statement and tell you the figure before we file." },
+      { q: "Does Bangalore count as a metro city for house rent allowance?", a: "From tax year 2026-27, which began on 1 April 2026, yes. Rule 279 of the Income-tax Rules, 2026 puts Bengaluru among the eight cities where the exemption limit is 50% of salary: Mumbai, Kolkata, Delhi, Chennai, Bengaluru, Hyderabad, Pune and Ahmedabad. For the financial year 2025-26 and earlier years the limit here was 40%. The exemption is available only under the old tax regime." },
+      { q: "Is the fee different at the Bangalore office?", a: "No. The fee is the same in every city and is published on our price pages. You can choose a plan and pay online from the ITR filing page, or we confirm the fee in writing first and send a payment link." },
       { q: "Where is the Income N Filing office in Bangalore?", a: "At J402A, Rohan Iksha, Bhoganahalli Road, Bhoganhalli, Bengaluru, Karnataka 560103. Please call or message before you visit." },
       { q: "How much professional tax is deducted from a salary in Karnataka?", a: "If your salary is ₹25,000 a month or more, ₹200 a month and ₹300 in February, ₹2,500 for the year. Below ₹25,000 a month there is none. These rates apply from 1 April 2025." },
       { q: "I hold RSUs from my employer's foreign parent. Can I file ITR-1?", a: "No. Holding a foreign asset, including shares listed abroad, rules out ITR-1. The shares go in Schedule FA even if you have not sold them, and any foreign tax credit needs its own form." },
@@ -139,10 +183,152 @@ export const PLACES = {
       { q: "How is the fee decided?", a: "The fee is fixed in writing before we start, and government charges are shown separately. Prices for standard services are published on our pricing pages." },
     ],
     sources: [
+      ["Income Tax Department: rule 279, Income-tax Rules, 2026 (house rent allowance)", "https://www.incometaxindia.gov.in/w/rule-279-1"],
       ["Karnataka Professional Tax portal, Commercial Taxes Department", "https://pt.kar.nic.in/"],
       ["Labour Department, Government of Karnataka", "https://labour.karnataka.gov.in/"],
       ["Ministry of Corporate Affairs: Registrars of Companies", "https://www.mca.gov.in/MinistryV2/registrarofcompanies.html"],
       ["GST Council: Notification No. 10/2019-Central Tax (registration limit for goods)", "https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-10-central-tax-english-2019.pdf"],
+    ],
+  },
+
+  // Team pages (owner said yes, 23 Dec 2026). Mumbai and Hyderabad have staff but no Google
+  // profile yet, so NO address is published and there is no `office` entry: add it only after
+  // Google verifies the profile, copied word for word. State facts checked 23 Dec 2026 against
+  // the sources listed on each page. NOT published because not confirmed: any worker limit
+  // under Maharashtra's shops law (it changed in 2025 and again in 2026), the PTEC amount,
+  // Telangana's G.O. 383 of 2025, and any professional tax due date.
+  mumbai: {
+    path: "/mumbai",
+    crumb: "Mumbai",
+    metaTitle: "Tax Consultant in Mumbai | ITR, GST and Accounting",
+    description: "Income N Filing's Mumbai team: ITR, GST and accounting for salaried people and businesses, with Maharashtra's professional tax, welfare fund and ROC rules.",
+    eyebrow: "Mumbai · Maharashtra",
+    h1: "Tax consultant in Mumbai",
+    waText: "tax and compliance work in Mumbai",
+    checked: "23 December 2026",
+    intro: [
+      "Income N Filing has a team working in Mumbai. We take up income tax returns, GST registration and returns, company and LLP filings, TDS, payroll and accounting in Tally for salaried people and businesses in Mumbai. The firm has worked since 2017 and its head office is at New Ballygunge Palace, Kolkata.",
+      "We do not publish a Mumbai office address yet, so the work is done by phone, WhatsApp and shared folders.",
+      "The fee is fixed in writing before we start, government charges are shown separately, and every file is prepared by one person and checked by another.",
+    ],
+    filing: {
+      h: "ITR and GST filing with our Mumbai team",
+      paras: [
+        "In Mumbai we file income tax returns for salaried people, professionals and business owners, and take up GST registration and the monthly returns for businesses registered in Maharashtra. Nothing has to be handed over in person: you send the papers and we send back the computation for you to approve before anything is filed.",
+      ],
+      send: [
+        { h: "For an income tax return, send these first", items: [
+          "The salary TDS certificate if you are salaried (Form 16; Form 130 from tax year 2026-27), or the year's bank statements and a summary of sales and purchases if you run a business",
+          "Your Annual Information Statement (AIS) and Form 26AS, or access to the income tax portal so that we can download them",
+          "Rent receipts and the rent agreement, if you claim house rent allowance under the old regime",
+        ] },
+        { h: "For GST registration, send these first", items: [
+          "PAN and Aadhaar of the owner, partners or directors",
+          "Proof of the business address in Maharashtra: an electricity bill or property tax receipt, with the leave and licence agreement or the owner's consent letter",
+          "Bank account proof, and the partnership deed or incorporation certificate where there is one",
+        ] },
+      ],
+    },
+    sections: [
+      {
+        h: "What is different in Mumbai and Maharashtra",
+        paras: ["Income tax, GST and company law are central. These points are specific to Maharashtra, and they are where an employer new to the state usually slips:"],
+        items: [
+          "Professional tax on salary has different slabs for men and women. A man pays nothing on a monthly salary up to ₹7,500, ₹175 a month from ₹7,501 to ₹10,000, and ₹200 a month above ₹10,000. A woman pays nothing up to ₹25,000 a month and ₹200 a month above that, a limit that applies from 1 April 2023. In the ₹200 slab the February deduction is ₹300, which makes ₹2,500 for the year. The employer deducts it from salary and pays it, under the Maharashtra State Tax on Professions, Trades, Callings and Employments Act, 1975.",
+          "The Maharashtra Labour Welfare Fund is a second deduction from salary here. In an establishment with five or more persons, ₹25 is taken from the employee and ₹75 is added by the employer for each half-year, June and December. These rates apply from 18 March 2024.",
+          "A company is not simply under one Mumbai registrar any more. From 16 February 2026, a registered office in Mumbai City or Mumbai Suburban district comes under the Registrar of Companies, Mumbai-I, while Thane, Palghar, Raigad and some other districts come under Mumbai-II. Pune and Nagpur have their own registrars.",
+          "GST registration follows the general limits in Maharashtra: ₹40 lakh a year for a business that only sells goods within the state, and ₹20 lakh for services. Some businesses must register whatever their turnover.",
+          "Shops and offices come under the Maharashtra Shops and Establishments (Regulation of Employment and Conditions of Service) Act, 2017. The registration rules were changed in 2025 and again in 2026, so we confirm the current requirement for your premises before filing instead of relying on an older guide.",
+        ],
+      },
+      {
+        h: "Work we take up from Mumbai",
+        paras: ["These services follow central law, so the detail, documents and prices are on one page each:"],
+        links: CENTRAL_LINKS,
+      },
+    ],
+    faqTitle: "Questions about our Mumbai team",
+    faqs: [
+      { q: "Does Income N Filing have an office in Mumbai?", a: "We have a team working in Mumbai. We do not publish an office address there yet, so work is done by phone, WhatsApp and shared folders. The head office is at New Ballygunge Palace, Kolkata." },
+      { q: "How much professional tax is deducted from a salary in Maharashtra?", a: "For a man: nothing up to ₹7,500 a month, ₹175 a month from ₹7,501 to ₹10,000, and ₹200 a month above ₹10,000. For a woman: nothing up to ₹25,000 a month and ₹200 a month above that. In the ₹200 slab February is ₹300, so the year comes to ₹2,500." },
+      { q: "Which Registrar of Companies covers a company in Mumbai?", a: "From 16 February 2026, the Registrar of Companies, Mumbai-I covers Mumbai City and Mumbai Suburban district. Thane, Palghar, Raigad and some other districts come under Mumbai-II." },
+      { q: "Is Mumbai a 50% city for house rent allowance?", a: "Yes. Mumbai has always been in the group where the exemption limit is 50% of salary, and it stays there under rule 279 of the Income-tax Rules, 2026. The exemption is available only under the old tax regime." },
+      { q: "Is the fee different for Mumbai?", a: "No. The fee is the same in every city and is published on our price pages. You can choose a plan and pay online from the ITR filing page, or we confirm the fee in writing first and send a payment link." },
+    ],
+    sources: [
+      ["Maharashtra Act 19 of 2023, amending the professional tax schedule (Bombay High Court library copy)", "https://bombayhighcourt.gov.in/bhc/libweb/legislation/acts/Stateact/2023acts/2023.19.pdf"],
+      ["Maharashtra Labour Welfare Fund Act (India Code)", "https://www.indiacode.nic.in/bitstream/123456789/19974/1/the_maharashtra_labour_welfare_fund_act.pdf"],
+      ["Press Information Bureau: Registrars of Companies in Maharashtra from 16 February 2026", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2210213&reg=3&lang=1"],
+      ["GST Council: Notification No. 10/2019-Central Tax (registration limit for goods)", "https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-10-central-tax-english-2019.pdf"],
+      ["Income Tax Department: rule 279, Income-tax Rules, 2026 (house rent allowance)", "https://www.incometaxindia.gov.in/w/rule-279-1"],
+    ],
+  },
+
+  hyderabad: {
+    path: "/hyderabad",
+    crumb: "Hyderabad",
+    metaTitle: "Tax Consultant in Hyderabad | ITR, GST and Accounting",
+    description: "Income N Filing's Hyderabad team: ITR, GST and accounting, with Telangana's rules: the ₹20 lakh GST limit for goods, professional tax and the new HRA rule.",
+    eyebrow: "Hyderabad · Telangana",
+    h1: "Tax consultant in Hyderabad",
+    waText: "tax and compliance work in Hyderabad",
+    checked: "23 December 2026",
+    intro: [
+      "Income N Filing has a team working from a small office in Hyderabad. We take up income tax returns, GST registration and returns, company and LLP filings, TDS, payroll and accounting in Tally for salaried people and businesses in Hyderabad. The firm has worked since 2017 and its head office is at New Ballygunge Palace, Kolkata.",
+      "We do not publish the Hyderabad address yet, so please call or message first; most work is done by phone, WhatsApp and shared folders.",
+      "The fee is fixed in writing before we start, government charges are shown separately, and every file is prepared by one person and checked by another.",
+    ],
+    filing: {
+      h: "ITR and GST filing with our Hyderabad team",
+      paras: [
+        "In Hyderabad we file income tax returns for salaried people, professionals and business owners, and take up GST registration and the monthly returns. Two things change the work here: a trader has to register for GST at half the turnover that applies in most states, and from tax year 2026-27 a salaried person who pays rent gets a larger house rent allowance limit than before.",
+      ],
+      send: [
+        { h: "For an income tax return, send these first", items: [
+          "The salary TDS certificate from every employer in the year (Form 16; Form 130 from tax year 2026-27)",
+          "Your Annual Information Statement (AIS) and Form 26AS, or access to the income tax portal so that we can download them",
+          "Rent receipts and the rent agreement, if you claim house rent allowance under the old regime",
+        ] },
+        { h: "For GST registration, send these first", items: [
+          "The year's sales figure so far, so that we can check it against Telangana's ₹20 lakh limit",
+          "PAN and Aadhaar of the owner, partners or directors",
+          "Proof of the business address in Telangana: an electricity bill or property tax receipt, with the rent agreement or the owner's consent letter",
+        ] },
+      ],
+    },
+    sections: [
+      {
+        h: "What is different in Hyderabad and Telangana",
+        paras: ["Income tax, GST and company law are central, but four points work differently here:"],
+        items: [
+          "The GST registration limit for goods is ₹20 lakh, not ₹40 lakh. When the limit for sellers of goods was raised to ₹40 lakh from 1 April 2019, Notification No. 10/2019-Central Tax left out ten states and territories, and Telangana is one of them. So a Hyderabad business registers once turnover crosses ₹20 lakh in a year, whether it sells goods or services. Some businesses must register whatever their turnover.",
+          "House rent allowance: from tax year 2026-27, which began on 1 April 2026, Hyderabad is one of eight cities where the exemption limit is 50% of salary, under rule 279 of the Income-tax Rules, 2026. For the financial year 2025-26 and earlier years the limit for Hyderabad was 40%. The exemption is available only under the old tax regime.",
+          "Professional tax on salary: nothing on a monthly salary up to ₹15,000, ₹150 a month from ₹15,001 to ₹20,000, and ₹200 a month above ₹20,000. The employer deducts it from salary and pays it, under the Telangana Tax on Professions, Trades, Callings and Employments Act, 1987.",
+          "A company or LLP with its registered office in Telangana comes under the Registrar of Companies, Hyderabad. Andhra Pradesh has had its own registrar at Vijayawada since 29 October 2018, so an older guide that shows one office for both states is out of date.",
+          "A shop or office registers with the state Labour Department under the Telangana Shops and Establishments Act, 1988, within 30 days of starting. We confirm the current requirement for your premises before filing.",
+        ],
+      },
+      {
+        h: "Work we take up from Hyderabad",
+        paras: ["These services follow central law, so the detail, documents and prices are on one page each:"],
+        links: CENTRAL_LINKS,
+      },
+    ],
+    faqTitle: "Questions about our Hyderabad team",
+    faqs: [
+      { q: "Does Income N Filing have an office in Hyderabad?", a: "Yes, a small one, where our Hyderabad team works. We do not publish its address yet, so please call or message first. Most work is done by phone, WhatsApp and shared folders." },
+      { q: "At what turnover must a Hyderabad business register for GST?", a: "₹20 lakh in a year, for goods as well as services. Telangana is one of the states left out of the ₹40 lakh limit for goods in Notification No. 10/2019-Central Tax. Some businesses must register whatever their turnover." },
+      { q: "Does Hyderabad count as a metro city for house rent allowance?", a: "From tax year 2026-27, which began on 1 April 2026, yes: rule 279 of the Income-tax Rules, 2026 puts Hyderabad among the eight cities with a 50% limit. For the financial year 2025-26 and earlier years the limit was 40%. The exemption is available only under the old tax regime." },
+      { q: "How much professional tax is deducted from a salary in Telangana?", a: "Nothing up to ₹15,000 a month, ₹150 a month from ₹15,001 to ₹20,000, and ₹200 a month above ₹20,000." },
+      { q: "Which Registrar of Companies covers a company in Hyderabad?", a: "The Registrar of Companies, Hyderabad, which covers the whole of Telangana. Andhra Pradesh comes under the registrar at Vijayawada." },
+      { q: "Is the fee different for Hyderabad?", a: "No. The fee is the same in every city and is published on our price pages. You can choose a plan and pay online from the ITR filing page, or we confirm the fee in writing first and send a payment link." },
+    ],
+    sources: [
+      ["GST Council: Notification No. 10/2019-Central Tax (states left out of the ₹40 lakh limit)", "https://www.gstcouncil.gov.in/sites/default/files/2024-05/notfctn-10-central-tax-english-2019.pdf"],
+      ["Income Tax Department: rule 279, Income-tax Rules, 2026 (house rent allowance)", "https://www.incometaxindia.gov.in/w/rule-279-1"],
+      ["Telangana Tax on Professions, Trades, Callings and Employments Act, 1987 (India Code)", "https://www.indiacode.nic.in/bitstream/123456789/8573/1/act_22_of_1987.pdf"],
+      ["Telangana Shops and Establishments Act, 1988 (India Code)", "https://www.indiacode.nic.in/bitstream/123456789/8549/1/act_20_of_1988.pdf"],
+      ["Ministry of Corporate Affairs: Registrars of Companies", "https://www.mca.gov.in/MinistryV2/registrarofcompanies.html"],
     ],
   },
 
@@ -181,9 +367,29 @@ export const PLACES = {
         ],
       },
     ],
+    filing: {
+      h: "ITR and GST filing from our Bhagalpur office",
+      paras: [
+        "In Bhagalpur most of our income tax work is for traders, shop owners and professionals, along with salaried people who want a return filed for a refund, a loan or a visa. For a business that has crossed the GST limit we take up the registration and then the returns every month.",
+      ],
+      send: [
+        { h: "For an income tax return, send these first", items: [
+          "The year's statements for every bank account, savings and current",
+          "A summary of the year's sales and purchases, or your GST returns if the business is registered",
+          "The salary TDS certificate if you are salaried (Form 16; Form 130 from tax year 2026-27), and your Annual Information Statement (AIS) or access to the income tax portal",
+        ] },
+        { h: "For GST registration, send these first", items: [
+          "PAN and Aadhaar of the owner or partners",
+          "Proof of the shop or office address in Bihar: an electricity bill or property tax receipt, with the rent agreement or the owner's consent letter",
+          "Bank account proof, and a mobile number and email that you control, because the OTPs go there",
+        ] },
+      ],
+    },
     office: { city: "Bhagalpur", state: "Bihar", pin: "812001", street: "Opposite Dr R N Jha Clinic, Near Head Post Office", maps: "https://maps.google.com/maps?cid=13444683956699863702" },
     faqTitle: "Questions about our Bhagalpur office",
     faqs: [
+      { q: "I run a shop and am not registered for GST. Do I still file an income tax return?", a: "GST registration and the income tax return are separate duties. If your total income for the year is above the basic exemption limit you must file a return, whether or not the shop is registered for GST. Send us your bank statements and we will tell you where you stand." },
+      { q: "Is the fee different at the Bhagalpur office?", a: "No. The fee is the same in every city and is published on our price pages. We confirm it in writing before we start." },
       { q: "Where is the Income N Filing office in Bhagalpur?", a: "Opposite Dr R N Jha Clinic, near the Head Post Office, Bhagalpur, Bihar 812001. Please call or message before you visit." },
       { q: "At what turnover must a Bhagalpur business register for GST?", a: "Bihar follows the general limits: ₹40 lakh in a year for a business that only sells goods within the state, and ₹20 lakh for services. Some businesses must register whatever their turnover." },
       { q: "Does Bihar charge professional tax?", a: "Yes, under the Bihar Tax on Professions, Trades, Callings and Employments Act, 2011. It is an annual amount and is administered by the Commercial Taxes Department." },

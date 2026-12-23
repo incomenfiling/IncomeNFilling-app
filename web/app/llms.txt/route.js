@@ -93,6 +93,8 @@ ${servicePriceLines()}
 - [Ahmedabad office: services and Gujarat rules](${SITE}/ahmedabad)
 - [Bangalore office: services and Karnataka rules](${SITE}/bangalore)
 - [Bhagalpur office: services and Bihar rules](${SITE}/bhagalpur)
+- [Mumbai team: services and Maharashtra rules](${SITE}/mumbai)
+- [Hyderabad team: services and Telangana rules, including the Rs 20 lakh GST limit for goods](${SITE}/hyderabad)
 - [GST registration in Tripura: the Rs 10 lakh turnover limit](${SITE}/gst-registration-tripura)
 - [Contact](${SITE}/contact)
 - [About Income N Filing](${SITE}/about)

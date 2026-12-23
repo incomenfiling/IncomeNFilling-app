@@ -37,7 +37,7 @@ const FORMS = [
 ];
 const DOCS = [
   "PAN and Aadhaar, and your bank account details",
-  "Form 16 or salary slips",
+  "Form 16 or salary slips (the certificate is Form 130 from tax year 2026-27)",
   "AIS and Form 26AS",
   "Bank interest certificates and statements",
   "Rent receipts and home loan interest certificate",
@@ -64,6 +64,8 @@ const OFFICES_LIST = [
   ["Bengaluru", "/bangalore"],
   ["Ahmedabad", "/ahmedabad"],
   ["Bhagalpur", "/bhagalpur"],
+  ["Hyderabad (team)", "/hyderabad"],
+  ["Mumbai (team)", "/mumbai"],
 ];
 const RELATED = [
   ["NRI income tax return", "/services/nri-income-tax-filing"],

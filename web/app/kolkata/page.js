@@ -6,6 +6,7 @@ import { BOOKING_URL, PHONE_DISPLAY, ADDRESS_LINE, MAPS_URL, whatsappFor } from 
 import { SERVICE_PAGES } from "@/data/servicePages";
 import { CITIES } from "@/data/cities";
 import { GoogleMapEmbed } from "@/components/shared/GoogleMapEmbed";
+import { FilingBlock } from "@/components/landing/PlacePage";
 
 const city = CITIES.kolkata;
 
@@ -37,12 +38,14 @@ export default function KolkataPage() {
       <main style={{ maxWidth: 820, margin: "0 auto", padding: "8px 20px 96px" }}>
         <p style={{ ...p, marginTop: 28 }}>Income N Filing is a tax and compliance firm with its head office at New Ballygunge Palace, Kolkata. We help individuals, startups and businesses with income tax, GST, company and LLP registration, ROC filings, TDS and bookkeeping. Every file is prepared by one person and checked by another, before and after filing.</p>
 
+        <FilingBlock filing={city.filing} />
+
         <h2 style={h2}>What is different in Kolkata</h2>
         <p style={p}>Three rules here are set by West Bengal or by the Kolkata Municipal Corporation, not by the central government, so they differ from other cities.</p>
         <ul style={{ ...p, paddingLeft: 22 }}>
-          <li style={{ padding: "5px 0" }}><strong>Professional tax.</strong> West Bengal has its own salary slabs, revised from 1 October 2026, and employers deduct and deposit it every month. See <Link prefetch={false} href="/services/professional-tax" style={{ color: "var(--link)" }}>professional tax in West Bengal</Link>.</li>
-          <li style={{ padding: "5px 0" }}><strong>Trade licence.</strong> The Kolkata Municipal Corporation issues it as a Certificate of Enlistment, and most businesses working from premises in the city need one. See <Link prefetch={false} href="/services/trade-licence-kolkata" style={{ color: "var(--link)" }}>trade licence in Kolkata</Link>.</li>
-          <li style={{ padding: "5px 0" }}><strong>Shops and establishments.</strong> A shop or office in West Bengal registers under the state law after it opens. See <Link prefetch={false} href="/services/shops-establishments-registration" style={{ color: "var(--link)" }}>shops and establishments registration</Link>.</li>
+          <li style={{ padding: "5px 0" }}><strong>Professional tax.</strong> West Bengal has its own salary slabs, revised from 1 October 2026, and employers deduct and deposit it every month. See <Link prefetch={false} href="/services/professional-tax" style={{ color: "var(--link)", textDecoration: "underline" }}>professional tax in West Bengal</Link>.</li>
+          <li style={{ padding: "5px 0" }}><strong>Trade licence.</strong> The Kolkata Municipal Corporation issues it as a Certificate of Enlistment, and most businesses working from premises in the city need one. See <Link prefetch={false} href="/services/trade-licence-kolkata" style={{ color: "var(--link)", textDecoration: "underline" }}>trade licence in Kolkata</Link>.</li>
+          <li style={{ padding: "5px 0" }}><strong>Shops and establishments.</strong> A shop or office in West Bengal registers under the state law after it opens. See <Link prefetch={false} href="/services/shops-establishments-registration" style={{ color: "var(--link)", textDecoration: "underline" }}>shops and establishments registration</Link>.</li>
         </ul>
         <p style={{ ...p, fontSize: 14 }}>Checked on 21 December 2026 against the West Bengal and KMC notifications cited on those pages.</p>
 

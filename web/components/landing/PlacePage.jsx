@@ -4,6 +4,7 @@ import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
 import { BOOKING_URL, PHONE_DISPLAY, PHONE_HREF, whatsappFor } from "@/data/content";
 import { SITE_URL } from "@/lib/site";
+import { serviceLink, priceForSlug } from "@/data/serviceLinks";
 
 // One layout for branch-office pages and state-rule pages (data/places.js).
 // A place gets a page only when the office is real or the law differs there, and every
@@ -22,6 +23,53 @@ export function placeMetadata(pl) {
     // Without this the page inherits the site-wide share text, which says "in Kolkata".
     twitter: { card: "summary_large_image", title: pl.h1, description: pl.description, images: ["/og/default.png"] },
   };
+}
+
+// ITR and GST block for an office or team page (owner, 23 Dec 2026). The three fees are READ
+// from data/pricing.js through serviceLinks, never typed here, so they cannot drift from the
+// price pages (one price, one place). The words around them come from the place's own
+// `filing` entry and must be written for that place, not copied from another one.
+const card = { flex: "1 1 220px", minWidth: 0, border: "1px solid var(--navy-100, #D5DEE8)", borderTop: "3px solid var(--gold-500)", borderRadius: 12, padding: "16px 18px", background: "var(--white)" };
+const cardName = { fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 15, color: "var(--navy-900)", margin: 0 };
+const cardPrice = { fontFamily: "var(--font-display)", fontWeight: 600, fontSize: 22, color: "var(--navy-900)", margin: "6px 0 2px" };
+const cardNote = { fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.5, color: "var(--ink-500)", margin: "0 0 10px" };
+const cardLink = { ...link, display: "inline-flex", alignItems: "center", minHeight: 44, fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 15 };
+
+export function FilingBlock({ filing: f }) {
+  const itr = serviceLink("ITR-1 Salaried").price;
+  const reg = priceForSlug("gst-registration");
+  const ret = priceForSlug("gst-return-filing");
+  const cards = [
+    itr && ["Income tax return (ITR)", itr.from, "For a salaried return. Other returns are priced by income type.", "/services/itr-filing", "See ITR plans and pay online"],
+    reg && ["GST registration", reg.from, "One application. The government charges no fee for GST registration.", "/services/gst-registration", "See GST registration plans"],
+    ret && ["GST return filing", ret.from, "Per month, for GSTR-1 and GSTR-3B.", "/services/gst-return-filing", "See GST return plans"],
+  ].filter(Boolean);
+  return (
+    <section id="itr-gst">
+      <h2 style={h2}>{f.h}</h2>
+      {f.paras.map((t, i) => <p key={i} style={p}>{t}</p>)}
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 14, margin: "18px 0 8px" }}>
+        {cards.map(([name, from, note, href, cta]) => (
+          <div key={href} style={card}>
+            <p style={cardName}>{name}</p>
+            <p style={cardPrice}>{from}</p>
+            <p style={cardNote}>{note}</p>
+            <Link prefetch={false} href={href} style={cardLink}>{cta}</Link>
+          </div>
+        ))}
+      </div>
+      <p style={{ ...p, fontSize: 14 }}>The fee is the same in every city and is confirmed in writing before we start. Full plans are on the <Link prefetch={false} href="/pricing/income-tax" style={link}>income tax</Link> and <Link prefetch={false} href="/pricing/gst" style={link}>GST</Link> price pages.</p>
+      {f.send.map((g) => (
+        <div key={g.h}>
+          <h3 style={{ fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 16, color: "var(--navy-900)", margin: "22px 0 8px" }}>{g.h}</h3>
+          <ul style={{ ...p, paddingLeft: 22 }}>
+            {g.items.map((it) => <li key={it} style={{ marginBottom: 8 }}>{it}</li>)}
+          </ul>
+        </div>
+      ))}
+      <p style={p}>The complete lists are on the <Link prefetch={false} href="/services/itr-filing" style={link}>ITR filing</Link> and <Link prefetch={false} href="/services/gst-registration" style={link}>GST registration</Link> pages. You can send documents by WhatsApp, email or a shared folder.</p>
+    </section>
+  );
 }
 
 export function PlacePage({ place: pl }) {
@@ -58,6 +106,7 @@ export function PlacePage({ place: pl }) {
           <p key={i} style={{ ...p, marginTop: i === 0 ? 28 : 0, ...(i === 0 && pl.answerFirst ? { fontSize: "var(--text-lg, 18px)", color: "var(--navy-900)" } : {}) }}>{t}</p>
         ))}
         {pl.checked && <p style={{ ...p, fontSize: 14 }}>Last checked against the official sources below: {pl.checked}.</p>}
+        {pl.filing && <FilingBlock filing={pl.filing} />}
 
         {pl.sections.map((s) => (
           <section key={s.h}>
