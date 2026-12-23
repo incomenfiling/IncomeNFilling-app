@@ -34,8 +34,9 @@ export default function AboutPage() {
         <div style={{ display: "flex", gap: 24, alignItems: "flex-start", flexWrap: "wrap" }}>
           <Image src="/images/anish-jhunjhunwala.webp" alt="Anish Jhunjhunwala, founder of Income N Filing" width={160} height={160} style={{ borderRadius: "50%", objectFit: "cover", flex: "0 0 auto" }} />
           <div style={{ flex: "1 1 300px" }}>
-            <p style={p}>I started Income N Filing in 2017 in Kolkata, after seeing how work was checked, or not checked, in the firms I worked in. The owner rarely looked at the work, nobody checked it independently, and clients never knew where their work stood.</p>
-            <p style={p}>So I built this firm differently. Every file has a maker and a separate checker. Since 2017, 500+ clients have trusted us with their tax and compliance.</p>
+            <p style={p}>Before 2017 I had a job, and I saw from the inside how compliance work was checked, or not checked, in the firms I worked in. The owner rarely looked at the work, nobody checked it independently, and clients never knew where their work stood.</p>
+            <p style={p}>I started Income N Filing in Kolkata in 2017 to do it differently. Today we are a team of 50+ people serving 500+ clients, and the rule has not changed: one person prepares your file and a different person checks it.</p>
+            <p style={p}>I still check files at random myself. If something goes wrong with your work and the team has not sorted it out, you can take it up with me directly.</p>
             <p style={{ ...p, color: "var(--navy-900)", fontWeight: 600 }}>Anish Jhunjhunwala, Founder. <a href="https://www.linkedin.com/in/anish-jhunjhunwala" target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>LinkedIn profile</a></p>
           </div>
         </div>
