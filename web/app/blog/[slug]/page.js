@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SubscribeForm } from "@/components/shared/SubscribeForm";
 import { PreferredSource } from "@/components/shared/PreferredSource";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -86,6 +87,11 @@ export default async function PostPage({ params }) {
             <a href={PHONE_HREF} data-source={`blog:${p.slug}`} style={{ fontFamily: "var(--font-body)", fontWeight: 600, padding: "10px 16px", borderRadius: 10, border: "2px solid var(--navy-900)", color: "var(--navy-900)", textDecoration: "none" }}>Call {PHONE_DISPLAY}</a>
           </div>
         </div>
+        <section aria-labelledby="post-subscribe" style={{ marginTop: 24, padding: 20, border: "1px solid var(--gold-200)", borderRadius: 14, background: "var(--white)" }}>
+          <h2 id="post-subscribe" style={{ fontFamily: "var(--font-display)", fontWeight: 600, fontSize: "var(--text-lg)", color: "var(--navy-900)", margin: "0 0 6px" }}>Get the next rule change by email</h2>
+          <p style={{ fontFamily: "var(--font-body)", fontSize: 15, lineHeight: 1.5, color: "var(--ink-500)", margin: "0 0 12px" }}>New tax and GST rules in plain words. At most one email a week.</p>
+          <SubscribeForm source="blog" />
+        </section>
         {POSTS.some((o) => o.slug !== p.slug) && (
           <nav aria-label="More guides" style={{ marginTop: 32 }}>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: 600, color: "var(--navy-900)", marginBottom: 8 }}>More guides</div>

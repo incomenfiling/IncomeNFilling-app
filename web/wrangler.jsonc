@@ -16,6 +16,14 @@
       "service": "incomenfilling-app"
     }
   ],
+  // Email signup list (lib/subscribers.js, table in db/subscribers.sql).
+  "d1_databases": [
+    {
+      "binding": "SUBSCRIBERS_DB",
+      "database_name": "inf-subscribers",
+      "database_id": "82d1e5d2-99b2-42cb-a19b-7c2a5871082e"
+    }
+  ],
   "images": {
     "binding": "IMAGES"
   },

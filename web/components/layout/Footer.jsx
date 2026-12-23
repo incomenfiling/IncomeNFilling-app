@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { CopyEmail } from "@/components/shared/CopyEmail";
 import Image from "next/image";
+import { SubscribeForm } from "@/components/shared/SubscribeForm";
 import { SocialIcon } from "@/components/shared/SocialIcon";
 import { SOCIALS } from "@/components/shared/icons";
 import { HUB_CATEGORIES } from "@/data/categories";
@@ -90,6 +91,13 @@ export function Footer() {
               Due dates and rule changes, explained in plain words.
             </p>
             <Link prefetch={false} href="/blog" style={{ display: "inline-block", fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, color: "var(--navy-950)", background: "var(--gold-500)", borderRadius: "var(--radius-md)", padding: "0 18px", minHeight: 44, display: "inline-flex", alignItems: "center", textDecoration: "none" }}>Read our latest guides →</Link>
+            <div style={{ marginTop: 22, fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: "var(--tracking-widest)", textTransform: "uppercase", color: "var(--gold-400)", marginBottom: 10 }}>
+              Rule changes by email
+            </div>
+            <p style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", lineHeight: 1.5, margin: "0 0 12px", maxWidth: 260 }}>
+              New tax and GST rules in plain words. At most one email a week.
+            </p>
+            <SubscribeForm source="footer" dark />
             <a href={PHONE_HREF} style={{ display: "inline-block", marginTop: 18, padding: "4px 0", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none" }}>☎ {PHONE_DISPLAY}</a>
             <span style={{ display: "block", marginTop: 2, padding: "4px 0" }}><CopyEmail email={EMAIL}
               linkStyle={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none" }}
