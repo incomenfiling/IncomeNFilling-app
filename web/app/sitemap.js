@@ -39,7 +39,7 @@ const CHANGED = {
   "/hyderabad": "2026-12-23",
   "/gst-registration-telangana": "2026-12-23",
   "/services/itr-filing": "2026-12-23",
-  "/services/income-tax": "2026-12-16",
+  "/services/income-tax": "2026-12-23",
   "/services/gst-compliance": "2026-12-22",
   "/services/incorporation-registrations": "2026-12-16",
   "/services/corporate-compliance": "2026-12-16",

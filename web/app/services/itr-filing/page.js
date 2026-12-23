@@ -12,6 +12,7 @@ import { BOOKING_URL } from "@/data/content";
 import { serviceLink } from "@/data/serviceLinks";
 import { CASES } from "@/data/caseStudies";
 import { CaseStrip } from "@/components/shared/CaseCard";
+import { ReviewStrip } from "@/components/shared/ReviewStrip";
 
 const ITR_FROM = serviceLink("ITR-1 (Salaried)").price?.from;
 
@@ -31,11 +32,11 @@ const WHO = [
   "Anyone claiming a refund, or needing an ITR for a loan or visa",
 ];
 const FORMS = [
-  ["ITR-1", "salary, one house property and other income, within the limits"],
-  ["ITR-2", "capital gains, more than one house property, or foreign assets"],
-  ["ITR-3", "business or professional income"],
-  ["ITR-4", "presumptive taxation"],
-  ["ITR-5", "partnership firms and LLPs"],
+  ["ITR-1", "salary, one house property and other income, within the limits", "/pricing/income-tax/itr-1-salaried"],
+  ["ITR-2", "capital gains, more than one house property, or foreign assets", "/pricing/income-tax/itr-2-capital-gains-and-investors"],
+  ["ITR-3", "business or professional income", "/pricing/income-tax/itr-3-business-and-traders"],
+  ["ITR-4", "presumptive taxation", "/pricing/income-tax/itr-4-presumptive-income"],
+  ["ITR-5", "partnership firms and LLPs", "/pricing/income-tax/itr-5-firms-and-llps"],
 ];
 const DOCS = [
   "PAN and Aadhaar, and your bank account details",
@@ -48,11 +49,12 @@ const DOCS = [
   "Advance tax or self-assessment tax paid",
 ];
 const STEPS = [
-  "You share documents on WhatsApp or the form.",
-  "We confirm the scope and fee in writing.",
-  "One person prepares your return and works out the tax.",
-  "A second person checks it before filing, and you approve it.",
-  "We file, help you e-verify, and check again after filing. You receive the acknowledgement.",
+  "You share documents on WhatsApp, by email or in a shared folder, and we confirm the scope and fee in writing.",
+  "One person cross-checks your papers with your AIS, TIS and Form 26AS, picks the ITR form and prepares the return.",
+  "A different person checks the return before anything is filed.",
+  "You get a short summary with your tax or refund figure. We file only after you say yes to it.",
+  "We file, help you e-verify, and send you the acknowledgement and the filed return.",
+  "We check the return once more after filing.",
 ];
 const FEE = [
   "The type of income: salary only, capital gains, or business",
@@ -138,17 +140,18 @@ export default function ITRFilingPage() {
             <p style={{ ...P, marginTop: 12 }}>Whether you must file depends on your income and other conditions. If you are unsure, send us your documents and we will tell you.</p>
             <h2 style={H2}>Which ITR form applies</h2>
             <ul style={{ margin: 0, paddingLeft: 22 }}>
-              {FORMS.map(([f, d]) => <li key={f} style={LI}><strong style={{ color: "var(--navy-900)" }}>{f}:</strong> {d}</li>)}
+              {FORMS.map(([f, d, h]) => <li key={f} style={LI}><Link prefetch={false} href={h} style={{ color: "var(--navy-800)", fontWeight: 700 }}>{f}</Link>: {d}</li>)}
             </ul>
-            <p style={{ ...P, marginTop: 12 }}>We pick the right form for you.</p>
+            <p style={{ ...P, marginTop: 12 }}>We pick the right form for you. Each form links to its packages and fees.</p>
             <h2 style={H2}>Documents to keep ready</h2>
             <List items={DOCS} />
-            <h2 style={H2}>How it works</h2>
+            <h2 style={H2}>Made by one, checked by another: how we file your return</h2>
             <ol style={{ margin: 0, paddingLeft: 22 }}>{STEPS.map((t) => <li key={t} style={LI}>{t}</li>)}</ol>
+            <p style={{ ...P, marginTop: 12 }}>If something goes wrong and the team has not sorted it out, you can take it up directly with <Link href="/about" style={{ color: "var(--navy-800)", fontWeight: 600 }}>our founder, Anish Jhunjhunwala</Link>. What we do if the mistake is ours is in the questions below.</p>
             <h2 style={H2}>Timeline</h2>
             <p style={P}>It depends on when your documents arrive and how complex the return is. We give you the expected date when we confirm the scope. Do not leave it to the last week, because portal problems or missing documents can push you past the due date.</p>
             <h2 style={H2}>Old or new tax regime</h2>
-            <p style={P}>The new regime is the default. For the financial year 2025-26, a resident individual with taxable income up to ₹12 lakh pays no tax under it because of the rebate, and a salaried person also gets a standard deduction of ₹75,000. The old regime can still work out cheaper if you have large deductions such as home loan interest, HRA and 80C investments. We work out your tax under both on your own numbers before filing, and file under the lower one where you are allowed to choose.</p>
+            <p style={P}>The new regime is the default. For the financial year 2025-26, a resident individual with taxable income up to ₹12 lakh pays no tax under it because of the rebate, and a salaried person also gets a standard deduction of ₹75,000. The old regime can still work out cheaper if you have large deductions such as home loan interest, HRA and 80C investments. For a salaried return, our <Link href="/pricing/income-tax/itr-1-salaried" style={{ color: "var(--navy-800)", fontWeight: 600 }}>Tax Optimization Pack</Link> works out your tax under both on your own numbers and shows you the figures before we file.</p>
             <h2 style={H2}>Refunds and e-verification</h2>
             <List items={[
               "A return is complete only after it is e-verified, within 30 days of filing. We help you do it with Aadhaar OTP or net banking.",
@@ -167,6 +170,8 @@ export default function ITRFilingPage() {
             <p style={P}>Missed the due date? A <Link href="/services/belated-revised-itr-filing" style={{ color: "var(--navy-800)", fontWeight: 600 }}>belated or revised return</Link> is priced the same as a normal one. Sold shares, property or crypto? See <Link href="/services/capital-gains-advisory" style={{ color: "var(--navy-800)", fontWeight: 600 }}>capital gains</Link>. Living abroad? See <Link href="/services/nri-income-tax-filing" style={{ color: "var(--navy-800)", fontWeight: 600 }}>NRI income tax filing</Link>. Already received something from the department? See <Link href="/services/income-tax-notice-handling" style={{ color: "var(--navy-800)", fontWeight: 600 }}>income tax notice reply</Link>. Deducting tax on payments you make? That is <Link href="/services/tds-return-filing" style={{ color: "var(--navy-800)", fontWeight: 600 }}>TDS return filing</Link>.</p>
             <h2 style={H2}>Cases we have handled</h2>
             <CaseStrip cases={ITR_CASES} />
+            <h2 style={H2}>What ITR clients say</h2>
+            <ReviewStrip pick={["Suparba Das", "Sandip Chakraborti", "Aditya singh"]} />
             <h2 style={H2}>Other income tax services</h2>
             <LinkList items={RELATED} />
             <h2 style={H2}>Guides</h2>

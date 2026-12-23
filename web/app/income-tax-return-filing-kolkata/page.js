@@ -35,7 +35,7 @@ export default function Page() {
       problems={[
         { q: "Not sure which ITR?", a: "We pick the right form from your income." },
         { q: "Form 16 and AIS differ?", a: "We cross-check them before filing." },
-        { q: "Old or new regime?", a: "We compare both on your numbers." },
+        { q: "Old or new regime?", a: "Our Tax Optimization Pack compares both on your numbers." },
         { q: "Got a notice?", a: "We read it and prepare the reply." },
       ]}
       tilesTitle="Returns we file"

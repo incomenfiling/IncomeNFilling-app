@@ -7,6 +7,16 @@
 
 export const MODULE_EXTRAS = {
   "income-tax": {
+    related: [
+      { name: "NRI Income Tax Filing", href: "/services/nri-income-tax-filing" },
+      { name: "NRI Filing from the USA", href: "/services/nri-income-tax-filing-usa" },
+      { name: "Income Tax Notice Reply", href: "/services/income-tax-notice-handling" },
+      { name: "Tax Planning", href: "/services/tax-planning" },
+      { name: "ITR filing in Kolkata", href: "/tax-consultant-kolkata" },
+      { name: "ITR filing in Ahmedabad", href: "/ahmedabad" },
+      { name: "ITR filing in Bhagalpur", href: "/bhagalpur" },
+      { name: "Client cases", href: "/case-studies" },
+    ],
     metaTitle: "Income Tax Services in India: ITR, NRI, Notices, TDS",
     metaDescription: "Income tax return filing, NRI and foreign income returns, notice replies, capital gains and TDS for individuals and businesses anywhere in India.",
     intro: "Most people need one thing: their income tax return (ITR) filed correctly and on time. We file returns for salaried people, investors, traders, professionals, NRIs and firms anywhere in India, reply to notices, and handle TDS. Every return is prepared by one person and checked by another before it is filed.",
