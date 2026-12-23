@@ -79,7 +79,7 @@ export function siteGraph() {
         sameAs: [
           "https://www.facebook.com/INCOMENFILING",
           "https://www.instagram.com/incomenfiling/",
-          "https://www.linkedin.com/company/incomenfiling/",
+          "https://www.linkedin.com/company/incomenfiling/", "https://clutch.co/profile/income-n-filing",
           "https://www.youtube.com/channel/UCEOCg1sR6gl1nGg5XkytcPg",
           "https://x.com/incomenfiling",
           MAPS_URL,
