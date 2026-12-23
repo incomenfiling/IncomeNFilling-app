@@ -10,7 +10,7 @@ logo = base64.b64encode(open(f"{ROOT}/public/logo.jpg", "rb").read()).decode()
 TPL = """<html><body style="margin:0;font-family:'DM Sans','DejaVu Sans',sans-serif;color:#0F2338">
 <div style="background:#0A1826;color:#fff;padding:26px 40px;display:flex;align-items:center;gap:16px;border-bottom:6px solid #EFA82E">
 <img src="data:image/jpeg;base64,{logo}" style="width:54px;height:54px;border-radius:50%">
-<div><div style="font-size:22px;font-weight:700">Income N <span style="color:#F5BF5C">Filing</span></div><div style="font-size:12px;color:#C9D6E4">Tax and compliance · Kasba, Kolkata · Since 2017</div></div></div>
+<div><div style="font-size:22px;font-weight:700">Income N <span style="color:#F5BF5C">Filing</span></div><div style="font-size:12px;color:#C9D6E4">Tax and compliance · New Ballygunge Palace, Kolkata · Since 2017</div></div></div>
 <div style="padding:34px 40px">
 <h1 style="font-size:26px;margin:0 0 6px">{title}</h1>
 <p style="font-size:13px;color:#5B6E80;margin:0 0 22px">Tick each item as you collect it.</p>

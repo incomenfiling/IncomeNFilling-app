@@ -30,10 +30,10 @@ export function GET() {
   const categories = HUB_CATEGORIES.filter((c) => MODULE_SLUGS[c.title]).map((c) => `- [${c.title}](${SITE}/services/${MODULE_SLUGS[c.title]}): ${c.description}`).join("\n");
   const offices = OFFICES.map((o) => `- ${o.city}${o.head ? " (head office)" : ""}: ${o.addr}, ${o.city}, ${o.region}, India`).join("\n");
   const clean = (l) => l.replace(/\s*\(?recommended\)?/i, "").trim();
-  const prices = PRICE_LIST.map((p) => `- ${p.display || p.name} (${p.per}): ` + p.rows.slice(0, 6).map((r) => `${clean(r[0])} ${r[1]}${r[2] === "Final price" ? " (final price)" : ""}`).join("; ")).join("\n");
+  const prices = PRICE_LIST.map((p) => `- ${p.display || p.name} (${p.per}): ` + p.rows.slice(0, 6).map((r) => `${clean(r[0])} ${r[1]}${r[2] === "Final price" ? " (total price)" : ""}`).join("; ")).join("\n");
   const body = `# Income N Filing
 
-> Income N Filing is a tax and compliance firm at New Ballygunge Palace, Kolkata, West Bengal, India, serving individuals and businesses across India. Founded by Anish Jhunjhunwala. Services: income tax return (ITR) filing, income tax notice reply support, GST registration and filing, TDS, company/LLP registration, ROC filing, bookkeeping and related compliance. Rated ${GOOGLE_REVIEWS.rating} from ${GOOGLE_REVIEWS.count} Google reviews.
+> Income N Filing is a tax and compliance firm at New Ballygunge Palace, Kolkata, West Bengal, India, serving individuals and businesses across India. Founded in 2017 by Anish Jhunjhunwala. A team of 50+ people serving 500+ clients; every file is prepared by one person and checked by a second before filing. Services: income tax returns (ITR), including NRI and foreign income, income tax notice replies, GST registration and returns, TDS, accounting in Tally, payroll, company and LLP registration, ROC filing, digital signature certificates (DSC), licences and registrations. Rated ${GOOGLE_REVIEWS.rating} from ${GOOGLE_REVIEWS.count} Google reviews.
 
 ## Contact
 - Website: ${SITE}
@@ -43,6 +43,7 @@ export function GET() {
 
 ## Offices
 ${offices}
+- Teams, no public office address: Hyderabad and Mumbai
 
 ## Service categories
 ${categories}
@@ -56,7 +57,7 @@ ${services}
 - [All guides](${SITE}/blog): due dates and rule changes explained in plain words
 ${posts || "- Coming soon"}
 
-## Prices (rupees; fee before 18% GST unless marked final price; government charges are separate and the fee is fixed in writing before work starts)
+## Prices (rupees; fee before 18% GST unless marked total price; government charges are separate and the fee is fixed in writing before work starts)
 ${prices}
 Full tables with what each plan includes: ${SITE}/pricing
 
