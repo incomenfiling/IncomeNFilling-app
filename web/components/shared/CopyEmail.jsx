@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { EmailIcon } from "@/components/shared/icons";
 
 // A mailto link alone strands a large share of visitors. Clicking one hands off to whatever
 // the operating system has registered as the mail handler, which on Windows is usually
@@ -22,7 +23,7 @@ export function CopyEmail({ email, linkStyle, buttonStyle }) {
   };
   return (
     <span style={{ display: "inline-flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
-      <a href={`mailto:${email}`} style={{ ...linkStyle, display: "inline-flex", alignItems: "center", minHeight: 24 }}>✉ {email}</a>
+      <a href={`mailto:${email}`} style={{ ...linkStyle, display: "inline-flex", alignItems: "center", gap: 6, minHeight: 24 }}><span aria-hidden="true" style={{ display: "inline-flex" }}><EmailIcon size={14} /></span>{email}</a>
       <button
         type="button"
         onClick={copy}

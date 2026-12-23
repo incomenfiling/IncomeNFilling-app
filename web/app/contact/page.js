@@ -127,7 +127,7 @@ export default function ContactPage() {
             Let&apos;s start a <span style={{ color: "var(--gold-400)", whiteSpace: "nowrap" }}>conversation</span>
           </h1>
           <p style={{ color: "var(--navy-300)", margin: "0 auto 30px", maxWidth: 520, fontFamily: "var(--font-body)", fontSize: "var(--text-lg)", lineHeight: 1.5 }}>
-            Tell us what you&apos;re working on and the right advisor will take it from here — call, WhatsApp, email or visit one of our offices.
+            Tell us what you&apos;re working on and the right advisor will take it from here: call, WhatsApp, email or visit one of our offices.
           </p>
           <div style={{ display: "inline-flex", flexWrap: "wrap", gap: 0, justifyContent: "center", alignItems: "center", background: "rgba(255,255,255,.04)", border: "1px solid rgba(255,255,255,.1)", borderRadius: "var(--radius-pill)", padding: "6px 6px" }}>
             {[["A 20-minute first call"], ["Replies Mon–Sat, 10:00–19:00"], ["No obligation, ever"]].map((s, i, arr) => (
@@ -176,7 +176,7 @@ export default function ContactPage() {
                   </span>
                 </div>
                 <h2 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: "0 0 10px" }}>
-                  Thanks{f.name ? ", " + f.name.split(" ")[0] : ""}! 🎉
+                  Thanks{f.name ? ", " + f.name.split(" ")[0] : ""}!
                 </h2>
                 <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--ink-500)", margin: "0 0 26px", maxWidth: 360, lineHeight: 1.55 }}>
                   Your request{cat ? " about " + cat : ""} is in. An advisor from our team will get back to you in working hours, Mon–Sat 10:00–19:00 IST.
@@ -205,7 +205,7 @@ export default function ContactPage() {
 <input type="text" name="company_url_2" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
                 <div>
                   <h2 style={{ margin: 0, fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>Request a consultation</h2>
-                  <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 4 }}>No obligation — we&apos;ll scope it on a quick call.</div>
+                  <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 4 }}>No obligation. We&apos;ll scope it on a quick call.</div>
                 </div>
                 <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
                   <Label>What do you need help with?</Label>
@@ -270,7 +270,7 @@ export default function ContactPage() {
                 </button>
                 <LeadError message={error} style={{ textAlign: "center" }} />
                 <p style={{ margin: 0, textAlign: "center", fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.5, color: "var(--ink-500)" }}>What happens next: we call or WhatsApp you in working hours (Mon–Sat, 10:00–19:00 IST) to understand your case, then send you the fee in writing before any work starts.</p>
-                <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)" }}>🔒 Your details stay private — used only to contact you back.</div>
+                <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)" }}>Your details stay private, used only to contact you back.</div>
                 <ConsentNote />
               </form>
             )}

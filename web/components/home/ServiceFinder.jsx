@@ -136,7 +136,7 @@ export function ServiceFinder() {
           </div>
         </>
       ) : (
-        directHits.length === 0 && <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", textAlign: "center", padding: "18px 0" }}>No matches — try a different term.</div>
+        directHits.length === 0 && <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", textAlign: "center", padding: "18px 0" }}>No matches. Try a different term.</div>
       )}
       <Link href="/services" style={{ display: "block", textDecoration: "none", textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)", minHeight: 44, lineHeight: "44px" }}>
         or see all {SERVICE_COUNT} services →

@@ -2,6 +2,7 @@
 import { useRouter } from "next/navigation";
 import { HeroCTAButton } from "@/components/ui/HeroCTAButton";
 import Link from "next/link";
+import { ServiceIcon } from "@/components/shared/icons";
 import { serviceLink } from "@/data/serviceLinks";
 
 const ITR_PLANS = ["ITR-1 (Salaried)", "ITR-2 (Capital Gains)", "ITR-3 (Business)", "ITR-4 (Presumptive)"].map(serviceLink).filter((s) => s.price);
@@ -26,7 +27,7 @@ export function ITRPromo() {
             <span aria-hidden style={{ position: "absolute", top: 0, bottom: 0, left: 0, width: 60, background: "linear-gradient(100deg,transparent,rgba(255,255,255,.85),transparent)", animation: "npSheen 3.6s var(--ease-standard) infinite", pointerEvents: "none" }} />
             <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 3, paddingRight: 14, borderRight: "1px solid var(--ink-100)" }}>
               <span style={{ position: "relative", overflow: "hidden", width: 26, height: 26, borderRadius: 6, background: "var(--navy-050)", color: "var(--navy-700)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 14, animation: "npShieldGlow 2.6s ease-in-out infinite" }}>
-                🛡
+                <ServiceIcon code="SHD" size={16} />
                 <span aria-hidden style={{ position: "absolute", top: -4, bottom: -4, left: 0, width: 10, background: "linear-gradient(100deg,transparent,rgba(255,255,255,.9),transparent)", animation: "npShieldShine 3.6s var(--ease-standard) infinite", pointerEvents: "none" }} />
               </span>
               <span style={{ fontFamily: "var(--font-body)", fontSize: 13, letterSpacing: ".06em", textTransform: "uppercase", color: "var(--navy-700)", fontWeight: "var(--weight-semibold)", textAlign: "center" }}>

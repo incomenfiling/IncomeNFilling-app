@@ -1,5 +1,5 @@
 "use client";
-import { PinIcon } from "@/components/shared/icons";
+import { PinIcon, CallIcon } from "@/components/shared/icons";
 import { OFFICES, METROS, MAPS_URL } from "@/data/content";
 
 // Ahmedabad is in both lists: it is an office AND a metro. Listing it under
@@ -77,7 +77,7 @@ export function OfficeMap({ contactChannels }) {
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginTop: "auto" }}>
                 {o.phone && (
                   <a href={`tel:${String(o.phone).replace(/[^+0-9]/g, "")}`} aria-label={`Call ${o.city} office`} className="off-call" style={{ ...BTN, color: "var(--navy-800)", background: "var(--paper-alt)" }}>
-                    <span aria-hidden="true">☎</span>Call
+                    <span aria-hidden="true" style={{ display: "inline-flex" }}><CallIcon size={14} /></span>Call
                   </a>
                 )}
                 <a href={o.maps || MAPS_URL} target="_blank" rel="noreferrer" style={{ ...BTN, color: "var(--white)", background: "var(--navy-900)" }} aria-label={`Directions to ${o.city} office`}>Directions →</a>

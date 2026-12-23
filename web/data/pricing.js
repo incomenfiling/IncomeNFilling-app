@@ -105,7 +105,7 @@ export const PRICE_LIST = [
     ["Quarterly (QRMP) NIL return, quarter by quarter", "₹600 / quarter", "₹708"] ] },
   { name: "GST Reconciliation only", sub: "We match your purchase records with the GST portal data. Filing is not included.", per: "per month, without filing", rows: [
     ["Reconciliation-only", "₹4,300", "₹5,074"], ["Extra documents", "₹800", "₹944"] ],
-    note: "Your own filer files the returns; we check the data. If you would rather we did both, Plan B of GST Return Filing (GSTR-1 and 3B) is ₹5,000 a month and carries these same checks plus the filing — less than buying reconciliation and filing separately." },
+    note: "Your own filer files the returns; we check the data. If you would rather we did both, Plan B of GST Return Filing (GSTR-1 and 3B) is ₹5,000 a month and carries these same checks plus the filing, which is less than buying reconciliation and filing separately." },
   { name: "Input Tax Credit Sweep", sub: "A once-a-year check for input tax credit you have not yet claimed.", per: "once a financial year, before the 30 November cut-off", rows: [
     ["One GSTIN, one financial year", "\u20b97,000", "\u20b98,260"], ["Each additional GSTIN", "\u20b92,500", "\u20b92,950"] ],
     note: "Section 16(4) closes credit for a financial year on 30 November of the next year, or the day the annual return for that year is filed, whichever is earlier. This is one pass over the whole year's credit before that date. Credit missed after the cut-off cannot be claimed at any fee, which is why this is a dated job and not an open-ended one. Month-by-month matching through the year is in GST Reconciliation only, or in Plan B of GST Return Filing (GSTR-1 and 3B)." },

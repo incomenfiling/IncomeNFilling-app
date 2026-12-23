@@ -29,10 +29,10 @@ export function ChatLeadForm({ topic }) {
   };
   const box = { marginTop: 4, maxWidth: "92%", marginLeft: 39, background: "var(--white)", border: "1px solid var(--gold-200)", borderRadius: 14, padding: 14, fontFamily: "var(--font-body)" };
   const input = { width: "100%", boxSizing: "border-box", padding: "10px 12px", borderRadius: 10, border: "1px solid var(--ink-100)", fontSize: 14, marginTop: 8, fontFamily: "inherit" };
-  if (state === "done") return <div style={{ ...box, fontSize: 14, color: "var(--navy-900)" }}>Thank you! ✅ Our advisor will call you in working hours (Mon–Sat, 10 AM – 7 PM).</div>;
+  if (state === "done") return <div style={{ ...box, fontSize: 14, color: "var(--navy-900)" }}>Thank you! Our advisor will call you in working hours (Mon–Sat, 10 AM – 7 PM).</div>;
   return (
     <form onSubmit={submit} style={box}>
-      <div style={{ fontSize: 14, fontWeight: 600, color: "var(--navy-900)" }}>Want a call back? Leave your details 📞</div>
+      <div style={{ fontSize: 14, fontWeight: 600, color: "var(--navy-900)" }}>Want a call back? Leave your details.</div>
       <input name="name" required id="cl-name" aria-label="Your name" placeholder="Your name" autoComplete="name" style={input} />
       <input name="phone" required type="tel" inputMode="tel" id="cl-phone" aria-label="Phone number" placeholder="Phone number" autoComplete="tel" style={input} />
       <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: -9999, opacity: 0 }} />

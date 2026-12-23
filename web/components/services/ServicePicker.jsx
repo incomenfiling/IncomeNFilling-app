@@ -141,7 +141,7 @@ export function ServicePicker({ startCat, selected, setSelected, onClose }) {
                   <b style={{ fontFamily: "var(--font-display)", fontSize: 18, color: "var(--navy-900)" }}>{totalSel}</b> service{totalSel > 1 ? "s" : ""} selected across modules
                 </span>
               ) : (
-                <span>Select the services you need — then request a quote.</span>
+                <span>Select the services you need, then request a quote.</span>
               )}
             </div>
             <div style={{ display: "flex", gap: 10 }}>

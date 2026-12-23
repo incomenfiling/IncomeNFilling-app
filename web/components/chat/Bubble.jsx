@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { ServiceIcon } from "@/components/shared/icons";
 import { TILES } from "@/components/chat/intentEngine";
 import { ChatLeadForm } from "@/components/chat/ChatLeadForm";
 import { WHATSAPP_URL, BOOKING_URL } from "@/data/content";
@@ -50,7 +51,7 @@ export function Bubble({ m, onChip }) {
               }}
               style={{ textAlign: "left", display: "flex", flexDirection: "column", gap: 6, padding: "13px 13px", borderRadius: 14, border: "1px solid var(--ink-100)", background: "var(--white)", cursor: "pointer", boxShadow: "0 2px 8px rgba(11,31,58,.06)", transition: "all .18s var(--ease-standard)" }}
             >
-              <span style={{ width: 34, height: 34, borderRadius: 9, background: "linear-gradient(135deg,var(--navy-050),var(--gold-100))", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 18 }}>{t.emoji}</span>
+              <span style={{ width: 34, height: 34, borderRadius: 9, background: "linear-gradient(135deg,var(--navy-050),var(--gold-100))", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--navy-800)" }} aria-hidden="true"><ServiceIcon code={t.icon} size={20} /></span>
               <span style={{ fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 14, color: "var(--navy-900)", lineHeight: 1.25 }}>{t.title}</span>
               <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-400)", lineHeight: 1.3 }}>{t.sub}</span>
             </button>

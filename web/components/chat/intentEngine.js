@@ -176,8 +176,8 @@ export function nowTime() {
 }
 
 export const TILES = [
-  { emoji: "🧾", title: "GST registration", sub: "Who needs it, documents, price", send: "GST registration" },
-  { emoji: "💰", title: "ITR filing", sub: "Which form, price, due dates", send: "File my ITR" },
-  { emoji: "🏢", title: "Start a company", sub: "Pvt Ltd or LLP, time, price", send: "Start a company" },
-  { emoji: "🛡️", title: "I got a tax notice", sub: "What to do first", send: "I got a tax notice" },
+  { icon: "GST", title: "GST registration", sub: "Who needs it, documents, price", send: "GST registration" },
+  { icon: "ITR", title: "ITR filing", sub: "Which form, price, due dates", send: "File my ITR" },
+  { icon: "INC", title: "Start a company", sub: "Pvt Ltd or LLP, time, price", send: "Start a company" },
+  { icon: "SHD", title: "I got a tax notice", sub: "What to do first", send: "I got a tax notice" },
 ];

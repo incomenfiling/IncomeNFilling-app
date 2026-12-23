@@ -75,6 +75,7 @@ const SERVICE_ICON_PATHS = {
   AGR: <g><path d="M8 5h8v14a2 2 0 01-2 2H10a2 2 0 01-2-2z" /><path d="M11 3h2v2h-2z" /><path d="M10 10h4M10 13h4M10 16h2" /></g>,
   ACC: <g><rect x="5" y="4" width="14" height="16" rx="1.5" /><path d="M8 4v16" /><path d="M11 8h5M11 12h5M11 16h3" /></g>,
   LIC: <g><circle cx="12" cy="10" r="5" /><path d="M9.5 14l-1 7 3.5-2 3.5 2-1-7" /><path d="M10 10l1.4 1.4L14 8.8" /></g>,
+  SHD: <g><path d="M12 3l7 3v5c0 4.6-3.1 7.8-7 9-3.9-1.2-7-4.4-7-9V6z" /><path d="M9 12l2.2 2.2L15 10.4" /></g>,
   ADV: <g><path d="M12 3a6 6 0 016 6c0 4-3 5-3 8H9c0-3-3-4-3-8a6 6 0 016-6z" /><path d="M9 20h6M10 22h4" /></g>,
 };
 

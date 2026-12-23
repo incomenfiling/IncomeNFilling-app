@@ -20,7 +20,7 @@ const NEXT_STEPS = [
   { t: "Advisor calls you", d: "During office hours (Mon–Sat, 10:00–19:00), to confirm scope and answer questions." },
   { t: "Documents verified", d: "We check what you've shared against your checklist below." },
   { t: "Filed with authorities", d: "Prepared, submitted, and tracked until it's through." },
-  { t: "Confirmation shared", d: "Certificate or acknowledgement sent to you — status: deployed." },
+  { t: "Confirmation shared", d: "Certificate or acknowledgement sent to you. Status: deployed." },
 ];
 
 const SUBMIT_PHASES = [
@@ -224,7 +224,7 @@ export default function ServicesApplyPage() {
               </div>
             </div>
             <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)", marginBottom: 4 }}>{submitPhase >= 3 ? "All set!" : "Submitting your request"}</div>
-            <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 24 }}>{submitPhase >= 3 ? "Taking you to your confirmation…" : "Hang tight — this only takes a moment."}</div>
+            <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 24 }}>{submitPhase >= 3 ? "Taking you to your confirmation…" : "Hang tight, this only takes a moment."}</div>
             <div style={{ display: "flex", flexDirection: "column", gap: 12, textAlign: "left", marginBottom: 22 }}>
               {SUBMIT_PHASES.map((p, i) => {
                 const pdone = submitPhase > i;
@@ -275,7 +275,7 @@ export default function ServicesApplyPage() {
               Let&apos;s get your <span style={{ color: "var(--gold-400)" }}>paperwork</span> moving
             </h1>
             <p style={{ color: "var(--navy-300)", margin: "0 auto 24px", maxWidth: 540, fontFamily: "var(--font-body)", fontSize: "var(--text-base)", lineHeight: 1.5 }}>
-              Three quick steps — review what you picked, tick off the documents you have, and tell us where to call. No uploads, no payment to submit.
+              Three quick steps: review what you picked, tick off the documents you have, and tell us where to call. No uploads, no payment to submit.
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 10, justifyContent: "center" }}>
               {[
@@ -320,7 +320,7 @@ export default function ServicesApplyPage() {
                 </span>
               </div>
               <h2 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: 0 }}>
-                Thanks{sentSummary && sentSummary.name ? ", " + sentSummary.name.split(" ")[0] : ""}! 🎉
+                Thanks{sentSummary && sentSummary.name ? ", " + sentSummary.name.split(" ")[0] : ""}!
               </h2>
               <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--ink-500)", margin: 0, maxWidth: 420 }}>
                 {sentSummary && sentSummary.names.length ? (
@@ -355,9 +355,9 @@ export default function ServicesApplyPage() {
           </div>
         ) : grouped.length === 0 ? (
           <div style={{ maxWidth: 520, margin: "0 auto", background: "var(--white)", borderRadius: "var(--radius-xl)", boxShadow: "0 24px 55px rgba(11,31,58,.14)", padding: "56px 32px", textAlign: "center" }}>
-            <div style={{ width: 64, height: 64, margin: "0 auto 18px", borderRadius: "50%", background: "var(--paper-alt)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 26 }}>🗂</div>
+            <div style={{ width: 64, height: 64, margin: "0 auto 18px", borderRadius: "50%", background: "var(--paper-alt)", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--navy-700)" }} aria-hidden="true"><ServiceIcon code="DOC" size={28} /></div>
             <h2 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)", marginBottom: 8 }}>No services selected yet</h2>
-            <p style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", maxWidth: 360, margin: "0 auto 22px" }}>Pick one or more services from the directory and hit &quot;Request selected&quot; — we&apos;ll bring you back here with a tailored checklist.</p>
+            <p style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", maxWidth: 360, margin: "0 auto 22px" }}>Pick one or more services from the directory and hit &quot;Request selected&quot;. We&apos;ll bring you back here with a tailored checklist.</p>
             <button onClick={goServices} style={pillBtn(true)}>Browse services →</button>
           </div>
         ) : (
@@ -421,7 +421,7 @@ export default function ServicesApplyPage() {
                   <div style={{ background: "var(--white)", borderRadius: "var(--radius-xl)", boxShadow: "0 24px 55px rgba(11,31,58,.10)", border: "1px solid var(--ink-100)", padding: "32px 32px 28px" }}>
                     <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", marginBottom: 3 }}>Here&apos;s what you picked</div>
                     <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 20 }}>
-                      {serviceNames.length} service{serviceNames.length > 1 ? "s" : ""} across {grouped.length} module{grouped.length > 1 ? "s" : ""}. Add more anytime — nothing is locked in.
+                      {serviceNames.length} service{serviceNames.length > 1 ? "s" : ""} across {grouped.length} module{grouped.length > 1 ? "s" : ""}. Add more anytime, nothing is locked in.
                     </div>
                     <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
                       {grouped.map(({ cat, services }, gi) => {
@@ -516,7 +516,7 @@ export default function ServicesApplyPage() {
                         <span style={{ flexShrink: 0, width: 38, height: 38, borderRadius: "50%", background: "var(--gold-500)", color: "var(--navy-950)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 22, fontWeight: 700, lineHeight: 1 }}>+</span>
                         <span style={{ textAlign: "left" }}>
                           <span style={{ display: "block", fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-base)", color: "var(--navy-900)" }}>Add more services</span>
-                          <span style={{ display: "block", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginTop: 1 }}>Need something else too? Browse the directory — your current picks stay saved.</span>
+                          <span style={{ display: "block", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-500)", marginTop: 1 }}>Need something else too? Browse the directory. Your current picks stay saved.</span>
                         </span>
                       </button>
                     </div>
@@ -546,7 +546,7 @@ export default function ServicesApplyPage() {
                         </span>
                       )}
                     </div>
-                    <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 20 }}>Just tick what&apos;s on hand — this is only to help your advisor prep. You can skip it entirely and still continue.</div>
+                    <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 20 }}>Just tick what&apos;s on hand. This is only to help your advisor prep. You can skip it entirely and still continue.</div>
                     <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
                       {grouped.map(({ cat }) => {
                         const done = (cat.docs || []).every((d) => checked[cat.title + "::" + d]);
@@ -612,7 +612,7 @@ export default function ServicesApplyPage() {
 <input type="text" name="company_url_2" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
                       <div>
                         <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)" }}>Where should we reach you?</div>
-                        <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 4 }}>No obligation — an advisor calls to confirm scope, no payment needed to submit.</div>
+                        <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 4 }}>No obligation: an advisor calls to confirm scope, no payment needed to submit.</div>
                       </div>
                       <LeadError message={submitError} style={{ background: "rgba(192,57,43,.08)", border: "1px solid rgba(192,57,43,.25)", borderRadius: "var(--radius-md)", padding: "10px 14px" }} />
                       <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "1fr 1fr", gap: 12 }}>
@@ -658,7 +658,7 @@ export default function ServicesApplyPage() {
                             <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6z" /><path d="M9 12l2 2 4-4" /></svg>
                           </span>
                           <span style={{ position: "relative", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-800)" }}>
-                            Your details stay private — <b style={{ color: "var(--status-positive)" }}>used only to contact you back</b>.
+                            Your details stay private, <b style={{ color: "var(--status-positive)" }}>used only to contact you back</b>.
                           </span>
                         </span>
                       </div>

@@ -4,7 +4,7 @@ import { CopyEmail } from "@/components/shared/CopyEmail";
 import Image from "next/image";
 import { SubscribeForm } from "@/components/shared/SubscribeForm";
 import { SocialIcon } from "@/components/shared/SocialIcon";
-import { SOCIALS } from "@/components/shared/icons";
+import { SOCIALS, CallIcon } from "@/components/shared/icons";
 import { HUB_CATEGORIES } from "@/data/categories";
 import { categoryHref } from "@/data/serviceSlugs";
 import { POPULAR_SERVICES } from "@/data/menu";
@@ -54,7 +54,7 @@ export function Footer() {
               </div>
             </div>
             <p style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--navy-300)", lineHeight: 1.6, maxWidth: 280, marginBottom: 18 }}>
-              Simplifying compliance, empowering business — taxation, GST, incorporation and corporate law, handled end-to-end.
+              Simplifying compliance, empowering business: taxation, GST, incorporation and corporate law, handled end-to-end.
             </p>
             <div style={{ display: "flex", gap: 10 }}>
               {SOCIALS.filter((s) => SOCIAL_LINKS[s.label]).map((s) => (
@@ -98,7 +98,7 @@ export function Footer() {
               New tax and GST rules in plain words. At most one email a week.
             </p>
             <SubscribeForm source="footer" dark />
-            <a href={PHONE_HREF} style={{ display: "inline-block", marginTop: 18, padding: "4px 0", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none" }}>☎ {PHONE_DISPLAY}</a>
+            <a href={PHONE_HREF} style={{ display: "inline-block", marginTop: 18, padding: "4px 0", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none" }}><span aria-hidden="true" style={{ display: "inline-flex", verticalAlign: "-2px", marginRight: 6 }}><CallIcon size={13} /></span>{PHONE_DISPLAY}</a>
             <span style={{ display: "block", marginTop: 2, padding: "4px 0" }}><CopyEmail email={EMAIL}
               linkStyle={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--navy-300)", textDecoration: "none" }}
               buttonStyle={{ background: "transparent", border: "1px solid var(--navy-600)", color: "var(--navy-300)" }} /></span>

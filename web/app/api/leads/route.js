@@ -101,7 +101,7 @@ export async function POST(request) {
     // turned away with no way through and the lead was simply lost.
     const repeated = /^(\d)\1{9}$/.test(d);
     if ((intl && (d.length < 8 || d.length > 15)) || (!intl && (!/^[1-9]\d{9}$/.test(d) || repeated))) {
-      return NextResponse.json({ error: "Please enter a valid 10-digit phone number — a mobile, or a landline with its STD code" }, { status: 400 });
+      return NextResponse.json({ error: "Please enter a valid 10-digit phone number: a mobile, or a landline with its STD code" }, { status: 400 });
     }
   }
 

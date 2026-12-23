@@ -39,7 +39,7 @@ export function DeadlineStrip() {
         <span>
           Missed the ITR deadline? Belated return by{" "}
           <strong style={{ color: "var(--gold-400)" }}>31 December</strong>
-          {days && days <= 31 ? `, ${days} ${days === 1 ? "day" : "days"} left` : ""} &mdash;{" "}
+          {days && days <= 31 ? `, ${days} ${days === 1 ? "day" : "days"} left` : ""}.{" "}
           <strong style={{ color: "var(--gold-400)", whiteSpace: "nowrap" }}>from &#8377;799 + GST &rarr;</strong>
         </span>
       </Link>
