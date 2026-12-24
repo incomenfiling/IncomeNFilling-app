@@ -69,7 +69,7 @@ export function SimpleLeadForm({ title, source, fields, propertyField, propertyV
       <button type="submit" disabled={state === "sending"} style={{ background: "var(--navy-900)", color: "var(--white)", border: "none", borderRadius: 999, padding: "13px 22px", fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 15, cursor: "pointer", minHeight: 46 }}>
         {state === "sending" ? "Sending..." : button}
       </button>
-      <ConsentNote style={{ margin: 0 }} />
+      <ConsentNote variant={source === "career" ? "job" : "enquiry"} style={{ margin: 0 }} />
     </form>
   );
 }

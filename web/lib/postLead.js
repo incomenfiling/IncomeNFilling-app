@@ -51,7 +51,7 @@ async function getToken() {
   });
 }
 
-export const POLICY_VERSION = "2026-11";
+export const POLICY_VERSION = "2026-12-25";
 
 // Google click ids are longer than 60 characters. A cut id cannot be matched back to
 // the ad click, so these keep their full length (the API route does the same).

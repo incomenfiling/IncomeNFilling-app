@@ -87,7 +87,7 @@ export function SubscribeForm({ source = "footer", dark = false }) {
         <p role="alert" style={{ margin: "8px 0 0", fontFamily: "var(--font-body)", fontSize: 14, color: dark ? "var(--gold-400)" : "var(--navy-900)", fontWeight: 600 }}>{message}</p>
       )}
       <p id={`${id}-note`} style={{ margin: "8px 0 0", fontFamily: "var(--font-body)", fontSize: 13, lineHeight: 1.5, color: text }}>
-        {SUBSCRIBE_NOTICE} <Link prefetch={false} href="/privacy" style={{ color: link, textDecoration: "underline" }}>Privacy Policy</Link>
+        {SUBSCRIBE_NOTICE} See <Link prefetch={false} href="/privacy#your-data-choices" style={{ color: link, textDecoration: "underline" }}>Your data choices</Link> and our <Link prefetch={false} href="/privacy" style={{ color: link, textDecoration: "underline" }}>Privacy Policy</Link>.
       </p>
     </form>
   );

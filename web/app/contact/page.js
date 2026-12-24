@@ -244,7 +244,7 @@ export default function ContactPage() {
                 <label style={{ display: "flex", alignItems: "flex-start", gap: 10, cursor: "pointer", fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.5, color: "var(--navy-800)" }}>
                   <input type="checkbox" required checked={rcs} onChange={(e) => setRcs(e.target.checked)} style={{ marginTop: 2, width: 17, height: 17, flexShrink: 0, accentColor: "var(--gold-600)", cursor: "pointer" }} />
                   <span>
-                    I agree that Income N Filing may contact me by phone, WhatsApp or email about this enquiry. See the Privacy Policy.
+                    I have read the notice below and agree to Income N Filing using my details for this enquiry.
                     <span style={{ color: "var(--status-negative)" }}> *</span>
                   </span>
                 </label>

@@ -3,10 +3,10 @@ import { NavBar } from "@/components/layout/NavBar";
 import { Footer } from "@/components/layout/Footer";
 
 export const CONSENT =
-  "When you share your name, phone number, email address or other details, you allow Income N Filing to contact you by phone, SMS, WhatsApp or email about your enquiry and the services you ask for. You can withdraw this consent at any time by writing to us.";
+  "When you share your name, phone number, email address or other details, you allow Income N Filing to contact you by phone, SMS, RCS, WhatsApp or email about your enquiry and the services you ask for. To stop our SMS or RCS messages, reply STOP. You can withdraw this consent at any time by writing to us.";
 
-export function H({ children }) {
-  return <h2 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: "34px 0 12px" }}>{children}</h2>;
+export function H({ children, id }) {
+  return <h2 id={id} style={{ scrollMarginTop: 110, fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)", margin: "34px 0 12px" }}>{children}</h2>;
 }
 
 export function P({ children }) {
