@@ -12,6 +12,7 @@ export const MODULE_EXTRAS = {
       { name: "NRI Filing from the USA", href: "/services/nri-income-tax-filing-usa" },
       { name: "Income Tax Notice Reply", href: "/services/income-tax-notice-handling" },
       { name: "Tax Planning", href: "/services/tax-planning" },
+      { name: "TDS rate chart FY 2026-27", href: "/tools/tds-rate-chart" },
       { name: "ITR filing in Kolkata", href: "/tax-consultant-kolkata" },
       { name: "ITR filing in Ahmedabad", href: "/ahmedabad" },
       { name: "ITR filing in Bhagalpur", href: "/bhagalpur" },

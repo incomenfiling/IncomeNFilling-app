@@ -96,12 +96,8 @@ const nextConfig = {
       // reachable.
       { source: "/pricing/gst/gst-return-filing-gstr-1-and-3b-", destination: "/pricing/gst/gst-return-filing-gstr-1-and-3b", permanent: true },
       { source: "/pricing/dsc/digital-signature-certificate-dsc-", destination: "/pricing/dsc/digital-signature-certificate-dsc", permanent: true },
-      {
-        source: "/:path*",
-        has: [{ type: "host", value: "www.incomenfiling.com" }],
-        destination: "https://incomenfiling.com/:path*",
-        permanent: true,
-      },
+      // The www redirect lives in middleware.js only. A rule here answers first and its
+      // response carries no security headers, so www went out without HSTS.
     ];
   },
 };

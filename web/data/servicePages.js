@@ -606,6 +606,7 @@ export const SERVICE_PAGES = [
   {
     slug: "monthly-bookkeeping",
     guides: [
+      { name: "TDS rate chart FY 2026-27: every section, rate and limit", href: "/tools/tds-rate-chart" },
       { name: "Accounting prices by entry volume", href: "/pricing/accounting/accounting-and-cash-flow-desk" },
       { name: "GST returns, included in the accounting plans", href: "/services/gst-return-filing" },
       { name: "TDS return filing (26Q, now Form 140), included in the plans", href: "/services/tds-return-filing" },
@@ -1639,14 +1640,14 @@ export const SERVICE_PAGES = [
       { name: "MSME and Udyam registration", href: "/services/msme-udyam-registration" },
     ],
     name: "Trade Licence (Certificate of Enlistment)",
-    h1: "Trade Licence in Kolkata: the Certificate of Enlistment",
+    h1: "KMC Trade Licence in Kolkata (Certificate of Enlistment)",
     module: "Licences & Registrations",
     listed: "Trade License",
-    metaTitle: "Kolkata Trade Licence / Enlistment | Income N Filing",
+    metaTitle: "KMC Trade Licence Kolkata: Documents, Fee and Renewal",
     metaDescription:
-      "The Kolkata trade licence is the Certificate of Enlistment under section 199 of the KMC Act. Two documents, fee by trade category, renewed on expiry.",
+      "Kolkata Municipal Corporation trade licence (Certificate of Enlistment): the two documents needed, how the fee is set, renewal, and help to apply.",
     intro:
-      "What everyone calls the Kolkata trade licence is formally the Certificate of Enlistment, issued by the Kolkata Municipal Corporation under section 199 of the KMC Act, 1980. It is not the Shops and Establishments registration, and it is not applied for on the state e-District portal that the rest of West Bengal uses. Those two confusions cost people weeks. We apply, renew and close these, and we tell you which of the two registrations you actually need.",
+      "A Kolkata Municipal Corporation trade licence, formally the Certificate of Enlistment, is what you need to run a business inside KMC limits. It is issued under section 199 of the KMC Act, 1980. You need two documents, identity proof and proof that you occupy the address, plus a self-declaration. The fee depends on your trade, and you apply on the KMC portal, kmcgov.in. It is not the Shops and Establishments registration, and it is not applied for on the state e-District portal that the rest of West Bengal uses. Those two confusions cost people weeks. We apply, renew and close these, and we tell you which of the two registrations you actually need.",
     whoNeeds: [
       "Anyone carrying on a profession, trade or calling in Kolkata listed in Schedule IV of the KMC Act",
       "A new shop, office, counter or workshop opening inside KMC limits",
@@ -1687,6 +1688,7 @@ export const SERVICE_PAGES = [
       ] },
     ],
     faqs: [
+      { q: "Where do I apply for a KMC trade licence online?", a: "On the Kolkata Municipal Corporation's own portal, kmcgov.in, not on the state e-District portal that the rest of West Bengal uses. You can apply there yourself, or we can prepare the application, submit it and send you the certificate." },
       { q: "Is a trade licence the same as the Certificate of Enlistment?", a: "In Kolkata, yes. The formal name under section 199 of the KMC Act, 1980 is Certificate of Enlistment for profession, trade and calling. Everyone, including the state's own orders, calls it the trade licence." },
       { q: "Do I need to own the shop to get one?", a: "No. Ownership or a registered lease is not required. A property tax receipt, rent agreement, rent receipt, the owner's no-objection or a utility bill is accepted as proof that you occupy the address." },
       { q: "How much does a Kolkata trade licence cost?", a: "It depends on your trade category, which the Corporation fixes at its Budget Meeting. The only official number published is a ceiling of two thousand five hundred rupees a year for KMC. We look up your category and tell you the figure before applying, rather than quote a range." },
@@ -1698,7 +1700,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "shops-establishments-registration",
-    updated: "2026-12-16",
+    updated: "2026-12-25",
     guides: [
       { name: "All our published prices", href: "/pricing" },
       { name: "Kolkata trade licence (Certificate of Enlistment)", href: "/services/trade-licence-kolkata" },
@@ -2646,6 +2648,7 @@ export const SERVICE_PAGES = [
     slug: "year-end-review-support",
     updated: "2026-12-16",
     guides: [
+      { name: "TDS rate chart FY 2026-27: every section, rate and limit", href: "/tools/tds-rate-chart" },
       { name: "Accounting prices", href: "/pricing/accounting" },
       { name: "Financial statement preparation", href: "/services/financial-statement-preparation" },
       { name: "Income tax prices", href: "/pricing/income-tax" },

@@ -22,7 +22,11 @@ export function middleware(request) {
     url.host = CANONICAL;
     url.protocol = "https:";
     url.port = "";
-    return NextResponse.redirect(url, 301);
+    // next.config.mjs headers do not reach a redirect made here, so the www address
+    // was the one place without HSTS (Semrush audit, 24 Dec 2026).
+    const res = NextResponse.redirect(url, 301);
+    res.headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
+    return res;
   }
   // A tracking-tagged URL is a copy of a real page. The Google Business Profile
   // link carries utm_source, and Google indexed /?utm_source=google... as its own

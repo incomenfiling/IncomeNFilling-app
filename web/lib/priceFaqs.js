@@ -13,6 +13,16 @@ const GOV_FEE = {
   "Udyam (MSME) Registration": "There is no government fee for Udyam registration. You pay only our fee.",
 };
 
+// One definition question per service, where people search for the meaning of a term
+// used on that page. Checked 25 Dec 2026: the West Bengal Act of 1979 calls it a
+// "certificate of enrolment"; PTEC is the usual short name.
+const TERM_FAQ = {
+  "Professional Tax Registration (PTRC / PTEC)": {
+    q: "What is the full form of PTEC and PTRC?",
+    a: "PTEC stands for Professional Tax Enrolment Certificate, and PTRC stands for Professional Tax Registration Certificate. In West Bengal, PTEC is for a company, firm or professional paying the tax in its own name. PTRC is for an employer who deducts the tax from staff salaries. A company with employees needs both.",
+  },
+};
+
 const rupees = (v) => { const m = /^\s*₹\s*([\d,]+)/.exec(String(v || "")); return m ? Number(m[1].replace(/,/g, "")) : null; };
 const inr = (n) => `₹${n.toLocaleString("en-IN")}`;
 
@@ -41,6 +51,7 @@ export function costAnswer(s) {
 
 export function priceFaqs(s, group) {
   const out = [];
+  if (TERM_FAQ[s.name]) out.push(TERM_FAQ[s.name]);
   const cost = costAnswer(s);
   if (cost) out.push({ q: `How much does ${s.name} cost?`, a: cost });
   out.push(s.final

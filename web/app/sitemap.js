@@ -25,6 +25,7 @@ function servicePriceUrls(now) {
 // Path -> date (YYYY-MM-DD) of the page's last real content change. Overrides every
 // other date in this file. Example: "/services/gst-registration": "2027-01-04".
 const CHANGED = {
+  "/pricing/professional-tax/professional-tax-registration-ptrc-ptec": "2026-12-25",
   "/contact": "2026-12-21",
   "/kolkata": "2026-12-23",
   "/about": "2026-12-23",
