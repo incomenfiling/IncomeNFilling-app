@@ -1,4 +1,5 @@
 import { CityLanding } from "@/components/landing/CityLanding";
+import { PRICING } from "@/data/pricing";
 
 const path = "/gst-registration-kolkata";
 const title = "GST Registration in Kolkata | From ₹999 + GST | Income N Filing";
@@ -12,6 +13,11 @@ export const metadata = {
   robots: { index: false, follow: true },
   openGraph: { images: [{ url: "/og/default.png", width: 1200, height: 630 }], url: path, title: "GST registration in Kolkata", description },
 };
+
+const reg = PRICING["gst-registration"];
+// The ad promises "from ₹999 + GST", so the plans come from the price list and the headings repeat the ad.
+const groupNames = ["For proprietors and individuals", "For partnership firms, LLPs and companies"];
+const planGroups = reg.groups.map((g, i) => ({ ...g, title: groupNames[i] }));
 
 const faqs = [
   ["Who needs GST registration?", "Businesses whose turnover crosses the threshold for their state and type of supply, and those who must register whatever the turnover, such as inter-state suppliers of goods in many cases and e-commerce sellers. Tell us what you sell and where, and we confirm whether you need it."],
@@ -30,15 +36,15 @@ export default function Page() {
       name="GST Registration in Kolkata"
       description={description}
       eyebrow="GST registration · Kolkata"
-      h1="GST registration in Kolkata"
-      lead="For proprietors, partnership firms, LLPs and companies. Your application is prepared by one person and checked by another, and we track it until the GSTIN is issued. We are a private consultancy, not a government office."
+      h1={"GST registration in Kolkata, from ₹999\u00a0+\u00a0GST"}
+      lead="₹999 + GST is for proprietors. Firms, LLPs and companies start at ₹1,499 + GST. One person prepares your application, another checks it, and we track it until the department decides. We are a private consultancy, not a government office."
       problems={[
         { q: "Documents unclear?", a: "We check them before we apply." },
         { q: "Department query?", a: "We read it and prepare the reply." },
         { q: "GSTIN at risk?", a: "Bank updation is in Launchpad Complete." },
         { q: "Where is my ARN?", a: "We track it and tell you." },
       ]}
-      tilesTitle="Registrations we handle"
+      tilesTitle="Who we register for GST"
       tiles={[
         ["Proprietors and individuals", "Shops, traders, freelancers and service providers."],
         ["Partnership firms and LLPs", "With the deed or LLP agreement and partner details."],
@@ -51,7 +57,12 @@ export default function Page() {
         "One person prepares the application. A second person checks it.",
         "We file, track the ARN, answer any query and send you the certificate.",
       ]}
-      priceNote="Individuals and proprietors: Essential ₹999 + 18% GST (₹1,179 in total), Launchpad Complete ₹2,499 + 18% GST (₹2,949 in total). Partnership firms, LLPs and companies: Corporate Essential ₹1,499 + 18% GST (₹1,769 in total), Corporate Launchpad Complete ₹3,499 + 18% GST (₹4,129 in total)."
+      planGroups={planGroups}
+      planNotes={reg.footnotes}
+      feesTitle="GST registration fees"
+      documents={{ title: "Documents needed for GST registration", items: reg.need, note: "We confirm the exact list for your case before you send anything." }}
+      stepsTitle="How your GST registration works"
+      faqTitle="Common questions about GST registration"
       govtFeeNote="the government itself charges no fee for GST registration."
       disclosure="Income N Filing is a private consultancy and is not linked to the government. You can also apply yourself, at no fee, on the official GST portal, gst.gov.in. Our fee is for checking your documents, preparing and filing the application, and following it up."
       faqs={faqs}
