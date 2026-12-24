@@ -19,7 +19,7 @@ const faqs = [
   ["What is Rule 14A simplified registration?", "A simplified route on the GST portal for eligible small applicants. Eligibility depends on your output tax liability and your case, so we check it against the current rules before choosing the route."],
   ["How long does it take?", "It depends on the department's verification, which we do not control. Once your documents are complete we file the application, track the ARN and tell you the status at each step."],
   ["What happens if the department raises a query?", "We read it, tell you what it asks and prepare the reply for your approval. A routine registration query reply is part of the plans listed under Fees."],
-  ["What is Rule 10A bank updation?", "After registration is granted, the bank account details must be added on the GST portal within the time the rule allows. Without it the GSTIN can be cancelled. It is included in our Business Launchpad plan."],
+  ["What is Rule 10A bank updation?", "After registration is granted, the bank account details must be added on the GST portal within the time the rule allows. Without it the GSTIN can be cancelled. It is included in our Launchpad Complete plans."],
   ["Do I need to visit your Kolkata office?", "No. Most work is done by phone, WhatsApp and shared folders. You are welcome to visit our office at New Ballygunge Palace, Kolkata, Monday to Saturday, 10:00 to 19:00 IST."],
 ];
 
@@ -31,11 +31,11 @@ export default function Page() {
       description={description}
       eyebrow="GST registration · Kolkata"
       h1="GST registration in Kolkata"
-      lead="For proprietors, partnership firms, LLPs and companies. Your application is prepared by one person and checked by another, and we track it until the GSTIN is issued."
+      lead="For proprietors, partnership firms, LLPs and companies. Your application is prepared by one person and checked by another, and we track it until the GSTIN is issued. We are a private consultancy, not a government office."
       problems={[
         { q: "Documents unclear?", a: "We check them before we apply." },
         { q: "Department query?", a: "We read it and prepare the reply." },
-        { q: "GSTIN at risk?", a: "Bank updation is in our Launchpad plan." },
+        { q: "GSTIN at risk?", a: "Bank updation is in Launchpad Complete." },
         { q: "Where is my ARN?", a: "We track it and tell you." },
       ]}
       tilesTitle="Registrations we handle"
@@ -51,7 +51,9 @@ export default function Page() {
         "One person prepares the application. A second person checks it.",
         "We file, track the ARN, answer any query and send you the certificate.",
       ]}
-      priceNote="Essential from ₹999 + 18% GST (₹1,179 in total) for individuals and proprietors. Business Launchpad ₹2,499 + 18% GST (₹2,949 in total). Firms, LLPs and companies: see the full table on the pricing page."
+      priceNote="Individuals and proprietors: Essential ₹999 + 18% GST (₹1,179 in total), Launchpad Complete ₹2,499 + 18% GST (₹2,949 in total). Partnership firms, LLPs and companies: Corporate Essential ₹1,499 + 18% GST (₹1,769 in total), Corporate Launchpad Complete ₹3,499 + 18% GST (₹4,129 in total)."
+      govtFeeNote="the government itself charges no fee for GST registration."
+      disclosure="Income N Filing is a private consultancy and is not linked to the government. You can also apply yourself, at no fee, on the official GST portal, gst.gov.in. Our fee is for checking your documents, preparing and filing the application, and following it up."
       faqs={faqs}
       formTitle="Get your GST registration quote"
       source="gst-registration-kolkata"

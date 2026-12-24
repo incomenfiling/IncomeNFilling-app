@@ -53,6 +53,10 @@ async function getToken() {
 
 export const POLICY_VERSION = "2026-11";
 
+// Google click ids are longer than 60 characters. A cut id cannot be matched back to
+// the ad click, so these keep their full length (the API route does the same).
+const CLICK_IDS = ["gclid", "gbraid", "wbraid"];
+
 function pageMeta() {
   if (typeof window === "undefined") return {};
   let utm = {};
@@ -61,7 +65,7 @@ function pageMeta() {
     if (saved) utm = JSON.parse(saved);
     const q = new URLSearchParams(window.location.search);
     const found = {};
-    ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "fbclid", "src"].forEach((k) => { if (q.get(k)) found[k] = q.get(k).slice(0, 60); });
+    ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "gbraid", "wbraid", "fbclid", "src"].forEach((k) => { if (q.get(k)) found[k] = q.get(k).slice(0, CLICK_IDS.includes(k) ? 200 : 60); });
     if (Object.keys(found).length) { utm = found; sessionStorage.setItem("inf_utm", JSON.stringify(found)); }
   } catch {}
   return { pageUrl: window.location.pathname, referrer: (document.referrer || "").slice(0, 120), utm, ua: (navigator.userAgent || "").slice(0, 100) };

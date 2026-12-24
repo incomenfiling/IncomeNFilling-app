@@ -7,7 +7,7 @@ import { ldScript, webPage } from "@/lib/schema";
 import { SITE_URL } from "@/lib/site";
 
 // One compact landing layout for Kolkata search pages. Content comes from the page file.
-export function CityLanding({ path, name, description, eyebrow, h1, lead, problems, tilesTitle, tiles, steps, priceNote, faqs, formTitle, source, serviceOptions, pricingHref = "/pricing/income-tax", pricingLabel = "See all income tax prices" }) {
+export function CityLanding({ path, name, description, eyebrow, h1, lead, problems, tilesTitle, tiles, steps, priceNote, faqs, formTitle, source, serviceOptions, pricingHref = "/pricing/income-tax", pricingLabel = "See all income tax prices", govtFeeNote = "government charges are separate.", disclosure = "" }) {
   const graph = [
     webPage(path, name, description),
     { "@type": "BreadcrumbList", itemListElement: [
@@ -38,7 +38,8 @@ export function CityLanding({ path, name, description, eyebrow, h1, lead, proble
         <ol style={{ ...T, paddingLeft: 22, display: "grid", gap: 6 }}>{steps.map((s) => <li key={s}>{s}</li>)}</ol>
       </Sec>
       <Sec h="Fees">
-        <p style={T}>{priceNote} <Link prefetch={false} href={pricingHref} style={{ color: "var(--navy-800)", fontWeight: 700 }}>{pricingLabel}</Link>. The fee is fixed in writing before we start; government charges are separate.</p>
+        <p style={T}>{priceNote} <Link prefetch={false} href={pricingHref} style={{ color: "var(--navy-800)", fontWeight: 700 }}>{pricingLabel}</Link>. The fee is fixed in writing before we start; {govtFeeNote}</p>
+        {disclosure && <p style={{ ...T, fontSize: 15 }}>{disclosure}</p>}
         <p style={{ ...T, fontSize: 15 }}>Already have our written quote? <a href={PAY_URL} target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-800)", fontWeight: 700 }}>Pay it securely online</a> and enter the amount from the quote. After paying, send us your name and phone on WhatsApp.</p>
       </Sec>
       <Sec h="Questions">

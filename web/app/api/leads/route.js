@@ -74,7 +74,7 @@ export async function POST(request) {
   const email = safe(clip(body?.email, 120));
   const property = safe(clip(body?.property, 600));
   const notes0 = safe(clip(body?.notes, 1800));
-  const utm = body?.utm && typeof body.utm === "object" ? Object.entries(body.utm).slice(0, 8).map(([k, v]) => `${clip(k, 20)}=${clip(v, 60)}`).join(" ") : "";
+  const utm = body?.utm && typeof body.utm === "object" ? Object.entries(body.utm).slice(0, 8).map(([k, v]) => `${clip(k, 20)}=${clip(v, ["gclid", "gbraid", "wbraid"].includes(k) ? 200 : 60)}`).join(" ") : "";
   // The caller reads this column, so keep it short: the page, any campaign, the
   // consent record and the lead id. The browser string, referrer and policy
   // version used to be glued on here and buried the customer's own words.

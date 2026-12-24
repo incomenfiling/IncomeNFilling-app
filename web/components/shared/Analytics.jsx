@@ -12,7 +12,7 @@ const META_PIXEL_ID = "851110876224623";
 export default function Analytics() {
   const consent = useConsent();
   useEffect(() => {
-    if (consent === "all" && typeof window.gtag === "function") window.gtag("consent", "update", { analytics_storage: "granted" });
+    if (consent === "all" && typeof window.gtag === "function") window.gtag("consent", "update", { analytics_storage: "granted", ad_storage: "granted", ad_user_data: "granted" });
   }, [consent]);
   useEffect(() => {
     // Delegated click tracking for phone and WhatsApp links.
@@ -55,7 +55,7 @@ export default function Analytics() {
         function gtag(){dataLayer.push(arguments);}
         window.gtag = gtag;
         var _c = null; try { _c = localStorage.getItem('inf_consent'); } catch (e) {}
-        gtag('consent', 'default', { analytics_storage: _c === 'all' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+        gtag('consent', 'default', { analytics_storage: _c === 'all' ? 'granted' : 'denied', ad_storage: _c === 'all' ? 'granted' : 'denied', ad_user_data: _c === 'all' ? 'granted' : 'denied', ad_personalization: 'denied' });
         gtag('js', new Date());
         gtag('config', '${GA_ID}');
       `}</Script>
