@@ -1634,6 +1634,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "trade-licence-kolkata",
+    updated: "2026-12-25",
     guides: [
       { name: "All our published prices", href: "/pricing" },
       { name: "Shops and Establishments registration", href: "/services/shops-establishments-registration" },
@@ -1738,7 +1739,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "shops-establishments-registration",
-    updated: "2026-12-25",
+    updated: "2026-12-16",
     guides: [
       { name: "All our published prices", href: "/pricing" },
       { name: "Kolkata trade licence (Certificate of Enlistment)", href: "/services/trade-licence-kolkata" },
