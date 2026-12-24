@@ -61,7 +61,7 @@ export default function AboutPage() {
 
         <h2 style={h2}>How we keep your documents safe</h2>
         <ul style={{ ...p, paddingLeft: 22 }}>
-          <li>Your documents are kept in Google Drive, in a folder for your work.</li>
+          <li>Your documents are kept in Google Drive, in a folder for your work, and on our own office server.</li>
           <li>Only the team working on your file and the owner can open it, along with the people from your side that you ask us to share it with.</li>
           <li>You can send documents on WhatsApp, by email, or by uploading them to the Drive folder we share with you.</li>
           <li>We keep them in that folder after the work is done, so next year&apos;s filing or a notice can be handled without asking you again. Retention and your right to ask for deletion are in our <Link prefetch={false} href="/privacy" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>Privacy Policy</Link>.</li>
