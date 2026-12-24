@@ -1046,7 +1046,7 @@ export const POSTS = [
     metaTitle: "Belated ITR for FY 2025-26: Last Date 31 December 2026",
   description: "Missed the ITR due date for FY 2025-26 (AY 2026-27)? A belated return can be filed until 31 December 2026. The late fee, what you lose, how to file.",
   date: "2026-11-18",
-  updated: "2026-12-03",
+  updated: "2026-12-24",
   service: "belated-revised-itr-filing",
   body: [
     { takeaways: [
@@ -1067,7 +1067,7 @@ export const POSTS = [
       ["Late fee, Section 234F", "₹1,000", "Total income of ₹5 lakh or less"],
       ["Interest, Section 234A", "1% a month or part of a month", "On tax unpaid, counted from the day after your original due date until you file"]
     ] } },
-    { p: "An illustration, using our own arithmetic. A salaried person with total income of ₹9,00,000 and ₹12,000 of tax still unpaid files on 15 December 2026. The original due date was 31 July, so interest runs for five months, August to December: ₹12,000 x 1% x 5 = ₹600. Add the ₹5,000 fee and the delay costs ₹5,600 over the tax itself." },
+    { p: "An illustration, using our own arithmetic. A salaried person with total income of ₹14,00,000 and ₹9,000 of tax still unpaid after TDS files on 15 December 2026. The original due date was 31 July, so interest runs for five months, August to December: ₹9,000 x 1% x 5 = ₹450. Add the ₹5,000 fee and the delay costs ₹5,450 over the tax itself. If the unpaid tax is ₹10,000 or more, separate interest for short payment of advance tax can apply on top." },
     { h2: "What you lose by filing late" },
     { ul: [
       "Loss carry-forward. Losses such as business losses, speculative losses and capital losses can be carried forward only if the return was filed by the original due date. House property loss and unabsorbed depreciation can still be carried forward.",
@@ -1089,7 +1089,7 @@ export const POSTS = [
       "Anyone who still owes tax. Interest grows with each month, and a part month counts as a full one.",
       "Anyone whose Aadhaar-linked mobile number has changed, because e-verification needs the OTP."
     ] },
-    { p: "We see the same pattern every December. The return itself takes a day; the missing interest certificate or the broker's capital gains statement takes a week." },
+    { p: "Ask now for the papers that come from someone else, such as the bank's interest certificate or the broker's capital gains statement. You need those figures to file correctly." },
     { h2: "What to keep ready" },
     { ul: [
       "PAN and Aadhaar, and your bank account details.",
