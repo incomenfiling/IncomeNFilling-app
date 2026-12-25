@@ -75,7 +75,7 @@ def s_globe(a,t):
 <g transform="translate(640 440)"><circle r="78" fill="#D99A1C" cy="9"/><circle r="78" fill="{G}"/><text y="30" text-anchor="middle" class="d" font-size="88" fill="{N}">₹</text></g>'''
 def s_casefile(a,t):
     return f'''<ellipse cx="450" cy="526" rx="340" ry="17" fill="{N}" opacity=".18"/><path d="M170 150a26 26 0 0 1 26-26h170l46 52h296a26 26 0 0 1 26 26v292a26 26 0 0 1-26 26H196a26 26 0 0 1-26-26z" fill="{N}"/>{paper(250,40,300,380,-5,6)}{paper(400,56,290,380,6,6,'#F1F5F9')}
-<path d="M140 268a26 26 0 0 1 26-28h568a26 26 0 0 1 26 28l-24 228a28 28 0 0 1-28 25H192a28 28 0 0 1-28-25z" fill="{G if t[0]!=G else t[7]}"/><rect x="270" y="316" width="360" height="104" rx="14" fill="{W}"/><text x="450" y="386" text-anchor="middle" class="d" font-size="50" fill="{N}">{e(a.get("label","Case file"))}</text>'''
+<path d="M140 268a26 26 0 0 1 26-28h568a26 26 0 0 1 26 28l-24 228a28 28 0 0 1-28 25H192a28 28 0 0 1-28-25z" fill="{G if t[0]!=G else t[7]}"/><rect x="270" y="316" width="360" height="104" rx="14" fill="{W}"/><text x="450" y="386" text-anchor="middle" class="d" font-size="{min(50,int(330/(0.56*max(1,len(a.get("label","Case file"))))))}" fill="{N}">{e(a.get("label","Case file"))}</text>'''
 def s_parcel(a,t):
     return f'''<ellipse cx="450" cy="526" rx="330" ry="17" fill="{N}" opacity=".18"/><path d="M450 60l250 116v234L450 522 200 410V176z" fill="{G if t[0]!=G else P}"/><path d="M450 292l250-116v234L450 522z" fill="{N}" opacity=".16"/><path d="M200 176l250 116 250-116L450 60z" fill="{W}" opacity=".5"/><path d="M322 118l250 116v88l-46-26-46 6v-24L230 162z" fill="{t[7]}"/><g transform="translate(560 392) skewY(-24)"><rect width="110" height="70" rx="8" fill="{W}"/><path d="M14 20h56M14 40h76" stroke="{N}" stroke-width="8" stroke-linecap="round"/></g>'''
 def s_token(a,t):
@@ -101,7 +101,8 @@ def s_compare(a,t):
         for x,w in((170,170),(488,170 if not hit else 230)): s+=f'<rect x="{x}" y="{y+18}" width="{w}" height="22" rx="11" fill="{N if hit else '#C9D3DF'}"/>'
     return s+f'<path d="M440 124v382" stroke="#DDE4EC" stroke-width="4"/><circle cx="716" cy="354" r="64" fill="{t[7]}" stroke="{W}" stroke-width="10"/><text x="716" y="382" text-anchor="middle" class="d" font-size="84" fill="{N if t[7] in ("#6FB1F2","#5CCFB4") else W}">!</text>'
 SCENES={k[2:]:v for k,v in list(globals().items()) if k.startswith('s_')}
-ICON={'hidden':lambda c:f'<path d="M20 60s26-38 60-38 60 38 60 38-26 38-60 38-60-38-60-38z" fill="none" stroke="{c}" stroke-width="11"/><circle cx="80" cy="60" r="17" fill="{c}"/><path d="M28 112L132 8" stroke="{c}" stroke-width="11" stroke-linecap="round"/>',
+ICON={'clock':lambda c:f'<circle cx="80" cy="60" r="50" fill="none" stroke="{c}" stroke-width="11"/><path d="M80 30v32l22 14" fill="none" stroke="{c}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>',
+ 'hidden':lambda c:f'<path d="M20 60s26-38 60-38 60 38 60 38-26 38-60 38-60-38-60-38z" fill="none" stroke="{c}" stroke-width="11"/><circle cx="80" cy="60" r="17" fill="{c}"/><path d="M28 112L132 8" stroke="{c}" stroke-width="11" stroke-linecap="round"/>',
  'form':lambda c:f'<path d="M40 8h56l32 32v72H40z" fill="none" stroke="{c}" stroke-width="11" stroke-linejoin="round"/><path d="M62 62h44M62 86h30" stroke="{c}" stroke-width="11" stroke-linecap="round"/>',
  'globe':lambda c:f'<g fill="none" stroke="{c}" stroke-width="10"><circle cx="80" cy="60" r="50"/><ellipse cx="80" cy="60" rx="20" ry="50"/><path d="M30 60h100"/></g>',
  'person':lambda c:f'<circle cx="80" cy="34" r="25" fill="{c}"/><path d="M28 114a52 46 0 0 1 104 0z" fill="{c}"/>',
