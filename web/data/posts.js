@@ -772,10 +772,11 @@ export const POSTS = [
     metaTitle: "GST Rule 14A: Who Qualifies for 3-Day GST Registration",
   description: "Rule 14A gives GST registration within three working days after Aadhaar authentication. Who can opt in, who should not, and what you give up.",
   date: "2026-11-20",
-  updated: "2026-12-03",
+  updated: "2026-12-28",
   service: "gst-registration",
   body: [
     { takeaways: [
+      "On the Rule 14A question in the GST registration form, choose Yes only if your monthly output tax on supplies to registered persons is at or below ₹2.5 lakh and Aadhaar authentication can be completed. Otherwise choose No and use the normal registration route. Choose No also when a Rule 14A registration already exists in that State on the same PAN.",
       "Rule 14A is an optional, faster route to GST registration for small taxpayers. Registration is granted electronically within three working days of the ARN, subject to successful Aadhaar authentication.",
       "The test is tax, not turnover. Your monthly output tax on supplies to registered persons must not exceed ₹2.5 lakh, counting CGST, SGST or UTGST, IGST and compensation cess together.",
       "Aadhaar authentication is needed for the primary authorised signatory and at least one promoter or partner.",
@@ -811,6 +812,28 @@ export const POSTS = [
     { p: "Plan it early. In our view, if your B2B sales are climbing towards the limit, it is safer to apply to withdraw before you cross it than after." },
     { h2: "What it is not" },
     { p: "Rule 14A is not the composition scheme and it does not lower your tax rate. It only changes how quickly and how simply the registration is granted." },
+    { h2: "Should I select Yes or No on the Rule 14A screen?" },
+    { p: "Select Yes only if your monthly output tax on supplies to registered persons is at or below ₹2.5 lakh and Aadhaar authentication can be completed. Select No in every other case. The GST portal shows this as the field \"Option for registration under Rule 14A\" in the Business Details part of the application." },
+    { table: { caption: "Yes or No on the Rule 14A field (from the GST portal registration tutorial)", head: ["Your position", "Select", "What the portal does"], rows: [
+      ["Monthly output tax on supplies to registered persons is ₹2.5 lakh or less, and Aadhaar authentication is possible", "Yes", "A declaration checkbox appears. You must tick it before you can save and continue."],
+      ["Monthly output tax on supplies to registered persons is above ₹2.5 lakh", "No", "The application follows the normal registration route."],
+      ["Aadhaar authentication cannot be completed", "No", "With Rule 14A on Yes, the portal needs Aadhaar authentication on Yes too, and shows an error if it is No."],
+      ["A Rule 14A registration already exists in that State under the same PAN", "No", "Only No can be selected."],
+      ["You also see the Rule 14B option", "Yes on one at most", "Rule 14A and Rule 14B cannot be chosen together. Choosing one disables the other."]
+    ] } },
+    { h2: "Worked example: Yes or No for two traders" },
+    { p: "Our own arithmetic, with assumed round figures. Trader A sells goods taxed at 18% and expects ₹10,00,000 of sales to registered buyers in a month. The output tax is ₹10,00,000 × 18% = ₹1,80,000. That is below ₹2,50,000, so Yes is open, provided Aadhaar authentication works and no Rule 14A registration exists in that State on the same PAN." },
+    { p: "Trader B sells the same goods and expects ₹16,00,000 of sales to registered buyers in a month. The output tax is ₹16,00,000 × 18% = ₹2,88,000. That is above ₹2,50,000. Trader B selects No and applies through the normal registration route." },
+    { h2: "Common mistakes on the Rule 14A screen" },
+    { ul: [
+      "Choosing Yes when Aadhaar authentication cannot be completed. Check the Aadhaar-linked mobile number first, because the portal needs Aadhaar authentication to be Yes along with Rule 14A.",
+      "Choosing Yes when a Rule 14A registration already exists in that State under the same PAN. Only No can be selected in that case, so choose No.",
+      "Choosing Yes and not ticking the declaration. The portal shows an error at Save and Continue until the box is ticked.",
+      "Assuming Rule 14A and Rule 14B can both be chosen. Select Yes on one at most, because selecting one disables the other.",
+      "Applying to withdraw with a return still unfiled. File every return due first, then apply on Form GST REG-32."
+    ] },
+    { h2: "Rule 14B is a separate option" },
+    { p: "Rule 14B is a separate portal option for small e-commerce sellers. It cannot be chosen together with Rule 14A." },
     { h2: "What to keep ready" },
     { ul: [
       "PAN of the business and of the proprietor, partners or directors.",
@@ -821,7 +844,9 @@ export const POSTS = [
     { h2: "How we help at Income N Filing" },
     { p: "We check whether you qualify, tell you before we opt you in, and prepare the application. One person prepares it and another checks it before submission. We confirm the scope and fee in writing first, and government charges, if any, are separate. Our office is at New Ballygunge Palace, Kolkata, and we register businesses across India. Plans and fees are on the [GST price page](/pricing/gst). If you sell services as a freelancer, our guide on [which taxes apply to a freelancer in Kolkata](/blog/freelancer-in-kolkata-which-taxes-apply-2026-27) covers when GST registration becomes compulsory." },
     { sources: [
-      { name: "GST Council newsletter, November 2025 (simplified registration under Rule 14A)", url: "https://www.gstcouncil.gov.in/sites/default/files/2025-12/newsletter_november_2025.pdf" }
+      { name: "GST Council newsletter, November 2025 (simplified registration under Rule 14A)", url: "https://www.gstcouncil.gov.in/sites/default/files/2025-12/newsletter_november_2025.pdf" },
+      { name: "GST portal tutorial: Apply for Registration, Normal Taxpayer", url: "https://tutorial.gst.gov.in/userguide/registration/Apply_for_Registration_Normal_Taxpayer.htm" },
+      { name: "GST portal tutorial: FAQs on application under Rule 14A", url: "https://tutorial.gst.gov.in/userguide/registration/FAQs_Application_from_Rule_14A.htm" }
     ] },
     { faq: [
       { q: "How long does GST registration take under Rule 14A?", a: "Registration is to be granted electronically within three working days of the ARN, after successful Aadhaar authentication." },
@@ -829,6 +854,11 @@ export const POSTS = [
       { q: "Is the ₹2.5 lakh limit on turnover or on tax?", a: "On tax. It is your monthly output tax on supplies to registered persons, counting CGST, SGST or UTGST, IGST and compensation cess together. Turnover is not the test." },
       { q: "Can I take two Rule 14A registrations on one PAN?", a: "Not in the same State or Union Territory. A PAN can hold only one registration under Rule 14A there." },
       { q: "Can I withdraw from Rule 14A later?", a: "Yes, on conditions. You must have filed returns for at least one tax period and all returns due, with no amendment, cancellation or Section 29 proceeding pending." },
+      { q: "Should I select Yes or No for Rule 14A in GST registration?", a: "Select Yes only if your monthly output tax on supplies to registered persons is at or below ₹2.5 lakh and Aadhaar authentication can be completed, and no Rule 14A registration already exists in that State under the same PAN. Select No in every other case." },
+      { q: "What happens if I select No for Rule 14A?", a: "Your application follows the normal registration route. The portal tutorial states nothing more about it." },
+      { q: "Do I need Aadhaar authentication to select Yes?", a: "Yes. With Rule 14A on Yes, Aadhaar authentication must also be Yes, or the portal shows an error." },
+      { q: "Can I select Rule 14A and Rule 14B together?", a: "No. The two options cannot be chosen together, and choosing one disables the other." },
+      { q: "Which form is used to withdraw from Rule 14A?", a: "Form GST REG-32, applied for on the GST portal. The conditions are in the section on leaving the scheme above." },
       { q: "What if I do not qualify?", a: "You apply through the regular route. That can take longer and may involve queries from the officer." }
     ] }
   ]
