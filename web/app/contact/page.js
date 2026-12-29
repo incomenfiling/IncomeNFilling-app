@@ -147,7 +147,7 @@ export default function ContactPage() {
               style={{ display: "inline-block", background: "var(--gold-500)", color: "var(--navy-900)", fontFamily: "var(--font-body)", fontWeight: 700, fontSize: 15, padding: "13px 26px", borderRadius: "var(--radius-pill)", textDecoration: "none" }}>
               Book a 20-min call
             </a>
-            <p style={{ fontSize: 14, marginTop: 12, opacity: 0.85 }}>Tell us your service and we will explain the process, documents and fees.</p>
+            <p style={{ fontFamily: "var(--font-body)", fontSize: 14, margin: "12px 0 0", color: "var(--navy-300)" }}>Tell us your service and we will explain the process, documents and fees.</p>
           </div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 24, justifyContent: "center", marginTop: 30 }}>
             {[["500+", "businesses served"], ["Pan-India", "service delivery"], ["2017", "serving since"]].map((s, i, arr) => (
