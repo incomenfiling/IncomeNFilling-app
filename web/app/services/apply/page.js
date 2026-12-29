@@ -164,7 +164,9 @@ export default function ServicesApplyPage() {
         setSubmitError(x.message || "Could not send");
       } finally {
         setSubmitting(false);
-        window.scrollTo({ top: 0, behavior: "smooth" });
+        // Bring the thank-you or the error itself into view. Scrolling to the page top hid the
+        // error far below the screen, so a wrong phone number looked like nothing happened.
+        setTimeout(() => (document.getElementById("ap-done") || document.getElementById("ap-error"))?.scrollIntoView({ block: "start", behavior: "smooth" }), 60);
       }
     })();
   };
@@ -295,7 +297,7 @@ export default function ServicesApplyPage() {
 
       <section style={{ padding: "0 32px 96px", maxWidth: 1080, margin: "-56px auto 0", position: "relative" }}>
         {serviceNames === null ? null : sent ? (
-          <div style={{ maxWidth: 640, margin: "0 auto", background: "var(--white)", borderRadius: "var(--radius-xl)", boxShadow: "0 24px 55px rgba(11,31,58,.14)", padding: "var(--space-8)", position: "relative", overflow: "hidden", animation: "fade-in-up .55s var(--ease-standard) both" }}>
+          <div id="ap-done" role="status" style={{ scrollMarginTop: 96, maxWidth: 640, margin: "0 auto", background: "var(--white)", borderRadius: "var(--radius-xl)", boxShadow: "0 24px 55px rgba(11,31,58,.14)", padding: "var(--space-8)", position: "relative", overflow: "hidden", animation: "fade-in-up .55s var(--ease-standard) both" }}>
             <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 5, background: "linear-gradient(90deg,var(--gold-400),var(--gold-600))" }} />
             <div aria-hidden style={{ position: "absolute", top: 0, left: 0, right: 0, height: 230, overflow: "hidden", pointerEvents: "none" }}>
               {Array.from({ length: 18 }).map((_, ci) => {
@@ -614,7 +616,7 @@ export default function ServicesApplyPage() {
                         <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)" }}>Where should we reach you?</div>
                         <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 4 }}>No obligation: an advisor calls to confirm scope, no payment needed to submit.</div>
                       </div>
-                      <LeadError message={submitError} style={{ background: "rgba(192,57,43,.08)", border: "1px solid rgba(192,57,43,.25)", borderRadius: "var(--radius-md)", padding: "10px 14px" }} />
+                      <div id="ap-error" style={{ scrollMarginTop: 110, display: submitError ? "block" : "none" }}><LeadError message={submitError} style={{ background: "rgba(192,57,43,.08)", border: "1px solid rgba(192,57,43,.25)", borderRadius: "var(--radius-md)", padding: "10px 14px" }} /></div>
                       <div style={{ display: "grid", gridTemplateColumns: bp.mobile ? "1fr" : "1fr 1fr", gap: 12 }}>
                         <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
                           <ApplyLabel htmlFor="ap-name">Full name</ApplyLabel>

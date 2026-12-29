@@ -46,7 +46,7 @@ export function ContactCTA() {
 
   const submit = async (e) => {
     e.preventDefault();
-    if (busy) return;
+    if (busy || sent) return;
     const fd = new FormData(e.currentTarget);
     setBusy(true);
     setErr("");
@@ -133,21 +133,14 @@ export function ContactCTA() {
             </div>
           </div>
           <div style={{ padding: "34px 32px" }}>
-            {sent ? (
-              <div style={{ height: "100%", minHeight: 300, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center", gap: 14 }}>
-                <div style={{ width: 66, height: 66, borderRadius: "50%", background: "var(--status-positive)", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--white)", fontSize: 32, fontWeight: 700, animation: "pop-in .5s var(--ease-emphasized) both" }}>✓</div>
-                <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>Thanks, we&apos;ll be in touch!</div>
-                <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", maxWidth: 340 }}>Office hours are Mon–Sat, 10:00–19:00 IST. For anything urgent, message us on WhatsApp.</div>
-                <button onClick={() => setSent(false)} style={{ fontFamily: "var(--font-body)", fontWeight: "var(--weight-semibold)", fontSize: 14, padding: "10px 20px", borderRadius: "var(--radius-pill)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-800)", cursor: "pointer" }}>
-                  Send another →
-                </button>
-              </div>
-            ) : (
+            {/* After sending, the form stays, locked, and the thank-you takes the button's place, so it is
+                on screen where the visitor is looking (30 Dec 2026). */}
               <>
                 <div style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)", marginBottom: 4 }}>Send us a message</div>
                 <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 20 }}>We&apos;ll get back with a clear next step, no obligation.</div>
                 <form onSubmit={submit} style={{ display: "flex", flexDirection: "column", gap: 14 }}>
                   <input type="text" name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
+                  <fieldset disabled={sent} style={{ border: 0, margin: 0, padding: 0, minWidth: 0, display: "flex", flexDirection: "column", gap: 14, opacity: sent ? 0.65 : 1 }}>
                   <div className="cta-two">
                     <Field id="cta-name" label="Your name"><CField id="cta-name" required name="name" autoComplete="name" placeholder="e.g. Rahul Sen" /></Field>
                     <Field id="cta-phone" label="Phone"><CField id="cta-phone" required name="phone" type="tel" autoComplete="tel" placeholder="e.g. 98300 12345" /></Field>
@@ -160,6 +153,15 @@ export function ContactCTA() {
                     ))}
                   </CField>
                   <Field id="cta-msg" label="Your requirement"><CField id="cta-msg" tag="textarea" name="msg" rows="4" placeholder="Tell us a little about what you need" /></Field>
+                  </fieldset>
+                  {sent ? (
+                    <div role="status" style={{ background: "var(--gold-050)", border: "1px solid var(--gold-200)", borderRadius: "var(--radius-lg)", padding: 16, fontFamily: "var(--font-body)", fontSize: 15, lineHeight: 1.5, color: "var(--navy-900)" }}>
+                      <strong>Thanks, we&apos;ll be in touch!</strong> Office hours are Mon–Sat, 10:00–19:00 IST. For anything urgent, <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ color: "var(--whatsapp-ink)", fontWeight: 600 }}>message us on WhatsApp</a>.
+                      <div style={{ marginTop: 10 }}>
+                        <button type="button" onClick={(e) => { e.currentTarget.form.reset(); setSent(false); }} style={{ minHeight: 44, fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, padding: "0 18px", borderRadius: "var(--radius-pill)", border: "1px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-800)", cursor: "pointer" }}>Send another</button>
+                      </div>
+                    </div>
+                  ) : (
                   <div style={{ display: "flex", alignItems: "center", gap: 14, flexWrap: "wrap" }}>
                     <HeroCTAButton variant="primary">{busy ? "Sending…" : "Send Message"}</HeroCTAButton>
                     <span style={{ fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)" }}>
@@ -173,11 +175,11 @@ export function ContactCTA() {
                       </a>
                     </span>
                   </div>
+                  )}
                   <LeadError message={err} />
                 <ConsentNote />
                 </form>
               </>
-            )}
           </div>
         </div>
       </div>

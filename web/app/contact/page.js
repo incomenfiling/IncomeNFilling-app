@@ -83,7 +83,7 @@ export default function ContactPage() {
   };
   const submit = async (e) => {
     e.preventDefault();
-    if (!rcs || submitting) return;
+    if (!rcs || submitting || sent) return;
     setError("");
     setSubmitting(true);
     try {
@@ -166,47 +166,15 @@ export default function ContactPage() {
         <div id="contact-form" style={{ maxWidth: 820, margin: "0 auto 34px", scrollMarginTop: 90 }}>
           <div className="ct-card" style={{ background: "var(--white)", borderRadius: "var(--radius-xl)", boxShadow: "0 24px 55px rgba(11,31,58,.14)", position: "relative", overflow: "hidden", minHeight: 520 }}>
             <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 5, background: "linear-gradient(90deg,var(--gold-400),var(--gold-600))" }} />
-            {sent ? (
-              <div style={{ display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center", minHeight: 460, animation: "fade-in-up .4s var(--ease-standard) both" }}>
-                <div style={{ position: "relative", width: 88, height: 88, marginBottom: 22 }}>
-                  <span style={{ position: "absolute", inset: 0, borderRadius: "50%", background: "var(--gold-100)" }} />
-                  <span style={{ position: "absolute", inset: -8, borderRadius: "50%", border: "2px solid var(--gold-300)", animation: "pulse-ring 2s infinite" }} />
-                  <span style={{ position: "relative", display: "block" }}>
-                    <CheckCircleIcon size={88} color="var(--gold-600)" />
-                  </span>
-                </div>
-                <h2 style={{ fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-2xl)", color: "var(--navy-900)", margin: "0 0 10px" }}>
-                  Thanks{f.name ? ", " + f.name.split(" ")[0] : ""}!
-                </h2>
-                <p style={{ fontFamily: "var(--font-body)", fontSize: "var(--text-base)", color: "var(--ink-500)", margin: "0 0 26px", maxWidth: 360, lineHeight: 1.55 }}>
-                  Your request{cat ? " about " + cat : ""} is in. An advisor from our team will get back to you in working hours, Mon–Sat 10:00–19:00 IST.
-                </p>
-                <div style={{ display: "flex", gap: 12, flexWrap: "wrap", justifyContent: "center" }}>
-                  <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", gap: 8, fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, padding: "12px 22px", borderRadius: "var(--radius-pill)", background: "var(--whatsapp-green)", color: "var(--navy-900)", textDecoration: "none", boxShadow: "0 4px 14px rgba(37,211,102,.32)" }}>
-                    Continue on WhatsApp ›
-                  </a>
-                  <button
-                    onClick={() => {
-                      setSent(false);
-                      setF({ name: "", email: "", phone: "", msg: "" });
-                      typedMsg.current = false;
-                      lastAuto.current = "";
-                      setCat("");
-                      setRcs(false);
-                    }}
-                    style={{ fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, padding: "12px 22px", borderRadius: "var(--radius-pill)", border: "1.5px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-800)", cursor: "pointer" }}
-                  >
-                    Send another
-                  </button>
-                </div>
-              </div>
-            ) : (
+              {/* After sending, the form stays, locked, and the thank-you takes the button's place. Swapping
+                  the whole form for a short box put the thank-you above the screen on phones (30 Dec 2026). */}
               <form onSubmit={submit} style={{ display: "flex", flexDirection: "column", gap: 16 }}>
 <input type="text" name="company_url_2" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
                 <div>
                   <h2 style={{ margin: 0, fontFamily: "var(--font-display)", fontWeight: "var(--weight-semibold)", fontSize: "var(--text-xl)", color: "var(--navy-900)" }}>Request a consultation</h2>
                   <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginTop: 4 }}>No obligation. We&apos;ll scope it on a quick call.</div>
                 </div>
+                <fieldset disabled={sent} style={{ border: 0, margin: 0, padding: 0, minWidth: 0, display: "flex", flexDirection: "column", gap: 16, opacity: sent ? 0.65 : 1 }}>
                 <div style={{ display: "flex", flexDirection: "column", gap: 7 }}>
                   <Label>What do you need help with?</Label>
                   <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
@@ -248,6 +216,32 @@ export default function ContactPage() {
                     <span style={{ color: "var(--status-negative)" }}> *</span>
                   </span>
                 </label>
+                </fieldset>
+                {sent ? (
+                  <div role="status" style={{ background: "var(--gold-050)", border: "1px solid var(--gold-200)", borderRadius: "var(--radius-lg)", padding: 18, display: "flex", flexDirection: "column", gap: 12, fontFamily: "var(--font-body)", fontSize: 15, lineHeight: 1.55, color: "var(--navy-900)" }}>
+                    <div style={{ display: "flex", gap: 12, alignItems: "flex-start" }}>
+                      <span style={{ flexShrink: 0, lineHeight: 0 }}><CheckCircleIcon size={28} color="var(--gold-600)" /></span>
+                      <span><strong>Thanks{f.name ? ", " + f.name.split(" ")[0] : ""}!</strong> Your request{cat ? " about " + cat : ""} is in. We will call or WhatsApp you in working hours, Mon–Sat 10:00–19:00 IST.</span>
+                    </div>
+                    <div style={{ display: "flex", gap: 10, flexWrap: "wrap" }}>
+                      <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" style={{ display: "inline-flex", alignItems: "center", minHeight: 44, fontWeight: 600, fontSize: 14, padding: "0 18px", borderRadius: "var(--radius-pill)", background: "var(--whatsapp-green)", color: "var(--navy-900)", textDecoration: "none" }}>Continue on WhatsApp</a>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setSent(false);
+                          setF({ name: "", email: "", phone: "", msg: "" });
+                          typedMsg.current = false;
+                          lastAuto.current = "";
+                          setCat("");
+                          setRcs(false);
+                        }}
+                        style={{ minHeight: 44, fontFamily: "var(--font-body)", fontWeight: 600, fontSize: 14, padding: "0 18px", borderRadius: "var(--radius-pill)", border: "1.5px solid var(--ink-100)", background: "var(--white)", color: "var(--navy-800)", cursor: "pointer" }}
+                      >
+                        Send another
+                      </button>
+                    </div>
+                  </div>
+                ) : (<>
                 <button
                   type="submit"
                   disabled={submitting}
@@ -270,10 +264,10 @@ export default function ContactPage() {
                 </button>
                 <LeadError message={error} style={{ textAlign: "center" }} />
                 <p style={{ margin: 0, textAlign: "center", fontFamily: "var(--font-body)", fontSize: 14, lineHeight: 1.5, color: "var(--ink-500)" }}>What happens next: we call or WhatsApp you in working hours (Mon–Sat, 10:00–19:00 IST) to understand your case, then send you the fee in writing before any work starts.</p>
+                </>)}
                 <div style={{ textAlign: "center", fontFamily: "var(--font-body)", fontSize: 13, color: "var(--ink-300)" }}>Your details stay private, used only to contact you back.</div>
                 <ConsentNote />
               </form>
-            )}
           </div>
         </div>
         <p style={{ maxWidth: 820, margin: "0 auto 16px", fontFamily: "var(--font-body)", fontSize: 15, color: "var(--ink-500)", textAlign: "center" }}>Planning to visit an office? Please call or WhatsApp first, so the right person is there to meet you.</p>
