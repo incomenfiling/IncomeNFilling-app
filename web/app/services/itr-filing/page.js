@@ -147,7 +147,7 @@ export default function ITRFilingPage() {
             <List items={DOCS} />
             <h2 style={H2}>Made by one, checked by another: how we file your return</h2>
             <ol style={{ margin: 0, paddingLeft: 22 }}>{STEPS.map((t) => <li key={t} style={LI}>{t}</li>)}</ol>
-            <p style={{ ...P, marginTop: 12 }}>If something goes wrong and the team has not sorted it out, you can take it up directly with <Link href="/about" style={{ color: "var(--navy-800)", fontWeight: 600 }}>our founder, Anish Jhunjhunwala</Link>. What we do if the mistake is ours is in the questions below.</p>
+            <p style={{ ...P, marginTop: 12 }}>If something goes wrong and the team has not sorted it out, you can take it up directly with <Link href="/about" style={{ color: "var(--navy-800)", fontWeight: 600 }}>our founder, Anis Jhunjhunwala</Link>. What we do if the mistake is ours is in the questions below.</p>
             <h2 style={H2}>Timeline</h2>
             <p style={P}>It depends on when your documents arrive and how complex the return is. We give you the expected date when we confirm the scope. Do not leave it to the last week, because portal problems or missing documents can push you past the due date.</p>
             <h2 style={H2}>Old or new tax regime</h2>

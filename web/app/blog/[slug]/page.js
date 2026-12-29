@@ -28,7 +28,7 @@ export function generateMetadata({ params }) {
       title: p.metaTitle ? { absolute: p.metaTitle } : p.title,
       description: p.description,
       alternates: { canonical: `/blog/${p.slug}` },
-      openGraph: { type: "article", title: p.title, description: p.description, url: `/blog/${p.slug}`, ...(p.image ? { images: [{ url: p.image, width: 1200, height: 630, alt: p.title }] } : {}), publishedTime: p.date, modifiedTime: p.updated || p.date, authors: ["Anish Jhunjhunwala"] },
+      openGraph: { type: "article", title: p.title, description: p.description, url: `/blog/${p.slug}`, ...(p.image ? { images: [{ url: p.image, width: 1200, height: 630, alt: p.title }] } : {}), publishedTime: p.date, modifiedTime: p.updated || p.date, authors: ["Anis Jhunjhunwala"] },
     };
   });
 }
@@ -72,7 +72,7 @@ export default async function PostPage({ params }) {
         </nav>
         <h1 style={{ fontFamily: "var(--font-display)", fontSize: "var(--text-3xl)", color: "var(--navy-900)", margin: "0 0 12px", lineHeight: 1.2 }}>{p.title}</h1>
         <div style={{ fontFamily: "var(--font-body)", fontSize: 14, color: "var(--ink-500)", marginBottom: 28 }}>
-          By Anish Jhunjhunwala, Founder, Income N Filing · <time dateTime={p.date}>{formatDate(p.date)}</time>{p.updated && p.updated !== p.date ? <> · Updated <time dateTime={p.updated}>{formatDate(p.updated)}</time></> : null}
+          By Anis Jhunjhunwala, Founder, Income N Filing · <time dateTime={p.date}>{formatDate(p.date)}</time>{p.updated && p.updated !== p.date ? <> · Updated <time dateTime={p.updated}>{formatDate(p.updated)}</time></> : null}
         </div>
         {p.image && (
           <div style={{ position: "relative", aspectRatio: "1200 / 630", borderRadius: 14, overflow: "hidden", marginBottom: 28 }}>

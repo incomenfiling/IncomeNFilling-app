@@ -43,8 +43,8 @@ export function HeroV2() {
               <a className="hero-btn" href={PHONE_HREF} onClick={call} style={{ border: "2px solid var(--white)", color: "var(--white)" }}>Call {PHONE_DISPLAY}</a>
             </div>
             <div style={{ display: "flex", alignItems: "center", gap: 12, marginTop: 20 }}>
-              <Image src="/images/anish-jhunjhunwala-192.webp" alt="Anish Jhunjhunwala, founder of Income N Filing" width={48} height={48} style={{ borderRadius: "50%", objectFit: "cover", border: "2px solid var(--gold-500)" }} />
-              <span style={{ fontSize: 15, lineHeight: 1.4, color: "#E6ECF2" }}><b style={{ color: "var(--white)" }}>Anish Jhunjhunwala, founder.</b> 500+ clients since 2017.</span>
+              <Image src="/images/anish-jhunjhunwala-192.webp" alt="Anis Jhunjhunwala, founder of Income N Filing" width={48} height={48} style={{ borderRadius: "50%", objectFit: "cover", border: "2px solid var(--gold-500)" }} />
+              <span style={{ fontSize: 15, lineHeight: 1.4, color: "#E6ECF2" }}><b style={{ color: "var(--white)" }}>Anis Jhunjhunwala, founder.</b> 500+ clients since 2017.</span>
             </div>
           </div>
           <div className="hide-m" style={{ position: "relative", width: 190, height: 330, flex: "0 0 auto" }}>

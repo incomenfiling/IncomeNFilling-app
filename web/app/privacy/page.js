@@ -34,7 +34,7 @@ export default function Page() {
       <H>Cookies</H>
       <P>See our Cookie Policy for what we use and how to control it.</P>
       <H>Grievance contact</H>
-      <P>For any concern about your data, write to us at support@incomenfiling.com or call +91 78905 94600 (Monday to Saturday, 10:00 to 19:00 IST). Our office is 38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment, Kolkata, West Bengal 700039. Please write to us first so we can put it right. We will acknowledge your message and reply with what we have done. If you are not satisfied with the reply, write to the founder, Anish Jhunjhunwala, at anisjhunjhunwala@incomenfiling.com. If you are still not satisfied, you can complain to the Data Protection Board of India.</P>
+      <P>For any concern about your data, write to us at support@incomenfiling.com or call +91 78905 94600 (Monday to Saturday, 10:00 to 19:00 IST). Our office is 38 M/1 New Ballygunge Palace Ground Floor, Suite 1A, Kaberi Apartment, Kolkata, West Bengal 700039. Please write to us first so we can put it right. We will acknowledge your message and reply with what we have done. If you are not satisfied with the reply, write to the founder, Anis Jhunjhunwala, at anisjhunjhunwala@incomenfiling.com. If you are still not satisfied, you can complain to the Data Protection Board of India.</P>
       <H>Changes</H>
       <P>We may update this policy. The date at the top shows when it was last changed.</P>
     </LegalShell>

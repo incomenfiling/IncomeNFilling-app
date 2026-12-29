@@ -18,7 +18,7 @@ const MAPS_URL = "https://www.google.com/maps?cid=14165944841428699660";
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const FOUNDER_ID = `${SITE_URL}/#founder`;
 // Founder as one node, reused as blog author. Never add a credential or "CA" here (owner rule).
-export const FOUNDER = { "@type": "Person", "@id": FOUNDER_ID, name: "Anish Jhunjhunwala", jobTitle: "Founder", url: `${SITE_URL}/about` };
+export const FOUNDER = { "@type": "Person", "@id": FOUNDER_ID, name: "Anis Jhunjhunwala", jobTitle: "Founder", url: `${SITE_URL}/about` };
 
 export function siteGraph() {
   return {
@@ -39,7 +39,7 @@ export function siteGraph() {
         logo: `${SITE_URL}/logo.jpg`,
         image: `${SITE_URL}/logo.jpg`,
         description:
-          "Income N Filing is a tax and compliance firm at New Ballygunge Palace, Kolkata, founded in 2017 by Anish Jhunjhunwala. Every client file has a maker and a separate checker, reviewed before and after filing. Services: ITR and GST filing, TDS, company registration and accounting for individuals and businesses across India.",
+          "Income N Filing is a tax and compliance firm at New Ballygunge Palace, Kolkata, founded in 2017 by Anis Jhunjhunwala. Every client file has a maker and a separate checker, reviewed before and after filing. Services: ITR and GST filing, TDS, company registration and accounting for individuals and businesses across India.",
         telephone: PHONE_E164,
         email: EMAIL_ADDR,
         foundingDate: "2017",

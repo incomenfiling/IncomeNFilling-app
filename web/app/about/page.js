@@ -32,12 +32,12 @@ export default function AboutPage() {
       <main style={{ maxWidth: 820, margin: "0 auto", padding: "8px 20px 96px" }}>
         <h2 style={h2}>Our story</h2>
         <div style={{ display: "flex", gap: 24, alignItems: "flex-start", flexWrap: "wrap" }}>
-          <Image src="/images/anish-jhunjhunwala.webp" alt="Anish Jhunjhunwala, founder of Income N Filing" width={160} height={160} style={{ borderRadius: "50%", objectFit: "cover", flex: "0 0 auto" }} />
+          <Image src="/images/anish-jhunjhunwala.webp" alt="Anis Jhunjhunwala, founder of Income N Filing" width={160} height={160} style={{ borderRadius: "50%", objectFit: "cover", flex: "0 0 auto" }} />
           <div style={{ flex: "1 1 300px" }}>
             <p style={p}>Before 2017 I had a job in this field, and it taught me one thing: a file checked by only one person can go wrong, and the client is the last to know.</p>
             <p style={p}>I started Income N Filing in Kolkata in 2017 to do it differently. Today we are a team of 50+ people serving 500+ clients, and the rule has not changed: one person prepares your file and a different person checks it.</p>
             <p style={p}>I still check files at random myself. If something goes wrong with your work and the team has not sorted it out, you can take it up with me directly.</p>
-            <p style={{ ...p, color: "var(--navy-900)", fontWeight: 600 }}>Anish Jhunjhunwala, Founder. <a href="https://www.linkedin.com/in/anish-jhunjhunwala" target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>LinkedIn profile</a></p>
+            <p style={{ ...p, color: "var(--navy-900)", fontWeight: 600 }}>Anis Jhunjhunwala, Founder. <a href="https://www.linkedin.com/in/anish-jhunjhunwala" target="_blank" rel="noopener noreferrer" style={{ color: "var(--navy-700)", textDecoration: "underline" }}>LinkedIn profile</a></p>
           </div>
         </div>
 

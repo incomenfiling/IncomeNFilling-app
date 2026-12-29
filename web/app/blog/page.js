@@ -21,7 +21,7 @@ export default function BlogIndex() {
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript([webPage("/blog", "Tax & Compliance Blog", metadata.description, "CollectionPage"), itemList("Blog posts", POSTS.map((p) => ({ name: p.title, url: `/blog/${p.slug}` }))), breadcrumb([["Blog", "/blog"]])])} />
       <section style={{ padding: "48px 20px 80px", maxWidth: 820, margin: "0 auto" }}>
         <h1 style={{ fontFamily: "var(--font-display)", fontSize: "var(--text-3xl)", color: "var(--navy-900)", margin: "0 0 12px" }}>Tax & Compliance Blog</h1>
-        <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)", margin: "0 0 32px" }}>Plain-language guides on income tax, GST and company compliance, by Anish Jhunjhunwala and the Income N Filing team in Kolkata.</p>
+        <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)", margin: "0 0 32px" }}>Plain-language guides on income tax, GST and company compliance, by Anis Jhunjhunwala and the Income N Filing team in Kolkata.</p>
         {POSTS.length === 0 && <p style={{ fontFamily: "var(--font-body)", color: "var(--ink-500)" }}>Our first guides are coming soon.</p>}
         {POSTS.map((p, i) => (
           <article key={p.slug} className="blog-row" style={{ padding: "20px 0", borderTop: "1px solid var(--ink-100)" }}>

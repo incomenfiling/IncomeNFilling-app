@@ -33,7 +33,7 @@ export function GET() {
   const prices = PRICE_LIST.map((p) => `- ${p.display || p.name} (${p.per}): ` + p.rows.slice(0, 6).map((r) => `${clean(r[0])} ${r[1]}${r[2] === "Final price" ? " (total price)" : ""}`).join("; ")).join("\n");
   const body = `# Income N Filing
 
-> Income N Filing is a tax and compliance firm at New Ballygunge Palace, Kolkata, West Bengal, India, serving individuals and businesses across India. Founded in 2017 by Anish Jhunjhunwala. A team of 50+ people serving 500+ clients; every file is prepared by one person and checked by a second before filing. Services: income tax returns (ITR), including NRI and foreign income, income tax notice replies, GST registration and returns, TDS, accounting in Tally, payroll, company and LLP registration, ROC filing, digital signature certificates (DSC), licences and registrations. Rated ${GOOGLE_REVIEWS.rating} from ${GOOGLE_REVIEWS.count} Google reviews.
+> Income N Filing is a tax and compliance firm at New Ballygunge Palace, Kolkata, West Bengal, India, serving individuals and businesses across India. Founded in 2017 by Anis Jhunjhunwala. A team of 50+ people serving 500+ clients; every file is prepared by one person and checked by a second before filing. Services: income tax returns (ITR), including NRI and foreign income, income tax notice replies, GST registration and returns, TDS, accounting in Tally, payroll, company and LLP registration, ROC filing, digital signature certificates (DSC), licences and registrations. Rated ${GOOGLE_REVIEWS.rating} from ${GOOGLE_REVIEWS.count} Google reviews.
 
 ## Contact
 - Website: ${SITE}
