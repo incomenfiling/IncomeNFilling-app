@@ -1,0 +1,8 @@
+{"out": "/tmp/gst-login-short.mp4", "tag": "GST login", "music": true,
+ "scenes": [
+  {"seconds": 3.4, "title": "Whose phone gets your *GST OTP?*", "text": "Check whose mobile and email are on the portal."},
+  {"seconds": 4.2, "title": "Your accountant set up your GST registration?", "text": "Then OTPs and notice emails may be going to him, not to you."},
+  {"seconds": 5.2, "num": 1, "title": "You still have the password", "card": ["Add yourself", "as primary authorised signatory. On the GST portal: Registration, then Amendment of Non-Core Fields."]},
+  {"seconds": 5.2, "num": 2, "title": "No login at all", "dark": true, "card": ["Go to your GST officer", "with proof that the business is yours. The officer can update your mobile and email and reset the password."]},
+  {"seconds": 4.5, "title": "Check it this week.", "card": ["Message us: GST", "+91 78905 94600"], "text": "General information, from the GST portal. Rules change; confirm for your case."}
+ ]}
