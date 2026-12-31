@@ -248,9 +248,9 @@ export const SERVICE_PAGES = [
     h1: "GST Notice Reply",
     module: "GST",
     listed: "GST Notice Reply",
-    metaTitle: "GST Notice Reply | Income N Filing",
+    metaTitle: "GST Notice Reply: ASMT-10, DRC-01, REG-17 and REG-03",
     metaDescription:
-      "GST notice reply in Kolkata for scrutiny, show cause, registration and non-filing notices. We read the notice and prepare the reply on the portal.",
+      "Got a GST notice? See what ASMT-10, DRC-01, REG-17 and REG-03 mean and which form answers each. We prepare the reply and file it on the portal.",
     intro:
       "A GST notice has a form number, a reason and a deadline. We read the notice, match it with your returns and records, and prepare a clear reply on the GST portal before the date given. One person prepares the reply and another checks it.",
     whoNeeds: [
@@ -510,6 +510,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "tds-return-filing",
+    updated: "2026-12-31",
     guides: [
       { name: "All our published prices", href: "/pricing" },
       { name: "ITR filing: plans and prices", href: "/services/itr-filing" },
@@ -520,9 +521,9 @@ export const SERVICE_PAGES = [
     h1: "TDS Return Filing",
     module: "Income Tax",
     listed: "TDS Return Filing",
-    metaTitle: "TDS Return Filing | Income N Filing",
+    metaTitle: "TDS Return Filing: Forms 138, 140, 144 and Due Dates",
     metaDescription:
-      "TDS return filing in Kolkata for salary, non-salary and non-resident payments: quarterly statements, deposit tracking and certificates.",
+      "Quarterly TDS returns in Forms 138, 140 and 144: due dates, late fee and documents. One person prepares your statement, another checks it before filing.",
     intro:
       "If you deduct tax at source from salaries, rent, fees or other payments, you must deposit it and file quarterly statements. We prepare the statements from your payment data, reconcile them with your challans, and file them before the due date. One person prepares and another checks.",
     whoNeeds: [
@@ -544,6 +545,7 @@ export const SERVICE_PAGES = [
       { h: "In Kolkata", text: "We are based at New Ballygunge Palace, Kolkata and file TDS returns for clients across West Bengal and India. Message us on WhatsApp or book a 20-min call. We reply Monday to Saturday, 10:00 to 19:00." },
     ],
     faqs: [
+      { q: "What is the difference between TDS payment and TDS return filing?", a: "TDS payment is depositing the tax you deducted, by the 7th of the following month (30 April for March). The TDS return is the quarterly statement that tells the department whose tax it was. You need both: if the return is not filed, the deposit does not show against the PAN of the person you paid." },
       { q: "What are the new TDS return form numbers?", a: "From April 2026, Form 138 replaces 24Q, Form 140 replaces 26Q, Form 144 replaces 27Q and Form 143 replaces 27EQ. Statements for earlier periods still use the old forms." },
       { q: "How often are TDS returns filed?", a: "Quarterly. TDS deposits are separate and are made monthly, by the 7th of the following month." },
       { q: "What is the late fee for a TDS return?", a: "₹200 per day, capped at the amount of tax deducted or collected. Interest applies separately on late deduction or late deposit." },
@@ -569,7 +571,7 @@ export const SERVICE_PAGES = [
     h1: "Income Tax Notice Reply",
     module: "Notices & Advisory",
     listed: "Income Tax Notice Handling",
-    metaTitle: "Income Tax Notice Reply | Income N Filing",
+    metaTitle: "Income Tax Notice Reply: Defective Return, Demand, Mismatch",
     metaDescription:
       "Received an income tax notice? We read it, tell you which section it is under, collect your documents and file the reply on the portal. Kolkata, all India.",
     intro:
@@ -829,9 +831,9 @@ export const SERVICE_PAGES = [
     h1: "Annual ROC Filing for Companies and LLPs",
     module: "Company Annual Filings",
     listed: "Annual Return (MGT-7)",
-    metaTitle: "Annual ROC Filing: AOC-4, MGT-7 | Income N Filing",
+    metaTitle: "Annual ROC Filing: AOC-4 and MGT-7 Due Dates, Late Fee",
     metaDescription:
-      "Annual ROC filing in Kolkata for private limited companies and LLPs: AOC-4, MGT-7 or MGT-7A, LLP Form 11 and Form 8, and DIR-3 KYC.",
+      "AOC-4 and MGT-7 due dates for companies, Form 8 and Form 11 dates for LLPs, and the late fee for each. Prepared by one person, checked by another.",
     intro:
       "We prepare and file the yearly filings with the Registrar of Companies for private limited companies and LLPs. One person prepares the forms from your approved financial statements and another checks them before filing. The fee is fixed in writing, and the government fees go to the government at actuals.",
     whoNeeds: [
@@ -904,7 +906,7 @@ export const SERVICE_PAGES = [
     h1: "Import Export Code (IEC) Registration",
     module: "Foreign Trade & DGFT",
     listed: "Import Export Code (IEC)",
-    metaTitle: "Import Export Code (IEC) | Income N Filing",
+    metaTitle: "Import Export Code (IEC): Registration and Yearly Update",
     metaDescription:
       "IEC registration in Kolkata: the DGFT application, the government fee, and the yearly April to June update that keeps your code active.",
     intro:
@@ -1225,7 +1227,7 @@ export const SERVICE_PAGES = [
     h1: "Late GST Return Filing",
     module: "GST",
     listed: "Late GST Return Filing",
-    metaTitle: "Late GST Return Filing | Income N Filing",
+    metaTitle: "Late GST Return Filing: Late Fee, Interest and Steps",
     metaDescription:
       "Behind on GST returns in Kolkata? We tell you the late fee and interest first, then file GSTR-1 and GSTR-3B in order. Fee fixed in writing.",
     intro:
@@ -1297,7 +1299,7 @@ export const SERVICE_PAGES = [
     h1: "TCS Return Filing",
     module: "Income Tax",
     listed: "TCS Return",
-    metaTitle: "TCS Return Filing | Income N Filing",
+    metaTitle: "TCS Return Filing: Form 143 (Old 27EQ), Due Dates, Rates",
     metaDescription:
       "TCS return filing in Kolkata under the Income-tax Act 2025: Form 143 quarterly statements, section 394 rates, certificates and late fee help.",
     intro:
@@ -1365,7 +1367,7 @@ export const SERVICE_PAGES = [
     h1: "Capital Gains Advisory",
     module: "Income Tax",
     listed: "Capital Gains Computation",
-    metaTitle: "Capital Gains Advisory | Income N Filing",
+    metaTitle: "Capital Gains Tax on Property and Shares: Rates, Exemptions",
     metaDescription:
       "Capital gains computation and advice in Kolkata: holding periods, 12.5% long-term rate, the 1.25 lakh equity threshold, and the reinvestment exemptions.",
     intro:
@@ -1795,7 +1797,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "gem-seller-registration",
-    updated: "2026-12-16",
+    updated: "2026-12-31",
     guides: [
       { name: "All our published prices", href: "/pricing" },
       { name: "Digital Signature Certificate", href: "/tools/dsc-class-guide" },
@@ -1805,9 +1807,9 @@ export const SERVICE_PAGES = [
     h1: "GeM Seller Registration",
     module: "E-commerce & Marketplaces",
     listed: "GeM Seller Registration",
-    metaTitle: "GeM Seller Registration and Charges | Income N Filing",
+    metaTitle: "GeM Registration Fees and Charges for Sellers, 2026-27",
     metaDescription:
-      "Register as a seller on Government e-Marketplace: no registration fee, caution money removed, and no GeM charge until your sales cross Rs 20 lakh.",
+      "GeM charges no registration fee and caution money is gone. See the transaction charge, the yearly milestone charge and when a seller starts paying them.",
     intro:
       "Government e-Marketplace is where central and state government bodies buy, and getting listed costs less than most people are told. GeM charges no registration fee, caution money was removed in 2025, and a new seller pays nothing at all until GeM sales cross twenty lakh rupees in a financial year. We register sellers, get the vendor assessment done and tell you which of the charges will actually reach you. One person prepares, another checks.",
     whoNeeds: [
@@ -1862,7 +1864,7 @@ export const SERVICE_PAGES = [
       {"h": "Documents we need", "text": "Keep these ready before we open the seller account.", "items": ["PAN of the business or the proprietor", "Aadhaar or PAN of the authorised person, for identity verification", "Mobile number and email linked to the authorised person", "GSTIN, if you have one", "Bank account details", "Address proof of the business premises", "A list of what you sell, and whether you are the manufacturer or a reseller"]},
     ],
     faqs: [
-      { q: "What does GeM registration cost?", a: "GeM charges no registration fee, and caution money was removed in August 2025. If you have been quoted a large registration fee, that is an agent's service charge rather than a government one. Our own fee is quoted before we start." },
+      { q: "What are the GeM registration fees for a seller?", a: "GeM charges no registration fee, and caution money was removed in August 2025. If you have been quoted a large registration fee, that is an agent's service charge rather than a government one. Our own fee is quoted before we start." },
       { q: "When do I start paying GeM anything?", a: "When your GeM sales in a financial year cross twenty lakh rupees. Below that, neither the transaction charge nor the Annual Milestone Charge applies. Your first twenty lakh of GeM business in a year carries no GeM charge." },
       { q: "Is the ten thousand rupee milestone charge a one-time payment?", a: "No, and this is the most commonly mis-stated figure about GeM. The threshold is set for each financial year, so the charge falls again in every year your sales cross twenty lakh, and not at all in a year they do not. We confirm the current slab at onboarding." },
       { q: "What is the transaction charge?", a: "Nil on orders up to ten lakh rupees, 0.30 per cent of order value from ten lakh up to ten crore, and capped at three lakh rupees above that, with GST on the charge. It is paid by the seller, except in a forward auction where the buyer pays it." },
@@ -2032,7 +2034,7 @@ export const SERVICE_PAGES = [
     h1: "Input Tax Credit: claiming it, and keeping it",
     module: "GST",
     listed: "Input Tax Credit Claim",
-    metaTitle: "Input Tax Credit Claim and Reversal | Income N Filing",
+    metaTitle: "Input Tax Credit (ITC) in GST: Claim, GSTR-2B, Reversal",
     metaDescription:
       "ITC only for what appears in GSTR-2B, claimed by 30 November, reversed at 180 days. We match your books to 2B and tell you what you cannot keep.",
     intro:
@@ -2164,7 +2166,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "form-145-146-foreign-remittance",
-    updated: "2026-12-16",
+    updated: "2026-12-31",
     guides: [
       { name: "Income tax return (ITR) filing: forms, documents and prices", href: "/services/itr-filing" },
       { name: "Foreign income and RSU filing", href: "/services/foreign-income-rsu-filing" },
@@ -2176,9 +2178,9 @@ export const SERVICE_PAGES = [
     h1: "Form 145 and Form 146: paying money abroad",
     module: "Income Tax",
     listed: "Form 15CA / 15CB (now 145 / 146)",
-    metaTitle: "Form 145 and 146, replacing 15CA and 15CB | Income N Filing",
+    metaTitle: "Form 145 and 146: New Names of Form 15CA and 15CB",
     metaDescription:
-      "Remitting money abroad needs Form 145, and above Rs 5 lakh in a year an accountant's Form 146. We work out which part applies and file it before you remit.",
+      "Form 15CA is now Form 145 and Form 15CB is now Form 146. See which part applies, when a certificate is needed and what your bank will ask for.",
     intro:
       "Before a bank sends money out of India it needs the remitter to have filed the right declaration. From 1 April 2026 those are Form 145 and Form 146, which replaced Form 15CA and Form 15CB. Which part you file turns on how much you have already sent in the year and whether the payment is taxable at all, and the bank will not move until it is right. We work out the part, arrange the certificate where one is needed and file before the remittance.",
     whoNeeds: [
@@ -2221,6 +2223,7 @@ export const SERVICE_PAGES = [
       {"h": "Documents we need", "text": "Keep these ready before the remittance form is prepared and before you instruct your bank.", "items": ["Invoice, agreement or contract for the payment", "Name, address and country of the person receiving the money", "PAN of the recipient, or the tax identification number where the recipient has no PAN", "Nature and amount of the remittance, and your bank details for it", "Your own PAN and TAN, if you deduct tax at source", "For a treaty claim, the recipient's tax residency certificate and the treaty form", "A copy of any order or certificate from the tax officer, if you have already applied for one"]},
     ],
     faqs: [
+      { q: "What are the old names of Form 145 and Form 146?", a: "Form 145 is the old Form 15CA, filed by the person sending the money. Form 146 is the old Form 15CB, the Chartered Accountant's certificate needed only for Part C. The new names apply from 1 April 2026." },
       { q: "My bank asked for Form 15CB. Does that still exist?", a: "Not under that name. Form 15CB became Form 146 and Form 15CA became Form 145, from 1 April 2026 under the Income-tax Rules, 2026. Banks and a lot of published material still use the old names. We will confirm it to your bank in writing." },
       { q: "Is the five lakh limit per payment?", a: "No, and this is the detail most people get wrong. It is the total remitted to non-residents in the tax year, so a small payment can be the one that takes you past it and into Part C." },
       { q: "Do I always need a Chartered Accountant's certificate?", a: "No. It is needed only for Part C, which is a taxable remittance above five lakh in the year without an Assessing Officer's certificate. Parts A, B and D need none." },
