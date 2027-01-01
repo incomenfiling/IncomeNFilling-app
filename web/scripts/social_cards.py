@@ -98,7 +98,7 @@ def s_compare(a,t):
     for i in range(4):
         y=150+i*86; hit=i==2
         if hit: s+=f'<rect x="138" y="{y-6}" width="604" height="70" rx="12" fill="{G}"/>'
-        for x,w in((170,170),(488,170 if not hit else 230)): s+=f'<rect x="{x}" y="{y+18}" width="{w}" height="22" rx="11" fill="{N if hit else '#C9D3DF'}"/>'
+        for x,w in((170,170),(488,170 if not hit else 230))[:1 if hit and a.get('missing') else 2]: s+=f'<rect x="{x}" y="{y+18}" width="{w}" height="22" rx="11" fill="{N if hit else '#C9D3DF'}"/>'
     return s+f'<path d="M440 124v382" stroke="#DDE4EC" stroke-width="4"/><circle cx="716" cy="354" r="64" fill="{t[7]}" stroke="{W}" stroke-width="10"/><text x="716" y="382" text-anchor="middle" class="d" font-size="84" fill="{N if t[7] in ("#6FB1F2","#5CCFB4") else W}">!</text>'
 SCENES={k[2:]:v for k,v in list(globals().items()) if k.startswith('s_')}
 ICON={'clock':lambda c:f'<circle cx="80" cy="60" r="50" fill="none" stroke="{c}" stroke-width="11"/><path d="M80 30v32l22 14" fill="none" stroke="{c}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>',
