@@ -368,16 +368,16 @@ export const POSTS = [
   "slug": "gstr-9-9c-fy-2025-26-due-date-31-december-2026",
   "tag": "GST · Annual return",
   "image": "/images/blog/gstr-9-9c-fy-2025-26-due-date-31-december-2026.webp",
-  "title": "GSTR-9 and GSTR-9C for FY 2025-26: Who Must File by 31 December 2026",
-  "metaTitle": "GSTR-9 Due Date FY 2025-26: 31 Dec 2026, Who Must File",
-  "description": "GSTR-9 for FY 2025-26 is due 31 December 2026. See who must file, when GSTR-9C applies, the late fee, and five common mistakes to avoid.",
+  "title": "GSTR-9 and GSTR-9C for FY 2025-26: Due Date Passed, Late Fee and Who Must File",
+  "metaTitle": "GSTR-9 FY 2025-26: Due Date Passed, Late Fee, Who Files",
+  "description": "GSTR-9 for FY 2025-26 was due 31 December 2026. Not filed yet? See the daily late fee, who must file, when GSTR-9C applies, and five mistakes to avoid.",
   "date": "2026-12-13",
-  "updated": "2026-12-20",
+  "updated": "2027-01-01",
   "service": "gst-return-filing",
   "body": [
     {
       "takeaways": [
-        "GSTR-9 and GSTR-9C for FY 2025-26 are due by 31 December 2026.",
+        "GSTR-9 and GSTR-9C for FY 2025-26 were due by 31 December 2026. That date has passed, so a return filed now is a late return.",
         "GSTR-9 is not compulsory if your aggregate turnover for the year is ₹2 crore or less.",
         "GSTR-9C, the self-certified reconciliation statement, applies above ₹5 crore.",
         "The late fee starts at ₹50 a day and runs until both forms are filed.",
@@ -469,7 +469,7 @@ export const POSTS = [
       "p": "An illustration, using our own arithmetic: turnover of ₹3 crore in the State, return filed 40 days late. The fee is 40 days at ₹50, which is ₹2,000. The cap would be ₹12,000, so ₹2,000 applies."
     },
     {
-      "p": "Where GSTR-9C also applies, there is one late fee for the pair, not two. It keeps running until the later of the two forms is filed, as CBIC clarified in Circular 246/03/2025-GST. Filing GSTR-9 on time and GSTR-9C three weeks later still means three weeks of late fee. No waiver had been notified for FY 2025-26 as on 13 December 2026."
+      "p": "Where GSTR-9C also applies, there is one late fee for the pair, not two. It keeps running until the later of the two forms is filed, as CBIC clarified in Circular 246/03/2025-GST. Filing GSTR-9 on time and GSTR-9C three weeks later still means three weeks of late fee. We found no waiver or extension notified for FY 2025-26 as on 1 January 2027."
     },
     {
       "h2": "Five common GSTR-9 mistakes"
@@ -496,7 +496,7 @@ export const POSTS = [
       "h2": "If GSTR-3B is still pending for some months"
     },
     {
-      "p": "File every pending GSTR-3B first. The annual return will not open on the portal until all GSTR-1 (or IFF) and GSTR-3B for the year are filed. If that pushes the annual return past 31 December, file it late and pay the fee. A late return is better than an annual return built on incomplete months. If months are already overdue, see how we handle [late GST return filing](/services/late-gst-return-filing)."
+      "p": "File every pending GSTR-3B first. The annual return will not open on the portal until all GSTR-1 (or IFF) and GSTR-3B for the year are filed. The due date of 31 December 2026 has passed, so the annual return will now be late. File it as soon as the pending months are done, and pay the fee. A late return is better than an annual return built on incomplete months. If months are already overdue, see how we handle [late GST return filing](/services/late-gst-return-filing)."
     },
     {
       "h2": "What to do this week"
@@ -507,7 +507,7 @@ export const POSTS = [
         "Match credit claimed against GSTR-2B for the full year.",
         "Compare sales in your books with GSTR-1 and GSTR-3B, and write down every difference.",
         "Read the instructions on the portal for which tables are optional this year before you start.",
-        "No extension had been notified as on 13 December 2026. Check the portal before relying on any later date."
+        "We found no extension notified as on 1 January 2027. Check the portal before relying on any later date."
       ]
     },
     {
@@ -1072,21 +1072,22 @@ export const POSTS = [
   slug: "missed-itr-deadline-belated-return-31-december-2026",
   tag: "Income tax · ITR filing",
   image: "/images/blog/missed-itr-deadline-belated-return-31-december-2026.webp",
-  title: "Missed the ITR Deadline? File a Belated Return by 31 Dec 2026",
-    metaTitle: "Belated ITR for FY 2025-26: Last Date 31 December 2026",
-  description: "Missed the ITR due date for FY 2025-26 (AY 2026-27)? A belated return can be filed until 31 December 2026. The late fee, what you lose, how to file.",
+  title: "Missed the Belated ITR Date of 31 Dec 2026? What Is Still Open",
+    metaTitle: "Belated ITR FY 2025-26: 31 Dec 2026 Passed, What Is Left",
+  description: "The belated return window for FY 2025-26 (AY 2026-27) closed on 31 December 2026. Still open: the updated return (ITR-U) and revising a filed return.",
   date: "2026-11-18",
-  updated: "2026-12-24",
+  updated: "2027-01-01",
   service: "belated-revised-itr-filing",
   body: [
     { takeaways: [
-      "The last date for a belated return for AY 2026-27 is 31 December 2026, or the date assessment is completed if that comes first.",
+      "The last date for a belated return for AY 2026-27 was 31 December 2026. It has passed, and the belated window does not reopen.",
+      "If you have not filed at all, what remains is the updated return (ITR-U), open until 31 March 2031 for AY 2026-27. It carries additional tax and can't be used to claim a refund.",
       "The late fee under Section 234F is ₹5,000, or ₹1,000 if your total income is ₹5 lakh or less. Interest under Section 234A is 1% for every month or part of a month on tax still unpaid.",
       "A late return loses the carry-forward of losses such as business, speculative and capital losses. House property loss and unabsorbed depreciation are not affected.",
       "You must e-verify within 30 days of uploading. If you verify late, the verification date becomes your filing date.",
-      "From this year a revised return can be filed until 31 March 2027, but a new fee under Section 234-I applies to late revisions, so revise by 31 December 2026 if you can."
+      "A return you have already filed can be revised until 31 March 2027, but a new fee under Section 234-I applies to late revisions."
     ] },
-    { p: "If you have not filed your income tax return for AY 2026-27 (income earned in FY 2025-26), the original due dates have passed. The good news is that you can still [file a belated return](/services/belated-revised-itr-filing), but only until 31 December 2026 (or until assessment is completed, if that happens earlier). After that, the window closes." },
+    { p: "If you have not filed your income tax return for AY 2026-27 (income earned in FY 2025-26), the original due dates have passed. The belated return window closed on 31 December 2026 as well, and we found no extension notified as on 1 January 2027. What is still open is the updated return, covered near the end of this guide, and revising a return you have already filed. We handle both under [belated and revised ITR filing](/services/belated-revised-itr-filing). The sections on cost and on what a late return loses describe the belated return as it worked until 31 December, and are kept for reference." },
     { h2: "What is a belated return?" },
     { p: "A belated return is a return filed after the original due date, under Section 139(4) of the Income-tax Act, 1961. It uses the same portal and the same ITR forms as a regular return. The difference is the cost and a few benefits you can lose." },
     { p: "The original due date depends on who you are. For AY 2026-27 it was 31 July 2026 for most individuals, including salaried people, and 31 August 2026 for business or professional income that needs no audit. For audit cases the CBDT moved the date from 31 October to 21 November 2026. The belated deadline is the same for everyone." },
@@ -1110,7 +1111,7 @@ export const POSTS = [
     { p: "If you have already filed and found a mistake, you can revise. This changed for AY 2026-27. A revised return under Section 139(5) can now be filed until 31 March 2027, or until assessment is completed if that is earlier. A belated return can also be revised." },
     { ul: [
       "The new Section 234-I sets a fee for late revisions: ₹1,000 where total income does not exceed ₹5 lakh and ₹5,000 in any other case.",
-      "The Budget's notes on clauses place this fee on returns revised after nine months from the end of the financial year, that is after 31 December 2026. Revise before then if you can, and check the portal if you are revising later."
+      "The Budget's notes on clauses place this fee on returns revised after nine months from the end of the financial year, that is after 31 December 2026. A revision made now falls after that date, so check the portal for the fee before you revise."
     ] },
     { p: "Some older pages still give 31 December as the last date for revision. That was the earlier rule." },
     { h2: "Who should not wait for the last week" },
@@ -1127,7 +1128,7 @@ export const POSTS = [
       "Interest certificates, capital gains statements and rent or home loan details.",
       "Details of any advance tax or self-assessment tax already paid."
     ] },
-    { h2: "If you miss 31 December too" },
+    { h2: "Now that 31 December has passed" },
     { p: "The belated window does not reopen. What remains is the updated return (ITR-U) under Section 139(8A), which for AY 2026-27 can be filed until 31 March 2031. It carries additional tax that rises the later you file, and it can't be used to claim a refund or increase one. It's a way to report income and pay tax, not a second chance at a normal return." },
     { h2: "How we handle it at Income N Filing" },
     { p: "Every file is prepared by one person and verified by another, before and after filing. We confirm the scope and fee in writing before we start, and you can see progress as it happens. If the department has already written to you about the missing return, read our guide on [what to do first with an income tax notice](/blog/income-tax-notice-received-what-to-do-first). Our office is at New Ballygunge Palace, Kolkata, and we file for clients across India. All our income tax work is listed under [income tax services](/services/income-tax)." },
@@ -1141,12 +1142,12 @@ export const POSTS = [
       { name: "Income Tax Department: updated return tutorial", url: "https://incometaxindia.gov.in/Tutorials/51.Updated-Return.pdf" }
     ] },
     { faq: [
-      { q: "What is the last date for a belated ITR for AY 2026-27?", a: "31 December 2026, or before assessment is completed, whichever is earlier, as per the Income Tax Department." },
+      { q: "What is the last date for a belated ITR for AY 2026-27?", a: "It was 31 December 2026, or before assessment is completed, whichever is earlier, as per the Income Tax Department. That date has passed." },
       { q: "Is there a fee for filing late?", a: "Yes, a late fee under Section 234F of ₹5,000, or ₹1,000 if total income is ₹5 lakh or less, plus interest of 1% for every month or part of a month on unpaid tax." },
       { q: "Can I carry forward losses in a belated return?", a: "Not business, speculative or capital losses. Those need a return filed by the original due date. House property loss and unabsorbed depreciation can still be carried forward." },
-      { q: "What is the last date to revise a return for AY 2026-27?", a: "31 March 2027, or before assessment is completed if that is earlier. A fee under the new Section 234-I applies to late revisions, so revise by 31 December 2026 if you can." },
+      { q: "What is the last date to revise a return for AY 2026-27?", a: "31 March 2027, or before assessment is completed if that is earlier. A fee under the new Section 234-I applies to late revisions." },
       { q: "What if I upload the return but forget to verify it?", a: "You have 30 days to e-verify. If you verify later, the verification date is treated as the filing date, and a return that is never verified is treated as invalid." },
-      { q: "Can I still file after 31 December 2026?", a: "The belated return window closes then. An updated return (ITR-U) can be filed until 31 March 2031 for AY 2026-27 with additional tax, but it cannot be used to claim a refund. Speak to a tax professional before you decide." }
+      { q: "Can I still file after 31 December 2026?", a: "No. The belated return window closed on that date. An updated return (ITR-U) can be filed until 31 March 2031 for AY 2026-27 with additional tax, but it cannot be used to claim a refund. Speak to a tax professional before you decide." }
     ] }
   ]
 },

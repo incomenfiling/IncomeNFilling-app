@@ -9,7 +9,6 @@ import { FounderStrip } from "@/components/home/FounderStrip";
 import { Stepper } from "@/components/home/Stepper";
 import { ClientLogoGrid } from "@/components/home/ClientLogoGrid";
 import { ReviewsSection } from "@/components/home/ReviewsSection";
-import { DeadlineStrip } from "@/components/home/DeadlineStrip";
 import { ContactCTA } from "@/components/home/ContactCTA";
 import { SectionHead } from "@/components/ui/Eyebrow";
 import { Accordion } from "@/components/ui/Accordion";
@@ -26,7 +25,6 @@ export default function HomePage() {
       <NavBar active="home" />
 
       <HeroV2 />
-      <DeadlineStrip />
 
       <ServicePillars />
 
