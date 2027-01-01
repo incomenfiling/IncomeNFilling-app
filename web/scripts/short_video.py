@@ -8,6 +8,7 @@ spec = {"out": "file.mp4", "tag": "GST login", "music": true, "voice": "voice.m4
 Each scene shows its title first and then fades in the rest. Put *stars* round the words to mark in a title.
 Text stays out of the top 250 px and the bottom 350 px (the apps cover those).
 Sound: "music": true adds a soft background bed that this script generates itself (sine tones, so no copyright).
+"track": "calm", "bright" or "steady" = one of our own fuller tunes (video_music.py, also made in code); left out = the plain bed.
 "voice": a recording of the owner's own voice; the bed is then kept low under it. This script makes NO synthetic voice.
 It needs ffmpeg, playwright (chromium) and numpy. It refuses banned words, links and prices, like social_cards.py.
 """
@@ -79,7 +80,11 @@ def main(spec):
         os.rename(tmp,fin); files.append(fin)
     open(f'{d}/list.txt','w').write(''.join(f"file '{f}'\n" for f in files)); run('-f','concat','-safe','0','-i',f'{d}/list.txt','-c','copy',f'{d}/v.mp4')
     out=spec['out']; voice=spec.get('voice'); music=spec.get('music',True)
-    if music: bed(f'{d}/bed.wav',total)
+    if music and spec.get('track'):
+        import video_music as vm
+        if spec['track'] not in vm.T: sys.exit('FAIL: track must be one of '+', '.join(vm.T))
+        vm.save(vm.make(spec['track'],total),f'{d}/raw.wav'); run('-i',f'{d}/raw.wav','-af','loudnorm=I=-18:TP=-2','-ar','44100',f'{d}/bed.wav')
+    elif music: bed(f'{d}/bed.wav',total)
     if voice and music: run('-i',f'{d}/v.mp4','-i',voice,'-i',f'{d}/bed.wav','-filter_complex','[2]volume=0.35[m];[1][m]amix=inputs=2:duration=longest:normalize=0[a]','-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','160k','-t',str(total),out)
     elif voice: run('-i',f'{d}/v.mp4','-i',voice,'-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','160k','-t',str(total),out)
     elif music: run('-i',f'{d}/v.mp4','-i',f'{d}/bed.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','128k','-shortest',out)
