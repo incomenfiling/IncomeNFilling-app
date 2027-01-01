@@ -1487,7 +1487,7 @@ export const SERVICE_PAGES = [
         "Schedule FSI for income from outside India, and Schedule TR for the relief claimed",
         "Schedule FA for the holdings themselves",
       ] },
-      { h: "If you have held a foreign asset and never disclosed it", text: "Read the FAST-DS page before you do anything else. A disclosure scheme is open until 31 December 2026 that settles exactly this, and after that date it is gone. Coming forward under the scheme and being found out later are very different outcomes, and the difference is measured in lakhs and in a prosecution section." },
+      { h: "If you have held a foreign asset and never disclosed it", text: "Read the FAST-DS page before you do anything else. A disclosure scheme is open until 31 January 2027 that settles exactly this, and after that date it is gone. Coming forward under the scheme and being found out later are very different outcomes, and the difference is measured in lakhs and in a prosecution section." },
       { h: "How we work on it", text: "", ordered: true, items: [
         "You send your Form 16, the vesting and sale statements from the share platform, and the brokerage and bank statements",
         "We separate the salary part from the capital gains part and work out the rupee values on the right dates",
@@ -1511,6 +1511,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "fast-ds-foreign-asset-disclosure",
+    updated: "2027-01-01",
     guides: [
       { name: "Income tax return (ITR) filing: forms, documents and prices", href: "/services/itr-filing" },
       { name: "Foreign income, RSU and Schedule FA filing", href: "/services/foreign-income-rsu-filing" },
@@ -1524,9 +1525,9 @@ export const SERVICE_PAGES = [
     listed: "FAST-DS Disclosure",
     metaTitle: "FAST-DS Foreign Asset Disclosure Scheme | Income N Filing",
     metaDescription:
-      "FAST-DS closes 31 December 2026. A flat one lakh rupees covers assets up to five crore never shown in Schedule FA, with immunity under the Black Money Act.",
+      "FAST-DS now closes 31 January 2027. A flat one lakh rupees covers assets up to five crore never shown in Schedule FA, with Black Money Act immunity.",
     intro:
-      "A window is open until 31 December 2026 for people who hold a foreign asset and never disclosed it. It is called FAST-DS, and it is in Chapter IV of the Finance Act, 2026. For the commonest case, an asset that was already taxed or was bought while you lived abroad but never appeared in Schedule FA, the whole thing costs a flat one lakh rupees and closes the exposure. After 31 December no declaration can be filed. If this is you, the decision is a date, not a strategy.",
+      "A window is open until 31 January 2027 for people who hold a foreign asset and never disclosed it. It is called FAST-DS, and it is in Chapter IV of the Finance Act, 2026. For the commonest case, an asset that was already taxed or was bought while you lived abroad but never appeared in Schedule FA, the whole thing costs a flat one lakh rupees and closes the exposure. The last date was 31 December 2026 and CBDT extended it by one month on 30 December 2026. After 31 January no declaration can be filed. If this is you, the decision is a date, not a strategy.",
     whoNeeds: [
       "People with vested shares or a brokerage account abroad that never went into Schedule FA",
       "Anyone who kept a bank account from a posting or a degree outside India",
@@ -1535,7 +1536,7 @@ export const SERVICE_PAGES = [
       "People who filed ITR-1 while holding a foreign asset, which the form does not allow",
     ],
     sections: [
-      { h: "What the scheme is, and the date that matters", text: "FAST-DS is the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026, under Chapter IV, sections 130 to 144 of the Finance Act, 2026, with its own rules. It opened on 16 August 2026 and the last date is 31 December 2026. The department has stated that no declaration can be filed after that date. Values are taken as at 31 March 2026.", note: "There is no indication of an extension. We work on the date as it stands, and we would rather file yours in the second week of December than the last." },
+      { h: "What the scheme is, and the date that matters", text: "FAST-DS is the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026, under Chapter IV, sections 130 to 144 of the Finance Act, 2026, with its own rules. It opened on 16 August 2026 and the last date is now 31 January 2027, extended from 31 December 2026 by CBDT Notification 169/2026 dated 30 December 2026, which changed the date in rule 2(4) of the FAST-DS Rules, 2026. The department has stated that no declaration can be filed after the last date. Values are still taken as at 31 March 2026, and the tax and the fee are unchanged.", note: "This date has already been extended once, by one month, and we cannot assume it will move again. We work on the date as it stands, and we would rather file yours in the third week of January than the last." },
       { h: "The two categories, and what each costs", text: "Which one you fall in depends on whether the money behind the asset was ever taxed.", items: [
         "Category 1, a genuinely undisclosed foreign asset or income, aggregate value up to one crore rupees: 30% tax plus an equal additional amount, so 60% of the value in all",
         "Category 2, an asset that was already taxed, or was acquired while you were a non-resident, but was never shown in Schedule FA, aggregate value up to five crore rupees: a flat fee of one lakh rupees",
@@ -1564,7 +1565,7 @@ export const SERVICE_PAGES = [
       ], note: "We do not file a declaration you have not seen and agreed to, and we do not promise how the department will treat any particular case." },
     ],
     faqs: [
-      { q: "When does FAST-DS close?", a: "31 December 2026. The department has stated that no declaration can be filed after that date, and we have seen nothing to suggest an extension." },
+      { q: "When does FAST-DS close?", a: "31 January 2027. CBDT extended the last date from 31 December 2026 by Notification 169/2026 dated 30 December 2026. The department has stated that no declaration can be filed after the last date, and the valuation date of 31 March 2026, the tax and the fee are unchanged." },
       { q: "I held US shares that my employer already taxed. Do I owe 60%?", a: "Almost certainly not. That is Category 2, where the asset was already taxed but was never shown in Schedule FA, and the cost is a flat one lakh rupees for value up to five crore. Send us the statements and we will confirm which category applies before you pay anything." },
       { q: "What does the one lakh rupees actually buy?", a: "Immunity from further tax and penalty on the declared asset, and immunity from prosecution under the Black Money Act for it. The declared amount is also kept out of total income under both Acts." },
       { q: "My foreign assets are small. Do I need this at all?", a: "Possibly not. Sections 42 and 43 of the Black Money Act do not apply where the aggregate value of assets other than immovable property is twenty lakh rupees or less. Tell us the values on the call and we will say so rather than sell you a declaration you do not need." },
@@ -2909,7 +2910,7 @@ export const SERVICE_PAGES = [
       { h: "Foreign assets: not your disclosure, until you come back", text: "Schedule FA, the foreign asset disclosure, applies to a resident and ordinarily resident. It does not apply to a non-resident, and it does not apply to someone who is resident but not ordinarily resident. So while you are an NRI, the account and the shares you hold abroad are not reported in an Indian return.", items: [
         "The year you become resident and ordinarily resident again, the disclosure starts, and it covers everything you hold abroad with no minimum value",
         "It runs on the calendar year, not the financial year, which catches returning NRIs in their first year back",
-        "If you are already back and some years went unreported, read the FAST-DS page: a disclosure window closes on 31 December 2026",
+        "If you are already back and some years went unreported, read the FAST-DS page: a disclosure window closes on 31 January 2027",
       ], note: "This is the single commonest thing returning NRIs get wrong, because nothing about moving home tells you a new disclosure has started." },
       { h: "Sending money out of India", text: "Remitting money abroad needs a declaration in Form 145, which replaced Form 15CA, under Rule 220 of the Income-tax Rules, 2026. Where an accountant's certificate is required it is Form 146, which replaced Form 15CB. Which part of Form 145 you file depends on the amount and on whether the remittance is taxable, so send us the details before the transfer rather than after." },
       { h: "How we work on it", text: "", ordered: true, items: [
