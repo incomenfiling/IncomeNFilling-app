@@ -8,6 +8,7 @@ Put *stars* round the words of the title to mark. art (each drawing must explain
  timeline  args {"points":[["30 Sep","Supplier files by"],["30 Nov","You reverse by"]], "done":1}   the line draws itself, dates pop up
  papers    args {"items":[["GSTR-1",true],["GSTR-3B",false]], "who":"Supplier's returns"}   papers land, each gets a tick or a cross
  number    args {"to":90,"unit":"days","label":"to apply"}   counts up inside a ring that fills
+ sketch    args {"draw":"notice","label":"DRC-01 notice"}   a line drawing that draws itself, then its key part turns solid. draw: notice, bill, shop, phone, calculator, calendar, laptop
  chat      args {"send":"GST","to":"+91 78905 94600"}   a phone, the message types itself and is sent
 Same look, banned words and safe margins as short_video.py. Every frame is a pure function of time, so nothing jerks or depends on speed.
 """
@@ -47,6 +48,17 @@ papers(t,d,a){const it=a.items,w=250,g=60,tot=it.length*w+(it.length-1)*g,x0=460
  it.forEach((q,i)=>{const ts=.3+i*.55,k=out(P(t,ts,.75)),x=x0+i*(w+g),rot=(1-k)*(i%2?14:-14)+(i%2?2:-2),yy=100+(1-k)*230,ok=q[1],z=back(P(t,ts+1.0,.45));
   s+=`<g opacity="${P(t,ts,.15)}" transform="translate(${x+w/2} ${yy+185}) rotate(${rot})"><rect x="${-w/2+8}" y="-172" width="${w}" height="370" rx="20" fill="#0F2A47" opacity=".10"/><rect x="${-w/2}" y="-185" width="${w}" height="370" rx="20" fill="${W}"/><rect x="${-w/2}" y="-185" width="${w}" height="92" rx="20" fill="${ok?T:N}"/><rect x="${-w/2}" y="-125" width="${w}" height="32" fill="${ok?T:N}"/>${tx(0,-123,q[0],45,W)}${[0,1,2,3].map(j=>{const f=out(P(t,ts+.55+j*.1,.5));return `<rect x="${-w/2+30}" y="${-60+j*42}" width="${[190,150,175,110][j]*f*(ok?1:.0)+(ok?0:[190,150,175,110][j]*f)}" height="16" rx="8" fill="${ok?'#C9DCD8':'#E6DFD2'}"/>`}).join('')}${pop(0,150,z*1.15,tick(out(P(t,ts+1.15,.35)),ok))}</g>`});return s},
 number(t,d,a){const k=io(P(t,.3,1.7)),r=205,c=2*Math.PI*r,v=Math.round(a.to*k);return pop(460,300,.9+.1*back(P(t,.1,.5)),`<circle r="${r}" fill="${W}" stroke="${L}" stroke-width="30"/><circle r="${r}" fill="none" stroke="${T}" stroke-width="30" stroke-linecap="round" stroke-dasharray="${c*k} ${c}" transform="rotate(-90)"/>${tx(0,38,v,150)}${tx(0,104,a.unit||'',50,S,700)}`)+(a.label?tx(460,586,a.label,40,S,700,'middle',P(t,1.6,.4)):'')},
+sketch(t,d,a){const D={
+ notice:[['M190 250h540v330h-540z',0],['M190 250L460 430L730 250',0],['M270 250V70h380v180',0],['M330 130h200M330 180h200',0],['M650 70m-62 0a62 62 0 1 0 124 0a62 62 0 1 0 -124 0',R],['M650 38v36',1],['M650 99v1',1]],
+ bill:[['M260 60h400v510l-50-36l-50 36l-50-36l-50 36l-50-36l-50 36l-50-36l-50 36z',0],['M320 140h180',0],['M320 205h280',0],['M320 270h280',0],['M480 340h120v84h-120z',G],['M510 382h60',0]],
+ shop:[['M200 250v320h520V250',0],['M210 110h500l40 140h-580z',T],['M335 110l-20 140',1],['M460 110v140',1],['M585 110l20 140',1],['M260 570V350h150v220',0],['M470 350h190v130h-190z',0]],
+ phone:[['M330 40h260a34 34 0 0 1 34 34v472a34 34 0 0 1 -34 34h-260a34 34 0 0 1 -34 -34v-472a34 34 0 0 1 34 -34z',0],['M425 82h70',0],['M345 190h230v120h-230z',T],['M390 250h1',1],['M437 250h1',1],['M484 250h1',1],['M531 250h1',1],['M350 380h220',0],['M350 440h150',0]],
+ calculator:[['M270 40h380a30 30 0 0 1 30 30v480a30 30 0 0 1 -30 30h-380a30 30 0 0 1 -30 -30v-480a30 30 0 0 1 30 -30z',0],['M295 100h330v110h-330z',T],['M540 155h50',1],['M315 300h30',0],['M445 300h30',0],['M575 300h30',0],['M315 395h30',0],['M445 395h30',0],['M575 395h30',0],['M315 490h160',0],['M575 490h30',0]],
+ calendar:[['M220 120h480v440h-480z',0],['M220 120h480v110h-480z',T],['M330 70v90',0],['M590 70v90',0],['M300 320h40',0],['M440 320h40',0],['M580 320h40',0],['M300 410h40',0],['M460 410m-44 0a44 44 0 1 0 88 0a44 44 0 1 0 -88 0',R],['M580 410h40',0],['M300 500h40',0],['M440 500h40',0]],
+ laptop:[['M230 110h460v320h-460z',0],['M150 500h620l-46-70h-528z',0],['M280 170h200',0],['M280 230h300',0],['M280 290h180',0],['M520 315h120v70h-120z',T],['M554 350l16 14l34 -28',1]]};
+ const q=D[a.draw];if(!q)throw new Error('sketch: no drawing called '+a.draw);const st=1.5/q.length;
+ return `<g transform="rotate(${Math.sin(t*1.8)*1.1} 460 320)" stroke-linecap="round" stroke-linejoin="round">`+q.map(([p,f],i)=>{const k=io(P(t,.1+i*st,.7)),z=out(P(t,.55+i*st,.45)),solid=typeof f==='string';
+  return k>0?`<path d="${p}" pathLength="1" stroke="${f===1?W:N}" stroke-width="12" fill="${solid?f:'none'}" fill-opacity="${solid?z:0}" stroke-dasharray="1 2" stroke-dashoffset="${1-k}"/>`:''}).join('')+'</g>'+(a.label?tx(460,640,a.label,42,S,700,'middle',P(t,1.5,.4)):'')},
 chat(t,d,a){const k=out(P(t,.1,.8)),y=(1-k)*360,m=String(a.send),n=Math.floor(cl((t-1)/.5)*m.length+.001),snt=P(t,1.85,.35),z=back(snt),w=Math.max(170,m.length*46+100);
  return `<defs><clipPath id="ph"><rect x="0" y="-40" width="920" height="662"/></clipPath></defs><g clip-path="url(#ph)"><g transform="translate(0 ${y})"><rect x="215" y="0" width="490" height="760" rx="58" fill="${N}"/><rect x="235" y="20" width="450" height="760" rx="42" fill="${C}"/><rect x="235" y="20" width="450" height="110" rx="42" fill="${T}"/><rect x="235" y="85" width="450" height="45" fill="${T}"/>${tx(460,68,'Income N Filing',34,W)}${tx(460,108,a.to,28,W,700)}
  ${snt>0?`<g opacity="${snt}" transform="translate(${660-w} ${230+(1-z)*130})"><rect width="${w}" height="104" rx="34" fill="${W}"/>${tx(w/2-16,72,m,58)}<path d="M${w-52} 78l8 8l17 -20M${w-38} 82l4 4l17 -20" fill="none" stroke="${T}" stroke-width="5" stroke-linecap="round" opacity="${P(t,2.3,.3)}"/></g>`:''}
@@ -74,7 +86,10 @@ section{{display:block}}h1{{position:absolute;left:80px;right:80px;top:1066px;fo
 p{{position:absolute;left:80px;right:80px;top:1318px;font:600 45px/1.34 B;color:#4C5B70}}
 .tr{{position:absolute;left:80px;right:80px;top:1568px;height:10px;border-radius:5px;background:#E3DED2;z-index:3}}#bar{{height:100%;width:0;border-radius:5px;background:#0C5A55}}'''
     return f'<html><head><meta charset="utf-8"><style>{css}</style></head><body><div id="blob"></div><div class="top"><div class="lg"><img src="data:image/webp;base64,{b(sv.LOGO)}">Income N Filing</div><div class="tag">{sv.e(spec.get("tag",""))}</div></div><div id="stage"></div><div class="tr"><div id="bar"></div></div><script>const SPEC={json.dumps(spec)};{JS}</script></body></html>'
-CHECK='''()=>{const o=[];SC.forEach((s,i)=>{seek(s.t0+s.seconds-.45);const h=s.el.querySelector('h1').getBoundingClientRect(),p=s.p.getBoundingClientRect();if(h.bottom>1312)o.push(`scene ${i+1}: title too long`);if(p.bottom>1552)o.push(`scene ${i+1}: text too long`);for(const x of s.svg.querySelectorAll('text')){const r=x.getBoundingClientRect();if(r.width&&(r.left<30||r.right>1050))o.push(`scene ${i+1}: words in the drawing run off the side: ${x.textContent}`)}});return o}'''
+CHECK='''()=>{const o=[];SC.forEach((s,i)=>{seek(s.t0+s.seconds-.45);const h=s.el.querySelector('h1').getBoundingClientRect(),p=s.p.getBoundingClientRect();if(h.bottom>1312)o.push(`scene ${i+1}: title too long`);if(p.bottom>1552)o.push(`scene ${i+1}: text too long`);for(const x of s.svg.querySelectorAll('text')){const r=x.getBoundingClientRect();if(r.width&&(r.left<30||r.right>1050))o.push(`scene ${i+1}: words in the drawing run off the side: ${x.textContent}`)}
+ const B=[...s.svg.querySelectorAll('text')].filter(x=>{let q=x,v=1;while(q&&q!==s.svg){v*=+(q.getAttribute('opacity')??1);q=q.parentNode}return v>.5}).map(x=>[x.textContent,x.getBoundingClientRect(),+x.getAttribute('font-size')]).filter(x=>x[0].trim()&&x[1].width>8);
+ B.forEach((a,j)=>{if(a[2]<28)o.push(`scene ${i+1}: words too small for a phone: ${a[0]}`);if(a[1].bottom>1085)o.push(`scene ${i+1}: drawing words touch the title: ${a[0]}`);for(const b of B.slice(j+1)){const w=Math.min(a[1].right,b[1].right)-Math.max(a[1].left,b[1].left),h=Math.min(a[1].bottom,b[1].bottom)-Math.max(a[1].top,b[1].top);if(w>4&&h>.35*Math.min(a[1].height,b[1].height))o.push(`scene ${i+1}: words overlap: ${a[0]} / ${b[0]}`)}});
+ if(i&&s.art===SC[i-1].art&&JSON.stringify(s.args)===JSON.stringify(SC[i-1].args))o.push(`scene ${i+1}: same drawing twice in a row`)});return o}'''
 def work(a):
     path,idx,d=a
     from playwright.sync_api import sync_playwright
@@ -100,6 +115,7 @@ def effects(S,total):
         if a=='timeline':
             n=len(g['points']); [put(pop(),t0+.25+1.5*(k/max(1,n-1)*.75+.12),.4,.3+.4*k/max(1,n-1)) for k in range(n)]
         if a=='papers': [(put(pop(),t0+.3+k*.55+.45,.3),put(bell(81 if q[1] else 69),t0+.3+k*.55+1.05,.11)) for k,q in enumerate(g['items'])]
+        if a=='sketch': put(pop(),t0+.95,.3); put(bell(76),t0+1.9,.09)
         if a=='number': put(bell(81),t0+1.95,.13)
         if a=='chat': put(pop(),t0+1.85,.45); put(bell(86),t0+2.3,.11)
         t0+=s['seconds']
@@ -110,7 +126,7 @@ def main(spec,stills=False):
     if not 3<=len(S)<=8: sys.exit('FAIL: use 3 to 8 scenes')
     total=sum(float(s['seconds']) for s in S)
     if total>60: sys.exit('FAIL: 60 seconds or less')
-    ok=('flow','timeline','papers','number','chat')
+    ok=('flow','timeline','papers','number','sketch','chat')
     for i,c in enumerate(S,1):
         if c.get('art') not in ok or 'card' in c or 'num' in c: sys.exit(f"FAIL: scene {i}: give it an art ({', '.join(ok)}) and no card or num; the last scene is art chat with args send and to")
     if any(float(s['seconds'])<3.4 for s in S): sys.exit('FAIL: a scene needs 3.4 seconds or more, or its drawing is cut off')
