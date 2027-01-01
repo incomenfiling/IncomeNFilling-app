@@ -897,7 +897,7 @@ export const POSTS = [
     "p": "Read it fully and note four things: the section, the assessment year, what is being asked, and the date by which you must respond. Then verify it on the e-filing portal before you reply, pay or send anything."
   },
   {
-    "p": "Keep the original notice and every attachment exactly as received. If the notice asks you to pay, hold off until you have confirmed the amount against your return."
+    "p": "Keep the original notice and every attachment exactly as received. If the notice asks you to pay, hold off until you have confirmed the amount against your return. If you would rather hand it over, see our [income tax notice handling](/services/income-tax-notice-handling) service."
   },
   {
     "h2": "How do I check that an income tax notice is genuine?"
@@ -971,7 +971,7 @@ export const POSTS = [
   {"ul": ["Defective Notice u/s 139(9)", "Prima Facie Adjustment u/s 143(1)(a)", "Suo-moto Rectification u/s 154", "Notices issued by Income Tax Authorities", "Seek for Clarification communication"]},
   {"h2": "Where your reply goes"},
   {"p": "You view the notice and submit your response, with attachments, by uploading it on the e-Filing portal under e-Proceedings. A defective return notice is also sent by email, and you can view it by logging in to the portal."},
-  {"p": "You can have the reply prepared for you. See our [income tax notice handling](/services/income-tax-notice-handling) service, or all our [notice and advisory services](/services/advisory-notices)."},
+  {"p": "You can have the reply prepared for you. All our [notice and advisory services](/services/advisory-notices) are listed on one page."},
   {"h2": "If you don't reply to an income tax notice"},
   {"p": "The result depends on what you received. The e-Proceedings help page states it for the two cases below. Don't read either one across to a different notice."},
   {"ul": ["Defective notice under section 139(9): if you fail to respond within the stipulated period, your return may be treated as invalid.", "Seek for Clarification communication: after the due date, CPC will process the return with the information available with them."]},
@@ -1014,7 +1014,7 @@ export const POSTS = [
     "h2": "Where we come in"
   },
   {
-    "p": "We read the notice, match it against your return and records, and tell you in writing what is being asked and what we need from you. One person prepares the reply and another checks it before it goes in. You can see our [income tax notice handling](/services/income-tax-notice-handling) process, and the [income tax pricing](/pricing/income-tax) page shows plan prices, with notice work from Rs 1,249 + 18% GST, and the final fee is confirmed after a consultation. No one can promise how a notice ends, because that depends on the facts and the officer's view. If the notice is about a return you never filed, read [what to do after missing the ITR deadline](/blog/missed-itr-deadline-belated-return-31-december-2026). All our income tax work is listed under [income tax services](/services/income-tax)."
+    "p": "We read the notice, match it against your return and records, and tell you in writing what is being asked and what we need from you. One person prepares the reply and another checks it before it goes in. The [income tax pricing](/pricing/income-tax) page shows plan prices, with notice work from Rs 1,249 + 18% GST, and the final fee is confirmed after a consultation. No one can promise how a notice ends, because that depends on the facts and the officer's view. If the notice is about a return you never filed, read [what to do after missing the ITR deadline](/blog/missed-itr-deadline-belated-return-31-december-2026). All our income tax work is listed under [income tax services](/services/income-tax)."
   },
   {
     "sources": [

@@ -89,6 +89,12 @@ for (const p of POSTS) {
       if (BANNED.test(t)) err(s, `banned wording: "${t.match(BANNED)[0]}"`);
     }
   }
+  // Title and description are read by Google and by people: same wording rules as the body.
+  for (const t of [p.title, p.metaTitle, p.description]) {
+    if (typeof t !== "string") continue;
+    if (/—/.test(t)) err(s, "em dash found in title or description");
+    if (BANNED.test(t)) err(s, `banned wording in title or description: "${t.match(BANNED)[0]}"`);
+  }
   p.wordCount = words.join(" ").replace(LINK_RE, "$1").split(/\s+/).filter(Boolean).length;
   p._texts = words;
   p._heads = heads;
@@ -107,6 +113,19 @@ if (arg) {
     // Stricter wording and voice checks, applied only to the post being published,
     // so older posts never block a new one.
     const STRICT = /(?<![-\w])free\b|\bbest\b|\btop[- ]rated\b|\bgst practitioner\b|\baudit firm\b|\bkasba\b/i;
+    // Words that go out of date while the post stays live (a new post fails, an older one warns).
+    const fresh = t.date && (Date.now() - new Date(t.date).getTime()) < 4 * 86400000;
+    const newErr = fresh ? err : warn;
+    const STALE = /\b(this month|last month|next month|last week|next week|(?:date|deadline|instalment|window) is close|coming soon|recently announced)\b/i;
+    for (const x of [t.title, t.metaTitle, t.description].filter(Boolean)) {
+      const m = x.match(STRICT);
+      if (m) err(t.slug, `banned wording in title or description: "${m[0]}"`);
+      if (STALE.test(x)) newErr(t.slug, `wording that goes out of date in title or description: "${x.match(STALE)[0]}"`);
+    }
+    for (const x of t._texts) {
+      const st = x.match(STALE);
+      if (st) newErr(t.slug, `wording that goes out of date: "${st[0]}" in "${x.slice(0, 60)}" (write the date)`);
+    }
     for (const x of t._texts) {
       const plain = x.replace(LINK_RE, "$1");
       const m = plain.match(STRICT);
@@ -122,6 +141,22 @@ if (arg) {
     const linkFlag = t.date && (Date.now() - new Date(t.date).getTime()) < 4 * 86400000 ? err : warn;
     if (!t.service) linkFlag(t.slug, "no service field: the post will not show on any service page");
     else if (!inner.some((h) => h.split(/[?#]/)[0] === `/services/${t.service}`)) linkFlag(t.slug, `no in-text link to /services/${t.service}`);
+    // The paid service page must be linked in the first half of the article (sources and FAQ not counted).
+    if (t.service) {
+      const art = t.body.filter((b) => !b.faq && !b.sources && !b.takeaways).flatMap(texts).filter((x) => typeof x === "string").join(" ");
+      const at = art.indexOf(`](/services/${t.service}`);
+      if (at >= 0 && at > art.length / 2) newErr(t.slug, `first link to /services/${t.service} is ${Math.round((at / art.length) * 100)}% down (must be in the first half)`);
+      const n = [...body.matchAll(LINK_RE)].filter((m) => m[2].split(/[?#]/)[0] === `/services/${t.service}`).length;
+      if (n > 2) warn(t.slug, `${n} links to its own service page (2 at most)`);
+    }
+    // Required parts of a new post.
+    const has = (k) => t.body.some((b) => b[k]);
+    if (!has("takeaways")) newErr(t.slug, "no key takeaways block");
+    if (!has("sources")) newErr(t.slug, "no official sources block");
+    if (!has("faq")) newErr(t.slug, "no FAQ block");
+    if (!has("table")) warn(t.slug, "no table");
+    if (!/\b(example|illustration)\b/i.test(body)) warn(t.slug, "no worked example (give the reason in Blog Queue column P)");
+    if (!/\bmistakes?\b/i.test(t._heads.join(" "))) warn(t.slug, "no common mistakes heading (give the reason in Blog Queue column P)");
     if (new Set(inner).size < 2) linkFlag(t.slug, `only ${new Set(inner).size} internal link(s) in the text (need 2 or more)`);
     const q = t._heads.filter((h) => h.trim().endsWith("?")).length;
     // A new post fails on this; an older post being refreshed or re-titled only warns,
