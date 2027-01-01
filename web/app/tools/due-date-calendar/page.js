@@ -25,7 +25,8 @@ const GROUPS = [
   { h: "Every year", rows: [
     ["30 April", "Composition scheme annual return", "GSTR-4"],
     ["31 July", "Income tax return, individuals and others not needing a separate report", "ITR"],
-    ["31 December", "Belated or revised income tax return, with a late fee", "ITR"],
+    ["31 December", "Belated income tax return, with a late fee", "ITR"],
+    ["31 March", "Revised income tax return (a fee applies after 31 December)", "ITR"],
     ["30 May", "LLP annual return", "Form 11"],
     ["30 June", "Director KYC, once every three financial years, not yearly", "DIR-3 KYC Web"],
     ["30 October", "LLP statement of accounts", "Form 8"],

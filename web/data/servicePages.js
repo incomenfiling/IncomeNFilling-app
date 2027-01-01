@@ -1065,7 +1065,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "belated-revised-itr-filing",
-    updated: "2026-12-16",
+    updated: "2027-01-01",
     guides: [
       { name: "ITR plans and prices", href: "/pricing/income-tax" },
       { name: "Income tax return filing: plans and prices", href: "/services/itr-filing" },
@@ -1076,13 +1076,13 @@ export const SERVICE_PAGES = [
     h1: "Belated and Revised ITR Filing",
     module: "Income Tax",
     listed: "Belated & Revised ITR",
-    metaTitle: "Belated ITR Filing by 31 December 2026: Late Fee and Steps",
+    metaTitle: "Missed the Belated ITR Date? Revised Return and ITR-U",
     metaDescription:
-      "Missed the ITR due date? File a belated return for AY 2026-27 by 31 December 2026, from anywhere in India. We work out the late fee and interest first.",
+      "The belated return for AY 2026-27 closed on 31 December 2026. See who can still revise until 31 March 2027, and when an updated return (ITR-U) applies.",
     intro:
-      "If you missed the due date for your income tax return for the financial year 2025-26, you can still file a belated return until 31 December 2026, with a late fee of ₹5,000, or ₹1,000 if your total income is ₹5 lakh or less. After that date the belated route closes and only an updated return with additional tax remains. We file belated and revised returns online for clients anywhere in India: we tell you the late fee and interest first, one person prepares the return and another checks it, and the fee is fixed in writing.",
+      "The last date for a belated return for the financial year 2025-26 (AY 2026-27) was 31 December 2026. If you already filed and found a mistake, you can still revise until 31 March 2027, with a fee. If you never filed, the routes left are an updated return (ITR-U) with additional tax or, for a refund, a condonation request to the department. We handle these online for clients anywhere in India: we tell you which route is open, the fee and the tax first, one person prepares the return and another checks it, and the fee is fixed in writing.",
     whoNeeds: [
-      "Taxpayers who did not file their return for AY 2026-27 by the due date",
+      "Taxpayers who did not file for AY 2026-27 by 31 December 2026 and want to know what is still open",
       "Taxpayers who filed on time but found a mistake or a missed income",
       "People who got a message about a defective or mismatched return",
       "Taxpayers with a refund that they have not yet claimed",
@@ -1091,54 +1091,59 @@ export const SERVICE_PAGES = [
     sections: [
       { h: "Belated return", items: [
         "A belated return is filed after the due date, under Section 139(4) of the Income-tax Act, 1961.",
-        "For AY 2026-27 (income of FY 2025-26), it can be filed until 31 December 2026, or until assessment is completed if that comes earlier.",
+        "For AY 2026-27 (income of FY 2025-26), the last date was 31 December 2026. It can no longer be filed for that year.",
         "It uses the same ITR forms and the same portal as a regular return.",
       ], note: "Dates come from the Income Tax Department. We check the portal before we file." },
-      { h: "What a belated return costs", items: [
-        "A late fee under Section 234F: ₹5,000, or ₹1,000 if your total income is ₹5 lakh or less.",
+      { h: "The late fee and interest", items: [
+        "A return filed after its due date carries a late fee under Section 234F: ₹5,000, or ₹1,000 if your total income is ₹5 lakh or less.",
         "Interest at 1% per month on tax you still owe, under Section 234A.",
         "The fee and the interest are paid before you file, on the e-filing portal.",
       ] },
       { h: "What you can lose by filing late", items: [
         "Some losses cannot be carried forward to later years.",
         "A refund can take longer, and interest on a refund can be affected.",
-        "Waiting until the last week is risky: portal problems, missing documents or a failed payment can push you past the date.",
+        "Waiting until the last week of a deadline is risky: portal problems, missing documents or a failed payment can push you past the date.",
       ] },
       { h: "Revised return", items: [
         "If you filed on time or late and found a mistake, you can file a revised return under Section 139(5).",
         "For AY 2026-27, the Finance Act 2026 lets you revise until 31 March 2027, or until your assessment is completed if that comes earlier.",
-        "Revising on or before 31 December 2026 carries no fee. A revision filed from 1 January 2027 to 31 March 2027 attracts a fee under the new Section 234-I: ₹1,000 if your total income is ₹5 lakh or less, ₹5,000 otherwise.",
+        "A revision filed from 1 January 2027 to 31 March 2027 attracts a fee under the new Section 234-I: ₹1,000 if your total income is ₹5 lakh or less, ₹5,000 otherwise. Revisions filed up to 31 December 2026 carried no fee.",
         "We compare your return with Form 26AS and AIS and tell you what changes.",
       ] },
       { h: "How it works", ordered: true, items: [
         "You send your documents: PAN, Aadhaar, Form 16, Form 26AS, AIS, bank and investment details.",
-        "We confirm the scope, the late fee and the interest, in writing.",
+        "We confirm which route is open, the fee and any tax and interest, in writing.",
         "One person prepares the return, and another checks it.",
         "You approve, we file and e-verify with you, and send the acknowledgement.",
       ] },
       { h: "Common mistakes to avoid", items: [
-        "Waiting until the last week of December",
+        "Waiting until the last week of March to revise",
         "Filing without checking AIS and Form 26AS, which leads to a mismatch notice",
         "Not paying the tax and interest before filing",
         "Forgetting to e-verify the return after filing",
         "Ignoring a defective return notice",
       ] },
-      { h: "After 31 December: the updated return (ITR-U)", items: [
-        "Once the belated window closes, a return for the year can only be filed as an updated return, within 48 months from the end of the assessment year.",
+      { h: "Never filed for the year: the updated return (ITR-U)", items: [
+        "The belated window for AY 2026-27 has closed, so a return for that year can only be filed as an updated return, within 48 months from the end of the assessment year.",
         "It costs more: additional tax of 25% of the tax and interest if filed within 12 months of the end of the assessment year, 50% within 24 months, 60% within 36 months and 70% within 48 months.",
-        "It cannot be used to claim or increase a refund, to lower your tax, or to file a NIL or loss return. If you are owed a refund, 31 December is effectively your last chance to claim it.",
-      ], note: "This is why filing the belated return before 31 December is almost always cheaper. We check whether an updated return is allowed in your case before advising it." },
-      { h: "Filed from anywhere in India", text: "Returns are filed online, so we file belated and revised returns for clients in every state. Our head office is at New Ballygunge Palace, Kolkata, with offices in Bengaluru, Ahmedabad and Bhagalpur. Message us on WhatsApp or book a 20-min call, Monday to Saturday, 10:00 to 19:00. Send your documents early in the week: the portal is slowest in the last days of December." },
+        "It cannot be used to claim or increase a refund, to lower your tax, or to file a NIL or loss return. If you are owed a refund, see the condonation route below.",
+      ], note: "We check whether an updated return is allowed in your case before advising it." },
+      { h: "Owed a refund and missed the date: condonation of delay", items: [
+        "In a case of genuine hardship, you can ask the department to accept a late return that claims a refund, under Section 119(2)(b) of the Income-tax Act, 1961.",
+        "CBDT Circular No. 11/2024 of 1 October 2024 allows such a request only within five years from the end of the assessment year.",
+        "You need the reason for the delay and papers that support it. The department decides, and it can refuse.",
+      ] },
+      { h: "Filed from anywhere in India", text: "Returns are filed online, so we file belated and revised returns for clients in every state. Our head office is at New Ballygunge Palace, Kolkata, with offices in Bengaluru, Ahmedabad and Bhagalpur. Message us on WhatsApp or book a 20-min call, Monday to Saturday, 10:00 to 19:00. If you need to revise, send your documents well before 31 March 2027." },
       {"h": "Documents we need", "text": "Keep these ready before we prepare a belated or revised return.", "items": ["PAN and Aadhaar, with the mobile number and email linked to your e-filing account", "Form 16 from each employer, if you had salary income", "Form 26AS and the Annual Information Statement (AIS) from the e-filing portal", "Bank statements for every account, including savings interest", "Details and proofs of deductions you wish to claim, such as insurance premium, home loan interest and donation receipts", "Capital gains statements from your broker or mutual fund, if you sold anything", "For a revised return, the acknowledgement of the return you filed earlier"]},
     ],
     faqs: [
-      { q: "What is the last date for a belated return for AY 2026-27?", a: "31 December 2026, or before assessment is completed, whichever is earlier." },
+      { q: "What is the last date for a belated return for AY 2026-27?", a: "It was 31 December 2026, or the completion of assessment if that came earlier. It can no longer be filed for that year." },
       { q: "Is there a penalty for filing late?", a: "Yes. A fee under Section 234F of ₹5,000, or ₹1,000 if your total income is ₹5 lakh or less, plus 1% monthly interest on unpaid tax." },
-      { q: "Can I still get a refund if I file late?", a: "Yes, if you have a refund due. It can take longer, and the interest on it can be affected." },
+      { q: "Can I still get a refund if I file late?", a: "A belated return filed in time can claim a refund. For AY 2026-27 that date has passed. In a case of genuine hardship you can ask for condonation of delay under Section 119(2)(b); the department decides." },
       { q: "What is the difference between a belated and a revised return?", a: "A belated return is the first return filed after the due date. A revised return corrects a return that you have already filed." },
-      { q: "What is the last date to revise my return for AY 2026-27?", a: "31 March 2027, or before your assessment is completed, whichever is earlier. Revising on or before 31 December 2026 is free; from 1 January 2027 a fee under Section 234-I applies: ₹1,000 if total income is up to ₹5 lakh, ₹5,000 otherwise. A belated return, for someone who never filed, still closes on 31 December 2026." },
-      { q: "Can I file after 31 December 2026?", a: "Not as a belated return. After that date only an updated return (ITR-U) is possible, within 48 months of the end of the assessment year, with additional tax of 25% to 70% of the tax and interest. It cannot be used to claim a refund." },
-      { q: "I am owed a refund. What happens if I miss 31 December?", a: "An updated return cannot be used to claim or increase a refund, so a refund for the year is effectively lost once the belated window closes. File the belated return before 31 December." },
+      { q: "What is the last date to revise my return for AY 2026-27?", a: "31 March 2027, or before your assessment is completed, whichever is earlier. From 1 January 2027 a fee under Section 234-I applies: ₹1,000 if total income is up to ₹5 lakh, ₹5,000 otherwise. You can revise only if you have already filed a return for the year." },
+      { q: "I never filed for AY 2026-27. Can I file now?", a: "Not as a belated return. Only an updated return (ITR-U) is possible, within 48 months of the end of the assessment year, with additional tax of 25% to 70% of the tax and interest. It cannot be used to claim a refund." },
+      { q: "I am owed a refund but missed 31 December 2026. What can I do?", a: "An updated return cannot be used to claim or increase a refund. The route left is a condonation request under Section 119(2)(b), for genuine hardship, within five years from the end of the assessment year. The department can accept or refuse it." },
       { q: "Can I carry forward my losses if I file late?", a: "Some losses cannot be carried forward when the return is late. We tell you what applies to you." },
       { q: "I have several years pending. Can you help?", a: "Yes. We check which years can still be filed, give you the fee and interest for each, and file them in order." },
       { q: "Do I need to e-verify?", a: "Yes. A return is not complete until it is e-verified. We do this with you and send the acknowledgement." },

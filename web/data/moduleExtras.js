@@ -24,7 +24,7 @@ export const MODULE_EXTRAS = {
     faqs: [
       { q: "Which page do I need?", a: "For a normal return, start with ITR filing. If you live abroad, use NRI tax filing. If you hold RSUs, ESOPs or other foreign assets, use foreign income and RSU filing. If you received a notice, use income tax notice reply. If you missed the due date, use belated or revised ITR." },
       { q: "Can you file my return if I am not in Kolkata?", a: "Yes. Returns are filed online, so we file for clients in every state. You send documents by WhatsApp, email or a shared folder." },
-      { q: "When is the ITR due?", a: "For most individuals whose accounts are not audited, the usual due date is 31 July after the financial year ends. A belated or revised return can be filed by 31 December. The government sometimes extends dates; we confirm the date that applies to you." },
+      { q: "When is the ITR due?", a: "For most individuals whose accounts are not audited, the usual due date is 31 July after the financial year ends. A belated return can be filed by 31 December, and a filed return can be revised by 31 March, with a fee after 31 December. The government sometimes extends dates; we confirm the date that applies to you." },
       { q: "Which ITR form applies to me?", a: "It depends on your income: salary, house property, capital gains, business income or foreign assets. ITR-1 cannot be used if you hold any foreign asset. We choose the form after seeing your documents." },
       { q: "How is the fee decided?", a: "Prices for each ITR type are published on our income tax price page. The fee is fixed in writing before we start." },
     ],
