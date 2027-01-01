@@ -26,7 +26,7 @@ function servicePriceUrls(now) {
 // other date in this file. Example: "/services/gst-registration": "2027-01-04".
 const CHANGED = {
   "/services/fast-ds-foreign-asset-disclosure": "2027-01-01",
-  "/services/foreign-income-rsu-filing": "2027-01-01",
+  "/services/foreign-income-rsu-filing": "2027-01-02",
   "/services/nri-income-tax-filing": "2027-01-01",
   "/tools/due-date-calendar": "2027-01-01",
   "/pricing/professional-tax/professional-tax-registration-ptrc-ptec": "2026-12-25",

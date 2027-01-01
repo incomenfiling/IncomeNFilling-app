@@ -817,7 +817,7 @@ export const SERVICE_PAGES = [
   },
   {
     slug: "annual-roc-filing",
-    updated: "2026-12-21",
+    updated: "2027-01-02",
     guides: [
       { name: "ROC annual compliance prices", href: "/pricing/roc/private-limited-roc-annual-compliance" },
       { name: "Which digital signature (DSC) do I need? Prices and validity", href: "/tools/dsc-class-guide" },
@@ -848,7 +848,7 @@ export const SERVICE_PAGES = [
         "MGT-7 or MGT-7A: annual return, within 60 days of the AGM. MGT-7A is the shorter form for small companies and one person companies.",
         "DIR-3 KYC: filed in Form DIR-3 KYC Web once every three financial years, by 30 June of the year it falls due. This changed on 31 March 2026; before that it was a yearly filing due 30 September.",
         "Event filings, such as director changes or share allotment, are due within 30 days of the event.",
-        "FY 2025-26 relief: under MCA General Circular 05/2026 of 24 October 2026, AOC-4 can be filed until 31 December 2026 and MGT-7 or MGT-7A until 31 January 2027 without additional fees. It does not extend the AGM date, and filings after these dates are charged additional fees from the original due date.",
+        "FY 2025-26 relief: AOC-4, MGT-7 and MGT-7A can all be filed until 31 January 2027 without additional fees. MCA General Circular 05/2026 of 24 October 2026 set that date for MGT-7 and MGT-7A, and General Circular 07/2026 of 30 December 2026 moved AOC-4 to it from 31 December 2026. The AGM date is not extended, and filings after these dates are charged additional fees from the original due date.",
       ], note: "The AGM is due by 30 September for a year ending 31 March. The dates run from the actual AGM date. Dates and any relief come from MCA notifications, so we check before filing." },
       { h: "Filings for an LLP", items: [
         "Form 11: annual return, by 30 May.",
@@ -1505,7 +1505,7 @@ export const SERVICE_PAGES = [
       { q: "Can I get back the US tax deducted on my vest?", a: "Federal tax, yes, as a credit against your Indian tax on the same income, limited to the lower of the two. State tax, no. The treaty covers federal income tax only, so state tax is a real cost with no Indian relief." },
       { q: "What is Form 44 and does it affect me?", a: "It is the foreign tax credit statement under Rule 76 of the Income-tax Rules, 2026, and it replaces Form 67 from tax year 2026-27. If your foreign tax for the year is one lakh rupees or more, it has to be verified by an accountant. We arrange that where it applies." },
       { q: "I filed ITR-1 last year and I hold foreign shares. Is that a problem?", a: "ITR-1 is not available to anyone holding a foreign asset, so the return was filed on the wrong form and without the disclosure. Send it to us and we will tell you what can still be done for that year and what it will cost." },
-      { q: "What happens if a foreign asset was never disclosed?", a: "The penalty for non-disclosure or inaccurate disclosure in a filed return is ten lakh rupees under section 43 of the Black Money Act, 2015, and section 50 of that Act provides for rigorous imprisonment of six months to seven years. There is a carve-out where assets other than immovable property total twenty lakh rupees or less. A disclosure scheme is open until 31 December 2026, which is the better route while it lasts." },
+      { q: "What happens if a foreign asset was never disclosed?", a: "The penalty for non-disclosure or inaccurate disclosure in a filed return is ten lakh rupees under section 43 of the Black Money Act, 2015, and section 50 of that Act provides for rigorous imprisonment of six months to seven years. There is a carve-out where assets other than immovable property total twenty lakh rupees or less. A disclosure scheme is open until 31 January 2027, which is the better route while it lasts." },
       { q: "Do you promise a particular outcome?", a: "No. We tell you what the law says, what it rests on, and where a view is being taken rather than a rule being applied. We do not promise a refund, an assessment result or that a position will be accepted." },
     ],
   },
@@ -1614,7 +1614,7 @@ export const SERVICE_PAGES = [
       { h: "The second appeal, and what the tribunal queue actually looks like", text: "A second appeal goes to the GST Appellate Tribunal in Form GST APL-05 under section 112, within three months of the appellate order, with a further three months of condonation available. The fee is one thousand rupees per one lakh rupees of tax or credit involved, capped at twenty-five thousand. A further ten per cent of the remaining disputed tax is payable, on top of what you already paid at the first stage.", items: [
         "The tribunal has been operational since 24 September 2025, with the Principal Bench in New Delhi and thirty-one state benches across forty-five locations",
         "As at August 2026 reporting: 75,155 appeals filed, 5,819 registered, 83 disposed",
-        "Portal filing relaxations, including soft copies and no defect memo for a scanned certified order, run to 31 December 2026",
+        "Portal filing relaxations, including soft copies and no defect memo for a scanned certified order, were announced up to 31 December 2026, so check the tribunal's latest notice before you file",
       ], note: "We quote those disposal numbers because they are the honest answer to how long this takes. Anyone who tells you a tribunal appeal will be heard quickly is guessing." },
       { h: "Two doors that are already shut, whatever you have read", text: "Both of these are still advertised online and both are closed.", items: [
         "The window for backlog appeals to the tribunal closed on 31 July 2026, under S.O. 3502(E) dated 30 June 2026",

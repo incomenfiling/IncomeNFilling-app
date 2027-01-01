@@ -14,7 +14,7 @@ export const POSTS = [
   "metaTitle": "Form 44 Replaces Form 67: Foreign Tax Credit for RSU Holders",
   "description": "From tax year 2026-27, credit for tax paid abroad is claimed in Form 44, not Form 67. Who needs an accountant's verification, the due date and the steps.",
   "date": "2026-12-23",
-  "updated": "2026-12-23",
+  "updated": "2027-01-02",
   "service": "foreign-income-rsu-filing",
   "body": [
     {
@@ -156,7 +156,7 @@ export const POSTS = [
       "faq": [
         {
           "q": "Is Form 67 replaced by Form 44?",
-          "a": "Yes, from tax year 2026-27. Form 44 is the foreign tax credit statement under rule 76 of the Income-tax Rules, 2026, in force from 1 April 2026. For AY 2026-27, which is the financial year 2025-26, the Income-tax Act, 1961 still applies, so Form 67 follows."
+          "a": "Yes, from tax year 2026-27. Form 44 is the foreign tax credit statement under rule 76 of the Income-tax Rules, 2026, in force from 1 April 2026. For AY 2026-27, which is the financial year 2025-26, the Income-tax Act, 1961 still applies, so Form 67 follows. That is our reading of the department's transition FAQ, so check the portal before you file for that year."
         },
         {
           "q": "Is an accountant's certificate required for Form 44?",
@@ -190,12 +190,12 @@ export const POSTS = [
   "metaTitle": "Credit Note: E-Invoice and E-Way Bill Rules for GST",
   "description": "Credit or debit note against a sale bill? An e-invoice is needed if you are an e-invoice taxpayer. An e-way bill depends on goods moving. Rules explained.",
   "date": "2026-12-13",
-  "updated": "2026-12-13",
+  "updated": "2027-01-02",
   "service": "gst-return-filing",
   "body": [
     {
       "takeaways": [
-        "If your business must issue e-invoices, its credit and debit notes need an IRN too. The common belief that notes are exempt is wrong.",
+        "If your business must issue e-invoices, its GST credit and debit notes to registered buyers, SEZ units and for exports need an IRN too. Notes to consumers (B2C) do not.",
         "An e-way bill follows the movement of goods. A note that only changes a price, a discount or a tax amount has no goods to move.",
         "When goods physically come back on a sales return, the return trip is a movement of goods and is looked at on its own.",
         "A credit note against a sale must be declared by the earlier of 30 November after the financial year, or the date of the annual return.",
@@ -209,10 +209,13 @@ export const POSTS = [
       "h2": "Does a credit or debit note need an e-invoice (IRN)?"
     },
     {
-      "p": "Yes, if your business is one that must issue e-invoices. Most people assume a note is exempt because it isn't a sale. The rule works the other way: a notified business has to report its credit and debit notes to the Invoice Registration Portal, the same as its sale invoices. Rule 48(5) of the CGST Rules says a document issued by such a business outside the e-invoice method is not treated as an invoice, and the GST e-invoice FAQs apply the same idea to credit and debit notes."
+      "p": "Yes, if your business is one that must issue e-invoices and the note is for a registered buyer (B2B), an SEZ unit or an export. Most people assume a note is exempt because it isn't a sale. The rule works the other way: a notified business has to report these credit and debit notes to the Invoice Registration Portal, the same as its sale invoices. Rule 48(5) of the CGST Rules says a document issued by such a business outside the e-invoice method is not treated as an invoice, and the GST e-invoice FAQs apply the same idea to credit and debit notes."
     },
     {
       "p": "E-invoicing applies to registered businesses whose aggregate turnover in any financial year since 2017-18 has crossed ₹5 crore. Below that, you don't generate an IRN, and a normal credit note on your own letterhead or billing software is still the right document."
+    },
+    {
+      "p": "Some notes stay outside e-invoicing even for such a business: notes to consumers (B2C), notes on nil-rated or wholly exempt supplies, and financial or commercial credit notes that do not adjust GST. Banks, insurers, NBFCs, goods transport agencies and passenger transport suppliers are outside it altogether. If you would rather hand this over, see our [GST return filing](/services/gst-return-filing) service."
     },
     {
       "p": "There is also a clock. For businesses with aggregate turnover of ₹10 crore and above, invoices and notes have to be reported to the portal within 30 days of the document date, from 1 April 2025. A note raised in March and reported in May is simply too late for that business."
@@ -234,7 +237,7 @@ export const POSTS = [
     },
     {
       "table": {
-        "caption": "Credit or debit note against a sale: what is normally needed (as understood from Rule 48(5) of the CGST Rules and the CBIC e-way bill FAQ; check your own facts)",
+        "caption": "Credit or debit note against a sale to a registered buyer: what is normally needed (as understood from Rule 48(5) of the CGST Rules and the CBIC e-way bill FAQ; check your own facts)",
         "head": [
           "Situation",
           "E-invoice taxpayer: IRN for the note",
@@ -248,7 +251,7 @@ export const POSTS = [
           ],
           [
             "Discount or incentive given after the sale",
-            "Yes",
+            "Yes if the note adjusts GST, no for a commercial note without GST",
             "No goods move, so no"
           ],
           [
@@ -292,7 +295,7 @@ export const POSTS = [
     },
     {
       "ul": [
-        "An IRN missing on the credit note of a business that must e-invoice.",
+        "An IRN missing on a B2B, SEZ or export credit note of a business that must e-invoice.",
         "A note reported to the portal after the 30-day window for businesses at ₹10 crore and above.",
         "No e-way bill for a sales return that moves above the limit, because the team assumed a credit note covers it.",
         "A credit note issued after the section 34(2) cut-off and still deducted from tax.",
@@ -304,7 +307,7 @@ export const POSTS = [
     },
     {
       "ul": [
-        "Ask first: is my business an e-invoice taxpayer? If yes, get the IRN before the note leaves.",
+        "Ask first: is my business an e-invoice taxpayer, and is this a GST note to a registered buyer, an SEZ unit or for an export? If yes to both, get the IRN before the note leaves.",
         "Ask second: are goods physically coming back? If yes, check the e-way bill for that movement.",
         "Check the date against the 30 November rule and your annual return date."
       ]
@@ -316,7 +319,7 @@ export const POSTS = [
       "h2": "How we checked this"
     },
     {
-      "p": "The e-invoice point comes from Rule 48 of the CGST Rules and the GST e-invoice FAQs. The e-way bill points come from the CBIC e-way bill FAQ and West Bengal Trade Circular 01/2026. The time limit comes from section 34 of the CGST Act, and the 1 November 2026 change from Notification 03/2026-Central Tax. We left out points that we could not confirm, including which e-way bill document type the portal expects for a return. This is general information, not advice on your own facts. Check the portal or ask us before you act."
+      "p": "The e-invoice points come from Rule 48 of the CGST Rules, the GST e-invoice FAQs and GSTN's e-invoice pamphlet. The e-way bill points come from the CBIC e-way bill FAQ and West Bengal Trade Circular 01/2026. The time limit comes from section 34 of the CGST Act, and the 1 November 2026 change from Notification 03/2026-Central Tax. We left out points that we could not confirm, including which e-way bill document type the portal expects for a return. This is general information, not advice on your own facts. Check the portal or ask us before you act."
     },
     {
       "sources": [
@@ -333,6 +336,10 @@ export const POSTS = [
           "url": "https://comtax.wb.gov.in/GST/e-invoicing/GST e-invoice System - FAQs - Version 1.3 Dt. 11-11-2020.pdf"
         },
         {
+          "name": "GSTN e-invoice pamphlet: what is covered and what is not, West Bengal Commercial Taxes copy",
+          "url": "https://comtax.wb.gov.in/GST/GST_Forms/e_invoice_pamphlet_English.pdf"
+        },
+        {
           "name": "CBIC GST notifications and circulars",
           "url": "https://cbic-gst.gov.in/"
         }
@@ -342,7 +349,7 @@ export const POSTS = [
       "faq": [
         {
           "q": "Does a debit note need an IRN as well?",
-          "a": "Yes, if your business must issue e-invoices. Credit and debit notes are both reported to the Invoice Registration Portal."
+          "a": "Yes, if your business must issue e-invoices and the note is for a registered buyer, an SEZ unit or an export. Notes to consumers (B2C) are not reported."
         },
         {
           "q": "Is an e-way bill needed for a price-difference credit note?",
@@ -385,7 +392,7 @@ export const POSTS = [
       ]
     },
     {
-      "p": "The annual return is where a whole year of monthly filings gets added up and compared with your books. Most of the work is not typing figures into the portal. It's finding out why three sets of numbers don't agree."
+      "p": "The annual return is where a whole year of monthly filings gets added up and compared with your books. Most of the work is not typing figures into the portal. It's finding out why three sets of numbers don't agree. We prepare it along with your [GST return filing](/services/gst-return-filing), or on its own."
     },
     {
       "h2": "Who has to file GSTR-9 for FY 2025-26?"
@@ -582,7 +589,7 @@ export const POSTS = [
   metaTitle: "Freelancer Tax in Kolkata 2026-27 | Income N Filing",
   description: "Freelancing from Kolkata? See which taxes apply: income tax, advance tax, GST at ₹20 lakh, TDS, professional tax and the new export form.",
   date: "2026-11-23",
-  updated: "2026-12-16",
+  updated: "2027-01-02",
   body: [
     { takeaways: [
       "There is no separate freelancer tax. Your fees are taxed as business or professional income, and the rules depend on the work you do.",
@@ -613,7 +620,7 @@ export const POSTS = [
       ["50% presumptive route", "100% by 15 March (payment made by 31 March is also treated as advance tax)"],
       ["Normal books route", "15% by 15 June, 45% by 15 September, 75% by 15 December, 100% by 15 March"]
     ] } },
-    { p: "If you are on the normal route, the 15 December instalment is close. Missing an instalment leads to interest. Salaried people with freelance income often forget this and pay only when they file." },
+    { p: "If you are on the normal route, the next instalment is 15 March 2027, by when the full year's advance tax should be paid. Missing an instalment leads to interest. Salaried people with freelance income often forget this and pay only when they file." },
     { h2: "Do I need GST registration?" },
     { p: "Not unless your total turnover for the year crosses ₹20 lakh. Notification 10/2017-Integrated Tax exempts service providers below that limit, even when they work for clients in other states. The total counts all clients together and includes export receipts. West Bengal uses the ₹20 lakh limit." },
     { p: "Above ₹20 lakh, you register, charge 18% GST to Indian clients and file returns. Services to clients outside India are exports and zero-rated, and you usually file a Letter of Undertaking (LUT) to export without paying IGST. Some freelancers below the limit register on their own to claim input tax credit. That is a choice, not a rule." },
@@ -644,9 +651,10 @@ export const POSTS = [
     { h2: "How we help at Income N Filing" },
     { p: "We check which route fits your work, estimate advance tax, [file ITR-3 or ITR-4](/services/itr-filing), and [register you for GST](/services/gst-registration) when you cross the limit. One person prepares the work and another checks it before submission. We confirm the scope and fee in writing first, and government charges are separate. Our office is at New Ballygunge Palace, Kolkata." },
     { h2: "How we checked this" },
-    { p: "Specified professions come from Section 62(4) of the Income-tax Act, 2025. Advance tax dates come from Section 408 and the department's advance tax FAQ. TDS thresholds come from Section 393 as summarised by several practitioners. The GST threshold relies on Notification 10/2017-Integrated Tax. The export declaration comes from RBI's FEMA (Export and Import of Goods and Services) Regulations, 2026. We could not open the official Section 58 page on the department site on 21 November 2026, so the presumptive limits rest on the department's ITR-4 FAQ and published analysis. This is general information, so confirm on the portal before you act." },
+    { p: "Specified professions come from Section 62(4) of the Income-tax Act, 2025. Advance tax dates come from Section 408 and the department's advance tax FAQ. TDS rates and limits come from Section 393 of the Income-tax Act, 2025, on the department's site. The GST threshold relies on Notification 10/2017-Integrated Tax. The export declaration comes from RBI's FEMA (Export and Import of Goods and Services) Regulations, 2026. We could not open the official Section 58 page on the department site on 21 November 2026, so the presumptive limits rest on the department's ITR-4 FAQ and published analysis. This is general information, so confirm on the portal before you act." },
     { sources: [
       { name: "Income-tax Act, 2025, Section 62(4): specified professions (text of the Act)", url: "https://future.indiankanoon.org/doc/153095482" },
+      { name: "Income Tax Department: Section 393 of the Income-tax Act, 2025 (TDS)", url: "https://www.incometaxindia.gov.in/w/section-393-6" },
       { name: "Income Tax Department: FAQ on Advance Tax", url: "https://www.incometaxindia.gov.in/documents/d/guest/faq-on-advance-tax" },
       { name: "Income Tax Department: ITR-4 eligibility (AY 2026-27)", url: "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/itr-4" },
       { name: "CBIC: Integrated Tax notifications (10/2017)", url: "https://cbic-gst.gov.in/hindi/integrated-tax.html" },
@@ -671,7 +679,7 @@ export const POSTS = [
   description: "From 1 October 2026 West Bengal exempts monthly salaries up to ₹20,000 from professional tax. New slabs beside the old ones, plus employer due dates.",
   service: "professional-tax",
   date: "2026-11-20",
-  updated: "2026-12-16",
+  updated: "2027-01-02",
   body: [
     { takeaways: [
       "From 1 October 2026, employees earning up to ₹20,000 a month pay no professional tax in West Bengal. The old limit was ₹10,000.",
@@ -680,8 +688,8 @@ export const POSTS = [
       "Self-employed people and traders move to income and turnover bands from the financial year starting 1 April 2027.",
       "Registered employers pay by the 21st of the following month. Late payment carries interest of 1% for each month or part of a month."
     ] },
-    { p: "If you run payroll in Kolkata, your October salary was the first one under a new professional tax table. West Bengal replaced its schedule from 1 October 2026, the first full rewrite since 2014. Many pages that still rank on Google show the old ₹110 to ₹200 slabs, so check the date on whatever you are reading." },
-    { p: "This guide covers what changed, who it affects, and what an employer should look at this month." },
+    { p: "If you run payroll in Kolkata, every salary from October 2026 onwards falls under a new professional tax table. West Bengal replaced its schedule from 1 October 2026, the first full rewrite since 2014. Many pages that still rank on Google show the old ₹110 to ₹200 slabs, so check the date on whatever you are reading." },
+    { p: "This guide covers what changed, who it affects, and what an employer should check. If you would rather hand it over, see our [professional tax registration and filing](/services/professional-tax) service." },
     { h2: "What are the new professional tax slabs for salaried employees?" },
     { p: "From 1 October 2026, an employee earning up to ₹20,000 a month pays no professional tax in West Bengal. Above that, the tax is ₹100, ₹140, ₹170 or ₹208 a month, depending on the band. Before this, the exemption stopped at ₹10,000." },
     { table: { caption: "Professional tax on monthly salary, West Bengal", head: ["Monthly salary", "Until September 2026", "From October 2026"], rows: [
@@ -733,14 +741,14 @@ export const POSTS = [
       ["Enrolled person (self-employed, company)", "Pay the year's tax", "On or before 31 July of that year (Section 8(2) of the Act)"],
       ["Anyone newly liable", "Apply for registration or enrolment", "Within 90 days of becoming liable (Section 5)"]
     ] } },
-    { p: "So tax on October's salary is due on 21 November, and November's is due on 21 December." },
+    { p: "So tax deducted from December 2026 salary is due on 21 January 2027, and from January's on 21 February 2027." },
     { p: "The Act also allows a penalty of up to 50% of the tax if you do not pay after a demand notice (Section 10), and a late fee for returns. The department's FAQ mentions ₹200 for the first month and ₹100 for each month after. Amounts can change, so confirm on the portal before you pay." },
-    { h2: "What should an employer check this month?" },
+    { h2: "What an employer should check" },
     { p: "Check that your payroll uses the new table, that nobody earning ₹20,000 or less is still being charged, and that your registration and enrolment are both in place." },
     { ul: [
-      "Update the professional tax table in your payroll software. If it still shows the ₹110 to ₹200 slabs, October's deductions may be wrong.",
+      "Update the professional tax table in your payroll software. If it still shows the ₹110 to ₹200 slabs, deductions since October 2026 may be wrong.",
       "Look at every employee near a band edge, such as ₹20,000, ₹30,000 and ₹50,000. A rupee over a limit moves the whole amount.",
-      "If October was deducted on the old table, check on the portal how to correct it before the next payment.",
+      "If any month from October 2026 was deducted on the old table, check on the portal how to correct it.",
       "An employer who is also liable as a person needs a Certificate of Enrolment before the system will issue the Certificate of Registration. A company with staff in Kolkata usually needs both.",
       "Keep every GRIPS challan with the month it belongs to."
     ] },
@@ -855,7 +863,7 @@ export const POSTS = [
       { q: "Can I take two Rule 14A registrations on one PAN?", a: "Not in the same State or Union Territory. A PAN can hold only one registration under Rule 14A there." },
       { q: "Can I withdraw from Rule 14A later?", a: "Yes, on conditions. You must have filed returns for at least one tax period and all returns due, with no amendment, cancellation or Section 29 proceeding pending." },
       { q: "Should I select Yes or No for Rule 14A in GST registration?", a: "Select Yes only if your monthly output tax on supplies to registered persons is at or below ₹2.5 lakh and Aadhaar authentication can be completed, and no Rule 14A registration already exists in that State under the same PAN. Select No in every other case." },
-      { q: "What happens if I select No for Rule 14A?", a: "Your application follows the normal registration route. The portal tutorial states nothing more about it." },
+      { q: "What happens if I select No for Rule 14A?", a: "Your application follows the normal registration route." },
       { q: "Do I need Aadhaar authentication to select Yes?", a: "Yes. With Rule 14A on Yes, Aadhaar authentication must also be Yes, or the portal shows an error." },
       { q: "Can I select Rule 14A and Rule 14B together?", a: "No. The two options cannot be chosen together, and choosing one disables the other." },
       { q: "Which form is used to withdraw from Rule 14A?", a: "Form GST REG-32, applied for on the GST portal. The conditions are in the section on leaving the scheme above." },
@@ -871,7 +879,7 @@ export const POSTS = [
   metaTitle: "Income Tax Notice Received? First Steps | Income N Filing",
   description: "Got a notice from the Income Tax Department? How to verify it, find the section it is under, and reply on the e-filing portal before the date.",
   date: "2026-11-20",
-  updated: "2026-12-21",
+  updated: "2027-01-02",
   service: "income-tax-notice-handling",
   body: [
   {
@@ -996,7 +1004,7 @@ export const POSTS = [
   },
   {
     "ul": [
-      "Do not ignore it. An assessment can be made without your input and some defaults can attract a separate penalty.",
+      "Do not ignore it. An assessment can be made without your input. Under the Income-tax Act, 1961, failing to comply with a section 142(1) or 143(2) notice can also bring a penalty of ₹10,000 for each failure, under section 272A(1)(d).",
       "Do not pay a demand you have not checked against your return and records.",
       "Do not submit a reply that has not been checked for figures, dates and the year.",
       "Do not file a revised or fresh return unless the notice or the section calls for it."
@@ -1010,6 +1018,7 @@ export const POSTS = [
   },
   {
     "sources": [
+      { "name": "Income Tax Department: Section 272A of the Income-tax Act, 1961 (penalty for not complying with a notice)", "url": "https://www.incometaxindia.gov.in/w/section-272a-49" },
       {
         "name": "Income Tax Department: Authenticate Notice or Order issued by ITD",
         "url": "https://www.incometax.gov.in/iec/foportal/help/how-to-authenticate-notice"
@@ -1076,7 +1085,7 @@ export const POSTS = [
     metaTitle: "Belated ITR FY 2025-26: 31 Dec 2026 Passed, What Is Left",
   description: "The belated return window for FY 2025-26 (AY 2026-27) closed on 31 December 2026. Still open: the updated return (ITR-U) and revising a filed return.",
   date: "2026-11-18",
-  updated: "2027-01-01",
+  updated: "2027-01-02",
   service: "belated-revised-itr-filing",
   body: [
     { takeaways: [
@@ -1106,7 +1115,7 @@ export const POSTS = [
       "Time. A refund is processed only after you file, so a late return means a later refund."
     ] },
     { h2: "Do not stop at uploading" },
-    { p: "A return is complete only when it is verified. You have 30 days from uploading to e-verify. If you verify after that, the date of verification is treated as the date of filing, and the consequences of late filing follow. This matters in December. A return uploaded on the last day and not verified within 30 days can end up counted as filed on the verification date, after the window has closed, so we verify on the same day wherever the client's Aadhaar OTP or net banking is available." },
+    { p: "A return is complete only when it is verified. You have 30 days from uploading to e-verify. If you verify after that, the date of verification is treated as the date of filing, and the consequences of late filing follow. This still matters if you uploaded in the last days of December 2026. A return not verified within 30 days can end up counted as filed on the verification date, after the window has closed, so we verify on the same day wherever the client's Aadhaar OTP or net banking is available." },
     { h2: "What about a revised return?" },
     { p: "If you have already filed and found a mistake, you can revise. This changed for AY 2026-27. A revised return under Section 139(5) can now be filed until 31 March 2027, or until assessment is completed if that is earlier. A belated return can also be revised." },
     { ul: [
@@ -1114,13 +1123,6 @@ export const POSTS = [
       "The Budget's notes on clauses place this fee on returns revised after nine months from the end of the financial year, that is after 31 December 2026. A revision made now falls after that date, so check the portal for the fee before you revise."
     ] },
     { p: "Some older pages still give 31 December as the last date for revision. That was the earlier rule." },
-    { h2: "Who should not wait for the last week" },
-    { ul: [
-      "Anyone with capital gains or more than one Form 16, because the figures in AIS need matching first.",
-      "Anyone who still owes tax. Interest grows with each month, and a part month counts as a full one.",
-      "Anyone whose Aadhaar-linked mobile number has changed, because e-verification needs the OTP."
-    ] },
-    { p: "Ask now for the papers that come from someone else, such as the bank's interest certificate or the broker's capital gains statement. You need those figures to file correctly." },
     { h2: "What to keep ready" },
     { ul: [
       "PAN and Aadhaar, and your bank account details.",
@@ -1147,7 +1149,7 @@ export const POSTS = [
       { q: "Can I carry forward losses in a belated return?", a: "Not business, speculative or capital losses. Those need a return filed by the original due date. House property loss and unabsorbed depreciation can still be carried forward." },
       { q: "What is the last date to revise a return for AY 2026-27?", a: "31 March 2027, or before assessment is completed if that is earlier. A fee under the new Section 234-I applies to late revisions." },
       { q: "What if I upload the return but forget to verify it?", a: "You have 30 days to e-verify. If you verify later, the verification date is treated as the filing date, and a return that is never verified is treated as invalid." },
-      { q: "Can I still file after 31 December 2026?", a: "No. The belated return window closed on that date. An updated return (ITR-U) can be filed until 31 March 2031 for AY 2026-27 with additional tax, but it cannot be used to claim a refund. Speak to a tax professional before you decide." }
+      { q: "Can I still file after 31 December 2026?", a: "No. The belated return window closed on that date. An updated return (ITR-U) can be filed until 31 March 2031 for AY 2026-27 with additional tax, but it cannot be used to claim a refund. Work out the additional tax first, or ask us to, before you decide." }
     ] }
   ]
 },
