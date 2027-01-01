@@ -110,6 +110,9 @@ def main(spec,stills=False):
     if not 3<=len(S)<=8: sys.exit('FAIL: use 3 to 8 scenes')
     total=sum(float(s['seconds']) for s in S)
     if total>60: sys.exit('FAIL: 60 seconds or less')
+    ok=('flow','timeline','papers','number','chat')
+    for i,c in enumerate(S,1):
+        if c.get('art') not in ok or 'card' in c or 'num' in c: sys.exit(f"FAIL: scene {i}: give it an art ({', '.join(ok)}) and no card or num; the last scene is art chat with args send and to")
     if any(float(s['seconds'])<3.4 for s in S): sys.exit('FAIL: a scene needs 3.4 seconds or more, or its drawing is cut off')
     d=tempfile.mkdtemp(); path=f'{d}/p.html'; open(path,'w').write(html(spec))
     from playwright.sync_api import sync_playwright
