@@ -1,8 +1,87 @@
-{"out": "/tmp/gst-login-short.mp4", "tag": "GST login", "music": true,
+{
+ "out": "/tmp/gst-credit.mp4",
+ "tag": "GST credit",
+ "track": "calm",
  "scenes": [
-  {"seconds": 3.4, "title": "Whose phone gets your *GST OTP?*", "text": "Check whose mobile and email are on the portal."},
-  {"seconds": 4.2, "title": "Your accountant set up your GST registration?", "text": "Then OTPs and notice emails may be going to him, not to you."},
-  {"seconds": 5.2, "num": 1, "title": "You still have the password", "card": ["Add yourself", "as primary authorised signatory. On the GST portal: Registration, then Amendment of Non-Core Fields."]},
-  {"seconds": 5.2, "num": 2, "title": "No login at all", "dark": true, "card": ["Go to your GST officer", "with proof that the business is yours. The officer can update your mobile and email and reset the password."]},
-  {"seconds": 4.5, "title": "Check it this week.", "card": ["Message us: GST", "+91 78905 94600"], "text": "General information, from the GST portal. Rules change; confirm for your case."}
- ]}
+  {
+   "seconds": 4.4,
+   "title": "You paid GST. Is your *credit safe?*",
+   "text": "You paid the supplier. But did the supplier file the return?",
+   "art": "flow",
+   "args": {
+    "nodes": [
+     "You",
+     "Supplier",
+     "Government"
+    ],
+    "stop": 1
+   }
+  },
+  {
+   "seconds": 5,
+   "title": "One return filed, *one missing*",
+   "text": "Your invoice is in the supplier's GSTR-1. The GSTR-3B for that month is not filed.",
+   "art": "papers",
+   "args": {
+    "who": "Your supplier's returns",
+    "items": [
+     [
+      "GSTR-1",
+      true
+     ],
+     [
+      "GSTR-3B",
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "seconds": 6.2,
+   "title": "*Two dates* decide it",
+   "text": "Not filed by 30 September after the financial year you took the credit? Reverse it in GSTR-3B by 30 November.",
+   "art": "timeline",
+   "args": {
+    "points": [
+     [
+      "30 Sep",
+      "Supplier|files by"
+     ],
+     [
+      "30 Nov",
+      "You|reverse by"
+     ]
+    ]
+   }
+  },
+  {
+   "seconds": 4.8,
+   "title": "Supplier files later? *Reclaim credit*",
+   "text": "Once the GSTR-3B is filed, reclaim the credit you reversed. Not reversed by 30 November? Pay it with interest.",
+   "art": "papers",
+   "args": {
+    "who": "Supplier files, then you reclaim",
+    "items": [
+     [
+      "GSTR-3B",
+      true
+     ],
+     [
+      "Credit",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "seconds": 5.2,
+   "title": "Check your *suppliers* today",
+   "text": "Message us: GST. General information as of 2 January 2027: CGST Rules, rule 37A, CBIC. Confirm for your case.",
+   "art": "chat",
+   "args": {
+    "send": "GST",
+    "to": "+91 78905 94600"
+   }
+  }
+ ]
+}

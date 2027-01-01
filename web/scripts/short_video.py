@@ -1,4 +1,6 @@
-"""Income N Filing short videos (1080x1920, 30 fps) for YouTube Shorts, Instagram Reels and Facebook Reels.
+"""STANDARD SINCE 2 JAN 2027: give scenes an "art" (see motion_video.py for the five drawings) and this script makes the animated version. Scenes without art give the old still slides.
+
+Income N Filing short videos (1080x1920, 30 fps) for YouTube Shorts, Instagram Reels and Facebook Reels.
 
   python3 short_video.py spec.json
 
@@ -56,6 +58,8 @@ def bed(path,dur,sr=44100):
     w=wave.open(path,'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((out*32767).astype('<i2').tobytes()); w.close()
 def run(*a): subprocess.run(['ffmpeg','-v','error','-y',*a],check=True)
 def main(spec):
+    if any(x.get('art') for x in spec['scenes']):  # the standard: moving drawings
+        import motion_video; return motion_video.main(spec)
     S=spec['scenes']; alltext=' '.join(json.dumps(s) for s in S)
     m=re.search(BANNED,alltext,re.I)
     if m: sys.exit(f'FAIL: not allowed in a video: {m.group(0)!r}')
