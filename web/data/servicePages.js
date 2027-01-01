@@ -560,6 +560,7 @@ export const SERVICE_PAGES = [
   {
     slug: "income-tax-notice-handling",
     guides: [
+      { name: "FAST-DS: foreign asset never disclosed", href: "/services/fast-ds-foreign-asset-disclosure" },
       { name: "Scrutiny assessment: fee from ₹12,499", href: "/pricing/income-tax/income-tax-scrutiny-assessment" },
       { name: "Notice and scrutiny prices", href: "/pricing/income-tax/income-tax-notice-reply" },
       { name: "ITR filing: plans and prices", href: "/services/itr-filing" },
@@ -1067,6 +1068,7 @@ export const SERVICE_PAGES = [
     slug: "belated-revised-itr-filing",
     updated: "2027-01-01",
     guides: [
+      { name: "FAST-DS: foreign asset never disclosed", href: "/services/fast-ds-foreign-asset-disclosure" },
       { name: "ITR plans and prices", href: "/pricing/income-tax" },
       { name: "Income tax return filing: plans and prices", href: "/services/itr-filing" },
       { name: "TCS Return Filing", href: "/services/tcs-return-filing" },
@@ -2939,6 +2941,7 @@ export const SERVICE_PAGES = [
     slug: "nri-income-tax-filing-usa",
     updated: "2026-12-16",
     guides: [
+      { name: "FAST-DS: foreign asset never disclosed", href: "/services/fast-ds-foreign-asset-disclosure" },
       { name: "Income tax return (ITR) filing: forms, documents and prices", href: "/services/itr-filing" },
       { name: "NRI income tax filing: status, forms and refunds", href: "/services/nri-income-tax-filing" },
       { name: "ITR plans and prices", href: "/pricing/income-tax" },

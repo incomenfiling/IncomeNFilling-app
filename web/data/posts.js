@@ -113,7 +113,7 @@ export const POSTS = [
       "h2": "The return that goes with it"
     },
     {
-      "p": "The income tax portal's guide, as available in December 2026, says a person with any foreign asset or foreign income should not file in ITR-1 or ITR-4, so an employee who would otherwise use the simple salaried form moves to a longer one. The foreign shares are then listed in the foreign asset schedule for the calendar year, even if none were sold, along with the dividend income and the tax relief claimed. If a letter does arrive about foreign assets or income, our guide on [what to do first when an income tax notice arrives](/blog/income-tax-notice-received-what-to-do-first) covers the first steps."
+      "p": "The income tax portal's guide, as available in December 2026, says a person with any foreign asset or foreign income should not file in ITR-1 or ITR-4, so an employee who would otherwise use the simple salaried form moves to a longer one. The foreign shares are then listed in the foreign asset schedule for the calendar year, even if none were sold, along with the dividend income and the tax relief claimed. If a letter does arrive about foreign assets or income, our guide on [what to do first when an income tax notice arrives](/blog/income-tax-notice-received-what-to-do-first) covers the first steps. If a foreign asset was left out of an earlier return, read about [FAST-DS foreign asset disclosure](/services/fast-ds-foreign-asset-disclosure)."
     },
     {
       "h2": "Three things to do by 31 July 2027"
@@ -187,8 +187,8 @@ export const POSTS = [
   "tag": "GST · Credit notes",
   "image": "/images/blog/credit-note-debit-note-e-invoice-e-way-bill.webp",
   "title": "Credit Note or Debit Note Against a Sale: Do You Need an E-Invoice and an E-Way Bill?",
-  "metaTitle": "Credit Note: E-Invoice and E-Way Bill Rules for GST",
-  "description": "Credit or debit note against a sale bill? An e-invoice is needed if you are an e-invoice taxpayer. An e-way bill depends on goods moving. Rules explained.",
+  "metaTitle": "Credit Note E-Way Bill: Mandatory or Not? GST Rules",
+  "description": "A price-only credit or debit note needs no e-way bill. Goods coming back above the value limit do. See when the note also needs an e-invoice (IRN).",
   "date": "2026-12-13",
   "updated": "2027-01-02",
   "service": "gst-return-filing",
@@ -221,7 +221,7 @@ export const POSTS = [
       "p": "There is also a clock. For businesses with aggregate turnover of ₹10 crore and above, invoices and notes have to be reported to the portal within 30 days of the document date, from 1 April 2025. A note raised in March and reported in May is simply too late for that business."
     },
     {
-      "h2": "Does a credit or debit note need an e-way bill?"
+      "h2": "Is an e-way bill mandatory for a credit note or debit note?"
     },
     {
       "p": "Usually no, because an e-way bill is a movement document. It is needed when goods travel above the value limit, not when a price changes. A credit note for a rate difference, a volume discount or a tax correction has no vehicle and no consignment, so there's nothing to attach an e-way bill to."
@@ -350,6 +350,14 @@ export const POSTS = [
         {
           "q": "Does a debit note need an IRN as well?",
           "a": "Yes, if your business must issue e-invoices and the note is for a registered buyer, an SEZ unit or an export. Notes to consumers (B2C) are not reported."
+        },
+        {
+          "q": "Is an e-way bill mandatory for a credit note?",
+          "a": "No, not for the note itself. A credit note that only changes the price, discount or tax moves no goods, so it needs no e-way bill. If the buyer sends goods back, that return trip needs an e-way bill when the value is above the limit for the state."
+        },
+        {
+          "q": "What is the time limit for a credit note e-invoice?",
+          "a": "A business with aggregate turnover of ₹10 crore or more must report the credit note to the Invoice Registration Portal within 30 days of its date. This has applied from 1 April 2025. The 30 November limit for reducing your output tax is a separate rule."
         },
         {
           "q": "Is an e-way bill needed for a price-difference credit note?",
@@ -777,8 +785,8 @@ export const POSTS = [
   tag: "GST · Registration",
   image: "/images/blog/gst-rule-14a-simplified-registration-explained.webp",
   title: "GST Rule 14A: 3-Day Simplified Registration Explained",
-    metaTitle: "GST Rule 14A: Who Qualifies for 3-Day GST Registration",
-  description: "Rule 14A gives GST registration within three working days after Aadhaar authentication. Who can opt in, who should not, and what you give up.",
+    metaTitle: "Rule 14A Yes or No: What to Select in GST Registration",
+  description: "Option for registration under Rule 14A: when to select Yes, when to select No, the ₹2.5 lakh monthly tax limit, Aadhaar authentication and two examples.",
   date: "2026-11-20",
   updated: "2026-12-28",
   service: "gst-registration",

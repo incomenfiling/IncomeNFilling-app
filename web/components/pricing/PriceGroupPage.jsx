@@ -41,7 +41,7 @@ export const PRICE_GROUPS = {
   "professional-tax": { tab: "Professional Tax", group: "Professional Tax", h1: "Professional tax prices in Kolkata (West Bengal)", lead: "Registration, monthly payment and annual return. Our fee + 18% GST. Government tax is separate and paid at actuals.", detailsName: "Professional Tax in Kolkata",
     title: "Professional Tax Prices in Kolkata | Income N Filing", description: "PTRC and PTEC registration, monthly payment and annual Form III for West Bengal employers, with the salary slabs from October 2026." },
   udyam: { tab: "Udyam (MSME)", group: "Udyam (MSME)", h1: "Udyam (MSME) registration prices", lead: "Our fee + 18% GST, with the total shown. The government fee for Udyam is ₹0.", detailsName: "Udyam (MSME) Registration",
-    title: "Udyam (MSME) Registration Price in Kolkata | Income N Filing", description: "Udyam registration, update, reprint and cancellation prices with our fee and GST shown. The Udyam portal charges nothing. Income N Filing, Kolkata." },
+    title: "Udyam Certificate Price: Our Fee {from} + GST, Govt Fee ₹0", description: "The Udyam portal charges nothing. Our fee for a new Udyam (MSME) certificate is {from} + GST. Update, reprint and cancellation prices are listed too." },
   accounting: { tab: "Accounting", group: "Accounting", h1: "Accounting prices", lead: "Monthly fee + 18% GST, plus a one-time setup fee. All work is done in Tally by our backend team.",
     title: "Tally Accounting in Kolkata: From ₹10,600 + GST a Month", description: "Accounting in Tally with GST and TDS filing and cash-flow reports. Monthly fee set by how your bills reach us, from ₹10,600 + GST. Kolkata, serving India." },
 };
