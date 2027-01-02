@@ -7,6 +7,212 @@
 // Keep facts general (no fixed prices/deadlines that change by year) and add `updated` when revising.
 export const POSTS = [
 {
+  "slug": "e-way-bill-for-sales-return",
+  "image": "/images/blog/e-way-bill-for-sales-return.webp",
+  "tag": "GST · E-way bill",
+  "title": "E-Way Bill for a Sales Return: Which Document to Select When Goods Come Back",
+  "metaTitle": "E-Way Bill for Sales Return: Which Document to Select",
+  "description": "No credit note option on the e-way bill portal? For a sales return, select Delivery Challan. Who makes it, portal choices, Tally steps and an example.",
+  "date": "2027-01-02",
+  "updated": "2027-01-02",
+  "service": "gst-return-filing",
+  "body": [
+    {
+      "takeaways": [
+        "For a sales return, select Delivery Challan as the document type. On the official e-way bill list, the sub type Sales Return is matched only with Delivery Challan, so the credit note does not appear there.",
+        "If you are the seller getting goods back, choose Inward, then Sales Return, then Delivery Challan.",
+        "If you are the buyer sending goods back, the list allows Outward, then Others, then Delivery Challan. Make one e-way bill for the trip, not two.",
+        "Check the limit on the value including GST. The central limit is ₹50,000, and states can set their own limit for goods moving inside the state.",
+        "The credit note is still needed. It corrects the sale in your books and GST return, while the challan travels with the goods."
+      ]
+    },
+    {
+      "p": "The goods are on their way back. You open the e-way bill portal, pick Sales Return, and look for your credit note. It isn't there. The portal shows Delivery Challan and nothing else, and many people stop at this point because they think they have chosen something wrong. They haven't. This is the question that comes up again and again on tax forums, and the answers given there often contradict each other, so we went to the official list."
+    },
+    {
+      "h2": "Which document type do I select for a sales return?"
+    },
+    {
+      "p": "Delivery Challan. The e-way bill system's own table of supply types and document types has one line for a sales return: Inward, Sales Return, Delivery Challan, from the other party to yourself. A common belief is that the credit note must be entered because it is the GST document for a return. The credit note does matter, but for a different job. It reduces the value of the sale in your books and your [GST return](/services/gst-return-filing). The e-way bill is about a vehicle carrying goods, and goods that move for a reason other than a supply travel on a delivery challan."
+    },
+    {
+      "p": "So keep both papers. Put the original invoice number on the challan as a reference, and later put the same invoice number on the credit note. Then the sale, the return and the credit note can be matched in one look."
+    },
+    {
+      "h2": "Portal choices for the seller and the buyer"
+    },
+    {
+      "table": {
+        "caption": "What to select when goods come back (from the e-way bill system's supply type and document type table, and the CBIC e-way bill FAQ)",
+        "head": [
+          "Who makes the e-way bill",
+          "Transaction type",
+          "Sub type",
+          "Document type"
+        ],
+        "rows": [
+          [
+            "Seller, getting own goods back",
+            "Inward",
+            "Sales Return",
+            "Delivery Challan"
+          ],
+          [
+            "Registered buyer, sending goods back",
+            "Outward",
+            "Others (write: goods returned to supplier)",
+            "Delivery Challan"
+          ],
+          [
+            "Transporter, with the help of the seller or the buyer, when delivery is refused",
+            "Inward, when it is made for the seller",
+            "Sales Return, as the CBIC FAQ says",
+            "Delivery Challan"
+          ],
+          [
+            "Buyer without a GSTIN, seller makes it",
+            "Inward (enter URP for the buyer)",
+            "Sales Return",
+            "Delivery Challan"
+          ]
+        ]
+      }
+    },
+    {
+      "p": "There is no option called Purchase Return. A buyer who searches for it will not find it, which is why the second line of the table uses Others."
+    },
+    {
+      "h2": "Who should make the e-way bill, the seller or the buyer?"
+    },
+    {
+      "p": "Whoever is causing the goods to move, and only one of you. Rule 138 of the CGST Rules, 2017 puts the duty on the registered person who causes the movement, whether it is a supply or not. In practice, if the buyer packs the goods and books the vehicle, the buyer makes it. If you send your own vehicle or transporter to collect them, you make it. The CBIC FAQ says the consignor, the consignee or the transporter can generate an e-way bill, so agree on one person before the vehicle is loaded."
+    },
+    {
+      "p": "The challan comes from the party sending the goods. Under Rule 55 it is the consigner who issues it, with its own serial number and date. So when you make an Inward e-way bill as the seller, ask the buyer for the challan number and date and enter those."
+    },
+    {
+      "h2": "Steps on the e-way bill portal when you are the seller"
+    },
+    {
+      "ul": [
+        "1. Get the buyer's delivery challan: number, date, items, quantity, HSN and value with GST.",
+        "2. Log in and choose to generate a new e-way bill.",
+        "3. Select Inward, then Sales Return. The document type is Delivery Challan.",
+        "4. Enter the challan number and date, not your old sale invoice number.",
+        "5. In the From part enter the buyer's GSTIN, or URP if the buyer is not registered. The To part is your own GSTIN.",
+        "6. Enter only the goods that are coming back, not the whole of the old invoice.",
+        "7. Add the transporter or vehicle details, generate it, and send the number to the driver before the vehicle leaves."
+      ]
+    },
+    {
+      "h2": "Doing it from TallyPrime"
+    },
+    {
+      "p": "In TallyPrime the return is recorded as a Credit Note voucher, and Tally's help page says an e-way bill for an inward supply can be made from it. Use this route only if the voucher is entered before the goods move, and check that the document number and date sent are those of the delivery challan. If you issue the credit note after the goods arrive, make the e-way bill directly on the portal. Three more points trip people up."
+    },
+    {
+      "ul": [
+        "It does not happen by itself. Tally makes the e-way bill on saving only for sales invoices and delivery notes. For a credit note, use Exchange, then Send for e-Way Bill.",
+        "The Ship To details are not carried over for credit notes. Enter them by hand.",
+        "If Tally shows an error that the document type does not match the sub type, open the voucher, set Provide GST/e-Way Bill details to Yes, press F12, turn on Show Sub Type and Show Document Type, and select Sales Return and Delivery Challan."
+      ]
+    },
+    {
+      "p": "If your Tally entries and your GST return rarely agree after returns, the problem usually sits in these credit notes. Our team can keep the [monthly accounts in Tally](/services/monthly-bookkeeping) and file from the same books."
+    },
+    {
+      "h2": "Example: a ₹45,000 return that still needs an e-way bill"
+    },
+    {
+      "p": "This is an example with assumed figures. A Kolkata trader sold goods to a registered shop in Malda. The shop sends back part of them. The goods coming back are worth ₹45,000 before tax, and GST is assumed at 18%."
+    },
+    {
+      "ul": [
+        "Value before GST: ₹45,000",
+        "GST at 18%: ₹8,100",
+        "Consignment value: ₹53,100 (our own arithmetic)"
+      ]
+    },
+    {
+      "p": "₹45,000 looks safe. It isn't. The consignment value includes the tax, so the figure to test is ₹53,100, and that is above ₹50,000. West Bengal asks for an e-way bill above ₹50,000 for goods moving inside the state from 1 June 2026, so this return needs one. The shop issues a delivery challan. The trader makes the e-way bill as Inward, Sales Return, Delivery Challan. If the distance is 330 km, it is valid for 2 days, because you get one day for the first 200 km and one more day for each further 200 km or part of it. When the goods arrive and are counted, the trader issues the credit note."
+    },
+    {
+      "h2": "Mistakes that cause trouble, and what to do instead"
+    },
+    {
+      "ul": [
+        "Using the old sale invoice for the return trip. The From and To on that invoice are the wrong way round, and since 1 January 2025 the system refuses a document dated more than 180 days earlier. Use a new delivery challan and mention the invoice number on it.",
+        "Choosing another sub type only to get a credit note option. The official table names four documents (tax invoice, bill of supply, delivery challan and bill of entry) and a credit note isn't one of them. Select Sales Return and use the challan.",
+        "Both sides making an e-way bill for the same trip. Decide who makes it before loading.",
+        "Testing the limit on the value before GST. Add the tax first.",
+        "Trying to correct a wrong e-way bill. Only the vehicle details can be changed. Cancel it within 24 hours of making it, if the goods have not moved as the bill shows and no officer has checked it on the way, and make a new one."
+      ]
+    },
+    {
+      "h2": "If goods are coming back this week"
+    },
+    {
+      "ul": [
+        "Agree with the other side who will make the e-way bill.",
+        "Get the delivery challan ready, with the original invoice number on it.",
+        "Issue the credit note once the goods are checked. Our post on [whether a credit note needs an e-way bill or an e-invoice](/blog/credit-note-debit-note-e-invoice-e-way-bill) covers the last date and the IRN.",
+        "Match the return in your next GSTR-1 and GSTR-3B. The full list of our GST work is on the [GST compliance page](/services/gst-compliance)."
+      ]
+    },
+    {
+      "p": "Our fee for monthly GST return filing: From ₹1,200 + 18% GST a month, when you send a ready Excel. See the [GSTR-1 and GSTR-3B filing prices](/pricing/gst/gst-return-filing-gstr-1-and-3b)."
+    },
+    {
+      "sources": [
+        {
+          "name": "E-way bill system: supply type and document type table",
+          "url": "https://docs.ewaybillgst.gov.in/apidocs/sub-docType-mapping.html"
+        },
+        {
+          "name": "CBIC FAQs on the e-way bill",
+          "url": "https://cbic-gst.gov.in/pdf/18062019-FAQs-EwayBill-Faq.pdf"
+        },
+        {
+          "name": "Rule 55 of the CGST Rules, 2017 (delivery challan), CBIC tax information",
+          "url": "https://taxinformation.cbic.gov.in/content/html/tax_repository/gst/rules/cgst_rules/active/chapter6/rule55_v1.00.html"
+        },
+        {
+          "name": "GSTN advisory of 17 December 2024 on e-way bill updates (180-day limit)",
+          "url": "https://www.mahagst.gov.in/public/uploads/gstnadvisory/1760530021_309.Advisory%20on%20Updates%20to%20E-Way%20Bill%20and%20E-Invoice%20Systems.pdf"
+        },
+        {
+          "name": "TallyPrime help: e-way bill questions",
+          "url": "https://help.tallysolutions.com/faq-e-way-bill-tally/"
+        }
+      ]
+    },
+    {
+      "faq": [
+        {
+          "q": "Can I use the original invoice for a sales return e-way bill?",
+          "a": "No, use a delivery challan. The official table matches Sales Return with Delivery Challan only. Write the original invoice number on the challan, so the return can be traced to the sale."
+        },
+        {
+          "q": "Which number do I enter as the document number?",
+          "a": "The number and date of the delivery challan that travels with the goods. The party sending the goods issues it. Your credit note number goes in your books and GST return, not here."
+        },
+        {
+          "q": "The buyer refused the delivery. How do the goods come back?",
+          "a": "With a new e-way bill. The CBIC FAQ says the transporter can get one more e-way bill generated with the help of the supplier or the recipient, showing it as Sales Return."
+        },
+        {
+          "q": "My buyer has no GST number. Who makes the e-way bill?",
+          "a": "You can, as the registered seller receiving the goods. Select Inward and Sales Return, and enter URP in place of the buyer's GSTIN."
+        },
+        {
+          "q": "Is an e-way bill needed if the return is below ₹50,000?",
+          "a": "Usually not, but test the value with GST added. States can set a different limit for goods moving inside the state, so check the state where the goods start. An e-way bill can still be made below the limit if you want one."
+        }
+      ]
+    }
+  ]
+},
+{
   "slug": "form-44-foreign-tax-credit-rsu-holders",
   "image": "/images/blog/form-44-foreign-tax-credit-rsu-holders.webp",
   "tag": "Income tax · Foreign tax credit",
@@ -230,7 +436,7 @@ export const POSTS = [
       "p": "The picture changes the moment goods physically come back. Whoever sends the goods back is moving them, and the CBIC e-way bill FAQ, dealing with goods the buyer refuses, says a fresh e-way bill can be generated, showing the supply as a sales return with the relevant documents. The credit note is not what travels with the goods. It is issued separately for the books."
     },
     {
-      "p": "Short version: the credit note settles the money, the movement document and e-way bill cover the goods."
+      "p": "Short version: the credit note settles the money, the movement document and e-way bill cover the goods. For what to select on the portal, see [e-way bill for a sales return](/blog/e-way-bill-for-sales-return)."
     },
     {
       "h2": "Which situation needs what"
@@ -319,7 +525,7 @@ export const POSTS = [
       "h2": "How we checked this"
     },
     {
-      "p": "The e-invoice points come from Rule 48 of the CGST Rules, the GST e-invoice FAQs and GSTN's e-invoice pamphlet. The e-way bill points come from the CBIC e-way bill FAQ and West Bengal Trade Circular 01/2026. The time limit comes from section 34 of the CGST Act, and the 1 November 2026 change from Notification 03/2026-Central Tax. We left out points that we could not confirm, including which e-way bill document type the portal expects for a return. This is general information, not advice on your own facts. Check the portal or ask us before you act."
+      "p": "The e-invoice points come from Rule 48 of the CGST Rules, the GST e-invoice FAQs and GSTN's e-invoice pamphlet. The e-way bill points come from the CBIC e-way bill FAQ and West Bengal Trade Circular 01/2026. The time limit comes from section 34 of the CGST Act, and the 1 November 2026 change from Notification 03/2026-Central Tax. This is general information, not advice on your own facts. Check the portal or ask us before you act."
     },
     {
       "sources": [
